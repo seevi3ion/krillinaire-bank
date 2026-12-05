@@ -1,0 +1,308 @@
+"""Auto-compiler for seevi3ion/krillinaire-bank.
+
+Triggered automatically by GitHub Actions whenever `source/schedule.json` or `source/questions/*`
+is pushed to `main`. Compiles an immutable `revisions/bank-<N>/` release + updates `latest.json`,
+preserving any unchanged questions from the previous revision so ChatGPT only needs to add or
+update files in `source/questions/<id>.json` and update `source/schedule.json`!
+"""
+from __future__ import annotations
+
+import gzip
+import hashlib
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+SOURCE = REPO / "source"
+QUESTIONS_DIR = SOURCE / "questions"
+SCHEDULE_PATH = SOURCE / "schedule.json"
+LATEST_PATH = REPO / "latest.json"
+
+TIER_ORDER = {"plankton": 0, "tooclever": 1, "schooler": 2, "rare": 3, "deepcut": 4, "krillion": 5}
+VALID_PACKS = {"daily", "words", "cinema", "geography", "science", "sports"}
+
+
+def normalize(text: str) -> str:
+    s = unicodedata.normalize("NFD", str(text).lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    s = re.sub(r"['’`]", "", s)
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    s = re.sub(r"\b(the|a|an)\b", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def pack_gzip(out_path: Path, payload) -> dict:
+    raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    comp = gzip.compress(raw, compresslevel=9, mtime=0)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_bytes(comp)
+    return {
+        "path": out_path.relative_to(out_path.parents[1]).as_posix(),
+        "sha256": hashlib.sha256(comp).hexdigest(),
+        "bytes": len(comp),
+    }
+
+
+def tier_counts(n: int) -> dict[str, int]:
+    if n < 21:
+        raise RuntimeError(f"Question has only {n} unique answers (minimum is 21)")
+    weights = [36, 26, 18, 11, 7, 2]
+    total_w = sum(weights)
+    counts = [1] * 6
+    rem = n - 6
+    for i, w in enumerate(weights):
+        counts[i] += int((rem * w) // total_w)
+    counts[0] += n - sum(counts)
+    for i in range(4, -1, -1):
+        if counts[i] <= counts[i + 1]:
+            diff = (counts[i + 1] + 1) - counts[i]
+            counts[i] += diff
+            counts[0] -= diff
+    if counts[0] <= counts[1]:
+        counts = [max(1, n - 15), 5, 4, 3, 2, 1]
+    return dict(zip(["plankton", "tooclever", "schooler", "rare", "deepcut", "krillion"], counts))
+
+
+def read_question_file(qid: str) -> dict | None:
+    for ext in (".json", ".json.gz", ".json.bin"):
+        p = QUESTIONS_DIR / f"{qid}{ext}"
+        if p.is_file():
+            raw = p.read_bytes()
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            return json.loads(raw.decode("utf-8"))
+    return None
+
+
+def main() -> int:
+    if not SCHEDULE_PATH.is_file():
+        print("No source/schedule.json found; skipping.", flush=True)
+        return 0
+
+    sched = json.loads(SCHEDULE_PATH.read_text(encoding="utf-8"))
+    day = int(sched["day"])
+    archives: dict[str, list[str]] = {str(k): list(v) for k, v in sched["archives"].items()}
+    daily: list[str] = list(sched["daily"])
+    first_endless: list[str] = list(sched["firstEndless"])
+    extra_endless: list[str] = list(sched.get("extraEndless") or [])
+
+    if len(archives) != day - 1:
+        raise RuntimeError(f"Expected {day - 1} archives for Day {day}, got {len(archives)}")
+    if len(daily) != 10 or len(first_endless) != 10:
+        raise RuntimeError("daily and firstEndless must each have exactly 10 IDs")
+    for k, v in archives.items():
+        if len(v) != 10:
+            raise RuntimeError(f"Archive Day {k} must have exactly 10 IDs")
+
+    all_ids = [qid for d in range(1, day) for qid in archives[str(d)]] + daily + first_endless + extra_endless
+    expected_total = 30 * (day - 1)
+    if len(all_ids) != expected_total or len(set(all_ids)) != expected_total:
+        raise RuntimeError(f"Expected {expected_total} unique IDs for Day {day}, got {len(all_ids)} ({len(set(all_ids))} unique)")
+
+    # Load previous live revision so unchanged questions carry forward seamlessly
+    prev_rev = 0
+    prev_manifest = None
+    prev_rev_dir = None
+    prev_by_id: dict[str, dict] = {}
+    if LATEST_PATH.is_file():
+        prev_ptr = json.loads(LATEST_PATH.read_text(encoding="utf-8"))
+        prev_rev = int(prev_ptr["revision"])
+        prev_manifest_path = REPO / prev_ptr["manifest"]
+        if prev_manifest_path.is_file():
+            prev_rev_dir = prev_manifest_path.parent
+            prev_manifest = json.loads(prev_manifest_path.read_text(encoding="utf-8"))
+            for q in [*prev_manifest.get("questions", []), *prev_manifest.get("archiveQuestions", [])]:
+                prev_by_id[q["id"]] = q
+
+    next_rev = prev_rev + 1
+    rev_dir = REPO / "revisions" / f"bank-{next_rev}"
+    if rev_dir.exists():
+        raise RuntimeError(f"Revision directory already exists: {rev_dir}")
+    rev_dir.mkdir(parents=True, exist_ok=True)
+
+    datasets_meta: dict[str, dict] = {}
+    compiled_by_id: dict[str, dict] = {}
+    next_creation = max((int(q.get("creationNumber", 0)) for q in prev_by_id.values()), default=0)
+    theme_max: dict[str, int] = {}
+    for q in prev_by_id.values():
+        t = q["themeId"]
+        theme_max[t] = max(theme_max.get(t, 0), int(q.get("themeNumber", 0)))
+
+    for qid in all_ids:
+        src = read_question_file(qid)
+        if src is None:
+            # Carry forward unchanged question from previous revision
+            if qid not in prev_by_id or prev_manifest is None or prev_rev_dir is None:
+                raise RuntimeError(f"Missing source/questions/{qid}.json and not found in previous revision")
+            old_q = json.loads(json.dumps(prev_by_id[qid]))
+            ds_name = old_q["dataset"]
+            if ds_name not in datasets_meta:
+                old_ds = prev_manifest["datasets"][ds_name]
+                dst = rev_dir / old_ds["path"]
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                dst.write_bytes((prev_rev_dir / old_ds["path"]).read_bytes())
+                datasets_meta[ds_name] = dict(old_ds)
+            sh_dst = rev_dir / old_q["shard"]["path"]
+            sh_dst.parent.mkdir(parents=True, exist_ok=True)
+            sh_dst.write_bytes((prev_rev_dir / old_q["shard"]["path"]).read_bytes())
+            compiled_by_id[qid] = old_q
+            continue
+
+        # Compile fresh/updated question from source/questions/<qid>.json
+        raw_answers = src.get("answers") or []
+        parsed = []
+        for idx, e in enumerate(raw_answers):
+            if isinstance(e, str):
+                text, aliases, tier, note, score, source_url = e.strip(), [], "deepcut", "", float(len(raw_answers) - idx), "https://www.wikidata.org/"
+            else:
+                text = str(e.get("text") or e.get("answer") or e.get("canonical") or "").strip()
+                aliases = [str(a).strip() for a in (e.get("aliases") or []) if isinstance(a, str) and str(a).strip()]
+                tier = str(e.get("tier") or "deepcut").strip().lower().replace(" ", "").replace("_", "")
+                if tier not in TIER_ORDER:
+                    tier = "deepcut"
+                note = str(e.get("note") or "").strip()
+                score = float(e.get("score") or (len(raw_answers) - idx))
+                source_url = str(e.get("source") or "https://www.wikidata.org/").strip()
+                if not source_url.startswith("https://"):
+                    source_url = "https://www.wikidata.org/"
+            if text:
+                parsed.append((TIER_ORDER[tier], idx, text, aliases, tier, note, score, source_url))
+
+        parsed.sort(key=lambda x: (x[0], x[1]))
+        deduped = []
+        seen_norm: set[str] = set()
+        for item in parsed:
+            nk = normalize(item[2])
+            if not nk or nk in seen_norm:
+                continue
+            seen_norm.add(nk)
+            deduped.append(item)
+
+        n = len(deduped)
+        if n < 21:
+            raise RuntimeError(f"Question {qid} has only {n} unique canonical answers (minimum 21)")
+
+        alias_claims: dict[str, list[int]] = {}
+        rows = []
+        krillion_map: dict[str, str] = {}
+        tooclever_list: list[int] = []
+        for idx, (_, _, text, aliases, tier, note, score, source_url) in enumerate(deduped):
+            clean_aliases = []
+            for a in aliases:
+                na = normalize(a)
+                if not na or na == normalize(text) or na in seen_norm:
+                    continue
+                clean_aliases.append(a)
+                alias_claims.setdefault(na, []).append(idx)
+            rows.append([f"{qid}-{idx}", text, clean_aliases, source_url, round(score, 4)])
+            if tier == "krillion" and len(krillion_map) < 5:
+                krillion_map[str(idx)] = note or f"Rare gem: {text}."
+            elif tier == "tooclever":
+                tooclever_list.append(idx)
+        if not krillion_map:
+            krillion_map[str(n - 1)] = deduped[-1][5] or f"Rare gem: {deduped[-1][2]}."
+
+        omit_aliases = sorted(na for na, owners in alias_claims.items() if len(set(owners)) > 1)
+        alias_owners = {na: owners[0] for na, owners in alias_claims.items() if len(set(owners)) == 1}
+
+        ds_name = re.sub(r"[^a-z0-9-]", "-", qid.lower())[:48]
+        ds_ref = pack_gzip(rev_dir / "entities" / f"{ds_name}.json.bin", rows)
+        ds_ref["count"] = n
+        datasets_meta[ds_name] = ds_ref
+
+        sh_ref = pack_gzip(rev_dir / "questions" / f"{qid}.json.bin", {
+            "members": list(range(n)),
+            "krillion": krillion_map,
+            "tooclever": tooclever_list,
+            "omitAliases": omit_aliases,
+            "aliasOwners": alias_owners,
+        })
+
+        pack = src.get("pack", "daily")
+        if pack not in VALID_PACKS:
+            pack = "daily"
+        theme_id = re.sub(r"[^a-z-]", "-", str(src.get("themeId") or pack).lower()).strip("-") or pack
+        if not re.match(r"^[a-z][a-z-]*$", theme_id):
+            theme_id = pack
+
+        if qid in prev_by_id:
+            creation_num = int(prev_by_id[qid]["creationNumber"])
+            theme_num = int(prev_by_id[qid]["themeNumber"])
+            theme_id = prev_by_id[qid]["themeId"]
+            history_key = prev_by_id[qid]["historyKey"]
+        else:
+            next_creation += 1
+            creation_num = next_creation
+            theme_max[theme_id] = theme_max.get(theme_id, 0) + 1
+            theme_num = theme_max[theme_id]
+            history_key = src.get("historyKey") or qid
+
+        compiled_by_id[qid] = {
+            "id": qid,
+            "historyKey": history_key,
+            "creationNumber": creation_num,
+            "themeId": theme_id,
+            "themeNumber": theme_num,
+            "pack": pack,
+            "prompt": str(src["prompt"]).strip(),
+            "dataset": ds_name,
+            "answerCount": n,
+            "minimumAnswers": min(n, 21),
+            "tierCounts": tier_counts(n),
+            "shard": sh_ref,
+            "scope": str(src.get("scope") or src["prompt"]).strip(),
+            "source": "https://www.wikidata.org/",
+        }
+
+    endless_list = [compiled_by_id[qid] for qid in (first_endless + extra_endless)]
+    archive_and_daily = [compiled_by_id[qid] for d in range(1, day) for qid in archives[str(d)]] + [compiled_by_id[qid] for qid in daily]
+
+    manifest = {
+        "schema": 2,
+        "version": 11,
+        "edition": "vetted-launch-2026-12-05",
+        "revision": next_rev,
+        "totalCount": len(endless_list),
+        "approvedRelease": {
+            "schema": 1,
+            "activeRevision": next_rev,
+            "approvedCount": len(endless_list) + len(archive_and_daily),
+            "expectedCount": expected_total,
+        },
+        "beta": {
+            "day": day,
+            "dateKey": sched["dateKey"],
+            "dailyId": sched["dailyId"],
+            "themesLocked": bool(sched.get("themesLocked", True)),
+            "daily": daily,
+            "archives": archives,
+            "firstEndless": first_endless,
+        },
+        "dailySchedule": {
+            "archives": {**archives, str(day): daily},
+        },
+        "sourceMetadata": {"autoPublishedFrom": "seevi3ion/krillinaire-bank/source"},
+        "datasets": datasets_meta,
+        "questions": endless_list,
+        "archiveQuestions": archive_and_daily,
+    }
+
+    mraw = json.dumps(manifest, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    (rev_dir / "manifest.json").write_bytes(mraw)
+    pointer = {
+        "schema": 1,
+        "revision": next_rev,
+        "manifest": f"revisions/bank-{next_rev}/manifest.json",
+        "sha256": hashlib.sha256(mraw).hexdigest(),
+        "bytes": len(mraw),
+    }
+    LATEST_PATH.write_text(json.dumps(pointer, indent=2) + "\n", encoding="utf-8")
+    print(f"[OK] Auto-published bank-{next_rev} (Day {day}, {expected_total} questions)", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
