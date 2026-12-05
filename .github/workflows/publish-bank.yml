@@ -1,0 +1,39 @@
+name: Auto-Publish Question Bank to Live App
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'source/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compile-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout bank repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Compile immutable bank revision and update latest.json
+        run: python3 scripts/auto_publish_from_source.py
+
+      - name: Commit & push live revision (triggers GitHub Pages immediately)
+        run: |
+          git config user.name "krillinaire-bank-bot"
+          git config user.email "playvisionstudios@gmail.com"
+          git add revisions latest.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          REV=$(python3 -c "import json; print(json.load(open('latest.json'))['revision'])")
+          git commit -m "chore(bank): auto-publish revision ${REV} [skip ci]"
+          git push origin main
