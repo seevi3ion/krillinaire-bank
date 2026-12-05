@@ -98,9 +98,9 @@ def main() -> int:
             raise RuntimeError(f"Archive Day {k} must have exactly 10 IDs")
 
     all_ids = [qid for d in range(1, day) for qid in archives[str(d)]] + daily + first_endless + extra_endless
-    expected_total = 30 * (day - 1)
+    expected_total = 30 + 20 * (day - 2)
     if len(all_ids) != expected_total or len(set(all_ids)) != expected_total:
-        raise RuntimeError(f"Expected {expected_total} unique IDs for Day {day}, got {len(all_ids)} ({len(set(all_ids))} unique)")
+        raise RuntimeError(f"Expected {expected_total} unique prod IDs for Day {day}, got {len(all_ids)} ({len(set(all_ids))} unique)")
 
     # Load previous live revision so unchanged questions carry forward seamlessly
     prev_rev = 0
