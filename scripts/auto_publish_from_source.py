@@ -98,7 +98,7 @@ def main() -> int:
             raise RuntimeError(f"Archive Day {k} must have exactly 10 IDs")
 
     all_ids = [qid for d in range(1, day) for qid in archives[str(d)]] + daily + first_endless + extra_endless
-    expected_total = 30 + 20 * (day - 2)
+    expected_total = 10 * day + 10 + len(extra_endless)  # 10 new Daily questions per promoted day, not 20.
     if len(all_ids) != expected_total or len(set(all_ids)) != expected_total:
         raise RuntimeError(f"Expected {expected_total} unique prod IDs for Day {day}, got {len(all_ids)} ({len(set(all_ids))} unique)")
 
@@ -133,10 +133,10 @@ def main() -> int:
 
     for qid in all_ids:
         src = read_question_file(qid)
-        if src is None:
-            # Carry forward unchanged question from previous revision
-            if qid not in prev_by_id or prev_manifest is None or prev_rev_dir is None:
-                raise RuntimeError(f"Missing source/questions/{qid}.json and not found in previous revision")
+        if qid in prev_by_id:
+            # Preserve already published identities and archive answer content byte-for-byte.
+            if prev_manifest is None or prev_rev_dir is None:
+                raise RuntimeError(f"Missing previous revision for {qid}")
             old_q = json.loads(json.dumps(prev_by_id[qid]))
             ds_name = old_q["dataset"]
             if ds_name not in datasets_meta:
@@ -151,7 +151,9 @@ def main() -> int:
             compiled_by_id[qid] = old_q
             continue
 
-        # Compile fresh/updated question from source/questions/<qid>.json
+        # Compile only newly promoted questions.
+        if src is None:
+            raise RuntimeError(f"Missing source/questions/{qid}.json and not found in previous revision")
         raw_answers = src.get("answers") or []
         parsed = []
         for idx, e in enumerate(raw_answers):

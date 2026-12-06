@@ -23,6 +23,9 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from auto_publish_from_source import normalize, VALID_PACKS
 
 REPO = Path(__file__).resolve().parents[1]
 DEV_DIR = REPO / "source" / "dev" / "questions"
@@ -69,6 +72,12 @@ def main() -> int:
     PROD_DIR.mkdir(parents=True, exist_ok=True)
     sched = json.loads(SCHEDULE_PATH.read_text(encoding="utf-8"))
 
+    today = datetime.datetime.now(ZoneInfo("Asia/Jerusalem")).date()
+    prev_date = datetime.date.fromisoformat(sched["dateKey"])
+    if prev_date >= today:
+        print(f"Daily Dive already published for {prev_date}; no second promotion today.", flush=True)
+        return 0
+
     queue_list: list[str] = []
     if QUEUE_PATH.is_file():
         try:
@@ -100,13 +109,47 @@ def main() -> int:
     promoted_ids = [file_to_qid(p) for p in batch]
     promoted_set = set(promoted_ids)
 
+    # Preflight the entire FIFO head before moving any files.
+    published_ids = set(sched["daily"] + sched["firstEndless"] + sched.get("extraEndless", []))
+    for archived_ids in sched.get("archives", {}).values():
+        published_ids.update(archived_ids)
+    if len(promoted_set) != DAILY_BATCH_SIZE or published_ids.intersection(promoted_set):
+        raise RuntimeError("FIFO batch contains duplicate/already published IDs")
+
+    for p in batch:
+        if (PROD_DIR / p.name).exists():
+            raise RuntimeError(f"Prod destination already exists: {p.name}")
+        raw = p.read_bytes()
+        if raw[:2] == b"\x1f\x8b":
+            import gzip
+            raw = gzip.decompress(raw)
+        q = json.loads(raw.decode("utf-8"))
+        if q.get("id") != file_to_qid(p) or q.get("pack") not in VALID_PACKS or not str(q.get("prompt", "")).strip():
+            raise RuntimeError(f"Invalid queued question metadata: {p.name}")
+        answers = q.get("answers")
+        if not isinstance(answers, list) or len(answers) < 21:
+            raise RuntimeError(f"Insufficient answers: {p.name}")
+        owners: dict[str, int] = {}
+        for i, e in enumerate(answers):
+            if not isinstance(e, dict) or not isinstance(e.get("text"), str) or not isinstance(e.get("aliases", []), list):
+                raise RuntimeError(f"Invalid answer entry: {p.name}")
+            for label in [e["text"], *e.get("aliases", [])]:
+                if not isinstance(label, str) or not normalize(label):
+                    raise RuntimeError(f"Invalid answer or alias: {p.name}")
+                key = normalize(label)
+                if key in owners and owners[key] != i:
+                    raise RuntimeError(f"Cross-answer normalized collision {label!r}: {p.name}")
+                owners[key] = i
+
     cur_day = int(sched["day"])
     next_day = cur_day + 1
-    prev_date = datetime.date.fromisoformat(sched["dateKey"])
-    next_date = (prev_date + datetime.timedelta(days=1)).isoformat()
+    next_date = today.isoformat()
 
-    # Move yesterday's Daily Dive immutably into archives
-    sched.setdefault("archives", {})[str(cur_day)] = list(sched["daily"])
+    # Freeze the previous Daily Dive exactly once.
+    archives = sched.setdefault("archives", {})
+    if str(cur_day) in archives:
+        raise RuntimeError(f"Refusing to overwrite archive Day {cur_day}")
+    archives[str(cur_day)] = list(sched["daily"])
     sched["day"] = next_day
     sched["dateKey"] = next_date
     sched["dailyId"] = f"beta-day-{next_day}"

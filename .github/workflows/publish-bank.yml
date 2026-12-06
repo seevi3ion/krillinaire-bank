@@ -4,11 +4,18 @@ on:
   push:
     branches: [main]
     paths:
-      - 'source/**'
+      - 'source/questions/**'
+      - 'source/schedule.json'
+  schedule:
+    - cron: '15 0 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: krillinaire-bank-publish-main
+  cancel-in-progress: false
 
 jobs:
   compile-and-publish:
@@ -16,20 +23,23 @@ jobs:
     steps:
       - name: Checkout bank repo
         uses: actions/checkout@v4
-
+        with:
+          ref: main
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Compile immutable bank revision and update latest.json
+      - name: Promote oldest 10 ready questions and compile immutable bank revision
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/promote_daily_dev_to_prod.py
+      - name: Compile immutable bank revision after prod source change
+        if: github.event_name == 'push'
         run: python3 scripts/auto_publish_from_source.py
-
-      - name: Commit & push live revision (triggers GitHub Pages immediately)
+      - name: Commit and push completed promotion and live revision
         run: |
           git config user.name "krillinaire-bank-bot"
           git config user.email "playvisionstudios@gmail.com"
-          git add revisions latest.json
+          git add source revisions latest.json
           if git diff --cached --quiet; then
             echo "No changes to publish."
             exit 0
