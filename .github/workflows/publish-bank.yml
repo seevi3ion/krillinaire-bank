@@ -29,7 +29,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Promote oldest 10 ready questions and compile immutable bank revision
+      - name: Test balanced daily selection
+        run: python3 -m unittest discover -s scripts -p 'test_daily_selection.py'
+      - name: Promote 10 randomized balanced ready questions and compile immutable bank revision
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 scripts/promote_daily_dev_to_prod.py
       - name: Compile immutable bank revision after prod source change

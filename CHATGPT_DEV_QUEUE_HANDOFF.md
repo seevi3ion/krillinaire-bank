@@ -1,73 +1,36 @@
-# ChatGPT Handoff — Krillinaire Dev → Prod FIFO Question Queue (Updated 2026-12-06)
+# ChatGPT Handoff — Krillinaire Dev → Prod balanced Daily Dive (updated 2026-12-06)
 
-## TL;DR — How Your Questions Go Live
-1. **Repository:** `https://github.com/seevi3ion/krillinaire-bank` (`main` branch)
-2. **Where you put ready questions:** `source/dev/questions/<question-id>.json`
-3. **Only add questions that are READY and within the owner's scope** (full answer bank built, vetted, clean aliases, descending popularity order).
-4. **FIFO Promotion Rule (10/day):**
-   - Every day, `scripts/promote_daily_dev_to_prod.py` pops the **oldest 10 questions** from `source/dev/questions/` in **FIFO order** (First-In, First-Out).
-   - Those **10 questions** move from `source/dev/questions/` → `source/questions/` (prod) and become that day's **Daily Dive** (`schedule.json -> daily`).
-   - Yesterday's Daily Dive moves immutably into `schedule.json -> archives[prevDay]`.
-   - All remaining questions stay safely in `source/dev/questions/` until their day comes.
-   - If fewer than 10 dev questions are waiting, promotion skips cleanly (no partial days).
+The owner superseded strict FIFO release order: finish research independently, enqueue each ready question immediately, and select a randomized, category-balanced Daily Dive from Dev every day.
 
----
+## Workflow
 
-## How FIFO Ordering Works (Important!)
-`promote_daily_dev_to_prod.py` determines FIFO order in this exact priority:
-1. **Optional `source/dev/queue.json`** (if you want explicit order): a JSON array of question IDs, e.g.:
-   ```json
-   [
-     "v11-vetted-031-classic-rock-band",
-     "v11-vetted-032-world-river"
-   ]
-   ```
-   Promoted IDs are automatically removed from `queue.json` when they move to prod.
-2. **`fifoOrder` or `creationNumber` integer** inside the question JSON (e.g. `"creationNumber": 31`, `"creationNumber": 32`, ...).
-3. **Sequential number in the filename** (e.g. `v11-vetted-031-<slug>.json`, `v11-vetted-032-<slug>.json`, ...).
+- Research stays in `seevi3ion/krillion-android` content staging until the exact prompt's intended scope is covered well enough for play. A complete finite list may have fewer than 5,000 answers; a broad bank needs strong, defensible coverage, including obvious answers, not merely a tiny catalog subset. Validate real distinct identities, aliases against runtime normalization, provenance/reuse rights, popularity ordering, six descending rarity populations, and original sourced Krillion notes. Never pad, silently narrow scope, or enqueue unfinished samples.
+- Ready questions go in `seevi3ion/krillinaire-bank` main at `source/dev/questions/<id>.json`. A single intake coordinator serializes writes, checks for existing authoring IDs and duplicate prompts in both Dev and Prod, assigns the next unused sequential `creationNumber` and `v11-vetted-NNN-slug` ID, and records source-authoring ID/hash. IDs and intake numbers do not determine the Daily order.
+- Daily promotion uses `scripts/daily_selection.py` and `scripts/promote_daily_dev_to_prod.py`. Randomize from the complete eligible Dev pool using a reproducible date seed. Spread picks over as many broad packs as possible, with at most three questions per pack (at least four packs for ten). If five packs have enough questions, choose two each; if six are stocked, distribute across six. If ten balanced questions cannot be selected, skip the day rather than publish an all-one-category or partial Daily Dive.
+- The scheduled GitHub Actions job runs once daily at 00:15 UTC (02:15 Israel winter / 03:15 summer), checks the local-date guard, tests the selector, validates the batch, moves exactly ten files to `source/questions/`, archives the previous daily immutably, compiles the next immutable revision, and commits atomically. Adding Dev files alone does not publish. Unselected Dev questions remain available for later draws. An optional legacy queue.json is not a release priority and selected IDs are pruned if present.
+- Do not manually edit `source/questions/`, `source/schedule.json`, `revisions/`, or `latest.json`. Preserve all published IDs, archives, Endless assignments and history keys. Do not generate artificial filler or bypass validation to reach ten.
 
-**Recommended practice:** Name every new ready question sequentially starting at `031` (`v11-vetted-031-<slug>.json`, `v11-vetted-032-<slug>.json`, ...) AND set `"creationNumber": 31`, `32`, etc. That guarantees 100% deterministic FIFO order even without `queue.json`.
-
----
-
-## Required JSON Format for Each File in `source/dev/questions/`
-Save each question as `source/dev/questions/<id>.json`:
+## Required Dev JSON
 
 ```json
 {
-  "id": "v11-vetted-031-world-river",
-  "creationNumber": 31,
+  "id": "v11-vetted-033-example",
+  "creationNumber": 33,
   "pack": "geography",
   "themeId": "geography",
-  "prompt": "Name a river in the world.",
-  "scope": "Name a river in the world.",
-  "source": "Wikidata / GeoNames / curated scope",
+  "prompt": "Exact approved prompt.",
+  "scope": "Documented valid scope and limits.",
+  "source": "https://example.org/source",
+  "sourceAuthoringId": "stable-authoring-id",
+  "sourceAuthoringBlob": "git-blob-sha",
   "answers": [
-    { "text": "Nile", "aliases": ["Nile River", "The Nile"] },
-    { "text": "Amazon", "aliases": ["Amazon River", "The Amazon"] },
-    { "text": "Yangtze", "aliases": ["Chang Jiang"] }
+    {"text": "Example", "aliases": [], "tier": "plankton", "source": "https://example.org/source"}
   ]
 }
 ```
 
-### Rules for `answers`:
-- Ordered from **most famous / common (index 0 = Plankton)** to **most obscure / rarest (last index = One in a Krillion)**.
-- Minimum **21 distinct answers** (aim for the full scope the owner defined so every valid player answer is accepted!).
-- Valid `pack` values: `"cinema"`, `"daily"`, `"geography"`, `"science"`, `"words"`, `"sports"`.
+Illustrative schema only, not a valid question bank. Supply at least 21 distinct accepted canonical answers ordered from most familiar to rarest, with source references, aliases, six nonempty descending tier populations, and 1–5 sourced factual Krillion notes. Pack values: cinema, daily, geography, science, words, sports. Use truthful broad classification, not arbitrary pack tags to bypass diversity. Maintain required source attribution/license notices, including any share-alike terms, in the distributed data.
 
----
+## Research acceleration
 
-## What NOT to Touch
-- **Do NOT edit `source/questions/`** directly (that is `prod` — managed by the daily 10-question FIFO promoter).
-- **Do NOT edit `source/schedule.json`**, `revisions/`, or `latest.json` directly (compiled and published automatically by GitHub Actions).
-- **Do NOT add unfinished/out-of-scope drafts** to `source/dev/questions/` — only push a question there once its answers reach the owner's scope and it is ready for prod.
-
----
-
-## Current Live State (2026-12-06)
-- **Live Bank:** `https://seevi3ion.github.io/krillinaire-bank/latest.json` (`revision: 3`)
-- **Prod (30 questions):**
-  - Day 1 Archive (`v11-vetted-001` .. `v11-vetted-010`)
-  - Day 2 Daily Dive (`v11-vetted-011` .. `v11-vetted-020`) — active for `2026-12-06`
-  - First Endless (`v11-vetted-021` .. `v11-vetted-030`)
-- **Next FIFO ID to create:** `v11-vetted-031-...` in `source/dev/questions/`
+Work across categories in parallel. Prioritize nearly complete banks that can pass the whole question gate now, especially underrepresented packs. Do not wait for a whole agent's assignment or a 100/200-question batch before a ready bank enters Dev. Reusable catalog extraction, popularity signals and automated collision/structural checks should replace manual collection. A large count alone does not establish completion. If a source or license is blocked, record the blocker and move to the next actionable question.

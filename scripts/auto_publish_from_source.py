@@ -126,6 +126,21 @@ def main() -> int:
     datasets_meta: dict[str, dict] = {}
     compiled_by_id: dict[str, dict] = {}
     next_creation = max((int(q.get("creationNumber", 0)) for q in prev_by_id.values()), default=0)
+    used_creation = {int(q.get("creationNumber", 0)) for q in prev_by_id.values()}
+    # Reserve explicit Dev intake numbers even if questions publish in random order.
+    reserved_creation: dict[str, int] = {}
+    for qid in all_ids:
+        if qid in prev_by_id:
+            continue
+        src = read_question_file(qid)
+        if src is None:
+            raise RuntimeError(f"Missing source for {qid}")
+        num = src.get("creationNumber")
+        if type(num) is int:
+            if num < 1 or num in used_creation or num in reserved_creation.values():
+                raise RuntimeError(f"Conflicting creationNumber {num} for {qid}")
+            reserved_creation[qid] = num
+    next_creation = max([next_creation, *reserved_creation.values()])
     theme_max: dict[str, int] = {}
     for q in prev_by_id.values():
         t = q["themeId"]
@@ -236,8 +251,11 @@ def main() -> int:
             theme_id = prev_by_id[qid]["themeId"]
             history_key = prev_by_id[qid]["historyKey"]
         else:
-            next_creation += 1
-            creation_num = next_creation
+            if qid in reserved_creation:
+                creation_num = reserved_creation[qid]
+            else:
+                next_creation += 1
+                creation_num = next_creation
             theme_max[theme_id] = theme_max.get(theme_id, 0) + 1
             theme_num = theme_max[theme_id]
             history_key = src.get("historyKey") or qid
