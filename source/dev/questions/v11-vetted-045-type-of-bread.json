@@ -1,0 +1,1828 @@
+{
+  "id": "v11-vetted-045-type-of-bread",
+  "creationNumber": 45,
+  "pack": "words",
+  "themeId": "words",
+  "prompt": "Name a type of bread.",
+  "scope": "Playable curated first-pass bank. Curated named bread types from the cited topic index plus retained independently documented seed identities. The indexed list is selective and mutable, not a worldwide census. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_breads",
+  "sourceAuthoringId": "v11-expansion-043",
+  "sourceAuthoringBlob": "3dadd0ef8b6af5bd605e719a36b2a0042468109e",
+  "sourceAuthoringPath": "content/expansion-100/questions/043.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-multi-source-curated",
+    "scope": "Curated named bread types from the cited topic index plus retained independently documented seed identities. The indexed list is selective and mutable, not a worldwide census.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 143,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "exclusions": [
+      "The source lists some flatbreads, sweet breads, and culturally classified bread-like foods; those remain eligible when the source labels them as breads.",
+      "Cakes, pastries, and arbitrary grain/ingredient combinations are excluded.",
+      "Discard country/region headings, non-dish ingredients, unrelated neighboring categories, noncanonical duplicate spellings, and list artifacts.",
+      "Merge alternate spellings and translations as aliases; only documented dish identities count."
+    ],
+    "countPolicy": "Distinct accepted culinary identities only; aliases and duplicate list rows count as zero additional answers.",
+    "completeWithinStatedBoundary": false,
+    "remainingWork": "Run reproducible full-file category filters and review records; broaden national food-heritage catalogs; resolve multilingual aliases; verify obscure identities; expand toward the planning target without fabricated combinations; assess familiarity with empirical data.",
+    "sourceReceipt": [
+      {
+        "sourceId": "wiki-breads-list",
+        "url": "https://en.wikipedia.org/wiki/List_of_breads",
+        "candidateRowsReviewed": 141,
+        "acceptedOrMergedRows": 115,
+        "distinctIdentitiesAddedOrSupported": 93,
+        "recordLocatorPolicy": "English list article row/title labels used as locators; no stable per-row IDs; raw candidate titles retained in acceptedSourceRowLabels.",
+        "acceptedSourceRowLabels": [
+          "Apple bread",
+          "Arboud",
+          "Arepa",
+          "Babka",
+          "Bánh mì",
+          "Bannock",
+          "Bara brith",
+          "Barbari bread",
+          "Barmbrack",
+          "Barm cake",
+          "Italian stick, cane, staff",
+          "Bazin",
+          "Bazlama",
+          "Beer bread",
+          "Bing",
+          "Biscuit",
+          "Black bread",
+          "Blaa",
+          "Breadstick",
+          "Brioche",
+          "Broa",
+          "Brown bread",
+          "Bublik",
+          "Canadian White",
+          "Carrot bread",
+          "Catalán",
+          "Coffin bread",
+          "Coppia Ferrarese",
+          "Cornbread",
+          "Cottage loaf",
+          "Cuban bread",
+          "Damper",
+          "Dhebra",
+          "Flatkaka",
+          "Focaccia",
+          "Fougasse",
+          "Fugazza",
+          "Graham bread",
+          "Galleta de Campaña",
+          "Injera",
+          "Johnnycake or Hoecake",
+          "Ka'ak",
+          "Kalach",
+          "Kifli",
+          "Kisra",
+          "Kitcha",
+          "Komeko pan",
+          "Kulcha",
+          "Laobing",
+          "Laufabrauð",
+          "Lavash",
+          "Lefse",
+          "Limpa",
+          "Mantou",
+          "Markook",
+          "Marraqueta",
+          "Matzah",
+          "Melonpan",
+          "Pan marsellés",
+          "Pão Alentejano",
+          "Palianytsia",
+          "Pambazo",
+          "Pan dulce",
+          "Panbrioche",
+          "Pandesal",
+          "Pane ticinese",
+          "Panettone",
+          "Pão de queijo",
+          "Pão de cará",
+          "Papadam or Papar",
+          "Paratha",
+          "Pistolet",
+          "Pogača",
+          "Portuguese sweet bread",
+          "Potato bread",
+          "Qistibi",
+          "Quick bread",
+          "Rewena bread",
+          "Rieska",
+          "Röggelchen",
+          "Rye bread",
+          "Sacramental bread",
+          "Saj bread",
+          "Samoon",
+          "Shokupan",
+          "Shotis puri",
+          "Shuangbaotai",
+          "Soda bread",
+          "Sopapilla",
+          "Sourdough bread",
+          "Spelt bread",
+          "Sprouted bread",
+          "Taboon bread or Laffa",
+          "Taftan",
+          "Tandoor bread",
+          "Teacake",
+          "Thengai Bun",
+          "Texas toast",
+          "Tiger bread",
+          "Tonis puri",
+          "Torta frita",
+          "Tortilla",
+          "Tsoureki",
+          "Ttongppang",
+          "Tunnbröd",
+          "Vánočka",
+          "Vienna bread",
+          "Wagafi bread",
+          "White bread",
+          "Whole wheat bread",
+          "Wotou/wowotou",
+          "Yufka",
+          "Zopf",
+          "Zucchini bread",
+          "Zwieback"
+        ]
+      },
+      {
+        "sourceId": "worldcuisines-food-kb-v1-1",
+        "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+        "datasetVersion": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+        "license": "CC BY-SA 4.0",
+        "commercialReuse": "Attribution and ShareAlike",
+        "candidateRowsReviewed": 34,
+        "acceptedOrMergedRows": 32,
+        "distinctIdentitiesAddedOrSupported": 32,
+        "extractionMethod": "Targeted category/name queries against pinned CSV records; only listed record IDs and categories were individually reviewed. The full dataset was not audited end-to-end.",
+        "acceptedRecords": [
+          {
+            "recordId": "1025",
+            "label": "Texas toast",
+            "answerId": "v11-expansion-043-answer-00118",
+            "disposition": "supported",
+            "categories": "[\"toast sliced bread\"]"
+          },
+          {
+            "recordId": "1007",
+            "label": "Bakarkhani",
+            "answerId": "v11-expansion-043-answer-00134",
+            "disposition": "added",
+            "categories": "[\"flatbread\"]"
+          },
+          {
+            "recordId": "1044",
+            "label": "Bolani",
+            "answerId": "v11-expansion-043-answer-00135",
+            "disposition": "added",
+            "categories": "[\"flatbread\"]"
+          },
+          {
+            "recordId": "1018",
+            "label": "White bread",
+            "answerId": "v11-expansion-043-answer-00005",
+            "disposition": "supported",
+            "categories": "[\"loaf bread\"]"
+          },
+          {
+            "recordId": "1065",
+            "label": "Coppia ferrarese",
+            "answerId": "v11-expansion-043-answer-00058",
+            "disposition": "supported",
+            "categories": "[\"braided bread\", \"sourdough bread\"]"
+          },
+          {
+            "recordId": "1076",
+            "label": "English muffin",
+            "answerId": "v11-expansion-043-answer-00014",
+            "disposition": "supported",
+            "categories": "[\"leavened bread\"]"
+          },
+          {
+            "recordId": "1108",
+            "label": "Maltese bread",
+            "answerId": "v11-expansion-043-answer-00136",
+            "disposition": "added",
+            "categories": "[\"sourdough bread\"]"
+          },
+          {
+            "recordId": "2315",
+            "label": "Rēwena bread",
+            "answerId": "v11-expansion-043-answer-00100",
+            "disposition": "supported",
+            "categories": "[\"sourdough bread\"]"
+          },
+          {
+            "recordId": "2095",
+            "label": "Concha",
+            "answerId": "v11-expansion-043-answer-00137",
+            "disposition": "added",
+            "categories": "[\"bread roll\"]"
+          },
+          {
+            "recordId": "1415",
+            "label": "Cocktail bun",
+            "answerId": "v11-expansion-043-answer-00138",
+            "disposition": "added",
+            "categories": "[\"bread roll\"]"
+          },
+          {
+            "recordId": "1066",
+            "label": "Cornbread",
+            "answerId": "v11-expansion-043-answer-00012",
+            "disposition": "supported",
+            "categories": "[\"quick bread\"]"
+          },
+          {
+            "recordId": "1103",
+            "label": "Limpa",
+            "answerId": "v11-expansion-043-answer-00080",
+            "disposition": "supported",
+            "categories": "[\"rye bread\"]"
+          },
+          {
+            "recordId": "1128",
+            "label": "Rugbrød",
+            "answerId": "v11-expansion-043-answer-00139",
+            "disposition": "added",
+            "categories": "[\"rye bread\"]"
+          },
+          {
+            "recordId": "1148",
+            "label": "Peg bread",
+            "answerId": "v11-expansion-043-answer-00140",
+            "disposition": "added",
+            "categories": "[\"rye bread\"]"
+          },
+          {
+            "recordId": "1157",
+            "label": "Pumpernickel",
+            "answerId": "v11-expansion-043-answer-00141",
+            "disposition": "added",
+            "categories": "[\"rye bread\"]"
+          },
+          {
+            "recordId": "1034",
+            "label": "Soda bread",
+            "answerId": "v11-expansion-043-answer-00109",
+            "disposition": "supported",
+            "categories": "[\"soda bread\"]"
+          },
+          {
+            "recordId": "1017",
+            "label": "Whole wheat bread",
+            "answerId": "v11-expansion-043-answer-00004",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2304",
+            "label": "Wagafi bread",
+            "answerId": "v11-expansion-043-answer-00128",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2305",
+            "label": "Ttongppang",
+            "answerId": "v11-expansion-043-answer-00124",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2306",
+            "label": "Canadian white bread",
+            "answerId": "v11-expansion-043-answer-00054",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2308",
+            "label": "Hard dough bread",
+            "answerId": "v11-expansion-043-answer-00142",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2310",
+            "label": "Kisra",
+            "answerId": "v11-expansion-043-answer-00072",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2311",
+            "label": "Palianytsia",
+            "answerId": "v11-expansion-043-answer-00037",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2312",
+            "label": "Ngome",
+            "answerId": "v11-expansion-043-answer-00143",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2313",
+            "label": "Pambazo",
+            "answerId": "v11-expansion-043-answer-00086",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2314",
+            "label": "Penia",
+            "answerId": "v11-expansion-043-answer-00144",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "1073",
+            "label": "Dhebra",
+            "answerId": "v11-expansion-043-answer-00062",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "1112",
+            "label": "Pain de campagne",
+            "answerId": "v11-expansion-043-answer-00145",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "1123",
+            "label": "Sangak",
+            "answerId": "v11-expansion-043-answer-00146",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "1132",
+            "label": "Paratha",
+            "answerId": "v11-expansion-043-answer-00093",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "1142",
+            "label": "Pao Alentejano",
+            "answerId": "v11-expansion-043-answer-00085",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "1164",
+            "label": "Roti",
+            "answerId": "v11-expansion-043-answer-00025",
+            "disposition": "supported",
+            "categories": "[]"
+          }
+        ],
+        "excludedRecords": [
+          {
+            "recordId": "1268",
+            "label": "Fit-fit",
+            "reason": "bread-based dish rather than bread type"
+          },
+          {
+            "recordId": "1592",
+            "label": "Paomo",
+            "reason": "stew"
+          }
+        ],
+        "targetedSearchPatterns": [
+          "bread",
+          "flat bread",
+          "loaf bread",
+          "sourdough bread",
+          "sweet bread",
+          "bread roll",
+          "cornbread",
+          "rye bread",
+          "quick bread"
+        ],
+        "manuallyCrossCheckedRecordIds": [
+          "1017",
+          "2304",
+          "2305",
+          "2306",
+          "2308",
+          "2310",
+          "2311",
+          "2312",
+          "2313",
+          "2314",
+          "1073",
+          "1112",
+          "1123",
+          "1132",
+          "1142",
+          "1164"
+        ]
+      }
+    ],
+    "researchNotes": [
+      "FoodOn's food-product ontology (~9,600 generic products) and Wikidata's CC0 structured data/SPARQL service were investigated as possible open sources. FoodOn is a food-product ontology rather than a vetted census of named regional dishes; direct structured extraction/identity review was not completed in this pass. The Wikidata Query Service was not accessible for a query export through the available research route, so it is not represented as extracted data.",
+      "Wikipedia list entries are factual names only; article revisions were not pinned. Wider national heritage and primary culinary sources are still required for broad regional completeness.",
+      "Krillion note is an original factual paraphrase supported by the direct fact-check source; no recipe wording or descriptive prose was copied."
+    ]
+  },
+  "sourceAttribution": [
+    {
+      "id": "wiki-breads-list",
+      "url": "https://en.wikipedia.org/wiki/List_of_breads",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia list page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "worldcuisines-food-kb-v1-1",
+      "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "accessedAt": "2026-12-05",
+      "version": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse with attribution and ShareAlike. Names and category fields only; no descriptions, recipes, images or proprietary material copied.",
+      "scope": "Multilingual food knowledge base; only targeted category/name search results were reviewed, not a complete category census."
+    },
+    {
+      "accessedAt": "2026-12-05",
+      "id": "fact-pane-carasau",
+      "url": "https://www.academia.edu/5773372/Skuras_D_Goudi_A_Psaltopoulos_D_2013_Quality_Certified_Agricultural_Production_in_the_Greek_Islands_Department_of_Economics_University_of_Patras",
+      "role": "Factual reference for the pane carasau storage note.",
+      "licenseNote": "No source prose copied."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 46,
+    "tooclever": 37,
+    "schooler": 28,
+    "rare": 20,
+    "deepcut": 11,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 143,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "Baguette",
+      "aliases": [
+        "French stick"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bagel",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Sourdough bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Whole wheat bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "White bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Rye bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pita",
+      "aliases": [
+        "Pitta"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Naan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Focaccia",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Brioche",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Ciabatta",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Cornbread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Flatbread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "English muffin",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Challah",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pretzel bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Arepa",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Anpan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Appam",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bannock",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Chapati",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Injera",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Lavash",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Matzah",
+      "aliases": [
+        "Matzo"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Roti",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Tortilla",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Arboud",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Babka",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Baghrir",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bammy",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bazlama",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Barbari bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bánh mì",
+      "aliases": [
+        "Vietnamese baguette"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Barmbrack",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bara brith",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pão de queijo",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Palianytsia",
+      "aliases": [
+        "Palyanytsia"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pandesal",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Markook",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Apple bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Barm cake",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bazin",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Beer bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bing",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "American-style biscuit",
+      "aliases": [
+        "American biscuit"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Black bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Blaa",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Breadstick",
+      "aliases": [
+        "Italian stick",
+        "Italian cane",
+        "Italian staff",
+        "Grissini"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Broa",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Brown bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bublik",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Canadian white bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Carrot bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Catalan bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Coffin bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Coppia Ferrarese",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Cottage loaf",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Cuban bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Damper",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Dhebra",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Flatkaka",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Fougasse",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Fugazza",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Graham bread",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Galleta de Campaña",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Johnnycake",
+      "aliases": [
+        "Hoecake"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Ka'ak",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Kalach",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Kifli",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Kisra",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Kitcha",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Komeko pan",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Kulcha",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Laobing",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Laufabrauð",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Lefse",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Limpa",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Mantou",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Marraqueta",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Melonpan",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pan marsellés",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pão Alentejano",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pambazo",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pan dulce",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Panbrioche",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pane ticinese",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Panettone",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pão de cará",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Papadum",
+      "aliases": [
+        "Papadam",
+        "Papar"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Paratha",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pistolet",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Pogača",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Portuguese sweet bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Potato bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Qistibi",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Quick bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Rewena bread",
+      "aliases": [
+        "Parāoa rēwena"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Rieska",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Röggelchen",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Sacramental bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Saj bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Samoon",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Shokupan",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Shotis puri",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Shuangbaotai",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Soda bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Sopapilla",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Spelt bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Sprouted bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Taboon bread",
+      "aliases": [
+        "Laffa"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Taftan",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Tandoor bread",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Teacake",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Thengai Bun",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Texas toast",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Tiger bread",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Tonis puri",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Torta frita",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Tsoureki",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Ttongppang",
+      "aliases": [
+        "Ddongbbang"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Tunnbröd",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Vánočka",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Vienna bread",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Wagafi bread",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Wotou",
+      "aliases": [
+        "Wowotou"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Yufka",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Zopf",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Zucchini bread",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Zwieback",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_breads",
+      "sourceIds": [
+        "wiki-breads-list"
+      ]
+    },
+    {
+      "text": "Bakarkhani",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Bolani",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Maltese bread",
+      "aliases": [
+        "Ħobż Malti"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Concha",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Cocktail bun",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Rugbrød",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Peg bread",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pumpernickel",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Hard dough bread",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Ngome",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Penia",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pain de campagne",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Sangak",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Pane carasau",
+      "aliases": [
+        "Carta di musica"
+      ],
+      "tier": "krillion",
+      "source": "https://www.academia.edu/5773372/Skuras_D_Goudi_A_Psaltopoulos_D_2013_Quality_Certified_Agricultural_Production_in_the_Greek_Islands_Department_of_Economics_University_of_Patras",
+      "sourceIds": [
+        "wiki-breads-list",
+        "fact-pane-carasau"
+      ],
+      "note": "When kept dry, pane carasau can remain edible for up to a year."
+    }
+  ]
+}

@@ -1,0 +1,1462 @@
+{
+  "id": "v11-vetted-052-type-of-cookie",
+  "creationNumber": 52,
+  "pack": "words",
+  "themeId": "words",
+  "prompt": "Name a type of cookie.",
+  "scope": "Playable curated first-pass bank. Distinct named baked cookie and biscuit identities across regional traditions. Include traditional cookies and biscuits commonly classified as cookies; exclude generic flavors, doughs, cakes, bars, pastries, and non-cookie crackers unless the named source classifies the identity as a cookie. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+  "sourceAuthoringId": "v11-expansion-050",
+  "sourceAuthoringBlob": "8e3d01acee268fe3703df4ea825ea4260517a652",
+  "sourceAuthoringPath": "content/expansion-100/questions/050.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-multi-source-curated",
+    "scope": "Distinct named baked cookie and biscuit identities across regional traditions. Include traditional cookies and biscuits commonly classified as cookies; exclude generic flavors, doughs, cakes, bars, pastries, and non-cookie crackers unless the named source classifies the identity as a cookie.",
+    "targetDistinctAnswers": 500,
+    "distinctAnswers": 97,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "exclusions": [
+      "Exclude Graham crackers and other cracker-only items, cakes, bars, breads, branded package products, generic cookie families and arbitrary flavor variants.",
+      "Merge alternate spellings, translations and known synonyms; retain regional styles only where a source documents a named cookie identity.",
+      "Generic category term Repostería is not a distinct cookie identity."
+    ],
+    "countPolicy": "Distinct named cookie/biscuit identities; aliases and plural/spelling forms count once.",
+    "completeWithinStatedBoundary": false,
+    "remainingWork": "Run reproducible full-file category filters and review records; broaden national food-heritage catalogs; resolve multilingual aliases; verify obscure identities; expand toward the planning target without fabricated combinations; assess familiarity with empirical data.",
+    "sourceReceipt": [
+      {
+        "sourceId": "wiki-biscuits-cookies-list",
+        "url": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+        "harvestedCandidateNames": 28,
+        "selectedRows": [
+          "Acıbadem kurabiyesi",
+          "Bath Oliver",
+          "Berger cookie",
+          "Berner Honiglebkuchen",
+          "Bizcochito",
+          "Chocolate crinkle",
+          "Chocolate teacake",
+          "Cowboy cookie",
+          "Cornish fairing",
+          "Cuchuflí",
+          "Rosca de rosca",
+          "Rosette cookie",
+          "Russian tea cake",
+          "Sablé",
+          "Sandie",
+          "Semprong",
+          "Tahini cookie",
+          "Tareco",
+          "Teiglach",
+          "Tirggel",
+          "Toruń gingerbread",
+          "Ugoy-ugoy",
+          "Uraró",
+          "Vanillekipferl",
+          "Zaleti",
+          "Coconut macaroon"
+        ],
+        "recordLocatorPolicy": "Selected indexed row labels collected from the article's search-indexed list; page was not fully accessible for systematic page-wide extraction."
+      },
+      {
+        "sourceId": "wiki-list-desserts",
+        "url": "https://en.wikipedia.org/wiki/List_of_desserts",
+        "harvestedCandidateNames": 12,
+        "selectedRows": [
+          "Ammonia cookie",
+          "Canestrelli",
+          "Caycay",
+          "Colaz",
+          "Corn cookie",
+          "Fattigmann",
+          "Finikia",
+          "Ginger nut",
+          "Guyuria",
+          "Hallongrotta",
+          "Jodenkoek",
+          "Kichel"
+        ],
+        "recordLocatorPolicy": "Named cookie rows in the list's cookie section; generic categories and dough excluded."
+      },
+      {
+        "sourceId": "wiki-shortbread-cookies",
+        "url": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+        "harvestedCandidateNames": 11,
+        "selectedRows": [
+          "Countess",
+          "Empire biscuit",
+          "Ghoriba",
+          "Nankhatai",
+          "Polvorón",
+          "Qurabiya",
+          "Shrewsbury biscuit",
+          "Tao su",
+          "Viennese whirls",
+          "Chinsuko"
+        ],
+        "recordLocatorPolicy": "Shortbread list row titles; brands and bars excluded.",
+        "candidateRowsReviewed": 11,
+        "acceptedOrMergedRows": 10,
+        "distinctIdentitiesAddedOrSupported": 10,
+        "excludedRecords": [
+          {
+            "label": "Repostería",
+            "reason": "generic Spanish confectionery/pastry category rather than a distinct named cookie"
+          }
+        ]
+      },
+      {
+        "sourceId": "wiki-philippine-dishes",
+        "url": "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+        "harvestedCandidateNames": 3,
+        "selectedRows": [
+          "Apas",
+          "Roscas",
+          "Rosquillos"
+        ],
+        "recordLocatorPolicy": "Filipino cookie rows from the bread/pastry table; cookie identities only."
+      },
+      {
+        "sourceId": "wiki-snack-foods",
+        "url": "https://en.wikipedia.org/wiki/List_of_snack_foods",
+        "harvestedCandidateNames": 1,
+        "selectedRows": [
+          "Macau almond cookie"
+        ],
+        "recordLocatorPolicy": "Macau almond-cookie named row."
+      },
+      {
+        "sourceId": "worldcuisines-food-kb-v1-1",
+        "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+        "datasetVersion": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+        "license": "CC BY-SA 4.0",
+        "commercialReuse": "Attribution and ShareAlike",
+        "candidateRowsReviewed": 32,
+        "acceptedOrMergedRows": 23,
+        "distinctIdentitiesAddedOrSupported": 22,
+        "extractionMethod": "Targeted category/name queries against pinned CSV records; only listed record IDs and categories were individually reviewed. The full dataset was not audited end-to-end.",
+        "acceptedRecords": [
+          {
+            "recordId": "717",
+            "label": "Sandie",
+            "answerId": "v11-expansion-050-answer-00054",
+            "disposition": "supported",
+            "categories": "[\"sugar cookie\", \"shortbread cookie\"]"
+          },
+          {
+            "recordId": "705",
+            "label": "Uraro",
+            "answerId": "v11-expansion-050-answer-00063",
+            "disposition": "supported",
+            "categories": "[\"cookies\"]"
+          },
+          {
+            "recordId": "711",
+            "label": "Hallongrotta",
+            "answerId": "v11-expansion-050-answer-00076",
+            "disposition": "supported",
+            "categories": "[\"sandwich cookie\", \"filling cookie\"]"
+          },
+          {
+            "recordId": "574",
+            "label": "Abernethy biscuit",
+            "answerId": "v11-expansion-050-answer-00093",
+            "disposition": "added",
+            "categories": "[\"biscuit\"]"
+          },
+          {
+            "recordId": "581",
+            "label": "Anzac biscuit",
+            "answerId": "v11-expansion-050-answer-00017",
+            "disposition": "supported",
+            "categories": "[\"sweet biscuit\"]"
+          },
+          {
+            "recordId": "583",
+            "label": "Apas",
+            "answerId": "v11-expansion-050-answer-00089",
+            "disposition": "supported",
+            "categories": "[\"biscuit\"]"
+          },
+          {
+            "recordId": "618",
+            "label": "Empire biscuit",
+            "answerId": "v11-expansion-050-answer-00079",
+            "disposition": "supported",
+            "categories": "[\"cookies\", \"biscuit\"]"
+          },
+          {
+            "recordId": "715",
+            "label": "Sablé",
+            "answerId": "v11-expansion-050-answer-00054",
+            "disposition": "supported",
+            "categories": "[\"shortbread cookie\"]"
+          },
+          {
+            "recordId": "718",
+            "label": "Viennese whirls",
+            "answerId": "v11-expansion-050-answer-00087",
+            "disposition": "supported",
+            "categories": "[\"sandwich cookie\", \"soft shortbread cookie\"]"
+          },
+          {
+            "recordId": "691",
+            "label": "Snickerdoodle",
+            "answerId": "v11-expansion-050-answer-00008",
+            "disposition": "supported",
+            "categories": "[\"sugar cookie\"]"
+          },
+          {
+            "recordId": "697",
+            "label": "Sugar cookie",
+            "answerId": "v11-expansion-050-answer-00002",
+            "disposition": "supported",
+            "categories": "[\"cookies\"]"
+          },
+          {
+            "recordId": "112",
+            "label": "Kiping",
+            "answerId": "v11-expansion-050-answer-00094",
+            "disposition": "added",
+            "categories": "[\"wafer\"]"
+          },
+          {
+            "recordId": "707",
+            "label": "Wafer",
+            "answerId": "v11-expansion-050-answer-00095",
+            "disposition": "added",
+            "categories": "[\"wafer\"]"
+          },
+          {
+            "recordId": "702",
+            "label": "Toruń gingerbread",
+            "answerId": "v11-expansion-050-answer-00061",
+            "disposition": "supported",
+            "categories": "[\"gingerbread\"]"
+          },
+          {
+            "recordId": "657",
+            "label": "Macaron",
+            "answerId": "v11-expansion-050-answer-00011",
+            "disposition": "supported",
+            "categories": "[\"sandwich cookie\"]"
+          },
+          {
+            "recordId": "690",
+            "label": "Silvana",
+            "answerId": "v11-expansion-050-answer-00096",
+            "disposition": "added",
+            "categories": "[\"sandwich cookie\"]"
+          },
+          {
+            "recordId": "696",
+            "label": "Stroopwafel",
+            "answerId": "v11-expansion-050-answer-00040",
+            "disposition": "supported",
+            "categories": "[\"waffle\", \"sandwich cookie\"]"
+          },
+          {
+            "recordId": "620",
+            "label": "Finskepinner",
+            "answerId": "v11-expansion-050-answer-00097",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "641",
+            "label": "Kahk",
+            "answerId": "v11-expansion-050-answer-00098",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "694",
+            "label": "Spritzgebäck",
+            "answerId": "v11-expansion-050-answer-00099",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "738",
+            "label": "Bruttiboni",
+            "answerId": "v11-expansion-050-answer-00100",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2276",
+            "label": "Nankhatai",
+            "answerId": "v11-expansion-050-answer-00081",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "716",
+            "label": "Shrewsbury cake",
+            "answerId": "v11-expansion-050-answer-00085",
+            "disposition": "supported",
+            "categories": "[]"
+          }
+        ],
+        "excludedRecords": [
+          {
+            "recordId": "589",
+            "label": "Berger Cookies",
+            "reason": "local branded product"
+          },
+          {
+            "recordId": "712",
+            "label": "Hello Panda",
+            "reason": "brand"
+          },
+          {
+            "recordId": "713",
+            "label": "Lorna Doone",
+            "reason": "brand"
+          },
+          {
+            "recordId": "714",
+            "label": "Royal Dansk",
+            "reason": "brand"
+          },
+          {
+            "recordId": "578",
+            "label": "Almond biscuit",
+            "reason": "generic ingredient-based label"
+          },
+          {
+            "recordId": "2275",
+            "label": "Picnic biscuit",
+            "reason": "unclear/product-name ambiguity"
+          },
+          {
+            "recordId": "674",
+            "label": "Piñata cookie",
+            "reason": "themed shape rather than stable cookie identity"
+          },
+          {
+            "recordId": "660",
+            "label": "Maple leaf cream cookie",
+            "reason": "commercial cookie-sandwich label"
+          },
+          {
+            "recordId": "687",
+            "label": "Sandwich cookie",
+            "reason": "generic cookie subcategory"
+          }
+        ],
+        "targetedSearchPatterns": [
+          "sugar cookie",
+          "cookies",
+          "sandwich cookie",
+          "shortbread cookie",
+          "biscuit",
+          "wafer",
+          "gingerbread"
+        ],
+        "manuallyCrossCheckedRecordIds": [
+          "620",
+          "641",
+          "694",
+          "738",
+          "2276",
+          "716"
+        ]
+      }
+    ],
+    "researchNotes": [
+      "Wikidata's structured data is CC0 and supports multilingual labels/aliases, but a reproducible cookie-category export was not obtained through the available query route. FoodOn provides generic food-product ontology classes, not a reviewed global cookie-variety census.",
+      "The main cookies list was only partially available through search snippets; shortbread and Philippine rows were also extracted. No global cookie inventory is claimed."
+    ],
+    "identityMerges": [
+      {
+        "removedAnswerId": "v11-expansion-050-answer-00055",
+        "label": "Sandie",
+        "canonicalAnswerId": "v11-expansion-050-answer-00054",
+        "canonicalLabel": "Sablé",
+        "reason": "Sandie is a documented shortbread-cookie name in the sablé family"
+      }
+    ],
+    "excludedExistingRecords": [
+      {
+        "removedAnswerId": "v11-expansion-050-answer-00015",
+        "label": "Graham cracker",
+        "reason": "cracker-only item excluded from cookie bank"
+      },
+      {
+        "removedAnswerId": "v11-expansion-050-answer-00084",
+        "label": "Repostería",
+        "reason": "generic confectionery/pastry category, not a named cookie identity"
+      }
+    ]
+  },
+  "sourceAttribution": [
+    {
+      "accessedAt": "2026-12-05",
+      "id": "wiki-biscuits-cookies-list",
+      "url": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "version": "Live English Wikipedia page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "accessedAt": "2026-12-05",
+      "id": "daelmans-stroopwafel",
+      "url": "https://www.stroopwafels.com/customer-service/faq-s/",
+      "role": "Manufacturer fact-check for the Krillion stroopwafel construction note.",
+      "licenseNote": "Used for fact verification only; no prose or media copied."
+    },
+    {
+      "id": "wiki-shortbread-cookies",
+      "url": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "wiki-cookie-varieties",
+      "url": "https://en.wikipedia.org/wiki/Cookie",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "wiki-philippine-dishes",
+      "url": "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "wiki-list-desserts",
+      "url": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "wiki-snack-foods",
+      "url": "https://en.wikipedia.org/wiki/List_of_snack_foods",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "worldcuisines-food-kb-v1-1",
+      "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "accessedAt": "2026-12-05",
+      "version": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse with attribution and ShareAlike. Names and category fields only; no descriptions, recipes, images or proprietary material copied.",
+      "scope": "Multilingual food knowledge base; only targeted category/name search results were reviewed, not a complete category census."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 31,
+    "tooclever": 25,
+    "schooler": 19,
+    "rare": 13,
+    "deepcut": 8,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 97,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "Chocolate chip cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Sugar cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Oatmeal cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Peanut butter cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Shortbread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Gingerbread cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Fortune cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Snickerdoodle",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Oatmeal raisin cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Biscotti",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Macaron",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Butter cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Animal cracker",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Gingersnap",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Wafer cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Anzac biscuit",
+      "aliases": [
+        "Anzac cookie",
+        "Anzac biscuits"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Alfajor",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Black and white cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Bourbon biscuit",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Digestive biscuit",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Hamentash",
+      "aliases": [
+        "Hamantaschen"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Ladyfinger",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Linzer cookie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Speculaas",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Macaroon",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Ma'amoul",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Pizzelle",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Pfeffernüsse",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Kourabiedes",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Berner Haselnusslebkuchen",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Kichel",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties",
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Basler Läckerli",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Kleicha",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Khapse",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Bredela",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Florentine biscuit",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Jumble",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Wibele",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties"
+      ]
+    },
+    {
+      "text": "Acıbadem kurabiyesi",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Bath Oliver",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Berger cookie",
+      "aliases": [
+        "Berger Cookies"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Berner Honiglebkuchen",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Bizcochito",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Chocolate crinkle",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Chocolate teacake",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Cowboy cookie",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Cornish fairing",
+      "aliases": [
+        "Cornish fairings"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Cuchuflí",
+      "aliases": [
+        "Cubanito",
+        "Cubanitos"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Rosca de rosca",
+      "aliases": [
+        "Biscocho de rosca"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Rosette cookie",
+      "aliases": [
+        "Rosette"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Russian tea cake",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Sablé",
+      "aliases": [
+        "Sable cookie",
+        "Sandie",
+        "Sandies"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Semprong",
+      "aliases": [
+        "Kue semprong",
+        "Sapit",
+        "Sepit",
+        "Kue belanda",
+        "Kapit",
+        "Biscuit roll",
+        "Egg roll cookie",
+        "Love letter cookie",
+        "Crispy biscuit roll",
+        "Cookie roll",
+        "Kueh belandah"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Tahini cookie",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Tareco",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Teiglach",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Tirggel",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Toruń gingerbread",
+      "aliases": [
+        "Pierniki toruńskie"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Ugoy-ugoy",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Uraró",
+      "aliases": [
+        "Araro"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Vanillekipferl",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Zaleti",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Coconut macaroon",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list"
+      ]
+    },
+    {
+      "text": "Ammonia cookie",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Canestrelli",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Caycay",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Colaz",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Corn cookie",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Fattigmann",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Finikia",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Ginger nut",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Guyuria",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Hallongrotta",
+      "aliases": [
+        "Grotte à la framboise"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Jodenkoek",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_desserts",
+      "sourceIds": [
+        "wiki-list-desserts"
+      ]
+    },
+    {
+      "text": "Countess",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies"
+      ]
+    },
+    {
+      "text": "Empire biscuit",
+      "aliases": [
+        "Biscuit impérial"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Ghoriba",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies"
+      ]
+    },
+    {
+      "text": "Nankhatai",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Polvorón",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies"
+      ]
+    },
+    {
+      "text": "Qurabiya",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies"
+      ]
+    },
+    {
+      "text": "Shrewsbury biscuit",
+      "aliases": [
+        "Shrewsbury cookie"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Tao su",
+      "aliases": [
+        "Chinese walnut cookie"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies"
+      ]
+    },
+    {
+      "text": "Viennese whirls",
+      "aliases": [
+        "Viennese whirl"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Chinsuko",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_shortbread_biscuits_and_cookies",
+      "sourceIds": [
+        "wiki-shortbread-cookies"
+      ]
+    },
+    {
+      "text": "Apas",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+      "sourceIds": [
+        "wiki-philippine-dishes",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Roscas",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+      "sourceIds": [
+        "wiki-philippine-dishes"
+      ]
+    },
+    {
+      "text": "Rosquillos",
+      "aliases": [
+        "Rosquillo"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_Philippine_dishes",
+      "sourceIds": [
+        "wiki-philippine-dishes"
+      ]
+    },
+    {
+      "text": "Macau almond cookie",
+      "aliases": [
+        "Almond cookie (Macau)"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_snack_foods",
+      "sourceIds": [
+        "wiki-snack-foods"
+      ]
+    },
+    {
+      "text": "Abernethy biscuit",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Kiping",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Wafer",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Silvana",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Finskepinner",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Kahk",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Spritzgebäck",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Bruttiboni",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Stroopwafel",
+      "aliases": [
+        "Stroopwaffel"
+      ],
+      "tier": "krillion",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "wiki-biscuits-cookies-list",
+        "wiki-cookie-varieties",
+        "daelmans-stroopwafel",
+        "worldcuisines-food-kb-v1-1"
+      ],
+      "note": "A stroopwafel is made from two thin waffle layers with caramel syrup filling between them."
+    }
+  ]
+}

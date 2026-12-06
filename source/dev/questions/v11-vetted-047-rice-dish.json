@@ -1,0 +1,2197 @@
+{
+  "id": "v11-vetted-047-rice-dish",
+  "creationNumber": 47,
+  "pack": "words",
+  "themeId": "words",
+  "prompt": "Name a rice dish.",
+  "scope": "Playable curated first-pass bank. Curated named rice-centered dishes and rice-based preparations from the cited topic index plus retained independently documented seed identities. The indexed list is selective and mutable, not a worldwide census. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+  "sourceAuthoringId": "v11-expansion-045",
+  "sourceAuthoringBlob": "b0b9f047b8e166160ef39b03300620db12be7941",
+  "sourceAuthoringPath": "content/expansion-100/questions/045.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-multi-source-curated",
+    "scope": "Curated named rice-centered dishes and rice-based preparations from the cited topic index plus retained independently documented seed identities. The indexed list is selective and mutable, not a worldwide census.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 184,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "exclusions": [
+      "Rice cakes, rice puddings, and named rice snacks are eligible when the source treats them as dishes.",
+      "Bread made from rice flour and dishes where rice is only an incidental side are excluded.",
+      "Discard country/region headings, non-dish ingredients, unrelated neighboring categories, noncanonical duplicate spellings, and list artifacts.",
+      "Merge alternate spellings and translations as aliases; only documented dish identities count.",
+      "Include named rice-centered dishes and rice-based preparations (including rice cakes/noodles); exclude dishes where rice is merely a side or not a defining ingredient."
+    ],
+    "countPolicy": "Distinct accepted culinary identities only; aliases and duplicate list rows count as zero additional answers.",
+    "completeWithinStatedBoundary": false,
+    "remainingWork": "Run reproducible full-file category filters and review records; broaden national food-heritage catalogs; resolve multilingual aliases; verify obscure identities; expand toward the planning target without fabricated combinations; assess familiarity with empirical data.",
+    "sourceReceipt": [
+      {
+        "sourceId": "wiki-rice-dishes-list",
+        "url": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+        "candidateRowsReviewed": 185,
+        "acceptedOrMergedRows": 161,
+        "distinctIdentitiesAddedOrSupported": 137,
+        "recordLocatorPolicy": "English list article row/title labels used as locators; no stable per-row IDs; raw candidate titles retained in acceptedSourceRowLabels.",
+        "acceptedSourceRowLabels": [
+          "Akhni",
+          "Albaloo polo",
+          "American fried rice (Thai)",
+          "Ampaw",
+          "Appam",
+          "Arancini",
+          "Arroz chaufa",
+          "Arroz borracho",
+          "Arroz con gandules",
+          "Arroz con huevo frito",
+          "Arroz con maiz",
+          "Arroz con pollo",
+          "Bánh chưng",
+          "Ba-wan",
+          "Bai pong moan",
+          "Baye baye",
+          "Bhakari",
+          "Black beans and rice",
+          "Bhaat",
+          "Bhelpuri",
+          "Bokkeumbap",
+          "Boribap",
+          "Bubur ayam",
+          "Bubur pedas",
+          "Burasa",
+          "Cabidela",
+          "Chalbap",
+          "Champorado",
+          "Chao",
+          "Charleston red rice",
+          "Chazuke",
+          "Chelow",
+          "Chiayi turkey rice",
+          "Congee",
+          "Coriander rice",
+          "Curd rice",
+          "Fried rice",
+          "Fried rice (India)",
+          "Gallo pinto",
+          "Ginataang mais",
+          "Ginataang munggo",
+          "Gimbap",
+          "Goto",
+          "Hainanese chicken rice",
+          "Hainanese curry rice",
+          "Hsi htamin",
+          "Htamanè",
+          "Htamin Baung",
+          "Htamin jin",
+          "Idiyappam",
+          "Idli",
+          "Imbul Kiribath",
+          "Iskilip Dolmasi",
+          "Jambalaya",
+          "Jíbaro",
+          "Jiuniang",
+          "Jhalmuri",
+          "Jollof rice",
+          "Juk",
+          "Kabuli pulao",
+          "Kabsa",
+          "Kalamay",
+          "Kande Pohe",
+          "Kateh",
+          "Khao lam",
+          "Khao man kai",
+          "Khao mok",
+          "Khao na pet",
+          "Khao niao mamuang",
+          "Khao phat kaeng kiao wan",
+          "Khao phat kaphrao",
+          "Kheer/Payas/Payasam",
+          "Khichdi",
+          "Kiampong",
+          "Kiping",
+          "Kiribath",
+          "Kongbap",
+          "Linopot",
+          "Lontong",
+          "Loco Moco",
+          "Locrio",
+          "Lokri",
+          "Loobia polo",
+          "Lo mai gai",
+          "Mamposteao (fried rice)",
+          "Mandi",
+          "Maqluba",
+          "Masa (Nigerian food)/Waina",
+          "Masi",
+          "Moffle",
+          "Mont di",
+          "Mont lin maya",
+          "Morón",
+          "Mosaranna",
+          "Nasi gurih",
+          "Nasi jinggo",
+          "Nasi kandar",
+          "Nasi kapau",
+          "Nasi katok",
+          "Nasi kebuli",
+          "Nasi liwet",
+          "Nasi padang",
+          "Nasi tim",
+          "Nasi timbel",
+          "Nasi tutug oncom",
+          "Nasi tumpang",
+          "Nasi uduk",
+          "Nasi ulam",
+          "Okoy",
+          "Omurice",
+          "Onigiri",
+          "Orez Shu'it",
+          "Paella",
+          "Palitaw",
+          "Pancit bihon",
+          "Pakhala",
+          "Perde pilavı",
+          "Pilaf (or Pilau)",
+          "Pitha",
+          "Pongal",
+          "Poule au riz",
+          "Pulihora",
+          "Puso",
+          "Puto",
+          "Puto bumbong",
+          "Puttu",
+          "Qidreh",
+          "Quzi",
+          "Red beans & rice",
+          "Rice and peas",
+          "Rice bath",
+          "Rice cakes",
+          "Rice noodle roll",
+          "Rice pudding",
+          "Risotto",
+          "Riz Casimir",
+          "Riz gras",
+          "Satti Sorru",
+          "San Pyote",
+          "Sarma",
+          "Şehriyeli pilav, pilaf with orzo",
+          "Sel roti",
+          "Serabi",
+          "Sinangag",
+          "Spanish rice",
+          "Steamed rice",
+          "Sticky rice",
+          "Tangyuan",
+          "Tapai",
+          "Teurgoule",
+          "Thai fried rice",
+          "Tupig",
+          "Waakye",
+          "Xôi",
+          "Yabra'",
+          "Yakimochi",
+          "Zeera rice/Jeera rice",
+          "Zereshk polo",
+          "Zongzi",
+          "Uppudu pindi",
+          "Zosui"
+        ]
+      },
+      {
+        "sourceId": "worldcuisines-food-kb-v1-1",
+        "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+        "datasetVersion": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+        "license": "CC BY-SA 4.0",
+        "commercialReuse": "Attribution and ShareAlike",
+        "candidateRowsReviewed": 25,
+        "acceptedOrMergedRows": 22,
+        "distinctIdentitiesAddedOrSupported": 22,
+        "extractionMethod": "Targeted category/name queries against pinned CSV records; only listed record IDs and categories were individually reviewed. The full dataset was not audited end-to-end.",
+        "acceptedRecords": [
+          {
+            "recordId": "2245",
+            "label": "Concoction rice",
+            "answerId": "v11-expansion-045-answer-00178",
+            "disposition": "added",
+            "categories": "[\"mixed rice\"]"
+          },
+          {
+            "recordId": "144",
+            "label": "Nasi gurih",
+            "answerId": "v11-expansion-045-answer-00113",
+            "disposition": "supported",
+            "categories": "[\"mixed rice\"]"
+          },
+          {
+            "recordId": "25",
+            "label": "Omurice",
+            "answerId": "v11-expansion-045-answer-00128",
+            "disposition": "supported",
+            "categories": "[\"fried rice\"]"
+          },
+          {
+            "recordId": "250",
+            "label": "Nian gao",
+            "answerId": "v11-expansion-045-answer-00179",
+            "disposition": "added",
+            "categories": "[\"rice cake\"]"
+          },
+          {
+            "recordId": "82",
+            "label": "Ginataang munggo",
+            "answerId": "v11-expansion-045-answer-00073",
+            "disposition": "supported",
+            "categories": "[\"porridge\", \"dessert\"]"
+          },
+          {
+            "recordId": "35",
+            "label": "Arancini",
+            "answerId": "v11-expansion-045-answer-00047",
+            "disposition": "supported",
+            "categories": "[\"rice ball\"]"
+          },
+          {
+            "recordId": "70",
+            "label": "Cifantuan",
+            "answerId": "v11-expansion-045-answer-00180",
+            "disposition": "added",
+            "categories": "[\"rice ball\"]"
+          },
+          {
+            "recordId": "117",
+            "label": "Lemang",
+            "answerId": "v11-expansion-045-answer-00181",
+            "disposition": "added",
+            "categories": "[\"rice ball\"]"
+          },
+          {
+            "recordId": "163",
+            "label": "Onigiri",
+            "answerId": "v11-expansion-045-answer-00016",
+            "disposition": "supported",
+            "categories": "[\"rice ball\"]"
+          },
+          {
+            "recordId": "14",
+            "label": "Nasi Lemak",
+            "answerId": "v11-expansion-045-answer-00182",
+            "disposition": "added",
+            "categories": "[\"coconut rice\", \"mixed rice\"]"
+          },
+          {
+            "recordId": "241",
+            "label": "Dango",
+            "answerId": "v11-expansion-045-answer-00183",
+            "disposition": "added",
+            "categories": "[\"rice dumpling\"]"
+          },
+          {
+            "recordId": "149",
+            "label": "Nasi kerabu",
+            "answerId": "v11-expansion-045-answer-00184",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "160",
+            "label": "Ofada rice",
+            "answerId": "v11-expansion-045-answer-00185",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2243",
+            "label": "Bubur pedas",
+            "answerId": "v11-expansion-045-answer-00039",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2244",
+            "label": "Charleston red rice",
+            "answerId": "v11-expansion-045-answer-00064",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2246",
+            "label": "Diri djondjon",
+            "answerId": "v11-expansion-045-answer-00186",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2247",
+            "label": "Kateh",
+            "answerId": "v11-expansion-045-answer-00092",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2248",
+            "label": "Loobia polo",
+            "answerId": "v11-expansion-045-answer-00034",
+            "disposition": "supported",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2249",
+            "label": "Chongyang cake",
+            "answerId": "v11-expansion-045-answer-00187",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2250",
+            "label": "Erkuai",
+            "answerId": "v11-expansion-045-answer-00188",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2251",
+            "label": "Mache",
+            "answerId": "v11-expansion-045-answer-00189",
+            "disposition": "added",
+            "categories": "[]"
+          },
+          {
+            "recordId": "2252",
+            "label": "Seenakku",
+            "answerId": "v11-expansion-045-answer-00190",
+            "disposition": "added",
+            "categories": "[]"
+          }
+        ],
+        "excludedRecords": [
+          {
+            "recordId": "258",
+            "label": "Muhallebi",
+            "reason": "outside exact-prompt category boundary"
+          },
+          {
+            "recordId": "542",
+            "label": "Pearl meatballs",
+            "reason": "rice-coated meatball, not clearly rice-centered"
+          },
+          {
+            "recordId": "353",
+            "label": "Khao soi",
+            "reason": "rice-noodle dish"
+          }
+        ],
+        "targetedSearchPatterns": [
+          "rice",
+          "mixed rice",
+          "fried rice",
+          "rice cake",
+          "rice porridge",
+          "rice pudding",
+          "rice ball",
+          "coconut rice",
+          "rice dumpling",
+          "rice noodle"
+        ],
+        "manuallyCrossCheckedRecordIds": [
+          "149",
+          "160",
+          "2243",
+          "2244",
+          "2246",
+          "2247",
+          "2248",
+          "2249",
+          "2250",
+          "2251",
+          "2252"
+        ]
+      },
+      {
+        "sourceId": "copper-traditional-dishes-v1-1",
+        "url": "https://copperapp.app/data/copper-dishes.json",
+        "datasetVersion": "Traditional dishes v1.1; updated 2026-11-13; 586 dishes from 198 countries; CSV SHA-256 7d6b9bc06ba7b77b75b4ba5a1be6f8be9c7e4e8c67de0c5f25f0c40d2a1c6b42",
+        "license": "CC BY 4.0",
+        "commercialReuse": "Attribution",
+        "candidateRowsReviewed": 1,
+        "acceptedOrMergedRows": 1,
+        "distinctIdentitiesAddedOrSupported": 1,
+        "extractionMethod": "Named records checked individually; dataset capped at three dishes per country.",
+        "acceptedRecords": [
+          {
+            "recordId": "af-kabuli-pulao",
+            "label": "Kabuli pulao",
+            "answerId": "v11-expansion-045-answer-00088",
+            "disposition": "supported"
+          }
+        ]
+      }
+    ],
+    "researchNotes": [
+      "FoodOn's food-product ontology (~9,600 generic products) and Wikidata's CC0 structured data/SPARQL service were investigated as possible open sources. FoodOn is a food-product ontology rather than a vetted census of named regional dishes; direct structured extraction/identity review was not completed in this pass. The Wikidata Query Service was not accessible for a query export through the available research route, so it is not represented as extracted data.",
+      "Wikipedia list entries are factual names only; article revisions were not pinned. Wider national heritage and primary culinary sources are still required for broad regional completeness.",
+      "Krillion note is an original factual paraphrase supported by the direct fact-check source; no recipe wording or descriptive prose was copied."
+    ]
+  },
+  "sourceAttribution": [
+    {
+      "id": "wiki-rice-dishes-list",
+      "url": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia list page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "worldcuisines-food-kb-v1-1",
+      "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "accessedAt": "2026-12-05",
+      "version": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse with attribution and ShareAlike. Names and category fields only; no descriptions, recipes, images or proprietary material copied.",
+      "scope": "Multilingual food knowledge base; only targeted category/name search results were reviewed, not a complete category census."
+    },
+    {
+      "id": "copper-traditional-dishes-v1-1",
+      "url": "https://copperapp.app/data/copper-dishes.json",
+      "accessedAt": "2026-12-05",
+      "version": "Traditional dishes v1.1; updated 2026-11-13; 586 dishes from 198 countries; CSV SHA-256 7d6b9bc06ba7b77b75b4ba5a1be6f8be9c7e4e8c67de0c5f25f0c40d2a1c6b42",
+      "license": "CC BY 4.0",
+      "licenseNote": "Commercial reuse with attribution. Dish names and identifiers only; no recipes, descriptions or media copied.",
+      "scope": "Up to three traditional dishes per country; cross-check only, not a global census."
+    },
+    {
+      "accessedAt": "2026-12-05",
+      "id": "fact-khao-lam",
+      "url": "https://lannainfo.library.cmu.ac.th/en_lannafood/detail_lannafood.php?id_food=34",
+      "role": "Chiang Mai University Library factual reference for bamboo-cooked khao lam.",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseNote": "Fact check only; no text or recipe copied or adapted."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 58,
+    "tooclever": 47,
+    "schooler": 37,
+    "rare": 26,
+    "deepcut": 15,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 184,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "Biryani",
+      "aliases": [
+        "Biriyani"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Fried rice",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Sushi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Risotto",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Paella",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Rice pudding",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Arroz con pollo",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Jambalaya",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Congee",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Pilaf",
+      "aliases": [
+        "Pilau"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Rice and beans",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bibimbap",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi goreng",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Hainanese chicken rice",
+      "aliases": [
+        "Hainan chicken rice"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kheer",
+      "aliases": [
+        "Payas",
+        "Payasam"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Onigiri",
+      "aliases": [
+        "Oniguiri"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Bisi bele bath",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Biko",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bokkeumbap",
+      "aliases": [
+        "Korean fried rice"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Hsi htamin",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khao man kai",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Ketupat",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Lontong",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Mamposteao",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Mandi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Loco moco",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bhelpuri",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Boribap",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bubur ayam",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Burasa",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Locrio",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Maqluba",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Htamanè",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Loobia polo",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Masi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Riz gras",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khao khluk kapi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Htamin baung",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bubur pedas",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Akhni",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Albaloo polo",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "American fried rice",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Ampaw",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Appam",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Arancini",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Arroz chaufa",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Arroz borracho",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Arroz con gandules",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Arroz con huevo frito",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Arroz con maiz",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bánh chưng",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Ba-wan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi Lemak",
+      "aliases": [
+        "Nasi lamak"
+      ],
+      "tier": "plankton",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Bai pong moan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Baye baye",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bhakari",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Black beans and rice",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Bhaat",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Cabidela",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Chalbap",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Champorado",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Chao",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Charleston red rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Chazuke",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Chelow",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Chiayi turkey rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Coriander rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Curd rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Indian fried rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Gallo pinto",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Ginataang mais",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Ginataang munggo",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Gimbap",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Goto",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Hainanese curry rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Htamin jin",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Idiyappam",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Idli",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Imbul Kiribath",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Iskilip Dolmasi",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Jíbaro",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Jiuniang",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Jhalmuri",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Jollof rice",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Juk",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kabuli pulao",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "copper-traditional-dishes-v1-1"
+      ]
+    },
+    {
+      "text": "Kabsa",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kalamay",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kande Pohe",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kateh",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Khao mok",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khao na pet",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khao niao mamuang",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khao phat kaeng kiao wan",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khao phat kaphrao",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Khichdi",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kiampong",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kiping",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kiribath",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Kongbap",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Linopot",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Lokri",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Lo mai gai",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Mamposteao (fried rice)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Masa (Nigerian food)/Waina",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Moffle",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Mont di",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Mont lin maya",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Morón",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Mosaranna",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi gurih",
+      "aliases": [
+        "Sega gurih"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Nasi jinggo",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi kandar",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi kapau",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi katok",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi kebuli",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi liwet",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi padang",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi tim",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi timbel",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi tutug oncom",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi tumpang",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi uduk",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Nasi ulam",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Okoy",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Omurice",
+      "aliases": [
+        "Omuraisu"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Orez Shu'it",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Palitaw",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Pancit bihon",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Pakhala",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Perde pilavı",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Pitha",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Pongal",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Poule au riz",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Pulihora",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Puso",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Puto",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Puto bumbong",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Puttu",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Qidreh",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Quzi",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Red beans & rice",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Rice and peas",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Rice bath",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Rice cake",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Rice noodle roll",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Riz Casimir",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Satti Sorru",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "San Pyote",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Sarma",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Şehriyeli pilav",
+      "aliases": [
+        "Pilaf with orzo"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Sel roti",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Serabi",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Sinangag",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Spanish rice",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Steamed rice",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Sticky rice",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Tangyuan",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Tapai",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Teurgoule",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Thai fried rice",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Tupig",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Waakye",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Xôi",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Yabra'",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Yakimochi",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Jeera rice",
+      "aliases": [
+        "Zeera rice"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Zereshk polo",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Zongzi",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Uppudu pindi",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Zosui",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "sourceIds": [
+        "wiki-rice-dishes-list"
+      ]
+    },
+    {
+      "text": "Concoction rice",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Nian gao",
+      "aliases": [
+        "Tikoy",
+        "Kue keranjang"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Cifantuan",
+      "aliases": [
+        "Ci fan tuan"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Lemang",
+      "aliases": [
+        "Lamang"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Dango",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Nasi kerabu",
+      "aliases": [
+        "Khao yam"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Ofada rice",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Diri djondjon",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Chongyang cake",
+      "aliases": [
+        "Chóngyáng gāo"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Erkuai",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Mache",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Seenakku",
+      "aliases": [
+        "Cheena kueh"
+      ],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Khao lam",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://lannainfo.library.cmu.ac.th/en_lannafood/detail_lannafood.php?id_food=34",
+      "sourceIds": [
+        "wiki-rice-dishes-list",
+        "fact-khao-lam"
+      ],
+      "note": "Khao lam is glutinous rice cooked with sugar inside a section of bamboo."
+    }
+  ]
+}

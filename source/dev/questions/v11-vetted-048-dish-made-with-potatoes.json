@@ -1,0 +1,1591 @@
+{
+  "id": "v11-vetted-048-dish-made-with-potatoes",
+  "creationNumber": 48,
+  "pack": "words",
+  "themeId": "words",
+  "prompt": "Name a dish made with potatoes.",
+  "scope": "Playable curated first-pass bank. Curated named potato-centered dishes from the cited topic index plus retained independently documented seed identities. The indexed list is selective and mutable, not a worldwide census. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+  "sourceAuthoringId": "v11-expansion-046",
+  "sourceAuthoringBlob": "c0369d19af9275044cfd7576fef0de527a3392ac",
+  "sourceAuthoringPath": "content/expansion-100/questions/046.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-multi-source-curated",
+    "scope": "Curated named potato-centered dishes from the cited topic index plus retained independently documented seed identities. The indexed list is selective and mutable, not a worldwide census.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 137,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "exclusions": [
+      "Mixed dishes qualify when potatoes are a defining ingredient.",
+      "Sweet-potato-only dishes and generic cooking methods without a named dish identity are excluded.",
+      "Discard country/region headings, non-dish ingredients, unrelated neighboring categories, noncanonical duplicate spellings, and list artifacts.",
+      "Merge alternate spellings and translations as aliases; only documented dish identities count."
+    ],
+    "countPolicy": "Distinct accepted culinary identities only; aliases and duplicate list rows count as zero additional answers.",
+    "completeWithinStatedBoundary": false,
+    "remainingWork": "Run reproducible full-file category filters and review records; broaden national food-heritage catalogs; resolve multilingual aliases; verify obscure identities; expand toward the planning target without fabricated combinations; assess familiarity with empirical data.",
+    "sourceReceipt": [
+      {
+        "sourceId": "wiki-potato-dishes-list",
+        "url": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+        "candidateRowsReviewed": 135,
+        "acceptedOrMergedRows": 124,
+        "distinctIdentitiesAddedOrSupported": 96,
+        "recordLocatorPolicy": "English list article row/title labels used as locators; no stable per-row IDs; raw candidate titles retained in acceptedSourceRowLabels.",
+        "acceptedSourceRowLabels": [
+          "Aloo gobi",
+          "Aloo gosht",
+          "Aloo pie",
+          "Aloo posto",
+          "Aloo tikki",
+          "Älplermagronen",
+          "Baeckeoffe",
+          "Batata harra",
+          "Batata vada",
+          "Batates bechamel",
+          "Bauernfrühstück",
+          "Bengal potatoes",
+          "Bombay potatoes",
+          "Bryndzové halušky",
+          "Bubble and squeak",
+          "Cacasse à cul nu",
+          "Canarian wrinkly potatoes",
+          "Carne asada fries",
+          "Cepelinai",
+          "Chapalele",
+          "Cheese fries",
+          "Chips",
+          "Coddle",
+          "Colcannon",
+          "Cottage pie",
+          "Crisp sandwich",
+          "Crocchè",
+          "Farali potatoes",
+          "Far far",
+          "Fish pie",
+          "Fondant potatoes",
+          "French fries",
+          "Fries with the works",
+          "Fritter roll",
+          "Gratin",
+          "Hachis Parmentier",
+          "Halal snack pack",
+          "Hash browns",
+          "Hasselbackspotatis (Hasselback potato)",
+          "Home fries",
+          "Janssons frestelse",
+          "Kapsalon",
+          "Knish",
+          "Knödel",
+          "Kopytka",
+          "Korokke",
+          "Kouign patatez",
+          "Kroppkaka",
+          "Kugel",
+          "Kugelis",
+          "Latka",
+          "Lefse",
+          "Llapingacho",
+          "Lyonnaise potatoes",
+          "Maluns",
+          "Mashed potato",
+          "Meat and potato pie",
+          "Milcao",
+          "Mince and tatties",
+          "Munini-imo",
+          "Nikujaga",
+          "Papa a la huancaína",
+          "Papa rellena",
+          "Papas chorreadas",
+          "Papet Vaudois",
+          "Patatas bravas",
+          "Patatnik",
+          "Pâté aux pommes de terre",
+          "Pattie",
+          "Suan la tu dou si (酸辣土豆丝)",
+          "Péla",
+          "Perkedel/begedil",
+          "Pickert",
+          "Pitepalt",
+          "Pommes Anna",
+          "Pommes dauphine",
+          "Pommes sarladaise",
+          "Pommes soufflées",
+          "Potatisbullar",
+          "Potato babka",
+          "Potato bread",
+          "Potato candy",
+          "Potato cake",
+          "Potato chip",
+          "Potato pancake",
+          "Potato salad",
+          "Potato scallops",
+          "Potato scone",
+          "Potato skins",
+          "Potato stew",
+          "Poutine",
+          "Poutine râpée",
+          "Rakott krumpli",
+          "Ragda pattice",
+          "Rappie pie",
+          "Raspeball",
+          "Reibekuchen",
+          "Rewena bread",
+          "Rösti",
+          "Rumbledethumps",
+          "Salt potatoes",
+          "Samosa",
+          "Schupfnudel",
+          "Silesian dumplings",
+          "Sjömansbiff",
+          "Skomakarlåda",
+          "Slaps",
+          "Spanish omelette",
+          "Spice bag",
+          "Stamppot",
+          "Steak frites",
+          "Stoemp",
+          "Stovies",
+          "Sweetened potato casserole",
+          "Szałot",
+          "Tartiflette",
+          "Tashmijab",
+          "Tater Tots",
+          "Tombet",
+          "Tornado potato",
+          "Trinxat",
+          "Truffade",
+          "Woolton pie",
+          "Xogoi momo"
+        ]
+      },
+      {
+        "sourceId": "worldcuisines-food-kb-v1-1",
+        "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+        "datasetVersion": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+        "license": "CC BY-SA 4.0",
+        "commercialReuse": "Attribution and ShareAlike",
+        "candidateRowsReviewed": 11,
+        "acceptedOrMergedRows": 7,
+        "distinctIdentitiesAddedOrSupported": 7,
+        "extractionMethod": "Targeted category/name queries against pinned CSV records; only listed record IDs and categories were individually reviewed. The full dataset was not audited end-to-end.",
+        "acceptedRecords": [
+          {
+            "recordId": "571",
+            "label": "Baked potato",
+            "answerId": "v11-expansion-046-answer-00003",
+            "disposition": "supported",
+            "categories": "[\"baked potato\"]"
+          },
+          {
+            "recordId": "392",
+            "label": "Korokke",
+            "answerId": "v11-expansion-046-answer-00071",
+            "disposition": "supported",
+            "categories": "[\"deep-fried potato\"]"
+          },
+          {
+            "recordId": "975",
+            "label": "Shepherd's pie",
+            "answerId": "v11-expansion-046-answer-00014",
+            "disposition": "supported",
+            "categories": "[\"savoury pie\"]"
+          },
+          {
+            "recordId": "1373",
+            "label": "Llapingacho",
+            "answerId": "v11-expansion-046-answer-00077",
+            "disposition": "supported",
+            "categories": "[\"mashed potato\"]"
+          },
+          {
+            "recordId": "440",
+            "label": "Potato pancake",
+            "answerId": "v11-expansion-046-answer-00136",
+            "disposition": "added",
+            "categories": "[\"pancake\"]"
+          },
+          {
+            "recordId": "404",
+            "label": "Varenyky",
+            "answerId": "v11-expansion-046-answer-00137",
+            "disposition": "added",
+            "categories": "[\"potato dumpling\"]"
+          },
+          {
+            "recordId": "1153",
+            "label": "Potato bread",
+            "answerId": "v11-expansion-046-answer-00098",
+            "disposition": "supported",
+            "categories": [
+              "bread"
+            ]
+          }
+        ],
+        "excludedRecords": [
+          {
+            "recordId": "923",
+            "label": "Corned beef pie",
+            "reason": "pie not defined by potato"
+          },
+          {
+            "recordId": "1400",
+            "label": "Mirchi Bada",
+            "reason": "stuffed pepper"
+          },
+          {
+            "recordId": "1727",
+            "label": "Boston bun",
+            "reason": "bread"
+          },
+          {
+            "recordId": "2189",
+            "label": "Fricasse",
+            "reason": "pastry"
+          }
+        ],
+        "targetedSearchPatterns": [
+          "baked potato",
+          "mashed potato",
+          "potato pancake",
+          "potato dumpling",
+          "potato bread"
+        ],
+        "manuallyCrossCheckedRecordIds": []
+      },
+      {
+        "sourceId": "copper-traditional-dishes-v1-1",
+        "url": "https://copperapp.app/data/copper-dishes.json",
+        "datasetVersion": "Traditional dishes v1.1; updated 2026-11-13; 586 dishes from 198 countries; CSV SHA-256 7d6b9bc06ba7b77b75b4ba5a1be6f8be9c7e4e8c67de0c5f25f0c40d2a1c6b42",
+        "license": "CC BY 4.0",
+        "commercialReuse": "Attribution",
+        "candidateRowsReviewed": 1,
+        "acceptedOrMergedRows": 1,
+        "distinctIdentitiesAddedOrSupported": 1,
+        "extractionMethod": "Named records checked individually; dataset capped at three dishes per country.",
+        "acceptedRecords": [
+          {
+            "recordId": "ad-trinxat",
+            "label": "Trinxat",
+            "answerId": "v11-expansion-046-answer-00132",
+            "disposition": "supported"
+          }
+        ]
+      }
+    ],
+    "researchNotes": [
+      "FoodOn's food-product ontology (~9,600 generic products) and Wikidata's CC0 structured data/SPARQL service were investigated as possible open sources. FoodOn is a food-product ontology rather than a vetted census of named regional dishes; direct structured extraction/identity review was not completed in this pass. The Wikidata Query Service was not accessible for a query export through the available research route, so it is not represented as extracted data.",
+      "Wikipedia list entries are factual names only; article revisions were not pinned. Wider national heritage and primary culinary sources are still required for broad regional completeness.",
+      "Krillion note is an original factual paraphrase supported by the direct fact-check source; no recipe wording or descriptive prose was copied."
+    ]
+  },
+  "sourceAttribution": [
+    {
+      "id": "wiki-potato-dishes-list",
+      "url": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "accessedAt": "2026-12-05",
+      "version": "Live English Wikipedia list page accessed 2026-12-05; revision not pinned.",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse is permitted under CC BY-SA 4.0 subject to attribution and ShareAlike terms. Names-only factual extraction; no descriptions or media copied."
+    },
+    {
+      "id": "worldcuisines-food-kb-v1-1",
+      "url": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "accessedAt": "2026-12-05",
+      "version": "food-kb-v1.1; pinned commit eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02; 2,414 food records",
+      "license": "CC BY-SA 4.0",
+      "licenseNote": "Commercial reuse with attribution and ShareAlike. Names and category fields only; no descriptions, recipes, images or proprietary material copied.",
+      "scope": "Multilingual food knowledge base; only targeted category/name search results were reviewed, not a complete category census."
+    },
+    {
+      "id": "copper-traditional-dishes-v1-1",
+      "url": "https://copperapp.app/data/copper-dishes.json",
+      "accessedAt": "2026-12-05",
+      "version": "Traditional dishes v1.1; updated 2026-11-13; 586 dishes from 198 countries; CSV SHA-256 7d6b9bc06ba7b77b75b4ba5a1be6f8be9c7e4e8c67de0c5f25f0c40d2a1c6b42",
+      "license": "CC BY 4.0",
+      "licenseNote": "Commercial reuse with attribution. Dish names and identifiers only; no recipes, descriptions or media copied.",
+      "scope": "Up to three traditional dishes per country; cross-check only, not a global census."
+    },
+    {
+      "accessedAt": "2026-12-05",
+      "id": "fact-papas-arrugadas",
+      "url": "https://www.spain.info/en/top/most-famous-dishes-canary-islands/",
+      "role": "Spain official tourism reference for wrinkly potatoes served with mojo.",
+      "licenseNote": "No source prose copied."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 44,
+    "tooclever": 35,
+    "schooler": 27,
+    "rare": 19,
+    "deepcut": 11,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 137,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "French fries",
+      "aliases": [
+        "Chips (British English)"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Mashed potatoes",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Baked potato",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Potato salad",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Hash browns",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato chips",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato soup",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato pancakes",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Gnocchi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Poutine",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Tater tots",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Scalloped potatoes",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Roasted potatoes",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Shepherd's pie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Latkes",
+      "aliases": [
+        "Latka"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato gratin",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Aloo gobi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Aligot",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Aloo tikki",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Bangers and mash",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Boxty",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Bubble and squeak",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Colcannon",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Patatas bravas",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Rösti",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Twice-baked potato",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Cepelinai",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Chapalele",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Clapshot",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Coddle",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Crocchè",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Cottage pie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Milcao",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Nikujaga",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Papa a la huancaína",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Patatnik",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Aloo posto",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Batata harra",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Papet Vaudois",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Aloo gosht",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Aloo pie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato pancake",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Älplermagronen",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Baeckeoffe",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Batata vada",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Batates bechamel",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Bauernfrühstück",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Bengal potatoes",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Bombay potatoes",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Bryndzové halušky",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Cacasse à cul nu",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Carne asada fries",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Cheese fries",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "British chips",
+      "aliases": [
+        "Chips"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Crisp sandwich",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Farali potatoes",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Far far",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Fish pie",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Fondant potatoes",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Fries with the works",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Fritter roll",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Hachis Parmentier",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Halal snack pack",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Hasselback potatoes",
+      "aliases": [
+        "Hasselbackspotatis",
+        "Hasselback potato"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Home fries",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Janssons frestelse",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Kapsalon",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Knish",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Knödel",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Kopytka",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Korokke",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Kouign patatez",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Kroppkaka",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Kugel",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Kugelis",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Lefse",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Llapingacho",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Lyonnaise potatoes",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Maluns",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Meat and potato pie",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Mince and tatties",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Munini-imo",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Papa rellena",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Papas chorreadas",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pâté aux pommes de terre",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pattie",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Suan la tu dou si",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Péla",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Perkedel",
+      "aliases": [
+        "Begedil"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pickert",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pitepalt",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pommes Anna",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pommes dauphine",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pommes sarladaise",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Pommes soufflées",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potatisbullar",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato babka",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato bread",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Potato candy",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato cake",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato scallops",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato scone",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato skins",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Potato stew",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Poutine râpée",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Rakott krumpli",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Ragda pattice",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Rappie pie",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Raspeball",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Reibekuchen",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Rewena bread",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Rumbledethumps",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Salt potatoes",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Samosa",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Schupfnudel",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Silesian dumplings",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Sjömansbiff",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Skomakarlåda",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Slaps",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Spanish omelette",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Spice bag",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Stamppot",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Steak frites",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Stoemp",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Stovies",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Sweetened potato casserole",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Szałot",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Tartiflette",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Tashmijab",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Tombet",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Tornado potato",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Trinxat",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "copper-traditional-dishes-v1-1"
+      ]
+    },
+    {
+      "text": "Truffade",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Woolton pie",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Xogoi momo",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_potato_dishes",
+      "sourceIds": [
+        "wiki-potato-dishes-list"
+      ]
+    },
+    {
+      "text": "Varenyky",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://huggingface.co/datasets/worldcuisines/food-kb-v1.1/blob/eb7465d70b54ace1de15aa25ee1fccdcd3a8ff02/worldcuisines.csv",
+      "sourceIds": [
+        "worldcuisines-food-kb-v1-1"
+      ]
+    },
+    {
+      "text": "Canarian wrinkly potatoes",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://www.spain.info/en/top/most-famous-dishes-canary-islands/",
+      "sourceIds": [
+        "wiki-potato-dishes-list",
+        "fact-papas-arrugadas"
+      ],
+      "note": "Canarian wrinkly potatoes are traditionally served with mojo, a pepper-based sauce."
+    }
+  ]
+}

@@ -1,0 +1,3173 @@
+{
+  "id": "v11-vetted-054-astronaut-who-has-traveled-into-space",
+  "creationNumber": 54,
+  "pack": "science",
+  "themeId": "science",
+  "prompt": "Name an astronaut who has traveled into space.",
+  "scope": "Playable curated first-pass bank. Distinct people listed in NASA's former-astronaut roster with at least one completed spaceflight, plus four already-present NASA Fact Book entries for flown current or management astronauts absent from the former-roster page. NASA-listed payload specialists are included only when the record confirms a completed flight. This is a NASA U.S.-roster subset, not a worldwide astronaut/cosmonaut/taikonaut catalog. Coverage is partial; expand in subsequent research.",
+  "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+  "sourceAuthoringId": "v11-expansion-080",
+  "sourceAuthoringBlob": "b09bc283766a399f7e7ce92761239c28a015f910",
+  "sourceAuthoringPath": "content/expansion-100/questions/080.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-official-us-roster",
+    "scope": "Distinct people listed in NASA's former-astronaut roster with at least one completed spaceflight, plus four already-present NASA Fact Book entries for flown current or management astronauts absent from the former-roster page. NASA-listed payload specialists are included only when the record confirms a completed flight. This is a NASA U.S.-roster subset, not a worldwide astronaut/cosmonaut/taikonaut catalog.",
+    "targetDistinctAnswers": 500,
+    "distinctAnswers": 328,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "exclusions": [
+      "People selected as astronaut candidates or assigned to a mission who never completed a flight into space.",
+      "Challenger STS-51L-only crew members, because the vehicle was lost before reaching space; crew with a separate completed earlier flight remain eligible.",
+      "Non-U.S. space-agency rosters have not yet been comprehensively merged."
+    ],
+    "edgeCases": [
+      "NASA's roster includes payload specialists among astronaut personnel; a person is retained only when the source records a completed flight.",
+      "Multiple name forms for one astronaut are aliases on the pre-existing answer ID."
+    ],
+    "countPolicy": "One distinct person with a completed flight per answer; NASA roster name forms and familiar names are merged as aliases; aliases add no identities.",
+    "completeWithinStatedBoundary": false,
+    "coverageLimitations": [
+      "328 distinct answers: 324 distinct flown entries from NASA's former-astronaut page plus four pre-existing flown entries supported by the NASA Astronaut Fact Book.",
+      "The NASA source covers a U.S. astronaut roster, not all astronauts worldwide. Soviet/Russian, Chinese, ESA, CSA, JAXA, ISRO and other agency rosters still require systematic integration.",
+      "Four existing answers are not listed on the former-astronaut page and were retained with Fact Book flight verification.",
+      "No stable per-person record identifiers are exposed by the source pages; displayed names and flight-role text were used as record keys."
+    ]
+  },
+  "sourceAttribution": [
+    {
+      "id": "nasa-factbook",
+      "url": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "accessedAt": "2026-12-05",
+      "version": "NASA Astronaut Fact Book page, U.S. astronaut flight table current through November 2026, accessed 2026-12-05",
+      "licenseNote": "NASA U.S. government factual records; names and flight verification only, no table text or media reproduced.",
+      "recordIdentifierPolicy": "The public table does not expose stable per-person record IDs; the displayed NASA name is the source record key."
+    },
+    {
+      "id": "nasa-sts-41b",
+      "url": "https://www.nasa.gov/mission/sts-41b/",
+      "accessedAt": "2026-12-05",
+      "version": "NASA STS-41B mission page",
+      "licenseNote": "NASA factual information; used for the Krillion note."
+    },
+    {
+      "id": "nasa-former-roster",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "accessedAt": "2026-12-05",
+      "version": "NASA Former Astronauts roster accessed 2026-12-05; per-person spaceflight experience in the listed bio",
+      "licenseNote": "NASA U.S. government factual roster information; only names and completed flight evidence are used; no descriptions or media reproduced.",
+      "recordIdentifierPolicy": "The public roster does not expose stable per-person record IDs; the displayed NASA name is the source record key."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 124,
+    "tooclever": 92,
+    "schooler": 58,
+    "rare": 33,
+    "deepcut": 20,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 328,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 3,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "Neil Armstrong",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Buzz Aldrin",
+      "aliases": [
+        "Edwin E. Aldrin Jr."
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John Glenn",
+      "aliases": [
+        "John H. Glenn Jr.",
+        "John Glenn Jr."
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Sally Ride",
+      "aliases": [
+        "Sally K. Ride"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Alan Shepard",
+      "aliases": [
+        "Alan B. Shepard Jr."
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mae Jemison",
+      "aliases": [
+        "Mae C. Jemison"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Guion Bluford",
+      "aliases": [
+        "Guion S. Bluford Jr."
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael Collins",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jim Lovell",
+      "aliases": [
+        "James A. Lovell Jr."
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John Young",
+      "aliases": [
+        "John W. Young"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Eileen Collins",
+      "aliases": [
+        "Eileen M. Collins"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Peggy Whitson",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Sunita Williams",
+      "aliases": [
+        "Sunita L. Williams"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook"
+      ]
+    },
+    {
+      "text": "Scott Kelly",
+      "aliases": [
+        "Scott J. Kelly"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mark Kelly",
+      "aliases": [
+        "Mark E. Kelly"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kalpana Chawla",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Victor Glover",
+      "aliases": [
+        "Victor J. Glover"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Christina Koch",
+      "aliases": [
+        "Christina H. Koch"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook"
+      ]
+    },
+    {
+      "text": "Michael Anderson",
+      "aliases": [
+        "Michael P. Anderson"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert Crippen",
+      "aliases": [
+        "Robert L. Crippen"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Bernard Harris",
+      "aliases": [
+        "Bernard A. Harris Jr."
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Shannon Lucid",
+      "aliases": [
+        "Shannon W. Lucid"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Leroy Chiao",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John Herrington",
+      "aliases": [
+        "John B. Herrington"
+      ],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "David Scott",
+      "aliases": [
+        "David R. Scott"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Thomas Stafford",
+      "aliases": [
+        "Thomas P. Stafford"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gene Cernan",
+      "aliases": [
+        "Eugene A. Cernan"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Wally Schirra",
+      "aliases": [
+        "Walter M. Schirra Jr."
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Frank Borman",
+      "aliases": [
+        "Frank F. Borman"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Tom Jones",
+      "aliases": [
+        "Thomas D. Jones"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Story Musgrave",
+      "aliases": [
+        "Franklin Story Musgrave"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kathryn Thornton",
+      "aliases": [
+        "Kathryn C. Thornton"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jerry Ross",
+      "aliases": [
+        "Jerry L. Ross"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Franklin Chang-Díaz",
+      "aliases": [
+        "Franklin R. Chang-Diaz"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Shannon Walker",
+      "aliases": [
+        "Shannon M. Walker"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Don Pettit",
+      "aliases": [
+        "Donald R. Pettit"
+      ],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook"
+      ]
+    },
+    {
+      "text": "Robert Cabana",
+      "aliases": [
+        "Robert D. Cabana"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook"
+      ]
+    },
+    {
+      "text": "Richard Covey",
+      "aliases": [
+        "Richard O. Covey"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James Buchli",
+      "aliases": [
+        "James F. Buchli"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Joseph Allen",
+      "aliases": [
+        "Joseph P. Allen"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jeff Hoffman",
+      "aliases": [
+        "Jeffrey A. Hoffman"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Catherine Coleman",
+      "aliases": [
+        "Catherine G. Coleman"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael Foale",
+      "aliases": [
+        "Colin Michael Foale",
+        "C. Michael Foale"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Paul Weitz",
+      "aliases": [
+        "Paul J. Weitz"
+      ],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Joseph Kerwin",
+      "aliases": [
+        "Joseph P. Kerwin"
+      ],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William Thornton",
+      "aliases": [
+        "William E. Thornton"
+      ],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Norman Thagard",
+      "aliases": [
+        "Norman E. Thagard"
+      ],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "David Wolf",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Leland Melvin",
+      "aliases": [
+        "Leland D. Melvin"
+      ],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/reference/astronaut-fact-book/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Bruce McCandless II",
+      "aliases": [
+        "Bruce McCandless"
+      ],
+      "tier": "krillion",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-factbook",
+        "nasa-sts-41b",
+        "nasa-former-roster"
+      ],
+      "note": "Bruce McCandless II made the first untethered spacewalk in 1984 using the Manned Maneuvering Unit."
+    },
+    {
+      "text": "Susan J. Helms",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kenneth D. Bowersox",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Curtis L. Brown Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James D. Wetherbee",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John E. Blaha",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Daniel W. Bursch",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kent V. Rominger",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Scott D. Altman",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Vance D. Brand",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Andrew S.W. Thomas",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Frank L. Culbertson Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Bonnie J. Dunbar",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James D. Halsell Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kenneth D. Cockrell",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard Linnehan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert L. Gibson",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Steven W. Lindsey",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Tamara E. Jernigan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Janice E. Voss",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John M. Grunsfeld",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Marsha S. Ivins",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Scott E. Parazynski",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Steven A. Hawley",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Douglas G. Hurley",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert L. Behnken",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William M. Shepherd",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ellen Ochoa",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles Conrad Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Edward Michael Fincke",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael E. Fossum",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael E. Lopez-Alegria",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Steven R. Swanson",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William S. McArthur Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Brent W. Jett",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Brian Duffy",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles F. Bolden Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles J. Precourt",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Daniel C. Brandenstein",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Dominic L. Gorie",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Donald K. Slayton",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Frederick W. Sturckow",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John H. Casper",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Linda M. Godwin",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mark C. Lee",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael A. Baker",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Scott J. Horowitz",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Smith Steven L.",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Steven R. Nagel",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Terence T. Henricks",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Terrence W. Wilcutt",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Carl E. Walz",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Clayton C. Anderson",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Daniel M. Tani",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "David C. Hilmers",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Donald A. Thomas",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gregory J. Harbaugh",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James H. Newman",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jerome Apt",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jerry M. Linenger",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Joseph R. Tanner",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael L. Gernhardt",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Nancy J. Currie-Gregg",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Peter J. K. Wisoff",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Thomas D. Akers",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Wendy B. Lawrence",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Thomas K. Mattingly II",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Christopher J. Cassidy",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Edward T. Lu",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kathryn D. Sullivan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kevin A. Ford",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert Shane Kimbrough",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Terry W. Virts Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Timothy L. Kopra",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Andrew M. Allen",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Brewster H. Shaw Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles O. Hobaugh",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Christopher J. Ferguson",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "David M. Walker",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Discover More Topics From NASA",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Donald R. McMonagle",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Frederick D. Gregory",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Frederick H. Hauck",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "G. David Low",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Henry W. Hartsfield Jr",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jeffrey S. Ashby",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John O. Creighton",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Karol J. Bobko",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kenneth D. Cameron",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kevin P. Chilton",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kevin R. Kregel",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Loren J. Shriver",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Margaret Rhea Seddon",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mark L. Polansky",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael J. Bloomfield",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael L. Coats",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "N. Jan Davis",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard A. Searfoss",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard J. Hieb",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard N. Richards",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert C. Springer",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ronald J. Grabe",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Virgil I. Grissom",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John L. Phillips",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Andrew J. Feustel",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Carl J. Meade",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles D. Gemar",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles D. Walker",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Daniel T. Barry",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "David C. Leestma",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ellen S. Baker",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Garrett E. Reisman",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "George D. Nelson",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gregory E. Chamitoff",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James F. Reilly",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Janet L. Kavandi",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John M. Lounge",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "L. Gordon Cooper Jr",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mario Runco Jr",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Nicole P. Stott",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Pierre J. Thuot",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Piers J. Sellers",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Rex J. Walheim",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard A. Mastracchio",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard M. Mullane",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert L. Curbeam Jr",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Sandra H. Magnus",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Stephen K. Robinson",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Susan L. Kilrain",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William F. Readdy",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Donn F. Eisele",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Edward H. White II",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Walter Cunningham",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Alan L. Bean",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James A. McDivitt",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kate Rubins",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Lee J. Archambault",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Chiaki Mukai",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Alan G. Poindexter",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Bryan D. O'Connor",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles G. Fullerton",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Donald E. Williams",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Francis R. Scobee",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "George D. Zamka",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Harrison H. Schmitt",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jack R. Lousma",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Joe H. Engle",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kenneth T. Ham",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard F. Gordon Jr",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard H. Truly",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Rick D. Husband",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert F. Overmyer",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert J. Cenker",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ronald E. Evans",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ronald M. Sega",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Sidney M. Gutierrez",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Stephen N. Frick",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Stephen S. Oswald",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Richard R. Arnold",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Bruce E. Melnick",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Carlos I. Noriega",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles Lacy Veach",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Dale A. Gardner",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Daniel C. Burbank",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Dominic A. Antonelli",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ellison S. Onizuka",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gregory H. Johnson",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gregory T. Linteris",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Guy S. Gardner",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Heidemarie M. Stefanyshyn-Piper",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James C. Adamson",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James D. A. Van Hoften",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James P. Bagian",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John D. Olivas",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John M. Fabian",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Judith A. Resnik",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kathryn P. Hire",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Kenneth S. Reightler Jr",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "L. Blaine Hammond Jr",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "M. Scott Carpenter",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mark N. Brown",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mary E. Weber",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Mary L. Cleave",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Megan McArthur",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael J. Foreman",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael J. Massimino",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael T. Good",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Nicholas J. M. Patrick",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Owen K. Garriott",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Paul S. Lockhart",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert A. R. Parker",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert L. Satcher Jr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Robert L. Stewart",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Roger K. Crouch",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ronald A. Parise",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ronald E. McNair",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Samuel T. Durrance",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Thomas H. Marshburn",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Winston E. Scott",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Barbara R. Morgan",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Franco Malerba",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Reid Wiseman",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Alfred M. Worden",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles M. Duke Jr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Edgar D. Mitchell",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Fred W. Haise Jr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gerald Carr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James B. Irwin",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John L. Swigert Jr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Nick Hague",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Roger B. Chaffee",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Russell L. Schweickart",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Stuart A. Roosa",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William A. Anders",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Andrew R. Morgan",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James S. Voss",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jonny Kim",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Anna L. Fisher",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Anthony W. England",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Bill Nelson",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Byron K. Lichtenberg",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles E. Brady Jr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Charles J. Camarda",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Clifton C. Williams Jr",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "David M. Brown",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Don L. Lind",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Donald H. Peterson",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Dorothy M. Metcalf-Lindenburger",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Duane G. Carey",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Edward G. Gibson",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Eugene H. Trinh",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "F. Drew Gaffney",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Fred W. Leslie",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gary E. Payton",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Gregory C. Johnson",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ilan Ramon",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jack D. Fischer",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jake Garn",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James A. Pawelczyk",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "James P. Dutton",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jay Clark Buckey",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jean-Jacques Favier",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jeanette J. Epps",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Joan E. Higginbotham",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Joe F. Edwards Jr",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "John-David F. Bartoe",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jon A. McBride",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "José M. Hernández",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Josh A. Cassada",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Jr. Albert Sacco",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Karen L. Nyberg",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Karl G. Henize",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Laurel B. Clark",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Lawrence J. Delucas",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Lee M. Morin",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Leonid K. Kadenyuk",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Lisa M. Nowak",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Lodewijk Van Den Berg",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Loren W. Acton",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Manley Lanier Carter Jr",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Martin J. Fettman",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Michael J. McCulley",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Millie Hughes-Fulford",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Paul D. Scully-Power",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Paul W. Richards",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Ronald J. Garan Jr",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Roy D. Bridges Jr",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "S. David Griggs",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Sherwood C. Spring",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Taylor Wang",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Terry J. Hart",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "Thomas J. Hennen",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William A. Oefelein",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William A. Pailes",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William B. Lenoir",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William C. McCool",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William F. Fisher",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William G. Gregory",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    },
+    {
+      "text": "William R. Pogue",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www.nasa.gov/humans-in-space/astronauts/former-astronauts/",
+      "sourceIds": [
+        "nasa-former-roster"
+      ]
+    }
+  ]
+}
