@@ -7,7 +7,8 @@ on:
       - 'source/questions/**'
       - 'source/schedule.json'
   schedule:
-    - cron: '15 0 * * *'
+    # Retry within the same Israel calendar day; promoter date guard prevents a second release.
+    - cron: '15 0,4,8,12,16,20 * * *'
   workflow_dispatch:
 
 permissions:
