@@ -1,0 +1,603 @@
+{
+  "id": "v11-vetted-036-movie-based-on-a-book",
+  "creationNumber": 36,
+  "pack": "cinema",
+  "themeId": "cinema",
+  "prompt": "Name a movie based on a book.",
+  "scope": "Playable curated first-pass bank. Feature films with a published book as credited source material, including novels, novellas, short stories, memoirs, and nonfiction books. A title is counted once per distinct film identity; film series installments are separate identities. This seed emphasizes English-language and internationally prominent adaptations and is not a worldwide adaptation census. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+  "sourceAuthoringId": "v11-expansion-024",
+  "sourceAuthoringBlob": "e35b620254ed2ff86756ac294cf15a711a23e4b6",
+  "sourceAuthoringPath": "content/expansion-100/questions/024.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-curated-source-snapshot",
+    "scope": "Feature films with a published book as credited source material, including novels, novellas, short stories, memoirs, and nonfiction books. A title is counted once per distinct film identity; film series installments are separate identities. This seed emphasizes English-language and internationally prominent adaptations and is not a worldwide adaptation census.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 50,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "completeWithinStatedBoundary": false,
+    "countPolicy": "Each distinct TV series or film identity counts once. Alternate titles, translations, spellings, punctuation variants, and franchise labels are aliases and add zero identities.",
+    "sourceCoverage": "50 curated, source-indexed candidates; this is not a complete worldwide catalog. Source and identity review remains partial.",
+    "exclusions": [
+      "Unverified source tails",
+      "Alternate title spellings counted as separate identities",
+      "Episodes, seasons, cuts, dubs, or localized releases as extra answers"
+    ],
+    "edgeCases": []
+  },
+  "sourceAttribution": [
+    {
+      "id": "book-film-index",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Index to adaptation lists covering multiple book genres."
+    },
+    {
+      "id": "film-title-index",
+      "url": "https://en.wikipedia.org/wiki/Category:Films_based_on_books",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Film category index for discovering book-adaptation candidates; specific source records are used where identified."
+    },
+    {
+      "id": "afi-english-patient",
+      "url": "https://catalog.afi.com/Catalog/MovieDetails/60181",
+      "accessedAt": "2026-12-05",
+      "license": "Terms for bulk data reuse not stated; factual corroboration only.",
+      "role": "AFI Catalog record identifies the film and says it is based on Michael Ondaatje's 1992 novel."
+    },
+    {
+      "id": "afi-jaws",
+      "url": "https://catalog.afi.com/Film/55193-JAWS",
+      "accessedAt": "2026-12-05",
+      "license": "Terms for bulk data reuse not stated; factual corroboration only.",
+      "role": "Krillion note: Jaws is based on Peter Benchley's 1974 novel."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 25,
+    "tooclever": 12,
+    "schooler": 6,
+    "rare": 4,
+    "deepcut": 2,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 50,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "The Lord of the Rings: The Fellowship of the Ring",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Lord of the Rings: The Two Towers",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Lord of the Rings: The Return of the King",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Philosopher's Stone",
+      "aliases": [
+        "Harry Potter and the Sorcerer's Stone"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Chamber of Secrets",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Prisoner of Azkaban",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Goblet of Fire",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Order of the Phoenix",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Half-Blood Prince",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Deathly Hallows – Part 1",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Harry Potter and the Deathly Hallows – Part 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Hunger Games",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Hunger Games: Catching Fire",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Hunger Games: Mockingjay – Part 1",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Hunger Games: Mockingjay – Part 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Twilight",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Twilight Saga: New Moon",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Twilight Saga: Eclipse",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Twilight Saga: Breaking Dawn – Part 1",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Twilight Saga: Breaking Dawn – Part 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Dune (2021)",
+      "aliases": [
+        "Dune"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Dune: Part Two",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Jaws",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index",
+        "afi-jaws"
+      ]
+    },
+    {
+      "text": "The Godfather",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Shawshank Redemption",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Green Mile",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Silence of the Lambs",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Jurassic Park",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Lost World: Jurassic Park",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Exorcist",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Misery",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Shining",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Princess Bride",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Gone with the Wind",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "To Kill a Mockingbird",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Wizard of Oz (1939)",
+      "aliases": [
+        "The Wizard of Oz"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Matilda",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Little Women (2019)",
+      "aliases": [
+        "Little Women"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Pride and Prejudice (2005)",
+      "aliases": [
+        "Pride and Prejudice"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Sense and Sensibility",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Emma (1996)",
+      "aliases": [
+        "Emma"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Jane Eyre (2011)",
+      "aliases": [
+        "Jane Eyre"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Great Expectations (1946)",
+      "aliases": [
+        "Great Expectations"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Jungle Book (2016)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Alice in Wonderland (2010)",
+      "aliases": [
+        "Alice in Wonderland"
+      ],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "Charlie and the Chocolate Factory",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Color Purple (1985)",
+      "aliases": [
+        "The Color Purple"
+      ],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The Martian",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_books",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index"
+      ]
+    },
+    {
+      "text": "The English Patient",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/60181",
+      "sourceIds": [
+        "book-film-index",
+        "film-title-index",
+        "afi-english-patient"
+      ],
+      "note": "The English Patient adapts Michael Ondaatje's 1992 novel of the same name."
+    }
+  ]
+}

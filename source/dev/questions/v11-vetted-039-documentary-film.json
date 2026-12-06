@@ -1,0 +1,580 @@
+{
+  "id": "v11-vetted-039-documentary-film",
+  "creationNumber": 39,
+  "pack": "cinema",
+  "themeId": "cinema",
+  "prompt": "Name a documentary film.",
+  "scope": "Playable curated first-pass bank. Feature-length nonfiction documentary films, including documentary essays and concert films. Excludes television series, episode-length works, and mockumentaries. The seed combines selected BFI poll titles and other recognized feature documentaries; it does not cover the full worldwide documentary-film catalog. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+  "sourceAuthoringId": "v11-expansion-027",
+  "sourceAuthoringBlob": "b97abac8c922e4bb1599d378c20817e7a96a876d",
+  "sourceAuthoringPath": "content/expansion-100/questions/027.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-curated-source-snapshot",
+    "scope": "Feature-length nonfiction documentary films, including documentary essays and concert films. Excludes television series, episode-length works, and mockumentaries. The seed combines selected BFI poll titles and other recognized feature documentaries; it does not cover the full worldwide documentary-film catalog.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 50,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "completeWithinStatedBoundary": false,
+    "countPolicy": "Each distinct TV series or film identity counts once. Alternate titles, translations, spellings, punctuation variants, and franchise labels are aliases and add zero identities.",
+    "sourceCoverage": "50 curated, source-indexed candidates; this is not a complete worldwide catalog. Source and identity review remains partial.",
+    "exclusions": [
+      "Unverified source tails",
+      "Alternate title spellings counted as separate identities",
+      "Episodes, seasons, cuts, dubs, or localized releases as extra answers"
+    ],
+    "edgeCases": []
+  },
+  "sourceAttribution": [
+    {
+      "id": "documentary-title-index",
+      "url": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Alphabetical documentary-film title index; page itself notes citation limitations."
+    },
+    {
+      "id": "film-title-records",
+      "url": "https://en.wikipedia.org/wiki/Category:Documentary_films",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Documentary category index used for candidate discovery; not an exhaustive or fully cited catalog."
+    },
+    {
+      "id": "bfi-documentary-poll",
+      "url": "https://www.bfi.org.uk/sight-and-sound/critics-50-greatest-documentaries-all-time",
+      "accessedAt": "2026-12-05",
+      "version": "Sight and Sound poll published 2014; page updated 2019.",
+      "license": "Terms for bulk data reuse not stated on the accessed page; title/rank facts only, no commentary copied.",
+      "role": "Curated documentary poll; includes ranking and direct BFI record links."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 25,
+    "tooclever": 12,
+    "schooler": 6,
+    "rare": 4,
+    "deepcut": 2,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 50,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "March of the Penguins",
+      "aliases": [
+        "La Marche de l'empereur"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Bowling for Columbine",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "An Inconvenient Truth",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Fahrenheit 9/11",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Free Solo",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Shoah",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Sans Soleil",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Thin Blue Line",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Night and Fog",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Salesman",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Titicut Follies",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Don't Look Back",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Chronicle of a Summer",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Grey Gardens",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Burden of Dreams",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Gleaners and I",
+      "aliases": [
+        "Les Glaneurs et la Glaneuse"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Act of Killing",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Sorrow and the Pity",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Grizzly Man",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Land without Bread",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Nostalgia for the Light",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "F for Fake",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Hoop Dreams",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "West of the Tracks",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Battle of Chile",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The House Is Black",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Listen to Britain",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Emperor's Naked Army Marches On",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Harlan County U.S.A.",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Hearts and Minds",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Look of Silence",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Cove",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Super Size Me",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Man on Wire",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Searching for Sugar Man",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "13th",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Blackfish",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Fog of War",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Amy",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Last Waltz",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Woodstock",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Queen of Versailles",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Capturing the Friedmans",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Square (2013)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Collective (2019)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Honeyland (2019)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Apollo 11 (2019)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Won't You Be My Neighbor?",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "The Salt of the Earth (2014)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_documentary_films",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records"
+      ]
+    },
+    {
+      "text": "Man with a Movie Camera",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://www.bfi.org.uk/sight-and-sound/critics-50-greatest-documentaries-all-time",
+      "sourceIds": [
+        "documentary-title-index",
+        "film-title-records",
+        "bfi-documentary-poll"
+      ],
+      "note": "Man with a Movie Camera topped the BFI Sight and Sound critics' documentary poll."
+    }
+  ]
+}

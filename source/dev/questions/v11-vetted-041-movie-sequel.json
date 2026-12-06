@@ -1,0 +1,593 @@
+{
+  "id": "v11-vetted-041-movie-sequel",
+  "creationNumber": 41,
+  "pack": "cinema",
+  "themeId": "cinema",
+  "prompt": "Name a movie sequel.",
+  "scope": "Playable curated first-pass bank. Theatrical feature films presented as follow-on installments to earlier released feature films. Direct sequels and later franchise installments are included; reboots, remakes, prequels, and spin-offs without a direct sequel relationship are excluded. Multiple titles in one series remain separate film identities. This is a prominent-franchise seed, not an exhaustive sequel catalog. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+  "sourceAuthoringId": "v11-expansion-029",
+  "sourceAuthoringBlob": "46bce30dde3d9631155f30b98e8d06febb48d179",
+  "sourceAuthoringPath": "content/expansion-100/questions/029.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-curated-source-snapshot",
+    "scope": "Theatrical feature films presented as follow-on installments to earlier released feature films. Direct sequels and later franchise installments are included; reboots, remakes, prequels, and spin-offs without a direct sequel relationship are excluded. Multiple titles in one series remain separate film identities. This is a prominent-franchise seed, not an exhaustive sequel catalog.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 50,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "completeWithinStatedBoundary": false,
+    "countPolicy": "Each distinct TV series or film identity counts once. Alternate titles, translations, spellings, punctuation variants, and franchise labels are aliases and add zero identities.",
+    "sourceCoverage": "50 curated, source-indexed candidates; this is not a complete worldwide catalog. Source and identity review remains partial.",
+    "exclusions": [
+      "Unverified source tails",
+      "Alternate title spellings counted as separate identities",
+      "Episodes, seasons, cuts, dubs, or localized releases as extra answers"
+    ],
+    "edgeCases": []
+  },
+  "sourceAttribution": [
+    {
+      "id": "sequel-film-index",
+      "url": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Cross-reference for sequel identity and series-order edge cases; its page notes that franchise boundaries can be subjective."
+    },
+    {
+      "id": "film-sequel-records",
+      "url": "https://en.wikipedia.org/wiki/Category:Film_sequels",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Film sequel category index used for candidate discovery; it is not treated as exhaustive."
+    },
+    {
+      "id": "academy-godfather-ii",
+      "url": "https://www.oscars.org/da/oscars/ceremonies/1975/memorable-moments",
+      "accessedAt": "2026-12-05",
+      "license": "Terms not stated on the accessed page; factual verification only.",
+      "role": "Krillion note: The Godfather Part II was the first sequel to win Best Picture."
+    },
+    {
+      "id": "afi-lion-king-ii",
+      "url": "https://watch.afi.com/movie/lion-king-2-simba-s-pride",
+      "accessedAt": "2026-12-05",
+      "license": "Terms for bulk data reuse not stated; factual verification only.",
+      "role": "AFI identifies this as a direct-to-video sequel."
+    },
+    {
+      "id": "disney-lion-king-ii",
+      "url": "https://movies.disney.com/the-lion-king-2-simbas-pride",
+      "accessedAt": "2026-12-05",
+      "license": "Terms for bulk data reuse not stated; factual verification only.",
+      "role": "Disney film page gives the 1998 release date."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 25,
+    "tooclever": 12,
+    "schooler": 6,
+    "rare": 4,
+    "deepcut": 2,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 50,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "The Godfather Part II",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records",
+        "academy-godfather-ii"
+      ]
+    },
+    {
+      "text": "The Dark Knight",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Dark Knight Rises",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Empire Strikes Back",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Return of the Jedi",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Lord of the Rings: The Return of the King",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Toy Story 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Toy Story 3",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Toy Story 4",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Shrek 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Shrek the Third",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Shrek Forever After",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Spider-Man 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Spider-Man 3",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Spider-Man: Far From Home",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Spider-Man: No Way Home",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Iron Man 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Avengers: Age of Ultron",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Avengers: Infinity War",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Avengers: Endgame",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Captain America: The Winter Soldier",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Captain America: Civil War",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Thor: The Dark World",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Thor: Ragnarok",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Thor: Love and Thunder",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Black Panther: Wakanda Forever",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Guardians of the Galaxy Vol. 2",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Finding Dory",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Incredibles 2",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Frozen II",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Despicable Me 2",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Despicable Me 3",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Lost World: Jurassic Park",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Jurassic Park III",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Jurassic World",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Jurassic World: Fallen Kingdom",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Jurassic World Dominion",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Matrix Reloaded",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Matrix Revolutions",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Matrix Resurrections",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "John Wick: Chapter 2",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "John Wick: Chapter 3 – Parabellum",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "John Wick: Chapter 4",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Terminator 2: Judgment Day",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Aliens",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Back to the Future Part II",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Back to the Future Part III",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Top Gun: Maverick",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "Doctor Sleep",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_film_sequels_by_box-office_performance",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records"
+      ]
+    },
+    {
+      "text": "The Lion King II: Simba's Pride",
+      "aliases": [
+        "Simba's Pride"
+      ],
+      "tier": "krillion",
+      "source": "https://movies.disney.com/the-lion-king-2-simbas-pride",
+      "sourceIds": [
+        "sequel-film-index",
+        "film-sequel-records",
+        "afi-lion-king-ii",
+        "disney-lion-king-ii"
+      ],
+      "note": "The Lion King II: Simba's Pride was released directly to home video in 1998."
+    }
+  ]
+}

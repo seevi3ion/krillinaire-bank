@@ -1,0 +1,621 @@
+{
+  "id": "v11-vetted-038-superhero-movie",
+  "creationNumber": 38,
+  "pack": "cinema",
+  "themeId": "cinema",
+  "prompt": "Name a superhero movie.",
+  "scope": "Playable curated first-pass bank. Feature films in which a superhero or superhero team is a central protagonist; includes live-action and animated films, and independent publishers. Remakes, serial chapters, television episodes, and films centered only on villains are excluded. This curated seed draws heavily on the U.S. film catalog and prominent international releases; it is not exhaustive. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+  "sourceAuthoringId": "v11-expansion-026",
+  "sourceAuthoringBlob": "d4104c2ead8b22bc6acd2289c7622105fcc05e38",
+  "sourceAuthoringPath": "content/expansion-100/questions/026.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-curated-source-snapshot",
+    "scope": "Feature films in which a superhero or superhero team is a central protagonist; includes live-action and animated films, and independent publishers. Remakes, serial chapters, television episodes, and films centered only on villains are excluded. This curated seed draws heavily on the U.S. film catalog and prominent international releases; it is not exhaustive.",
+    "targetDistinctAnswers": 300,
+    "distinctAnswers": 50,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "completeWithinStatedBoundary": false,
+    "countPolicy": "Each distinct TV series or film identity counts once. Alternate titles, translations, spellings, punctuation variants, and franchise labels are aliases and add zero identities.",
+    "sourceCoverage": "50 curated, source-indexed candidates; this is not a complete worldwide catalog. Source and identity review remains partial.",
+    "exclusions": [
+      "Unverified source tails",
+      "Alternate title spellings counted as separate identities",
+      "Episodes, seasons, cuts, dubs, or localized releases as extra answers"
+    ],
+    "edgeCases": []
+  },
+  "sourceAttribution": [
+    {
+      "id": "american-superhero-films",
+      "url": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Candidate film and superhero-category index; page contains editorial maintenance notices, so not treated as an exhaustive authoritative catalog."
+    },
+    {
+      "id": "comic-film-lists",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_films_based_on_comics",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Cross-reference for comic-derived film identities."
+    },
+    {
+      "id": "academy-black-panther",
+      "url": "https://www.oscars.org/sites/oscars/files/91st-oscars_sidebars.pdf#page=1",
+      "accessedAt": "2026-12-05",
+      "license": "Terms not stated on the accessed page; factual verification only.",
+      "role": "Krillion note: Black Panther was the first comic-book-based film to receive a Best Picture nomination."
+    },
+    {
+      "id": "shadow-film-record",
+      "url": "https://en.wikipedia.org/wiki/The_Shadow_(1994_film)",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Krillion note and film identity."
+    },
+    {
+      "id": "shadow-radio-history",
+      "url": "https://www.radiohalloffame.com/the-shadow",
+      "accessedAt": "2026-12-05",
+      "license": "Terms for bulk data reuse not stated; factual verification only.",
+      "role": "Krillion note: The Shadow first appeared on radio in 1930."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 25,
+    "tooclever": 12,
+    "schooler": 6,
+    "rare": 4,
+    "deepcut": 2,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 50,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "Spider-Man (2002)",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Spider-Man 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Dark Knight",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Batman (2022)",
+      "aliases": [
+        "The Batman"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Wonder Woman (2017)",
+      "aliases": [
+        "Wonder Woman"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Black Panther",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists",
+        "academy-black-panther"
+      ]
+    },
+    {
+      "text": "Iron Man",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Avengers (2012)",
+      "aliases": [
+        "The Avengers"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Avengers: Endgame",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Guardians of the Galaxy",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Superman (1978)",
+      "aliases": [
+        "Superman"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Batman Begins",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Batman Returns",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Logan",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Deadpool",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "X-Men (2000)",
+      "aliases": [
+        "X-Men"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "X2: X-Men United",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "X-Men: Days of Future Past",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Captain America: The First Avenger",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Captain America: The Winter Soldier",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Thor (2011)",
+      "aliases": [
+        "Thor"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Doctor Strange (2016)",
+      "aliases": [
+        "Doctor Strange"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Shang-Chi and the Legend of the Ten Rings",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Incredibles",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Incredibles 2",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Big Hero 6",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Blade (1998)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Hellboy (2004)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Watchmen",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Crow (1994)",
+      "aliases": [
+        "The Crow"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Teenage Mutant Ninja Turtles (1990)",
+      "aliases": [
+        "Teenage Mutant Ninja Turtles"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Dredd (2012)",
+      "aliases": [
+        "Dredd"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Kick-Ass",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Rocketeer",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Phantom (1996)",
+      "aliases": [
+        "The Phantom"
+      ],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "V for Vendetta",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The League of Extraordinary Gentlemen",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Spirit (2008)",
+      "aliases": [
+        "The Spirit"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Mystery Men",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Sky High",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Unbreakable",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Glass (2019)",
+      "aliases": [
+        "Glass"
+      ],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Lego Batman Movie",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Spider-Man: Into the Spider-Verse",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Spider-Man: Across the Spider-Verse",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Suicide Squad (2021)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Shazam!",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Black Adam",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "Aquaman",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_American_superhero_films",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists"
+      ]
+    },
+    {
+      "text": "The Shadow (1994)",
+      "aliases": [
+        "The Shadow"
+      ],
+      "tier": "krillion",
+      "source": "https://www.radiohalloffame.com/the-shadow",
+      "sourceIds": [
+        "american-superhero-films",
+        "comic-film-lists",
+        "shadow-film-record",
+        "shadow-radio-history"
+      ],
+      "note": "The 1994 film adapts a pulp hero who first appeared in a 1930 radio program."
+    }
+  ]
+}

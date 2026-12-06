@@ -1,0 +1,635 @@
+{
+  "id": "v11-vetted-033-animated-tv-series",
+  "creationNumber": 33,
+  "pack": "cinema",
+  "themeId": "cinema",
+  "prompt": "Name an animated TV series.",
+  "scope": "Playable curated first-pass bank. A curated international seed set of animated television series. One canonical series identity per answer; later seasons, dubs, edits, and localized titles do not add identities. The seed draws on linked regional and format-specific animated-series indexes plus selected title pages; it is not a complete worldwide or historical catalog. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+  "sourceAuthoringId": "v11-expansion-021",
+  "sourceAuthoringBlob": "12932ca0f591afaf79a32064347be1c256a6fb0f",
+  "sourceAuthoringPath": "content/expansion-100/questions/021.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-curated-source-snapshot",
+    "scope": "A curated international seed set of animated television series. One canonical series identity per answer; later seasons, dubs, edits, and localized titles do not add identities. The seed draws on linked regional and format-specific animated-series indexes plus selected title pages; it is not a complete worldwide or historical catalog.",
+    "targetDistinctAnswers": 5000,
+    "distinctAnswers": 50,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "completeWithinStatedBoundary": false,
+    "countPolicy": "Each distinct TV series or film identity counts once. Alternate titles, translations, spellings, punctuation variants, and franchise labels are aliases and add zero identities.",
+    "sourceCoverage": "50 curated, source-indexed candidates; this is not a complete worldwide catalog. Source and identity review remains partial.",
+    "exclusions": [
+      "Unverified source tails",
+      "Alternate title spellings counted as separate identities",
+      "Episodes, seasons, cuts, dubs, or localized releases as extra answers"
+    ],
+    "edgeCases": []
+  },
+  "sourceAttribution": [
+    {
+      "id": "animated-series-index",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Discovery index linking decade, region, and format-specific series lists; title candidates were selected from these linked catalogues.",
+      "limitations": "The index links further lists rather than enumerating every series itself."
+    },
+    {
+      "id": "american-animation-list",
+      "url": "https://en.wikipedia.org/wiki/List_of_American_animated_television_series",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Series-title and animation-category reference for the American subset."
+    },
+    {
+      "id": "anime-episode-list",
+      "url": "https://en.wikipedia.org/wiki/List_of_anime_series_by_episode_count",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Cross-reference for selected Japanese animated television series."
+    },
+    {
+      "id": "mysterious-cities-record",
+      "url": "https://en.wikipedia.org/wiki/The_Mysterious_Cities_of_Gold",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Krillion note and title identity."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 25,
+    "tooclever": 12,
+    "schooler": 6,
+    "rare": 4,
+    "deepcut": 2,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 50,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 1,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "The Simpsons",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "SpongeBob SquarePants",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Pokémon",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Dragon Ball Z",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Avatar: The Last Airbender",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "South Park",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Family Guy",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Futurama",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Rick and Morty",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Adventure Time",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Powerpuff Girls",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Looney Tunes Show",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Tom and Jerry Show (2014)",
+      "aliases": [
+        "The Tom and Jerry Show"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Scooby-Doo, Where Are You!",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Flintstones",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Jetsons",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Rugrats",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Hey Arnold!",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Teen Titans",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Fairly OddParents",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Dexter's Laboratory",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Ren & Stimpy Show",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Beavis and Butt-Head",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Arthur",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Peppa Pig",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Bluey",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "PAW Patrol",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "DuckTales (1987)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Animaniacs (1993)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Garfield and Friends",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Magic School Bus",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Wild Thornberrys",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Recess",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Ed, Edd n Eddy",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Courage the Cowardly Dog",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Samurai Jack",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Amazing World of Gumball",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Steven Universe",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Gravity Falls",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "BoJack Horseman",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Archer",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Bob's Burgers",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Hilda",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "One Piece",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Naruto",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Sailor Moon",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Doraemon",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Detective Conan",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "Fullmetal Alchemist: Brotherhood",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/Lists_of_animated_television_series",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list"
+      ]
+    },
+    {
+      "text": "The Mysterious Cities of Gold",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://en.wikipedia.org/wiki/The_Mysterious_Cities_of_Gold",
+      "sourceIds": [
+        "animated-series-index",
+        "american-animation-list",
+        "anime-episode-list",
+        "mysterious-cities-record"
+      ],
+      "note": "The Mysterious Cities of Gold was a French-Japanese co-production that first aired in 1982."
+    }
+  ]
+}

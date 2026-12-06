@@ -1,0 +1,579 @@
+{
+  "id": "v11-vetted-035-television-game-show",
+  "creationNumber": 35,
+  "pack": "cinema",
+  "themeId": "cinema",
+  "prompt": "Name a television game show.",
+  "scope": "Playable curated first-pass bank. Named television quiz, puzzle, and competition formats, with one original format identity counted once even when adaptations exist. Some titles sit near the boundary between game show, reality competition, and talent contest; only entries with an established game/contest structure are included. This is a selected franchise/series subset, not a complete global catalog. Coverage is partial; expand in subsequent research.",
+  "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+  "sourceAuthoringId": "v11-expansion-023",
+  "sourceAuthoringBlob": "85f2a97308865979b7ce75d65ab901edfde89c0a",
+  "sourceAuthoringPath": "content/expansion-100/questions/023.json",
+  "devAdmittedAt": "2026-12-06T10:35:00+02:00",
+  "devReviewStatus": "playable-first-pass",
+  "coverage": {
+    "status": "partial-curated-source-snapshot",
+    "scope": "Named television quiz, puzzle, and competition formats, with one original format identity counted once even when adaptations exist. Some titles sit near the boundary between game show, reality competition, and talent contest; only entries with an established game/contest structure are included. This is a selected franchise/series subset, not a complete global catalog.",
+    "targetDistinctAnswers": 1000,
+    "distinctAnswers": 50,
+    "finiteException": false,
+    "worldExhaustive": false,
+    "completeWithinStatedBoundary": false,
+    "countPolicy": "Each distinct TV series or film identity counts once. Alternate titles, translations, spellings, punctuation variants, and franchise labels are aliases and add zero identities.",
+    "sourceCoverage": "50 curated, source-indexed candidates; this is not a complete worldwide catalog. Source and identity review remains partial.",
+    "exclusions": [
+      "Unverified source tails",
+      "Alternate title spellings counted as separate identities",
+      "Episodes, seasons, cuts, dubs, or localized releases as extra answers"
+    ],
+    "edgeCases": []
+  },
+  "sourceAttribution": [
+    {
+      "id": "game-show-franchises",
+      "url": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Cross-national game-show franchise title list; source page states that its entries are television game shows adapted in different versions."
+    },
+    {
+      "id": "series-records",
+      "url": "https://en.wikipedia.org/wiki/Television_game_show",
+      "accessedAt": "2026-12-05",
+      "license": "CC BY-SA 4.0",
+      "role": "Format definition and title cross-reference."
+    },
+    {
+      "id": "the-mole-producer-record",
+      "url": "https://www.woestijnvis.be/en/productions/de-mol",
+      "accessedAt": "2026-12-05",
+      "license": "Terms for bulk data reuse not stated; factual verification only.",
+      "role": "Krillion note and original Belgian format history."
+    }
+  ],
+  "attributionNotice": "Curated factual names/titles and original notes; retain source URLs, credits and applicable source license terms. Wikipedia source lists are CC BY-SA 4.0; any adapted list material retains that license.",
+  "tierCounts": {
+    "plankton": 25,
+    "tooclever": 12,
+    "schooler": 6,
+    "rare": 4,
+    "deepcut": 2,
+    "krillion": 1
+  },
+  "validation": {
+    "runtimeNormalization": "passed",
+    "canonicalCount": 50,
+    "removedInvalidOrDuplicateAnswers": 0,
+    "removedAmbiguousOrRedundantAliases": 0,
+    "sourceReferenceCheck": "passed against existing authoring receipts",
+    "coverageReview": "partial, not independently exhaustive"
+  },
+  "answers": [
+    {
+      "text": "Jeopardy!",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Wheel of Fortune",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Price Is Right (U.S.)",
+      "aliases": [
+        "The Price Is Right"
+      ],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Family Feud",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Who Wants to Be a Millionaire?",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Deal or No Deal",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Weakest Link",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Let's Make a Deal",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Password",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Match Game",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The $25,000 Pyramid",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "What's My Line?",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "To Tell the Truth",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "I've Got a Secret",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Press Your Luck",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Beat the Clock",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Card Sharks",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Concentration",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Supermarket Sweep",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Sale of the Century",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Cash Cab",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Chase",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Mastermind",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "University Challenge",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Countdown",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Pointless",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Only Connect",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "QI",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Eggheads",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The 1% Club",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Are You Smarter than a 5th Grader?",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Amazing Race",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Survivor",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Apprentice (U.S.)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Great British Bake Off",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Big Break",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Hole in the Wall",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Minute to Win It",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Newlywed Game",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Bullseye",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Dating Game",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Hollywood Squares",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Gong Show",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Tattletales",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Wipeout",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Crystal Maze",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "Taskmaster",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "1 vs. 100",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The $64,000 Question",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://en.wikipedia.org/wiki/List_of_television_game_show_franchises",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records"
+      ]
+    },
+    {
+      "text": "The Mole",
+      "aliases": [
+        "De Mol"
+      ],
+      "tier": "krillion",
+      "source": "https://www.woestijnvis.be/en/productions/de-mol",
+      "sourceIds": [
+        "game-show-franchises",
+        "series-records",
+        "the-mole-producer-record"
+      ],
+      "note": "The Mole began in Flanders as De Mol in 1998 before being adapted in other countries."
+    }
+  ]
+}
