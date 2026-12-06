@@ -1,7 +1,20 @@
 # ChatGPT Handoff — Krillinaire Dev → Prod balanced Daily Dive (updated 2026-12-06)
 
-## Owner update — fast-track Dev admission (2026-12-06)
-This section supersedes stricter scope-completeness requirements elsewhere in this document. Dev is a playable staging queue, not a claim of exhaustive research. Admit existing approved, source-backed banks now when they contain at least 21 distinct runtime-normalized real answers, recognizable common answers, valid question identity and pack, six nonempty descending rarity tiers, and 1–5 sourced original Krillion notes. Prefer 50–100+ answers when readily available, but 5,000, worldwide coverage, perfect popularity calibration, full individual source re-audit and completion of an entire agent assignment are NOT admission gates. Record missing coverage and confidence as follow-up work; use `devReviewStatus: "playable-first-pass"` for partial but usable banks. Remove invalid entries and conflicting aliases rather than blocking whole banks; preserve all genuine nonconflicting existing answers where feasible. Use documented source receipts and reasonable factual checks; do not copy prohibited catalog data, invent answers, or ignore known material reuse restrictions. Retain source/attribution metadata and original authoring ID/blob, and avoid exact or semantic duplicate prompts. Prioritize immediate admissions across packs; a single coordinator assigns intake IDs and verifies commits. Do not wait for comprehensive expansion. Keep publisher minimum, integrity checks, balanced selection, date guard, existing archives and production publication limit unchanged. The daily target remains 20+ actual Dev admissions; aim to empty the backlog of eligible banks quickly, then enrich remaining Dev banks before promotion where practical.
+## Owner correction — high coverage, faster answer verification (2026-12-06)
+This replaces the earlier 21-answer fast-track rule. Relax the verification method, NOT answer-bank coverage. Dev contains only substantially researched, promotion-eligible banks. Small samples are research staging only.
+
+### Coverage gate (distinct real identities; aliases count zero)
+- Broad/open-ended prompts: minimum 5,000 genuine unique answers. Seek 10,000+ whenever feasible; for very large domains with evidence of abundant available answers (major cities, films, athletes, species, songs, products and similar), use a 10,000 minimum and aim for 20,000–50,000+ where legitimate. Do not stop just because a floor is reached if obvious source coverage remains.
+- Naturally limited prompts: a smaller pool is allowed only when the actual prompt domain is demonstrably limited, not because an agent picked a small dataset. Use a recognized census or defensible documented total/estimate for the whole prompt; cover at least 80% of that total and aim for all. For official fixed lists (chemical elements, constellations, etc.) cover 100%. Record evidence, limitations and actual count; if the true domain is large, do not use a limited exception. The 21-answer technical runtime floor is NOT a general admission standard.
+- Movie sequels and other broad cinema questions with 50 answers are unfinished. Use systematic licensed film catalog extraction and relationship/category filters; do not accept arbitrary 50–100 samples.
+- Record `coverageClass` ("broad", "very-broad", or "limited") in each Dev JSON. Broad requires >=5000, very-broad >=10000. Limited requires `coverageEvidence: {expectedCount, source, reason, fixedList}`, with an integer defensible whole-domain total, source URL, explanation, and boolean fixedList. A catalog subset, unavailable source or time limit is not a limited domain. The promotion job independently filters on real normalized canonical counts and this metadata. Never falsify classification.
+- The canceled 22 undersized banks are removed from Dev, but their original authoring research remains intact. Continue expanding those exact approved prompts, particularly movie sequels. Do not readmit until they meet the corrected gate. Keep the two complete official lists.
+
+### Fast answer verification
+- Trust documented reputable source catalogs, systematic query/extraction filters and source-level evidence; no compulsory manual search or individual citation lookup for thousands of ordinary answers. Reuse existing agent receipts and automated counts instead of repeating completed research. Audit representative random samples (including familiar, unusual and boundary cases) and the 1–5 Krillion notes; investigate suspicious entries and known systematic errors. If sampling exposes material problems, repair the affected subset or filter, not the entire bank by default.
+- Accept reasonable popularity proxies, imperfect alias coverage, minor spelling variants and clearly documented non-exhaustiveness. Remove ambiguous aliases automatically, deduplicate normalized canonical names, and exclude dubious entries without blocking the rest if the resulting count and coverage still qualify. Add useful alternate spellings and official short names without inflating canonical counts. Six nonempty strictly descending rarity tiers and source-backed original notes remain required. Do not require perfect global coverage or player-frequency calibration.
+- Preserve source links, licensed-use/attribution evidence, exact prompt and stable authoring identity. Known material reuse restrictions, fabricated answers, systematic semantic errors, normalized cross-answer collisions and duplicate questions remain hard blockers. Use bulk freely reusable sources, not proprietary dumps.
+- Prioritize eligible large existing banks, repair and admit them immediately, and use shared datasets to finish multiple prompts. Keep the 20+ admissions/day and 70 balanced ready-bank reserve goals, but do not achieve them with undersized banks. Keep the existing 10/day balanced promotion, archive immutability and date guard unchanged.
 
 The owner superseded strict FIFO release order: finish research independently, enqueue each ready question immediately, and select a randomized, category-balanced Daily Dive from Dev every day.
 
@@ -22,6 +35,7 @@ The owner superseded strict FIFO release order: finish research independently, e
   "pack": "geography",
   "themeId": "geography",
   "prompt": "Exact approved prompt.",
+  "coverageClass": "broad",
   "scope": "Documented valid scope and limits.",
   "source": "https://example.org/source",
   "sourceAuthoringId": "stable-authoring-id",
@@ -32,7 +46,7 @@ The owner superseded strict FIFO release order: finish research independently, e
 }
 ```
 
-Illustrative schema only, not a valid question bank. Supply at least 21 distinct accepted canonical answers ordered from most familiar to rarest, with source references, aliases, six nonempty descending tier populations, and 1–5 sourced factual Krillion notes. Pack values: cinema, daily, geography, science, words, sports. Use truthful broad classification, not arbitrary pack tags to bypass diversity. Maintain required source attribution/license notices, including any share-alike terms, in the distributed data.
+Illustrative schema only, not a valid question bank. Meet the scope-dependent coverage gate above (5,000 broad, 10,000 very-broad, evidenced limited exception); provide distinct accepted canonical answers ordered from most familiar to rarest, with source references, aliases, six nonempty descending tier populations, and 1–5 sourced factual Krillion notes. Pack values: cinema, daily, geography, science, words, sports. Use truthful broad classification, not arbitrary pack tags to bypass diversity. Maintain required source attribution/license notices, including any share-alike terms, in the distributed data.
 
 ## Research acceleration
 

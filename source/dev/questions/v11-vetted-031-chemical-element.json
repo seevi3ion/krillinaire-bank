@@ -995,5 +995,12 @@
       "source": "https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/",
       "note": "Oganesson (Og), element 118, was named in honor of physicist Yuri Oganessian."
     }
-  ]
+  ],
+  "coverageClass": "limited",
+  "coverageEvidence": {
+    "expectedCount": 118,
+    "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+    "reason": "Complete official IUPAC list of recognized chemical elements.",
+    "fixedList": true
+  }
 }

@@ -822,5 +822,12 @@
       "source": "https://www.iau.org/IAU/IAU/Astronomy-FAQs/Constellations.aspx",
       "note": "The IAU lists “The King” as the popular English name for Cepheus."
     }
-  ]
+  ],
+  "coverageClass": "limited",
+  "coverageEvidence": {
+    "expectedCount": 88,
+    "source": "https://www.iau.org/IAU/IAU/Astronomy-FAQs/Constellations.aspx",
+    "reason": "Complete official IAU list of constellations.",
+    "fixedList": true
+  }
 }

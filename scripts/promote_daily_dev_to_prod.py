@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 
 from auto_publish_from_source import normalize, VALID_PACKS
 from daily_selection import DAILY_BATCH_SIZE, MAX_PER_PACK, select_daily
+from dev_coverage import coverage_error
 
 REPO = Path(__file__).resolve().parents[1]
 DEV_DIR = REPO / "source" / "dev" / "questions"
@@ -81,6 +82,10 @@ def main() -> int:
         if qid in by_id or q.get("id") != qid or q.get("pack") not in VALID_PACKS:
             raise RuntimeError(f"Invalid or duplicate Dev question: {p.name}")
         by_id[qid] = p
+        error = coverage_error(q)
+        if error:
+            print(f"Skipping undersized or unsupported Dev question {qid}: {error}", flush=True)
+            continue
         candidates.append((qid, q["pack"]))
     selected = select_daily(candidates, today.isoformat())
     if not selected:
@@ -106,9 +111,10 @@ def main() -> int:
         q = json.loads(raw.decode("utf-8"))
         if q.get("id") != file_to_qid(p) or q.get("pack") not in VALID_PACKS or not str(q.get("prompt", "")).strip():
             raise RuntimeError(f"Invalid queued question metadata: {p.name}")
-        answers = q.get("answers")
-        if not isinstance(answers, list) or len(answers) < 21:
-            raise RuntimeError(f"Insufficient answers: {p.name}")
+        error = coverage_error(q)
+        if error:
+            raise RuntimeError(f"Coverage gate failed for {p.name}: {error}")
+        answers = q["answers"]
         owners: dict[str, int] = {}
         for i, e in enumerate(answers):
             if not isinstance(e, dict) or not isinstance(e.get("text"), str) or not isinstance(e.get("aliases", []), list):
