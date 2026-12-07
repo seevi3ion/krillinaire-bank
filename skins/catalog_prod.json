@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-07T13:16:00Z",
+  "version": 2,
+  "updatedAt": "2026-12-07T14:39:36.111Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -75,7 +75,7 @@
     {
       "id": "cyber-jellyfish",
       "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly \u00b7 Exclusive",
+      "subtitle": "Neon bio-synth jelly · Exclusive",
       "rarity": "cosmetic",
       "price": 320,
       "file": "cyber-jellyfish.png",
@@ -203,26 +203,6 @@
       "bundled": true
     },
     {
-      "id": "crystal-hydra-eel",
-      "name": "Crystal Hydra Eel",
-      "subtitle": "Translucent diamond moray dragon glowing with prismatic light",
-      "rarity": "krillion",
-      "price": 750,
-      "file": "skin-crystal-hydra-eel.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-crystal-hydra-eel.png",
-      "bundled": true
-    },
-    {
-      "id": "obsidian-king-crab-colossus",
-      "name": "Obsidian King Crab Colossus",
-      "subtitle": "Volcanic-plated giant spider crab with molten magma claws & ruby crown",
-      "rarity": "krillion",
-      "price": 750,
-      "file": "skin-obsidian-king-crab-colossus.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-obsidian-king-crab-colossus.png",
-      "bundled": true
-    },
-    {
       "id": "cyber-sawfish",
       "name": "Cyber Sawfish",
       "subtitle": "Sleek armored sawfish with a laser-edged neon blue chainsaw rostrum",
@@ -243,16 +223,6 @@
       "bundled": true
     },
     {
-      "id": "volcanic-mantis-shrimp",
-      "name": "Volcanic Mantis Shrimp",
-      "subtitle": "Iridescent rainbow mantis shrimp with glowing magma puncher claws",
-      "rarity": "epic",
-      "price": 500,
-      "file": "skin-volcanic-mantis-shrimp.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-volcanic-mantis-shrimp.png",
-      "bundled": true
-    },
-    {
       "id": "phantom-frilled-shark",
       "name": "Phantom Frilled Shark",
       "subtitle": "Ghostly prehistoric shark with spectral cyan gills & glowing teeth",
@@ -260,16 +230,6 @@
       "price": 490,
       "file": "skin-phantom-frilled-shark.png",
       "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-phantom-frilled-shark.png",
-      "bundled": true
-    },
-    {
-      "id": "crimson-giant-squid",
-      "name": "Crimson Giant Squid",
-      "subtitle": "Fierce deep-trench giant squid with amber eyes & scarred tentacles",
-      "rarity": "epic",
-      "price": 480,
-      "file": "skin-crimson-giant-squid.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-crimson-giant-squid.png",
       "bundled": true
     },
     {
@@ -340,26 +300,6 @@
       "price": 420,
       "file": "skin-samurai-swordfish.png",
       "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-samurai-swordfish.png",
-      "bundled": true
-    },
-    {
-      "id": "frostbite-beluga",
-      "name": "Frostbite Beluga",
-      "subtitle": "Crystalline ice-armored beluga whale with glowing glacier runes",
-      "rarity": "epic",
-      "price": 420,
-      "file": "skin-frostbite-beluga.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-frostbite-beluga.png",
-      "bundled": true
-    },
-    {
-      "id": "abyssal-fangtooth",
-      "name": "Abyssal Fangtooth",
-      "subtitle": "Spiked obsidian deep-sea monster with oversized glowing violet fangs",
-      "rarity": "epic",
-      "price": 410,
-      "file": "skin-abyssal-fangtooth.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-abyssal-fangtooth.png",
       "bundled": true
     },
     {
@@ -510,26 +450,6 @@
       "price": 100,
       "file": "skin-silver-sardine.png",
       "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-silver-sardine.png",
-      "bundled": true
-    },
-    {
-      "id": "spiky-urchin",
-      "name": "Spiky Sea Urchin",
-      "subtitle": "Cute deep-purple sea urchin with glowing violet tips",
-      "rarity": "common",
-      "price": 110,
-      "file": "skin-spiky-urchin.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-spiky-urchin.png",
-      "bundled": true
-    },
-    {
-      "id": "tiny-hermit-crab",
-      "name": "Tiny Hermit Crab",
-      "subtitle": "Little red-clawed crab peeking from a spiral shell",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-tiny-hermit-crab.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-tiny-hermit-crab.png",
       "bundled": true
     }
   ]
