@@ -1,9 +1,39 @@
 [
   {
+    "file": "930-expand-30.json",
+    "prompt": "Name a romantic comedy movie.",
+    "pack": "cinema",
+    "totalDistinct": 5828
+  },
+  {
+    "file": "923-expand-23.json",
+    "prompt": "Name a song with a city in its title.",
+    "pack": "words",
+    "totalDistinct": 4976
+  },
+  {
+    "file": "924-expand-24.json",
+    "prompt": "Name a song with an animal in its title.",
+    "pack": "words",
+    "totalDistinct": 4976
+  },
+  {
     "file": "033-v11-expansion-033.json",
     "prompt": "Name a rapper.",
     "pack": "words",
     "totalDistinct": 4770
+  },
+  {
+    "file": "932-expand-32.json",
+    "prompt": "Name a clothing brand.",
+    "pack": "daily",
+    "totalDistinct": 2734
+  },
+  {
+    "file": "927-expand-27.json",
+    "prompt": "Name a country singer.",
+    "pack": "words",
+    "totalDistinct": 2600
   },
   {
     "file": "108-v11-expansion-108.json",
@@ -82,6 +112,12 @@
     "prompt": "Name a television drama series.",
     "pack": "cinema",
     "totalDistinct": 1461
+  },
+  {
+    "file": "920-expand-20.json",
+    "prompt": "Name a city in the United States.",
+    "pack": "geography",
+    "totalDistinct": 1434
   },
   {
     "file": "903-expand-3.json",
