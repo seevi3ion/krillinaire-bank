@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-07T14:39:36.111Z",
+  "version": 3,
+  "updatedAt": "2026-12-07T15:20:46.070Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -53,16 +53,6 @@
       "bundled": true
     },
     {
-      "id": "baby-angler",
-      "name": "Lantern Angler",
-      "subtitle": "Glowing trench angler buddy",
-      "rarity": "cosmetic",
-      "price": 260,
-      "file": "baby-angler.png",
-      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/baby-angler.png",
-      "bundled": true
-    },
-    {
       "id": "neon-cuttlefish",
       "name": "Neon Cuttlefish",
       "subtitle": "Electric violet cuttlefish",
@@ -75,7 +65,7 @@
     {
       "id": "cyber-jellyfish",
       "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly · Exclusive",
+      "subtitle": "Neon bio-synth jelly Â· Exclusive",
       "rarity": "cosmetic",
       "price": 320,
       "file": "cyber-jellyfish.png",
@@ -451,6 +441,46 @@
       "file": "skin-silver-sardine.png",
       "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-silver-sardine.png",
       "bundled": true
+    },
+    {
+      "id": "skin-spotted-stingray",
+      "name": "Spotted Stingray",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-spotted-stingray.png",
+      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-spotted-stingray.png",
+      "addedAt": "2026-12-07T15:20:30.707Z"
+    },
+    {
+      "id": "skin-sunny-starfish",
+      "name": "Sunny Starfish",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-sunny-starfish.png",
+      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-sunny-starfish.png",
+      "addedAt": "2026-12-07T15:20:36.148Z"
+    },
+    {
+      "id": "skin-coral-clownfish",
+      "name": "Coral Clownfish",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-coral-clownfish.png",
+      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-coral-clownfish.png",
+      "addedAt": "2026-12-07T15:20:40.056Z"
+    },
+    {
+      "id": "skin-pearl-scallop",
+      "name": "Pearl Scallop",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-pearl-scallop.png",
+      "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-pearl-scallop.png",
+      "addedAt": "2026-12-07T15:20:44.467Z"
     }
   ]
 }
