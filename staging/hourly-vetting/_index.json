@@ -1,5 +1,11 @@
 [
   {
+    "file": "033-v11-expansion-033.json",
+    "prompt": "Name a rapper.",
+    "pack": "words",
+    "totalDistinct": 4770
+  },
+  {
     "file": "108-v11-expansion-108.json",
     "prompt": "Name a desert.",
     "pack": "geography",
@@ -54,6 +60,12 @@
     "totalDistinct": 1679
   },
   {
+    "file": "916-expand-16.json",
+    "prompt": "Name a venomous animal.",
+    "pack": "science",
+    "totalDistinct": 1679
+  },
+  {
     "file": "097-v11-expansion-097.json",
     "prompt": "Name an airline.",
     "pack": "daily",
@@ -102,6 +114,12 @@
     "totalDistinct": 1125
   },
   {
+    "file": "918-expand-18.json",
+    "prompt": "Name a science fiction movie.",
+    "pack": "cinema",
+    "totalDistinct": 1073
+  },
+  {
     "file": "109-v11-expansion-109.json",
     "prompt": "Name a beach.",
     "pack": "geography",
@@ -126,6 +144,42 @@
     "totalDistinct": 867
   },
   {
+    "file": "915-expand-15.json",
+    "prompt": "Name a type of tea.",
+    "pack": "daily",
+    "totalDistinct": 461
+  },
+  {
+    "file": "919-expand-19.json",
+    "prompt": "Name a stew.",
+    "pack": "daily",
+    "totalDistinct": 319
+  },
+  {
+    "file": "913-expand-13.json",
+    "prompt": "Name a curry.",
+    "pack": "daily",
+    "totalDistinct": 217
+  },
+  {
+    "file": "912-expand-12.json",
+    "prompt": "Name a railway station.",
+    "pack": "geography",
+    "totalDistinct": 105
+  },
+  {
+    "file": "911-expand-11.json",
+    "prompt": "Name a song that reached number one on the UK Singles Chart.",
+    "pack": "words",
+    "totalDistinct": 86
+  },
+  {
+    "file": "908-expand-8.json",
+    "prompt": "Name an album with a one-word title.",
+    "pack": "words",
+    "totalDistinct": 52
+  },
+  {
     "file": "021-v11-expansion-021.json",
     "prompt": "Name an animated TV series.",
     "pack": "cinema",
@@ -146,6 +200,12 @@
   {
     "file": "024-v11-expansion-024.json",
     "prompt": "Name a movie based on a book.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "025-v11-expansion-025.json",
+    "prompt": "Name a movie that won an Oscar.",
     "pack": "cinema",
     "totalDistinct": 50
   },
