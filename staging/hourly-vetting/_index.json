@@ -112,6 +112,20 @@
     "totalDistinct": 2223
   },
   {
+    "file": "111-v11-expansion-111.json",
+    "num": 111,
+    "pack": "science",
+    "prompt": "Name an insect.",
+    "totalDistinct": 2211
+  },
+  {
+    "file": "108-v11-expansion-108.json",
+    "num": 108,
+    "pack": "geography",
+    "prompt": "Name a desert.",
+    "totalDistinct": 2109
+  },
+  {
     "file": "103-v11-expansion-103.json",
     "num": 103,
     "pack": "geography",
@@ -154,11 +168,25 @@
     "totalDistinct": 1507
   },
   {
+    "file": "109-v11-expansion-109.json",
+    "num": 109,
+    "pack": "geography",
+    "prompt": "Name a beach.",
+    "totalDistinct": 891
+  },
+  {
     "file": "105-v11-expansion-105.json",
     "num": 105,
     "pack": "geography",
     "prompt": "Name a stadium.",
     "totalDistinct": 872
+  },
+  {
+    "file": "107-v11-expansion-107.json",
+    "num": 107,
+    "pack": "geography",
+    "prompt": "Name a city in Asia.",
+    "totalDistinct": 789
   },
   {
     "file": "030-v11-expansion-030.json",
@@ -168,11 +196,25 @@
     "totalDistinct": 704
   },
   {
+    "file": "110-v11-expansion-110.json",
+    "num": 110,
+    "pack": "geography",
+    "prompt": "Name a state or province.",
+    "totalDistinct": 665
+  },
+  {
     "file": "021-v11-expansion-021.json",
     "num": 21,
     "pack": "cinema",
     "prompt": "Name an animated TV series.",
     "totalDistinct": 270
+  },
+  {
+    "file": "113-v11-expansion-113.json",
+    "num": 113,
+    "pack": "science",
+    "prompt": "Name a venomous animal.",
+    "totalDistinct": 203
   },
   {
     "file": "102-v11-expansion-102.json",
@@ -229,5 +271,12 @@
     "pack": "cinema",
     "prompt": "Name a movie that won an Oscar.",
     "totalDistinct": 50
+  },
+  {
+    "file": "114-v11-expansion-114.json",
+    "num": 114,
+    "pack": "science",
+    "prompt": "Name a nocturnal animal.",
+    "totalDistinct": 40
   }
 ]
