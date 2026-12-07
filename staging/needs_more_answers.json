@@ -382,5 +382,68 @@
     "answerCount": 4770,
     "reason": "not_enough_answers",
     "flaggedAt": "2026-12-07T13:46:34.961Z"
+  },
+  {
+    "file": "927-expand-27.json",
+    "prompt": "Name a country singer.",
+    "pack": "words",
+    "answerCount": 2600,
+    "reason": "not_enough_answers",
+    "ownerNote": "the top answers are all country songs... and not singer",
+    "flaggedAt": "2026-12-07T17:12:54.783Z"
+  },
+  {
+    "file": "930-expand-30.json",
+    "prompt": "Name a romantic comedy movie.",
+    "pack": "cinema",
+    "answerCount": 5828,
+    "reason": "not_enough_answers",
+    "ownerNote": "why are all the answers Indian? this is a worldwide game",
+    "flaggedAt": "2026-12-07T17:12:56.968Z"
+  },
+  {
+    "file": "923-expand-23.json",
+    "prompt": "Name a song with a city in its title.",
+    "pack": "words",
+    "answerCount": 4976,
+    "reason": "not_enough_answers",
+    "ownerNote": "the answers are all duplicates and have nothing to do with the question",
+    "flaggedAt": "2026-12-07T17:12:59.015Z"
+  },
+  {
+    "file": "924-expand-24.json",
+    "prompt": "Name a song with an animal in its title.",
+    "pack": "words",
+    "answerCount": 4976,
+    "reason": "not_enough_answers",
+    "ownerNote": "the answers have nothing to do with the question",
+    "flaggedAt": "2026-12-07T17:13:00.619Z"
+  },
+  {
+    "file": "033-v11-expansion-033.json",
+    "prompt": "Name a rapper.",
+    "pack": "words",
+    "answerCount": 4770,
+    "reason": "not_enough_answers",
+    "ownerNote": "not enough underground rappers",
+    "flaggedAt": "2026-12-07T17:13:02.216Z"
+  },
+  {
+    "file": "932-expand-32.json",
+    "prompt": "Name a clothing brand.",
+    "pack": "daily",
+    "answerCount": 2734,
+    "reason": "not_enough_answers",
+    "ownerNote": "some answers have nothing to do with the the question",
+    "flaggedAt": "2026-12-07T17:13:03.519Z"
+  },
+  {
+    "file": "108-v11-expansion-108.json",
+    "prompt": "Name a desert.",
+    "pack": "geography",
+    "answerCount": 2109,
+    "reason": "not_enough_answers",
+    "ownerNote": "this has too much bullshit answers... and just places that are in desert areas. fix the schedule task so it checks the scope throughfully, this one is over the scope, needs to remove answers",
+    "flaggedAt": "2026-12-07T17:13:05.054Z"
   }
 ]
