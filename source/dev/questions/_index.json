@@ -30,6 +30,12 @@
     "totalDistinct": 17497
   },
   {
+    "file": "v11-vetted-134-city-in-china-or-russia-towns-count-too.json",
+    "prompt": "Name a city in China or Russia (towns count too)",
+    "pack": "geography",
+    "totalDistinct": 16972
+  },
+  {
     "file": "v11-vetted-085-manga-series.json",
     "prompt": "Name a manga series.",
     "pack": "words",
@@ -198,6 +204,12 @@
     "totalDistinct": 5048
   },
   {
+    "file": "v11-vetted-135-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+    "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+    "pack": "daily",
+    "totalDistinct": 4486
+  },
+  {
     "file": "v11-vetted-123-aircraft-model.json",
     "prompt": "Name an aircraft model.",
     "pack": "daily",
@@ -258,6 +270,18 @@
     "totalDistinct": 3567
   },
   {
+    "file": "v11-vetted-136-brand-of-headphones-or-earbuds.json",
+    "prompt": "Name a brand of headphones or earbuds",
+    "pack": "daily",
+    "totalDistinct": 3524
+  },
+  {
+    "file": "v11-vetted-137-name-something-that-comes-in-pairs.json",
+    "prompt": "Name something that comes in pairs",
+    "pack": "daily",
+    "totalDistinct": 3451
+  },
+  {
     "file": "v11-vetted-071-opera.json",
     "prompt": "Name an opera.",
     "pack": "words",
@@ -294,6 +318,12 @@
     "totalDistinct": 2641
   },
   {
+    "file": "v11-vetted-140-lake.json",
+    "prompt": "Name a lake.",
+    "pack": "geography",
+    "totalDistinct": 2567
+  },
+  {
     "file": "v11-vetted-104-musical-performed-on-broadway.json",
     "prompt": "Name a musical performed on Broadway.",
     "pack": "words",
@@ -312,10 +342,22 @@
     "totalDistinct": 2358
   },
   {
+    "file": "v11-vetted-138-area-of-law-a-lawyer-can-specialize-in.json",
+    "prompt": "Name an area of law a lawyer can specialize in",
+    "pack": "daily",
+    "totalDistinct": 2136
+  },
+  {
     "file": "v11-vetted-113-non-alcoholic-drink.json",
     "prompt": "Name a non-alcoholic drink.",
     "pack": "daily",
     "totalDistinct": 2121
+  },
+  {
+    "file": "v11-vetted-139-tv-show-that-has-a-movie-based-on-it.json",
+    "prompt": "Name a TV show that has a movie based on it",
+    "pack": "cinema",
+    "totalDistinct": 2110
   },
   {
     "file": "v11-vetted-073-figure-from-greek-mythology.json",
@@ -366,6 +408,12 @@
     "totalDistinct": 1463
   },
   {
+    "file": "v11-vetted-141-national-park.json",
+    "prompt": "Name a national park.",
+    "pack": "geography",
+    "totalDistinct": 1352
+  },
+  {
     "file": "v11-vetted-055-unesco-world-heritage-site.json",
     "prompt": "Name a UNESCO World Heritage Site.",
     "pack": "geography",
@@ -388,6 +436,12 @@
     "prompt": "Name a soup.",
     "pack": "daily",
     "totalDistinct": 1045
+  },
+  {
+    "file": "v11-vetted-142-procedure-you-can-get-at-the-dentist.json",
+    "prompt": "Name a procedure you can get at the dentist",
+    "pack": "science",
+    "totalDistinct": 994
   },
   {
     "file": "v11-vetted-122-astronaut-who-has-traveled-into-space.json",
