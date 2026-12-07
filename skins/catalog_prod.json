@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-07T15:20:46.070Z",
+  "version": 4,
+  "updatedAt": "2026-12-07T15:51:23.613Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -65,7 +65,7 @@
     {
       "id": "cyber-jellyfish",
       "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly \u00c2\u00b7 Exclusive",
+      "subtitle": "Neon bio-synth jelly Â· Exclusive",
       "rarity": "cosmetic",
       "price": 320,
       "file": "cyber-jellyfish.png",
@@ -243,26 +243,6 @@
       "bundled": true
     },
     {
-      "id": "magma-yeti-crab",
-      "name": "Magma Yeti Crab",
-      "subtitle": "Shaggy hydrothermal-vent crab with glowing ember-tipped furry claws",
-      "rarity": "epic",
-      "price": 450,
-      "file": "skin-magma-yeti-crab.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-magma-yeti-crab.png",
-      "bundled": true
-    },
-    {
-      "id": "spectral-barreleye-fish",
-      "name": "Spectral Barreleye Fish",
-      "subtitle": "Deep-sea fish with transparent glass dome head & neon green eyes",
-      "rarity": "epic",
-      "price": 450,
-      "file": "skin-spectral-barreleye-fish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-spectral-barreleye-fish.png",
-      "bundled": true
-    },
-    {
       "id": "venomous-blue-ringed-octopus",
       "name": "Venomous Blue-Ringed Octopus",
       "subtitle": "Golden octopus covered in pulsating neon electric-blue warning rings",
@@ -290,16 +270,6 @@
       "price": 420,
       "file": "skin-samurai-swordfish.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-samurai-swordfish.png",
-      "bundled": true
-    },
-    {
-      "id": "neon-lionfish",
-      "name": "Neon Lionfish",
-      "subtitle": "Dramatic striped lionfish with glowing magenta-and-cyan fin spines",
-      "rarity": "epic",
-      "price": 400,
-      "file": "skin-neon-lionfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-neon-lionfish.png",
       "bundled": true
     },
     {
@@ -343,16 +313,6 @@
       "bundled": true
     },
     {
-      "id": "inferno-pistol-shrimp",
-      "name": "Inferno Pistol Shrimp",
-      "subtitle": "Fiery obsidian-and-orange shrimp with giant molten plasma claw",
-      "rarity": "epic",
-      "price": 380,
-      "file": "skin-inferno-pistol-shrimp.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-inferno-pistol-shrimp.png",
-      "bundled": true
-    },
-    {
       "id": "ghostly-sea-angel",
       "name": "Ghostly Sea Angel",
       "subtitle": "Translucent icy-cyan sea angel with luminous starry nebula core",
@@ -370,16 +330,6 @@
       "price": 360,
       "file": "skin-ironclad-horseshoe-crab.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-ironclad-horseshoe-crab.png",
-      "bundled": true
-    },
-    {
-      "id": "toxic-stonefish",
-      "name": "Toxic Stonefish",
-      "subtitle": "Volcanic-rock deep-sea predator with radioactive lime venom spines",
-      "rarity": "epic",
-      "price": 350,
-      "file": "skin-toxic-stonefish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-toxic-stonefish.png",
       "bundled": true
     },
     {
