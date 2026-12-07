@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """
-Zero-token Daily Sync: Fetches today's prompts from https://krillion.io/api/today
-and adds any new, non-duplicate prompts cleanly to staging/unapproved_ideas.json
-with flare="from krillion.io" (never injects blind/off-topic Wikipedia guesses).
+Zero-token Daily Sync:
+1. Fetches today's prompts from https://krillion.io/api/today
+2. Fetches all real popularity-ranked answers from https://krillion.io/api/answer-popularity?date=YYYY-MM-DD
+3. Sorts answers from most popular -> rarest, stages each question in staging/hourly-vetting/
+   with flare="from krillion.io"
+4. Runs scripts/dedupe_bank.py --fix to block duplicates & rebuild _index.json
+5. Commits & pushes to seevi3ion/krillinaire-bank main.
 
-Designed to run via Windows Task Scheduler every 24 hours.
+Runs automatically every 24 hours via Windows Task Scheduler (Krillinaire-Daily-KrillionIO-Sync).
 """
-import glob
 import json
 import os
 import re
@@ -16,19 +19,14 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-IDEAS_PATH = os.path.join(ROOT, "staging", "unapproved_ideas.json")
-PROD_DIR = os.path.join(ROOT, "source", "questions")
-DEV_DIR = os.path.join(ROOT, "source", "dev", "questions")
 STAGING_DIR = os.path.join(ROOT, "staging", "hourly-vetting")
-API_URL = "https://krillion.io/api/today"
-UA = "KrillinaireDailySync/1.0 (playvisionstudios@gmail.com)"
+TODAY_URL = "https://krillion.io/api/today"
+POP_URL_TMPL = "https://krillion.io/api/answer-popularity?date={date}"
+UA = "KrillinaireDailySync/1.0"
 
 
-def norm_prompt(text: str) -> str:
-    s = (text or "").strip().lower()
-    s = re.sub(r"^name\s+(an?|the)\s+", "", s)
-    s = re.sub(r"[^a-z0-9]+", " ", s).strip()
-    return s
+def norm(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
 
 
 def guess_pack(prompt: str) -> str:
@@ -49,6 +47,12 @@ def guess_pack(prompt: str) -> str:
     return "daily"
 
 
+def fetch_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
 def run(cmd, check=True):
     res = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     if check and res.returncode != 0:
@@ -56,75 +60,75 @@ def run(cmd, check=True):
     return res
 
 
-def collect_existing_prompts() -> set[str]:
-    seen = set()
-    for folder in (PROD_DIR, DEV_DIR, STAGING_DIR):
-        for p in glob.glob(os.path.join(folder, "*.json")):
-            if os.path.basename(p) == "_index.json":
-                continue
-            try:
-                with open(p, "r", encoding="utf-8") as f:
-                    d = json.load(f)
-                k = norm_prompt(d.get("prompt", ""))
-                if k:
-                    seen.add(k)
-            except Exception:
-                pass
-    return seen
-
-
 def main():
+    os.makedirs(STAGING_DIR, exist_ok=True)
     run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
 
-    req = urllib.request.Request(API_URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-
-    date_str = data.get("date") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    prompts = data.get("prompts") or []
+    today = fetch_json(TODAY_URL)
+    date_str = today.get("date") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    prompts = today.get("prompts") or []
     if not prompts:
         print("No prompts returned from krillion.io/api/today.")
         return 0
 
-    existing = collect_existing_prompts()
-    ideas = []
-    if os.path.exists(IDEAS_PATH):
-        with open(IDEAS_PATH, "r", encoding="utf-8") as f:
-            ideas = json.load(f)
-    for it in ideas:
-        k = norm_prompt(it.get("prompt", ""))
-        if k:
-            existing.add(k)
+    pop_url = POP_URL_TMPL.format(date=date_str)
+    pop_data = fetch_json(pop_url)
+    pop_prompts = pop_data.get("prompts") or {}
 
-    added = 0
+    written = 0
     for idx, item in enumerate(prompts, start=1):
+        pid = (item.get("id") or f"p{idx}").strip()
         text = (item.get("text") or "").strip()
-        k = norm_prompt(text)
-        if not text or k in existing:
+        if not text:
             continue
-        existing.add(k)
-        ideas.insert(0, {
-            "pack": guess_pack(text),
-            "prompt": text,
-            "approved": False,
-            "flare": "from krillion.io",
-            "source": API_URL,
-            "fetchedDate": date_str,
-        })
-        added += 1
 
-    if added == 0:
-        print(f"No new unique krillion.io prompts for {date_str}.")
+        raw_map = pop_prompts.get(pid) or {}
+        # Sort answers from most popular -> rarest
+        sorted_items = sorted(raw_map.items(), key=lambda kv: (-int(kv[1]), kv[0].lower()))
+        seen = set()
+        answers = []
+        for ans_text, count in sorted_items:
+            clean_ans = str(ans_text).strip()
+            nk = norm(clean_ans)
+            if not clean_ans or not nk or nk in seen:
+                continue
+            seen.add(nk)
+            answers.append({
+                "text": clean_ans,
+                "aliases": [],
+                "popularity": int(count),
+                "source": "https://krillion.io",
+            })
+
+        fname = f"krillion-io-{date_str}-{idx:02d}.json"
+        fpath = os.path.join(STAGING_DIR, fname)
+        payload = {
+            "prompt": text,
+            "pack": guess_pack(text),
+            "flare": "from krillion.io",
+            "source": pop_url,
+            "sourceAuthoringId": f"krillion-io-{date_str}-{pid}",
+            "dayNumber": today.get("dayNumber"),
+            "fetchedAt": datetime.now(timezone.utc).isoformat(),
+            "answers": answers,
+        }
+        with open(fpath, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+        print(f"  {fname}: {len(answers):,} answers | [{payload['pack']}] {text}", flush=True)
+        written += 1
+
+    dedupe = run([sys.executable, os.path.join(ROOT, "scripts", "dedupe_bank.py"), "--fix"])
+    print(dedupe.stdout.strip())
+
+    status = run(["git", "status", "--porcelain", "staging/hourly-vetting", "source/dev/questions/_index.json"]).stdout.strip()
+    if not status:
+        print(f"No new unique questions for {date_str}.")
         return 0
 
-    with open(IDEAS_PATH, "w", encoding="utf-8") as f:
-        json.dump(ideas, f, indent=2, ensure_ascii=False)
-        f.write("\n")
-
-    run(["git", "add", "staging/unapproved_ideas.json"])
-    run(["git", "commit", "-m", f"chore(krillion-io): add {added} daily prompts for {date_str} to ideas"])
+    run(["git", "add", "staging/hourly-vetting", "source/dev/questions/_index.json"])
+    run(["git", "commit", "-m", f"chore(krillion-io): stage {written} daily questions with popularity-ranked answers ({date_str})"])
     run(["git", "push", "origin", "main"])
-    print(f"SUCCESS: Added {added} unique krillion.io prompts for {date_str} to staging/unapproved_ideas.json.")
+    print(f"SUCCESS: Synced {written} krillion.io questions with real popularity-ranked answers for {date_str}!")
     return 0
 
 
