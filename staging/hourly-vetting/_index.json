@@ -7,6 +7,12 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "033-v11-expansion-033.json",
+    "prompt": "Name a rapper.",
+    "pack": "words",
+    "totalDistinct": 4770
+  },
+  {
     "file": "krillion-io-2026-12-07-07.json",
     "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
     "pack": "daily",
@@ -26,6 +32,12 @@
     "pack": "daily",
     "totalDistinct": 3451,
     "flare": "from krillion.io"
+  },
+  {
+    "file": "003-v11-expansion-003.json",
+    "prompt": "Name a lake.",
+    "pack": "geography",
+    "totalDistinct": 2567
   },
   {
     "file": "krillion-io-2026-12-07-06.json",
@@ -72,6 +84,12 @@
     "totalDistinct": 1789
   },
   {
+    "file": "914-expand-14.json",
+    "prompt": "Name a city in Europe.",
+    "pack": "geography",
+    "totalDistinct": 1781
+  },
+  {
     "file": "135-v11-expansion-135.json",
     "prompt": "Name an electronic music artist.",
     "pack": "words",
@@ -108,6 +126,18 @@
     "totalDistinct": 1461
   },
   {
+    "file": "903-expand-3.json",
+    "prompt": "Name a nocturnal animal.",
+    "pack": "science",
+    "totalDistinct": 1398
+  },
+  {
+    "file": "006-v11-expansion-006.json",
+    "prompt": "Name a national park.",
+    "pack": "geography",
+    "totalDistinct": 1352
+  },
+  {
     "file": "119-v11-expansion-119.json",
     "prompt": "Name a herbivorous animal.",
     "pack": "science",
@@ -124,6 +154,12 @@
     "prompt": "Name a western movie.",
     "pack": "cinema",
     "totalDistinct": 1292
+  },
+  {
+    "file": "002-v11-expansion-002.json",
+    "prompt": "Name a river.",
+    "pack": "geography",
+    "totalDistinct": 1125
   },
   {
     "file": "krillion-io-2026-12-07-04.json",
@@ -155,5 +191,77 @@
     "prompt": "Name a horror movie.",
     "pack": "cinema",
     "totalDistinct": 867
+  },
+  {
+    "file": "021-v11-expansion-021.json",
+    "prompt": "Name an animated TV series.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "022-v11-expansion-022.json",
+    "prompt": "Name a sitcom.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "023-v11-expansion-023.json",
+    "prompt": "Name a television game show.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "024-v11-expansion-024.json",
+    "prompt": "Name a movie based on a book.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "025-v11-expansion-025.json",
+    "prompt": "Name a movie that won an Oscar.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "026-v11-expansion-026.json",
+    "prompt": "Name a superhero movie.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "029-v11-expansion-029.json",
+    "prompt": "Name a movie sequel.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "030-v11-expansion-030.json",
+    "prompt": "Name a movie featuring time travel.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "036-v11-expansion-036.json",
+    "prompt": "Name a song with a color in its title.",
+    "pack": "words",
+    "totalDistinct": 50
+  },
+  {
+    "file": "058-v11-expansion-058.json",
+    "prompt": "Name a Marvel Comics character.",
+    "pack": "cinema",
+    "totalDistinct": 50
+  },
+  {
+    "file": "904-expand-4.json",
+    "prompt": "Name a type of pie.",
+    "pack": "daily",
+    "totalDistinct": 43
+  },
+  {
+    "file": "902-expand-2.json",
+    "prompt": "Name a metal band.",
+    "pack": "words",
+    "totalDistinct": 29
   }
 ]
