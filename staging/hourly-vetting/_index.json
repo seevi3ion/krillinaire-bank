@@ -1,11 +1,5 @@
 [
   {
-    "file": "930-expand-30.json",
-    "prompt": "Name a romantic comedy movie.",
-    "pack": "cinema",
-    "totalDistinct": 5828
-  },
-  {
     "file": "923-expand-23.json",
     "prompt": "Name a song with a city in its title.",
     "pack": "words",
@@ -24,22 +18,16 @@
     "totalDistinct": 4770
   },
   {
-    "file": "932-expand-32.json",
-    "prompt": "Name a clothing brand.",
-    "pack": "daily",
-    "totalDistinct": 2734
-  },
-  {
     "file": "927-expand-27.json",
     "prompt": "Name a country singer.",
     "pack": "words",
-    "totalDistinct": 2600
+    "totalDistinct": 2474
   },
   {
-    "file": "108-v11-expansion-108.json",
-    "prompt": "Name a desert.",
-    "pack": "geography",
-    "totalDistinct": 2109
+    "file": "930-expand-30.json",
+    "prompt": "Name a romantic comedy movie.",
+    "pack": "cinema",
+    "totalDistinct": 2345
   },
   {
     "file": "103-v11-expansion-103.json",
@@ -94,6 +82,12 @@
     "prompt": "Name a venomous animal.",
     "pack": "science",
     "totalDistinct": 1679
+  },
+  {
+    "file": "932-expand-32.json",
+    "prompt": "Name a clothing brand.",
+    "pack": "daily",
+    "totalDistinct": 1661
   },
   {
     "file": "097-v11-expansion-097.json",
@@ -202,6 +196,12 @@
     "prompt": "Name a railway station.",
     "pack": "geography",
     "totalDistinct": 105
+  },
+  {
+    "file": "933-expand-33.json",
+    "prompt": "Name an insect.",
+    "pack": "science",
+    "totalDistinct": 96
   },
   {
     "file": "911-expand-11.json",
