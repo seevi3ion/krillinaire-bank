@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""
+Krillinaire Bank Duplicate-Question Guard & Staging Index Rebuilder.
+Ensures NO duplicate prompts exist across:
+  1. source/questions/       (Prod — highest priority, never auto-deleted)
+  2. source/dev/questions/   (Dev — second priority)
+  3. staging/hourly-vetting/ (Staged — duplicates of Prod/Dev/earlier Staged are rejected or removed with --fix)
+
+Usage:
+  python scripts/dedupe_bank.py          # Check only (exit 1 if duplicates found)
+  python scripts/dedupe_bank.py --fix    # Remove duplicate staged files & rebuild _index.json
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PROD_DIR = os.path.join(ROOT, "source", "questions")
+DEV_DIR = os.path.join(ROOT, "source", "dev", "questions")
+STAGING_DIR = os.path.join(ROOT, "staging", "hourly-vetting")
+INDEX_PATH = os.path.join(STAGING_DIR, "_index.json")
+
+
+def norm_prompt(text: str) -> str:
+    s = (text or "").strip().lower()
+    s = re.sub(r"^name\s+(an?|the)\s+", "", s)
+    s = re.sub(r"[^a-z0-9]+", " ", s).strip()
+    return s
+
+
+def load_json(path: str):
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fix", action="store_true", help="Remove duplicate staged files and rebuild _index.json")
+    args = ap.parse_args()
+
+    seen = {}  # norm_prompt -> (bucket, filename)
+    duplicates = []
+
+    # 1. Prod
+    for p in sorted(glob.glob(os.path.join(PROD_DIR, "*.json"))):
+        d = load_json(p)
+        k = norm_prompt(d.get("prompt", ""))
+        if k:
+            seen[k] = ("prod", os.path.basename(p))
+
+    # 2. Dev
+    for p in sorted(glob.glob(os.path.join(DEV_DIR, "*.json"))):
+        d = load_json(p)
+        k = norm_prompt(d.get("prompt", ""))
+        if not k:
+            continue
+        if k in seen:
+            duplicates.append(("dev", os.path.basename(p), seen[k]))
+        else:
+            seen[k] = ("dev", os.path.basename(p))
+
+    # 3. Staged
+    index_entries = []
+    removed = []
+    for p in sorted(glob.glob(os.path.join(STAGING_DIR, "*.json"))):
+        fname = os.path.basename(p)
+        if fname == "_index.json":
+            continue
+        d = load_json(p)
+        prompt = d.get("prompt", fname)
+        k = norm_prompt(prompt)
+        if k and k in seen:
+            duplicates.append(("staging", fname, seen[k]))
+            if args.fix:
+                os.remove(p)
+                removed.append(fname)
+                continue
+        else:
+            if k:
+                seen[k] = ("staging", fname)
+
+        ans = d.get("answers") or []
+        entry = {
+            "file": fname,
+            "prompt": prompt,
+            "pack": d.get("pack") or d.get("themeId") or "daily",
+            "totalDistinct": len(ans),
+        }
+        if d.get("flare"):
+            entry["flare"] = d["flare"]
+        if d.get("limitedScopeAtLimit") or d.get("coverageClass") == "limited":
+            entry["limitedScopeAtLimit"] = True
+        index_entries.append(entry)
+
+    if args.fix:
+        index_entries.sort(key=lambda x: x["totalDistinct"], reverse=True)
+        with open(INDEX_PATH, "w", encoding="utf-8") as f:
+            json.dump(index_entries, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+        print(f"OK: Removed {len(removed)} duplicate staged file(s); rebuilt _index.json with {len(index_entries)} unique staged questions.")
+        if removed:
+            for r in removed:
+                print(f"  - removed {r}")
+        return 0
+
+    if duplicates:
+        print(f"DUPLICATES FOUND ({len(duplicates)}):")
+        for bucket, fname, (orig_bucket, orig_file) in duplicates:
+            print(f"  [{bucket}] {fname} duplicates [{orig_bucket}] {orig_file}")
+        return 1
+
+    print(f"OK: 0 duplicates across Prod, Dev, and {len(index_entries)} staged questions.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

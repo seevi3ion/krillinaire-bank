@@ -1,422 +1,344 @@
 [
   {
-    "file": "027-v11-expansion-027.json",
-    "num": 27,
-    "pack": "cinema",
-    "prompt": "Name a documentary film.",
-    "totalDistinct": 7274
-  },
-  {
-    "file": "063-v11-expansion-063.json",
-    "num": 63,
-    "pack": "sports",
-    "prompt": "Name a basketball player who has played in the NBA.",
-    "totalDistinct": 6842
-  },
-  {
     "file": "096-v11-expansion-096.json",
-    "num": 96,
-    "pack": "daily",
     "prompt": "Name a programming language.",
+    "pack": "daily",
     "totalDistinct": 6397
   },
   {
-    "file": "010-v11-expansion-010.json",
-    "num": 10,
-    "pack": "geography",
-    "prompt": "Name a castle.",
-    "totalDistinct": 5562
-  },
-  {
     "file": "033-v11-expansion-033.json",
-    "num": 33,
-    "pack": "words",
     "prompt": "Name a rapper.",
+    "pack": "words",
     "totalDistinct": 5516
   },
   {
     "file": "058-v11-expansion-058.json",
-    "num": 58,
-    "pack": "cinema",
     "prompt": "Name a Marvel Comics character.",
+    "pack": "cinema",
     "totalDistinct": 5349
   },
   {
     "file": "136-v11-expansion-136.json",
-    "num": 136,
-    "pack": "words",
     "prompt": "Name a song with an animal in its title.",
+    "pack": "words",
     "totalDistinct": 4976
   },
   {
     "file": "137-v11-expansion-137.json",
-    "num": 137,
-    "pack": "words",
     "prompt": "Name a song with a city in its title.",
+    "pack": "words",
     "totalDistinct": 4976
   },
   {
     "file": "036-v11-expansion-036.json",
-    "num": 36,
-    "pack": "words",
     "prompt": "Name a song with a color in its title.",
+    "pack": "words",
     "totalDistinct": 4965
   },
   {
     "file": "133-v11-expansion-133.json",
-    "num": 133,
-    "pack": "words",
     "prompt": "Name a classical music composer.",
+    "pack": "words",
     "totalDistinct": 4454
   },
   {
     "file": "095-v11-expansion-095.json",
-    "num": 95,
-    "pack": "daily",
     "prompt": "Name a camera model.",
+    "pack": "daily",
     "totalDistinct": 3994
   },
   {
     "file": "069-v11-expansion-069.json",
-    "num": 69,
-    "pack": "sports",
     "prompt": "Name a cyclist who competed in the Tour de France.",
+    "pack": "sports",
     "totalDistinct": 3945
   },
   {
     "file": "101-v11-expansion-101.json",
-    "num": 101,
-    "pack": "geography",
     "prompt": "Name a city in the United States.",
+    "pack": "geography",
     "totalDistinct": 3356
   },
   {
     "file": "127-v11-expansion-127.json",
-    "num": 127,
-    "pack": "cinema",
     "prompt": "Name a movie released in the 1990s.",
+    "pack": "cinema",
     "totalDistinct": 3180
   },
   {
     "file": "123-v11-expansion-123.json",
-    "num": 123,
-    "pack": "cinema",
     "prompt": "Name a romantic comedy movie.",
+    "pack": "cinema",
     "totalDistinct": 2983
   },
   {
     "file": "117-v11-expansion-117.json",
-    "num": 117,
-    "pack": "science",
     "prompt": "Name a crustacean.",
+    "pack": "science",
     "totalDistinct": 2949
   },
   {
     "file": "007-v11-expansion-007.json",
-    "num": 7,
-    "pack": "geography",
     "prompt": "Name a volcano.",
+    "pack": "geography",
     "totalDistinct": 2662
   },
   {
     "file": "003-v11-expansion-003.json",
-    "num": 3,
-    "pack": "geography",
     "prompt": "Name a lake.",
+    "pack": "geography",
     "totalDistinct": 2567
   },
   {
     "file": "002-v11-expansion-002.json",
-    "num": 2,
-    "pack": "geography",
     "prompt": "Name a river.",
+    "pack": "geography",
     "totalDistinct": 2541
   },
   {
     "file": "001-v11-expansion-001.json",
-    "num": 1,
-    "pack": "geography",
     "prompt": "Name an island.",
+    "pack": "geography",
     "totalDistinct": 2501
   },
   {
     "file": "132-v11-expansion-132.json",
-    "num": 132,
-    "pack": "words",
     "prompt": "Name a country singer.",
+    "pack": "words",
     "totalDistinct": 2481
   },
   {
     "file": "006-v11-expansion-006.json",
-    "num": 6,
-    "pack": "geography",
     "prompt": "Name a national park.",
+    "pack": "geography",
     "totalDistinct": 2270
   },
   {
     "file": "100-v11-expansion-100.json",
-    "num": 100,
-    "pack": "daily",
     "prompt": "Name a clothing brand.",
+    "pack": "daily",
     "totalDistinct": 2223
   },
   {
     "file": "111-v11-expansion-111.json",
-    "num": 111,
-    "pack": "science",
     "prompt": "Name an insect.",
+    "pack": "science",
     "totalDistinct": 2211
   },
   {
     "file": "108-v11-expansion-108.json",
-    "num": 108,
-    "pack": "geography",
     "prompt": "Name a desert.",
+    "pack": "geography",
     "totalDistinct": 2109
   },
   {
     "file": "103-v11-expansion-103.json",
-    "num": 103,
-    "pack": "geography",
     "prompt": "Name a bridge.",
+    "pack": "geography",
     "totalDistinct": 2062
   },
   {
     "file": "124-v11-expansion-124.json",
-    "num": 124,
-    "pack": "cinema",
     "prompt": "Name a war movie.",
+    "pack": "cinema",
     "totalDistinct": 1905
   },
   {
     "file": "005-v11-expansion-005.json",
-    "num": 5,
-    "pack": "geography",
     "prompt": "Name a waterfall.",
+    "pack": "geography",
     "totalDistinct": 1893
   },
   {
     "file": "039-v11-expansion-039.json",
-    "num": 39,
-    "pack": "words",
     "prompt": "Name a Eurovision Song Contest entry.",
+    "pack": "words",
     "totalDistinct": 1789
   },
   {
     "file": "135-v11-expansion-135.json",
-    "num": 135,
-    "pack": "words",
     "prompt": "Name an electronic music artist.",
+    "pack": "words",
     "totalDistinct": 1770
   },
   {
     "file": "038-v11-expansion-038.json",
-    "num": 38,
-    "pack": "words",
     "prompt": "Name a song that reached number one on the Billboard Hot 100.",
+    "pack": "words",
     "totalDistinct": 1692
   },
   {
     "file": "116-v11-expansion-116.json",
-    "num": 116,
-    "pack": "science",
     "prompt": "Name a snake.",
+    "pack": "science",
     "totalDistinct": 1679
   },
   {
     "file": "097-v11-expansion-097.json",
-    "num": 97,
-    "pack": "daily",
     "prompt": "Name an airline.",
+    "pack": "daily",
     "totalDistinct": 1598
   },
   {
     "file": "104-v11-expansion-104.json",
-    "num": 104,
-    "pack": "geography",
     "prompt": "Name a museum.",
+    "pack": "geography",
     "totalDistinct": 1507
   },
   {
     "file": "126-v11-expansion-126.json",
-    "num": 126,
-    "pack": "cinema",
     "prompt": "Name a television drama series.",
+    "pack": "cinema",
     "totalDistinct": 1461
   },
   {
     "file": "119-v11-expansion-119.json",
-    "num": 119,
-    "pack": "science",
     "prompt": "Name a herbivorous animal.",
+    "pack": "science",
     "totalDistinct": 1347
   },
   {
     "file": "115-v11-expansion-115.json",
-    "num": 115,
-    "pack": "science",
     "prompt": "Name a carnivorous animal.",
+    "pack": "science",
     "totalDistinct": 1341
   },
   {
     "file": "125-v11-expansion-125.json",
-    "num": 125,
-    "pack": "cinema",
     "prompt": "Name a western movie.",
+    "pack": "cinema",
     "totalDistinct": 1292
   },
   {
     "file": "109-v11-expansion-109.json",
-    "num": 109,
-    "pack": "geography",
     "prompt": "Name a beach.",
+    "pack": "geography",
     "totalDistinct": 891
   },
   {
     "file": "105-v11-expansion-105.json",
-    "num": 105,
-    "pack": "geography",
     "prompt": "Name a stadium.",
+    "pack": "geography",
     "totalDistinct": 872
   },
   {
     "file": "118-v11-expansion-118.json",
-    "num": 118,
-    "pack": "science",
     "prompt": "Name an animal that lays eggs.",
+    "pack": "science",
     "totalDistinct": 869
   },
   {
     "file": "121-v11-expansion-121.json",
-    "num": 121,
-    "pack": "cinema",
     "prompt": "Name a horror movie.",
+    "pack": "cinema",
     "totalDistinct": 867
   },
   {
     "file": "107-v11-expansion-107.json",
-    "num": 107,
-    "pack": "geography",
     "prompt": "Name a city in Asia.",
+    "pack": "geography",
     "totalDistinct": 789
   },
   {
     "file": "030-v11-expansion-030.json",
-    "num": 30,
-    "pack": "cinema",
     "prompt": "Name a movie featuring time travel.",
+    "pack": "cinema",
     "totalDistinct": 704
   },
   {
     "file": "110-v11-expansion-110.json",
-    "num": 110,
-    "pack": "geography",
     "prompt": "Name a state or province.",
+    "pack": "geography",
     "totalDistinct": 665
   },
   {
     "file": "134-v11-expansion-134.json",
-    "num": 134,
-    "pack": "words",
     "prompt": "Name a blues musician.",
+    "pack": "words",
     "totalDistinct": 477
   },
   {
     "file": "122-v11-expansion-122.json",
-    "num": 122,
-    "pack": "cinema",
     "prompt": "Name a science fiction movie.",
+    "pack": "cinema",
     "totalDistinct": 375
   },
   {
     "file": "021-v11-expansion-021.json",
-    "num": 21,
-    "pack": "cinema",
     "prompt": "Name an animated TV series.",
+    "pack": "cinema",
     "totalDistinct": 270
   },
   {
     "file": "113-v11-expansion-113.json",
-    "num": 113,
-    "pack": "science",
     "prompt": "Name a venomous animal.",
+    "pack": "science",
     "totalDistinct": 203
   },
   {
     "file": "102-v11-expansion-102.json",
-    "num": 102,
-    "pack": "geography",
     "prompt": "Name a city in Europe.",
+    "pack": "geography",
     "totalDistinct": 177
   },
   {
     "file": "106-v11-expansion-106.json",
-    "num": 106,
-    "pack": "geography",
     "prompt": "Name a railway station.",
+    "pack": "geography",
     "totalDistinct": 105
   },
   {
     "file": "026-v11-expansion-026.json",
-    "num": 26,
-    "pack": "cinema",
     "prompt": "Name a superhero movie.",
+    "pack": "cinema",
     "totalDistinct": 75
   },
   {
     "file": "029-v11-expansion-029.json",
-    "num": 29,
-    "pack": "cinema",
     "prompt": "Name a movie sequel.",
+    "pack": "cinema",
     "totalDistinct": 73
   },
   {
     "file": "138-v11-expansion-138.json",
-    "num": 138,
-    "pack": "words",
     "prompt": "Name an album with a one-word title.",
+    "pack": "words",
     "totalDistinct": 52
   },
   {
     "file": "022-v11-expansion-022.json",
-    "num": 22,
-    "pack": "cinema",
     "prompt": "Name a sitcom.",
+    "pack": "cinema",
     "totalDistinct": 50
   },
   {
     "file": "023-v11-expansion-023.json",
-    "num": 23,
-    "pack": "cinema",
     "prompt": "Name a television game show.",
+    "pack": "cinema",
     "totalDistinct": 50
   },
   {
     "file": "024-v11-expansion-024.json",
-    "num": 24,
-    "pack": "cinema",
     "prompt": "Name a movie based on a book.",
+    "pack": "cinema",
     "totalDistinct": 50
   },
   {
     "file": "025-v11-expansion-025.json",
-    "num": 25,
-    "pack": "cinema",
     "prompt": "Name a movie that won an Oscar.",
+    "pack": "cinema",
     "totalDistinct": 50
   },
   {
     "file": "114-v11-expansion-114.json",
-    "num": 114,
-    "pack": "science",
     "prompt": "Name a nocturnal animal.",
+    "pack": "science",
     "totalDistinct": 40
   },
   {
     "file": "131-v11-expansion-131.json",
-    "num": 131,
-    "pack": "words",
     "prompt": "Name a metal band.",
+    "pack": "words",
     "totalDistinct": 29
   }
 ]
