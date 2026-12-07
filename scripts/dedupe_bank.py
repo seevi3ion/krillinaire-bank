@@ -32,6 +32,35 @@ def norm_prompt(text: str) -> str:
     return s
 
 
+BAD_ANS_RE = re.compile(
+    r"^(list of |lists of |category:|template:|portal:|index of |outline of |timeline of |history of |bibliography of |wikipedia:|file:)"
+    r"|\b(disambiguation|in fiction|in popular culture|stub|navbox)\b",
+    re.I,
+)
+
+
+def audit_answers(answers: list) -> str:
+    """Sample answers across rarity tiers (top, mid, bottom) to flag out-of-scope/meta garbage."""
+    if not answers:
+        return "out_of_scope"
+    n = len(answers)
+    # Sample 6 from top (common), 6 from middle (rare), 6 from bottom (deepcut/krillion)
+    idxs = sorted(set(
+        list(range(min(6, n)))
+        + list(range(max(0, n // 2 - 3), min(n, n // 2 + 3)))
+        + list(range(max(0, n - 6), n))
+    ))
+    bad = 0
+    for i in idxs:
+        a = answers[i]
+        txt = a.get("text", "") if isinstance(a, dict) else str(a)
+        if not txt or len(txt) > 85 or BAD_ANS_RE.search(txt):
+            bad += 1
+    if bad >= 2:
+        return "out_of_scope"
+    return "double_checked"
+
+
 def load_json(path: str):
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
@@ -73,6 +102,7 @@ def main():
             "prompt": prompt,
             "pack": d.get("pack") or d.get("themeId") or "daily",
             "totalDistinct": len(ans),
+            "auditStatus": d.get("auditStatus") or audit_answers(ans),
         })
 
     # 3. Staged
@@ -101,6 +131,7 @@ def main():
             "prompt": prompt,
             "pack": d.get("pack") or d.get("themeId") or "daily",
             "totalDistinct": len(ans),
+            "auditStatus": d.get("auditStatus") or audit_answers(ans),
         }
         if d.get("flare"):
             entry["flare"] = d["flare"]
