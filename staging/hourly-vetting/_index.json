@@ -21,6 +21,20 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "160-v11-expansion-160.json",
+    "prompt": "Name a DC Comics character.",
+    "pack": "cinema",
+    "totalDistinct": 3587,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "164-v11-expansion-164.json",
+    "prompt": "Name an ice hockey player who has played in the NHL.",
+    "pack": "sports",
+    "totalDistinct": 3505,
+    "auditStatus": "out_of_scope"
+  },
+  {
     "file": "927-expand-27.json",
     "prompt": "Name a country singer.",
     "pack": "words",
@@ -77,6 +91,13 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "108-v11-expansion-108.json",
+    "prompt": "Name a desert.",
+    "pack": "geography",
+    "totalDistinct": 1746,
+    "auditStatus": "double_checked"
+  },
+  {
     "file": "038-v11-expansion-038.json",
     "prompt": "Name a song that reached number one on the Billboard Hot 100.",
     "pack": "words",
@@ -109,6 +130,13 @@
     "prompt": "Name an airline.",
     "pack": "daily",
     "totalDistinct": 1598,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "163-v11-expansion-163.json",
+    "prompt": "Name an American football player who has played in the NFL.",
+    "pack": "sports",
+    "totalDistinct": 1546,
     "auditStatus": "double_checked"
   },
   {
@@ -203,6 +231,13 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "151-v11-expansion-151.json",
+    "prompt": "Name a platform video game.",
+    "pack": "cinema",
+    "totalDistinct": 776,
+    "auditStatus": "double_checked"
+  },
+  {
     "file": "945-expand-45.json",
     "prompt": "Name a type of cake.",
     "pack": "daily",
@@ -217,6 +252,13 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "155-v11-expansion-155.json",
+    "prompt": "Name a game released for the PlayStation 2.",
+    "pack": "cinema",
+    "totalDistinct": 522,
+    "auditStatus": "double_checked"
+  },
+  {
     "file": "915-expand-15.json",
     "prompt": "Name a type of tea.",
     "pack": "daily",
@@ -224,10 +266,24 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "158-v11-expansion-158.json",
+    "prompt": "Name a video game released in the 1990s.",
+    "pack": "cinema",
+    "totalDistinct": 458,
+    "auditStatus": "double_checked"
+  },
+  {
     "file": "941-expand-41.json",
     "prompt": "Name a blues musician.",
     "pack": "words",
     "totalDistinct": 379,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "152-v11-expansion-152.json",
+    "prompt": "Name a first-person shooter video game.",
+    "pack": "cinema",
+    "totalDistinct": 373,
     "auditStatus": "double_checked"
   },
   {
@@ -245,6 +301,13 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "169-v11-expansion-169.json",
+    "prompt": "Name a professional wrestler who has competed in WWE.",
+    "pack": "sports",
+    "totalDistinct": 291,
+    "auditStatus": "double_checked"
+  },
+  {
     "file": "943-expand-43.json",
     "prompt": "Name a music festival.",
     "pack": "words",
@@ -252,10 +315,45 @@
     "auditStatus": "double_checked"
   },
   {
+    "file": "159-v11-expansion-159.json",
+    "prompt": "Name a boss character in a video game.",
+    "pack": "cinema",
+    "totalDistinct": 229,
+    "auditStatus": "double_checked"
+  },
+  {
     "file": "913-expand-13.json",
     "prompt": "Name a curry.",
     "pack": "daily",
     "totalDistinct": 217,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "170-v11-expansion-170.json",
+    "prompt": "Name a professional sports league.",
+    "pack": "sports",
+    "totalDistinct": 176,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "165-v11-expansion-165.json",
+    "prompt": "Name a professional basketball team.",
+    "pack": "sports",
+    "totalDistinct": 144,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "153-v11-expansion-153.json",
+    "prompt": "Name a strategy video game.",
+    "pack": "cinema",
+    "totalDistinct": 131,
+    "auditStatus": "double_checked"
+  },
+  {
+    "file": "156-v11-expansion-156.json",
+    "prompt": "Name a game released for the Nintendo Switch.",
+    "pack": "cinema",
+    "totalDistinct": 109,
     "auditStatus": "double_checked"
   },
   {
