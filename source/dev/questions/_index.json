@@ -1,0 +1,446 @@
+[
+  {
+    "file": "v11-vetted-059-soccer-club.json",
+    "prompt": "Name a soccer club.",
+    "pack": "sports",
+    "totalDistinct": 33223
+  },
+  {
+    "file": "v11-vetted-093-star-wars-character.json",
+    "prompt": "Name a Star Wars character.",
+    "pack": "cinema",
+    "totalDistinct": 28259
+  },
+  {
+    "file": "v11-vetted-081-butterfly.json",
+    "prompt": "Name a butterfly.",
+    "pack": "science",
+    "totalDistinct": 22923
+  },
+  {
+    "file": "v11-vetted-060-baseball-player-who-has-played-in-mlb.json",
+    "prompt": "Name a baseball player who has played in MLB.",
+    "pack": "sports",
+    "totalDistinct": 20009
+  },
+  {
+    "file": "v11-vetted-095-character-from-a-disney-animated-movie.json",
+    "prompt": "Name a character from a Disney animated movie.",
+    "pack": "cinema",
+    "totalDistinct": 17497
+  },
+  {
+    "file": "v11-vetted-085-manga-series.json",
+    "prompt": "Name a manga series.",
+    "pack": "words",
+    "totalDistinct": 16922
+  },
+  {
+    "file": "v11-vetted-086-fictional-character-from-a-novel.json",
+    "prompt": "Name a fictional character from a novel.",
+    "pack": "words",
+    "totalDistinct": 16548
+  },
+  {
+    "file": "v11-vetted-082-freshwater-fish.json",
+    "prompt": "Name a freshwater fish.",
+    "pack": "science",
+    "totalDistinct": 15941
+  },
+  {
+    "file": "v11-vetted-061-lego-set.json",
+    "prompt": "Name a LEGO set.",
+    "pack": "daily",
+    "totalDistinct": 14705
+  },
+  {
+    "file": "v11-vetted-083-spider.json",
+    "prompt": "Name a spider.",
+    "pack": "science",
+    "totalDistinct": 13479
+  },
+  {
+    "file": "v11-vetted-096-pop-singer.json",
+    "prompt": "Name a pop singer.",
+    "pack": "words",
+    "totalDistinct": 12376
+  },
+  {
+    "file": "v11-vetted-062-olympic-gold-medalist.json",
+    "prompt": "Name an Olympic gold medalist.",
+    "pack": "sports",
+    "totalDistinct": 11465
+  },
+  {
+    "file": "v11-vetted-084-reptile.json",
+    "prompt": "Name a reptile.",
+    "pack": "science",
+    "totalDistinct": 10267
+  },
+  {
+    "file": "v11-vetted-087-mushroom.json",
+    "prompt": "Name a mushroom.",
+    "pack": "science",
+    "totalDistinct": 10041
+  },
+  {
+    "file": "v11-vetted-088-orchid.json",
+    "prompt": "Name an orchid.",
+    "pack": "science",
+    "totalDistinct": 10023
+  },
+  {
+    "file": "v11-vetted-089-fern.json",
+    "prompt": "Name a fern.",
+    "pack": "science",
+    "totalDistinct": 10009
+  },
+  {
+    "file": "v11-vetted-097-rock-band.json",
+    "prompt": "Name a rock band.",
+    "pack": "words",
+    "totalDistinct": 9065
+  },
+  {
+    "file": "v11-vetted-063-amphibian.json",
+    "prompt": "Name an amphibian.",
+    "pack": "science",
+    "totalDistinct": 9014
+  },
+  {
+    "file": "v11-vetted-115-playable-character-in-a-video-game.json",
+    "prompt": "Name a playable character in a video game.",
+    "pack": "cinema",
+    "totalDistinct": 8393
+  },
+  {
+    "file": "v11-vetted-090-tree.json",
+    "prompt": "Name a tree.",
+    "pack": "science",
+    "totalDistinct": 7502
+  },
+  {
+    "file": "v11-vetted-098-jazz-musician.json",
+    "prompt": "Name a jazz musician.",
+    "pack": "words",
+    "totalDistinct": 7349
+  },
+  {
+    "file": "v11-vetted-124-documentary-film.json",
+    "prompt": "Name a documentary film.",
+    "pack": "cinema",
+    "totalDistinct": 7274
+  },
+  {
+    "file": "v11-vetted-064-mammal.json",
+    "prompt": "Name a mammal.",
+    "pack": "science",
+    "totalDistinct": 6904
+  },
+  {
+    "file": "v11-vetted-125-basketball-player-who-has-played-in-the-nba.json",
+    "prompt": "Name a basketball player who has played in the NBA.",
+    "pack": "sports",
+    "totalDistinct": 6842
+  },
+  {
+    "file": "v11-vetted-065-motorcycle-model.json",
+    "prompt": "Name a motorcycle model.",
+    "pack": "daily",
+    "totalDistinct": 6391
+  },
+  {
+    "file": "v11-vetted-066-car-model.json",
+    "prompt": "Name a car model.",
+    "pack": "daily",
+    "totalDistinct": 6004
+  },
+  {
+    "file": "v11-vetted-125-castle.json",
+    "prompt": "Name a castle.",
+    "pack": "geography",
+    "totalDistinct": 5562
+  },
+  {
+    "file": "v11-vetted-067-mobile-phone-model.json",
+    "prompt": "Name a mobile phone model.",
+    "pack": "daily",
+    "totalDistinct": 5534
+  },
+  {
+    "file": "v11-vetted-099-car-manufacturer.json",
+    "prompt": "Name a car manufacturer.",
+    "pack": "daily",
+    "totalDistinct": 5408
+  },
+  {
+    "file": "v11-vetted-068-airport.json",
+    "prompt": "Name an airport.",
+    "pack": "geography",
+    "totalDistinct": 5249
+  },
+  {
+    "file": "v11-vetted-058-mountain.json",
+    "prompt": "Name a mountain.",
+    "pack": "geography",
+    "totalDistinct": 5208
+  },
+  {
+    "file": "v11-vetted-100-role-playing-video-game.json",
+    "prompt": "Name a role-playing video game.",
+    "pack": "cinema",
+    "totalDistinct": 5048
+  },
+  {
+    "file": "v11-vetted-123-aircraft-model.json",
+    "prompt": "Name an aircraft model.",
+    "pack": "daily",
+    "totalDistinct": 4468
+  },
+  {
+    "file": "v11-vetted-091-movie-with-a-one-word-title.json",
+    "prompt": "Name a movie with a one-word title.",
+    "pack": "cinema",
+    "totalDistinct": 4419
+  },
+  {
+    "file": "v11-vetted-092-novel-with-a-one-word-title.json",
+    "prompt": "Name a novel with a one-word title.",
+    "pack": "words",
+    "totalDistinct": 4033
+  },
+  {
+    "file": "v11-vetted-069-dinosaur.json",
+    "prompt": "Name a dinosaur.",
+    "pack": "science",
+    "totalDistinct": 3968
+  },
+  {
+    "file": "v11-vetted-121-mineral.json",
+    "prompt": "Name a mineral.",
+    "pack": "science",
+    "totalDistinct": 3960
+  },
+  {
+    "file": "v11-vetted-070-tennis-player-who-competed-in-a-grand-slam-singl.json",
+    "prompt": "Name a tennis player who competed in a Grand Slam singles tournament.",
+    "pack": "sports",
+    "totalDistinct": 3939
+  },
+  {
+    "file": "v11-vetted-118-game-released-for-the-original-playstation.json",
+    "prompt": "Name a game released for the original PlayStation.",
+    "pack": "cinema",
+    "totalDistinct": 3567
+  },
+  {
+    "file": "v11-vetted-071-opera.json",
+    "prompt": "Name an opera.",
+    "pack": "words",
+    "totalDistinct": 3413
+  },
+  {
+    "file": "v11-vetted-072-painting-held-in-a-museum-collection.json",
+    "prompt": "Name a painting held in a museum collection.",
+    "pack": "words",
+    "totalDistinct": 2959
+  },
+  {
+    "file": "v11-vetted-117-fighting-video-game.json",
+    "prompt": "Name a fighting video game.",
+    "pack": "cinema",
+    "totalDistinct": 2641
+  },
+  {
+    "file": "v11-vetted-104-musical-performed-on-broadway.json",
+    "prompt": "Name a musical performed on Broadway.",
+    "pack": "words",
+    "totalDistinct": 2524
+  },
+  {
+    "file": "v11-vetted-119-game-released-for-the-nintendo-ds.json",
+    "prompt": "Name a game released for the Nintendo DS.",
+    "pack": "cinema",
+    "totalDistinct": 2358
+  },
+  {
+    "file": "v11-vetted-113-non-alcoholic-drink.json",
+    "prompt": "Name a non-alcoholic drink.",
+    "pack": "daily",
+    "totalDistinct": 2121
+  },
+  {
+    "file": "v11-vetted-073-figure-from-greek-mythology.json",
+    "prompt": "Name a figure from Greek mythology.",
+    "pack": "words",
+    "totalDistinct": 2063
+  },
+  {
+    "file": "v11-vetted-074-shark.json",
+    "prompt": "Name a shark.",
+    "pack": "science",
+    "totalDistinct": 2030
+  },
+  {
+    "file": "v11-vetted-120-puzzle-video-game.json",
+    "prompt": "Name a puzzle video game.",
+    "pack": "cinema",
+    "totalDistinct": 2028
+  },
+  {
+    "file": "v11-vetted-094-historical-person-depicted-on-a-banknote.json",
+    "prompt": "Name a historical person depicted on a banknote.",
+    "pack": "words",
+    "totalDistinct": 1853
+  },
+  {
+    "file": "v11-vetted-116-racing-video-game.json",
+    "prompt": "Name a racing video game.",
+    "pack": "cinema",
+    "totalDistinct": 1680
+  },
+  {
+    "file": "v11-vetted-112-herb-or-spice-used-in-cooking.json",
+    "prompt": "Name a herb or spice used in cooking.",
+    "pack": "daily",
+    "totalDistinct": 1570
+  },
+  {
+    "file": "v11-vetted-056-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
+    "prompt": "Name a player who scored in a men's FIFA World Cup match.",
+    "pack": "sports",
+    "totalDistinct": 1539
+  },
+  {
+    "file": "v11-vetted-107-type-of-bread.json",
+    "prompt": "Name a type of bread.",
+    "pack": "daily",
+    "totalDistinct": 1463
+  },
+  {
+    "file": "v11-vetted-055-unesco-world-heritage-site.json",
+    "prompt": "Name a UNESCO World Heritage Site.",
+    "pack": "geography",
+    "totalDistinct": 1273
+  },
+  {
+    "file": "v11-vetted-103-song-with-a-number-in-its-title.json",
+    "prompt": "Name a song with a number in its title.",
+    "pack": "words",
+    "totalDistinct": 1173
+  },
+  {
+    "file": "v11-vetted-075-newspaper-comic-strip.json",
+    "prompt": "Name a newspaper comic strip.",
+    "pack": "words",
+    "totalDistinct": 1155
+  },
+  {
+    "file": "v11-vetted-105-soup.json",
+    "prompt": "Name a soup.",
+    "pack": "daily",
+    "totalDistinct": 1045
+  },
+  {
+    "file": "v11-vetted-122-astronaut-who-has-traveled-into-space.json",
+    "prompt": "Name an astronaut who has traveled into space.",
+    "pack": "science",
+    "totalDistinct": 951
+  },
+  {
+    "file": "v11-vetted-076-boxing-world-champion.json",
+    "prompt": "Name a boxing world champion.",
+    "pack": "sports",
+    "totalDistinct": 873
+  },
+  {
+    "file": "v11-vetted-077-fairy-tale.json",
+    "prompt": "Name a fairy tale.",
+    "pack": "words",
+    "totalDistinct": 870
+  },
+  {
+    "file": "v11-vetted-057-formula-1-grand-prix-driver.json",
+    "prompt": "Name a Formula 1 Grand Prix driver.",
+    "pack": "sports",
+    "totalDistinct": 860
+  },
+  {
+    "file": "v11-vetted-102-musical-duo.json",
+    "prompt": "Name a musical duo.",
+    "pack": "words",
+    "totalDistinct": 774
+  },
+  {
+    "file": "v11-vetted-109-rice-dish.json",
+    "prompt": "Name a rice dish.",
+    "pack": "daily",
+    "totalDistinct": 749
+  },
+  {
+    "file": "v11-vetted-114-type-of-cookie.json",
+    "prompt": "Name a type of cookie.",
+    "pack": "daily",
+    "totalDistinct": 605
+  },
+  {
+    "file": "v11-vetted-078-horse-breed.json",
+    "prompt": "Name a horse breed.",
+    "pack": "science",
+    "totalDistinct": 564
+  },
+  {
+    "file": "v11-vetted-106-sandwich.json",
+    "prompt": "Name a sandwich.",
+    "pack": "daily",
+    "totalDistinct": 429
+  },
+  {
+    "file": "v11-vetted-110-dish-made-with-potatoes.json",
+    "prompt": "Name a dish made with potatoes.",
+    "pack": "daily",
+    "totalDistinct": 376
+  },
+  {
+    "file": "v11-vetted-079-character-from-a-shakespeare-play.json",
+    "prompt": "Name a character from a Shakespeare play.",
+    "pack": "words",
+    "totalDistinct": 337
+  },
+  {
+    "file": "v11-vetted-111-type-of-sausage.json",
+    "prompt": "Name a type of sausage.",
+    "pack": "daily",
+    "totalDistinct": 306
+  },
+  {
+    "file": "v11-vetted-108-salad.json",
+    "prompt": "Name a salad.",
+    "pack": "daily",
+    "totalDistinct": 234
+  },
+  {
+    "file": "v11-vetted-080-basketball-player-who-has-played-in-the-wnba.json",
+    "prompt": "Name a basketball player who has played in the WNBA.",
+    "pack": "sports",
+    "totalDistinct": 162
+  },
+  {
+    "file": "v11-vetted-101-cat-breed.json",
+    "prompt": "Name a cat breed.",
+    "pack": "science",
+    "totalDistinct": 153
+  },
+  {
+    "file": "v11-vetted-031-chemical-element.json",
+    "prompt": "Name a chemical element.",
+    "pack": "science",
+    "totalDistinct": 118
+  },
+  {
+    "file": "v11-vetted-032-constellation.json",
+    "prompt": "Name a constellation.",
+    "pack": "science",
+    "totalDistinct": 88
+  }
+]

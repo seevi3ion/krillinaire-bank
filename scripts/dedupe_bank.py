@@ -22,6 +22,7 @@ PROD_DIR = os.path.join(ROOT, "source", "questions")
 DEV_DIR = os.path.join(ROOT, "source", "dev", "questions")
 STAGING_DIR = os.path.join(ROOT, "staging", "hourly-vetting")
 INDEX_PATH = os.path.join(STAGING_DIR, "_index.json")
+DEV_INDEX_PATH = os.path.join(DEV_DIR, "_index.json")
 
 
 def norm_prompt(text: str) -> str:
@@ -52,15 +53,27 @@ def main():
             seen[k] = ("prod", os.path.basename(p))
 
     # 2. Dev
+    dev_index_entries = []
     for p in sorted(glob.glob(os.path.join(DEV_DIR, "*.json"))):
+        fname = os.path.basename(p)
+        if fname == "_index.json":
+            continue
         d = load_json(p)
-        k = norm_prompt(d.get("prompt", ""))
+        prompt = d.get("prompt", fname)
+        k = norm_prompt(prompt)
         if not k:
             continue
         if k in seen:
-            duplicates.append(("dev", os.path.basename(p), seen[k]))
+            duplicates.append(("dev", fname, seen[k]))
         else:
-            seen[k] = ("dev", os.path.basename(p))
+            seen[k] = ("dev", fname)
+        ans = d.get("answers") or []
+        dev_index_entries.append({
+            "file": fname,
+            "prompt": prompt,
+            "pack": d.get("pack") or d.get("themeId") or "daily",
+            "totalDistinct": len(ans),
+        })
 
     # 3. Staged
     index_entries = []
@@ -100,7 +113,11 @@ def main():
         with open(INDEX_PATH, "w", encoding="utf-8") as f:
             json.dump(index_entries, f, indent=2, ensure_ascii=False)
             f.write("\n")
-        print(f"OK: Removed {len(removed)} duplicate staged file(s); rebuilt _index.json with {len(index_entries)} unique staged questions.")
+        dev_index_entries.sort(key=lambda x: x["totalDistinct"], reverse=True)
+        with open(DEV_INDEX_PATH, "w", encoding="utf-8") as f:
+            json.dump(dev_index_entries, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+        print(f"OK: Removed {len(removed)} duplicate staged file(s); rebuilt staging _index.json ({len(index_entries)}) & dev _index.json ({len(dev_index_entries)}).")
         if removed:
             for r in removed:
                 print(f"  - removed {r}")
