@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "id": "chg-1796656848196",
+      "date": "2026-12-07T15:20:48.196Z",
+      "title": "New Skins in Trench Store!",
+      "note": "",
+      "notify": false,
+      "addedSkins": [
+        {
+          "id": "skin-spotted-stingray",
+          "name": "Spotted Stingray",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-spotted-stingray.png"
+        },
+        {
+          "id": "skin-sunny-starfish",
+          "name": "Sunny Starfish",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-sunny-starfish.png"
+        },
+        {
+          "id": "skin-coral-clownfish",
+          "name": "Coral Clownfish",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-coral-clownfish.png"
+        },
+        {
+          "id": "skin-pearl-scallop",
+          "name": "Pearl Scallop",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/skin-pearl-scallop.png"
+        }
+      ],
+      "updatedSkins": [],
+      "removedSkins": [
+        {
+          "id": "baby-angler",
+          "name": "Lantern Angler",
+          "rarity": "cosmetic",
+          "price": 260,
+          "imageUrl": "https://seevi3ion.github.io/krillinaire-bank/skins/prod/baby-angler.png"
+        }
+      ]
+    },
+    {
       "id": "chg-1796654378919",
       "date": "2026-12-07T14:39:38.919Z",
       "title": "Trench Store Update (Refunds Issued)",
