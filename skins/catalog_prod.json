@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-07T15:51:23.613Z",
+  "version": 5,
+  "updatedAt": "2026-12-08T04:22:56.943Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -65,7 +65,7 @@
     {
       "id": "cyber-jellyfish",
       "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly Â· Exclusive",
+      "subtitle": "Neon bio-synth jelly ÃÂ· Exclusive",
       "rarity": "cosmetic",
       "price": 320,
       "file": "cyber-jellyfish.png",
@@ -110,26 +110,6 @@
       "price": 750,
       "file": "trench-dragon.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/trench-dragon.png",
-      "bundled": true
-    },
-    {
-      "id": "cosmic-kraken-emperor",
-      "name": "Cosmic Kraken Emperor",
-      "subtitle": "Colossal deep-sea kraken with a sunken 24K gold crown & nebula tentacles",
-      "rarity": "krillion",
-      "price": 1000,
-      "file": "skin-cosmic-kraken-emperor.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cosmic-kraken-emperor.png",
-      "bundled": true
-    },
-    {
-      "id": "cthulhu-trench-warden",
-      "name": "Cthulhu Trench Warden",
-      "subtitle": "Ancient winged abyssal eldritch sea god with glowing emerald runes",
-      "rarity": "krillion",
-      "price": 950,
-      "file": "skin-cthulhu-trench-warden.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cthulhu-trench-warden.png",
       "bundled": true
     },
     {
@@ -431,6 +411,46 @@
       "file": "skin-pearl-scallop.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pearl-scallop.png",
       "addedAt": "2026-12-07T15:20:44.467Z"
+    },
+    {
+      "id": "skin-yellow-boxfish",
+      "name": "Yellow Boxfish",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-yellow-boxfish.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-yellow-boxfish.png",
+      "addedAt": "2026-12-08T04:22:44.066Z"
+    },
+    {
+      "id": "skin-sandy-flounder",
+      "name": "Sandy Flounder",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-sandy-flounder.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-sandy-flounder.png",
+      "addedAt": "2026-12-08T04:22:47.756Z"
+    },
+    {
+      "id": "skin-hermit-crab",
+      "name": "Hermit Crab",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-hermit-crab.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-hermit-crab.png",
+      "addedAt": "2026-12-08T04:22:51.816Z"
+    },
+    {
+      "id": "skin-pajama-cardinalfish",
+      "name": "Pajama Cardinalfish",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-pajama-cardinalfish.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pajama-cardinalfish.png",
+      "addedAt": "2026-12-08T04:22:55.399Z"
     }
   ]
 }
