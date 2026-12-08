@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-08T04:34:27.141Z",
+  "version": 10,
+  "updatedAt": "2026-12-08T09:43:05.917Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -65,7 +65,7 @@
     {
       "id": "cyber-jellyfish",
       "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly \u00c3\u0083\u00c2\u0083\u00c3\u0082\u00c2\u0083\u00c3\u0083\u00c2\u0082\u00c3\u0082\u00c2\u0082\u00c3\u0083\u00c2\u0083\u00c3\u0082\u00c2\u0082\u00c3\u0083\u00c2\u0082\u00c3\u0082\u00c2\u00b7 Exclusive",
+      "subtitle": "Neon bio-synth jelly ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ· Exclusive",
       "rarity": "rare",
       "price": 300,
       "file": "cyber-jellyfish.png",
@@ -441,6 +441,16 @@
       "file": "skin-pajama-cardinalfish.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pajama-cardinalfish.png",
       "addedAt": "2026-12-08T04:22:55.399Z"
+    },
+    {
+      "id": "skin-bloomtitan-sovereign",
+      "name": "Bloomtitan Sovereign",
+      "subtitle": "Krillion Deep-Sea Diver",
+      "rarity": "krillion",
+      "price": 1500,
+      "file": "skin-bloomtitan-sovereign.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-bloomtitan-sovereign.png",
+      "addedAt": "2026-12-08T09:43:04.554Z"
     }
   ]
 }
