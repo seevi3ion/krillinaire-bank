@@ -1,6 +1,82 @@
 {
   "entries": [
     {
+      "id": "chg-1796703779027",
+      "date": "2026-12-08T04:22:59.027Z",
+      "title": "New Skins in Trench Store!",
+      "note": "",
+      "notify": false,
+      "addedSkins": [
+        {
+          "id": "skin-yellow-boxfish",
+          "name": "Yellow Boxfish",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-yellow-boxfish.png"
+        },
+        {
+          "id": "skin-sandy-flounder",
+          "name": "Sandy Flounder",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-sandy-flounder.png"
+        },
+        {
+          "id": "skin-hermit-crab",
+          "name": "Hermit Crab",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-hermit-crab.png"
+        },
+        {
+          "id": "skin-pajama-cardinalfish",
+          "name": "Pajama Cardinalfish",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pajama-cardinalfish.png"
+        }
+      ],
+      "updatedSkins": [
+        {
+          "id": "krill-phantom",
+          "name": "Phantom Krill",
+          "rarity": "streak",
+          "price": 240,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-phantom.png"
+        },
+        {
+          "id": "krill-cyber",
+          "name": "Cyber Krill",
+          "rarity": "streak",
+          "price": 140,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-cyber.png"
+        },
+        {
+          "id": "krill-magma",
+          "name": "Magma Krill",
+          "rarity": "legendary",
+          "price": 400,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-magma.png"
+        }
+      ],
+      "removedSkins": [
+        {
+          "id": "cthulhu-trench-warden",
+          "name": "Cthulhu Trench Warden",
+          "rarity": "krillion",
+          "price": 950,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cthulhu-trench-warden.png"
+        },
+        {
+          "id": "cosmic-kraken-emperor",
+          "name": "Cosmic Kraken Emperor",
+          "rarity": "krillion",
+          "price": 1000,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cosmic-kraken-emperor.png"
+        }
+      ]
+    },
+    {
       "id": "chg-1796658685980",
       "date": "2026-12-07T15:51:25.980Z",
       "title": "Trench Store Update (Refunds Issued)",
