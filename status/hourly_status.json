@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 2h \u00b7 4x Batch)",
-  "updatedAt": "2026-12-08T07:54:04+02:00",
+  "updatedAt": "2026-12-08T09:54:00+02:00",
   "devCount": 93,
   "prodDay": 1,
   "prodDateKey": "2026-12-07",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-08T09:54:00+02:00",
+      "batchSize": 44,
+      "autoPushedOver10k": [],
+      "stagedNew": 8,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-08T07:54:04+02:00",
       "batchSize": 55,
@@ -112,15 +119,8 @@
       "autoPushedOver10k": [],
       "stagedNew": 7,
       "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-07T04:31:47+02:00",
-      "batchSize": 80,
-      "autoPushedOver10k": [],
-      "stagedNew": 7,
-      "newUnapprovedIdeasAdded": 0
     }
   ],
   "unapprovedIdeasCount": 206,
-  "stagedForVettingCount": 94
+  "stagedForVettingCount": 98
 }
