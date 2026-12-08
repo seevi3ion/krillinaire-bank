@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-08T09:43:05.917Z",
+  "version": 11,
+  "updatedAt": "2026-12-08T21:04:05.634Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -65,7 +65,7 @@
     {
       "id": "cyber-jellyfish",
       "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ· Exclusive",
+      "subtitle": "Neon bio-synth jelly ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ· Exclusive",
       "rarity": "rare",
       "price": 300,
       "file": "cyber-jellyfish.png",
@@ -451,6 +451,26 @@
       "file": "skin-bloomtitan-sovereign.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-bloomtitan-sovereign.png",
       "addedAt": "2026-12-08T09:43:04.554Z"
+    },
+    {
+      "id": "skin-cinder-paw",
+      "name": "Cinder Paw",
+      "subtitle": "Epic Deep-Sea Diver",
+      "rarity": "epic",
+      "price": 550,
+      "file": "skin-cinder-paw.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cinder-paw.png",
+      "addedAt": "2026-12-08T21:03:20.296Z"
+    },
+    {
+      "id": "skin-nebula-whiskers",
+      "name": "Nebula Whiskers",
+      "subtitle": "Legendary Deep-Sea Diver",
+      "rarity": "legendary",
+      "price": 900,
+      "file": "skin-nebula-whiskers.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-nebula-whiskers.png",
+      "addedAt": "2026-12-08T21:04:03.109Z"
     }
   ]
 }
