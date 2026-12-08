@@ -97,13 +97,15 @@ def main():
         else:
             seen[k] = ("dev", fname)
         ans = d.get("answers") or []
-        dev_index_entries.append({
+        entry_dev = {
             "file": fname,
             "prompt": prompt,
             "pack": d.get("pack") or d.get("themeId") or "daily",
             "totalDistinct": len(ans),
-            "auditStatus": d.get("auditStatus") or audit_answers(ans),
-        })
+        }
+        if d.get("doubleChecked"):
+            entry_dev["doubleChecked"] = True
+        dev_index_entries.append(entry_dev)
 
     # 3. Staged
     index_entries = []
@@ -131,7 +133,6 @@ def main():
             "prompt": prompt,
             "pack": d.get("pack") or d.get("themeId") or "daily",
             "totalDistinct": len(ans),
-            "auditStatus": d.get("auditStatus") or audit_answers(ans),
         }
         if d.get("flare"):
             entry["flare"] = d["flare"]
