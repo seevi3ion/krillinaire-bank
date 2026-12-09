@@ -216,360 +216,427 @@
     "file": "v11-vetted-135-app-with-at-least-100-000-ratings-on-the-app-sto.json",
     "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
     "pack": "daily",
-    "totalDistinct": 4486
+    "totalDistinct": 4486,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-123-aircraft-model.json",
     "prompt": "Name an aircraft model.",
     "pack": "daily",
-    "totalDistinct": 4468
+    "totalDistinct": 4468,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-132-classical-music-composer.json",
     "prompt": "Name a classical music composer.",
     "pack": "words",
-    "totalDistinct": 4454
+    "totalDistinct": 4454,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-091-movie-with-a-one-word-title.json",
     "prompt": "Name a movie with a one-word title.",
     "pack": "cinema",
-    "totalDistinct": 4419
+    "totalDistinct": 4419,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-092-novel-with-a-one-word-title.json",
     "prompt": "Name a novel with a one-word title.",
     "pack": "words",
-    "totalDistinct": 4033
+    "totalDistinct": 4033,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-131-camera-model.json",
     "prompt": "Name a camera model.",
     "pack": "daily",
-    "totalDistinct": 3994
+    "totalDistinct": 3994,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-069-dinosaur.json",
     "prompt": "Name a dinosaur.",
     "pack": "science",
-    "totalDistinct": 3968
+    "totalDistinct": 3968,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-121-mineral.json",
     "prompt": "Name a mineral.",
     "pack": "science",
-    "totalDistinct": 3960
+    "totalDistinct": 3960,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-133-cyclist-who-competed-in-the-tour-de-france.json",
     "prompt": "Name a cyclist who competed in the Tour de France.",
     "pack": "sports",
-    "totalDistinct": 3945
+    "totalDistinct": 3945,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-070-tennis-player-who-competed-in-a-grand-slam-singl.json",
     "prompt": "Name a tennis player who competed in a Grand Slam singles tournament.",
     "pack": "sports",
-    "totalDistinct": 3939
+    "totalDistinct": 3939,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-118-game-released-for-the-original-playstation.json",
     "prompt": "Name a game released for the original PlayStation.",
     "pack": "cinema",
-    "totalDistinct": 3567
+    "totalDistinct": 3567,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-136-brand-of-headphones-or-earbuds.json",
     "prompt": "Name a brand of headphones or earbuds",
     "pack": "daily",
-    "totalDistinct": 3524
+    "totalDistinct": 3524,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-137-name-something-that-comes-in-pairs.json",
     "prompt": "Name something that comes in pairs",
     "pack": "daily",
-    "totalDistinct": 3451
+    "totalDistinct": 3451,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-071-opera.json",
     "prompt": "Name an opera.",
     "pack": "words",
-    "totalDistinct": 3413
+    "totalDistinct": 3413,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-130-movie-released-in-the-1990s.json",
     "prompt": "Name a movie released in the 1990s.",
     "pack": "cinema",
-    "totalDistinct": 3180
+    "totalDistinct": 3180,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-146-type-of-pepper.json",
     "prompt": "Name a type of pepper",
     "pack": "daily",
-    "totalDistinct": 2965
+    "totalDistinct": 2965,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-072-painting-held-in-a-museum-collection.json",
     "prompt": "Name a painting held in a museum collection.",
     "pack": "words",
-    "totalDistinct": 2959
+    "totalDistinct": 2959,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-129-crustacean.json",
     "prompt": "Name a crustacean.",
     "pack": "science",
-    "totalDistinct": 2949
+    "totalDistinct": 2949,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-147-game-you-can-play-with-a-standard-deck-of-cards.json",
     "prompt": "Name a game you can play with a standard deck of cards",
     "pack": "daily",
-    "totalDistinct": 2859
+    "totalDistinct": 2859,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-128-volcano.json",
     "prompt": "Name a volcano.",
     "pack": "geography",
-    "totalDistinct": 2662
+    "totalDistinct": 2662,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-117-fighting-video-game.json",
     "prompt": "Name a fighting video game.",
     "pack": "cinema",
-    "totalDistinct": 2641
+    "totalDistinct": 2641,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-140-lake.json",
     "prompt": "Name a lake.",
     "pack": "geography",
-    "totalDistinct": 2567
+    "totalDistinct": 2567,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-104-musical-performed-on-broadway.json",
     "prompt": "Name a musical performed on Broadway.",
     "pack": "words",
-    "totalDistinct": 2524
+    "totalDistinct": 2524,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-127-island.json",
     "prompt": "Name an island.",
     "pack": "geography",
-    "totalDistinct": 2501
+    "totalDistinct": 2501,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-119-game-released-for-the-nintendo-ds.json",
     "prompt": "Name a game released for the Nintendo DS.",
     "pack": "cinema",
-    "totalDistinct": 2358
+    "totalDistinct": 2358,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-138-area-of-law-a-lawyer-can-specialize-in.json",
     "prompt": "Name an area of law a lawyer can specialize in",
     "pack": "daily",
-    "totalDistinct": 2136
+    "totalDistinct": 2136,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-113-non-alcoholic-drink.json",
     "prompt": "Name a non-alcoholic drink.",
     "pack": "daily",
-    "totalDistinct": 2121
+    "totalDistinct": 2121,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-139-tv-show-that-has-a-movie-based-on-it.json",
     "prompt": "Name a TV show that has a movie based on it",
     "pack": "cinema",
-    "totalDistinct": 2110
+    "totalDistinct": 2110,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-073-figure-from-greek-mythology.json",
     "prompt": "Name a figure from Greek mythology.",
     "pack": "words",
-    "totalDistinct": 2063
+    "totalDistinct": 2063,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-074-shark.json",
     "prompt": "Name a shark.",
     "pack": "science",
-    "totalDistinct": 2030
+    "totalDistinct": 2030,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-120-puzzle-video-game.json",
     "prompt": "Name a puzzle video game.",
     "pack": "cinema",
-    "totalDistinct": 2028
+    "totalDistinct": 2028,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-094-historical-person-depicted-on-a-banknote.json",
     "prompt": "Name a historical person depicted on a banknote.",
     "pack": "words",
-    "totalDistinct": 1853
+    "totalDistinct": 1853,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-116-racing-video-game.json",
     "prompt": "Name a racing video game.",
     "pack": "cinema",
-    "totalDistinct": 1680
+    "totalDistinct": 1680,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-112-herb-or-spice-used-in-cooking.json",
     "prompt": "Name a herb or spice used in cooking.",
     "pack": "daily",
-    "totalDistinct": 1570
+    "totalDistinct": 1570,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-056-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
     "prompt": "Name a player who scored in a men's FIFA World Cup match.",
     "pack": "sports",
-    "totalDistinct": 1539
+    "totalDistinct": 1539,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-107-type-of-bread.json",
     "prompt": "Name a type of bread.",
     "pack": "daily",
-    "totalDistinct": 1463
+    "totalDistinct": 1463,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-141-national-park.json",
     "prompt": "Name a national park.",
     "pack": "geography",
-    "totalDistinct": 1352
+    "totalDistinct": 1352,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-055-unesco-world-heritage-site.json",
     "prompt": "Name a UNESCO World Heritage Site.",
     "pack": "geography",
-    "totalDistinct": 1273
+    "totalDistinct": 1273,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-103-song-with-a-number-in-its-title.json",
     "prompt": "Name a song with a number in its title.",
     "pack": "words",
-    "totalDistinct": 1173
+    "totalDistinct": 1173,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-075-newspaper-comic-strip.json",
     "prompt": "Name a newspaper comic strip.",
     "pack": "words",
-    "totalDistinct": 1155
+    "totalDistinct": 1155,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-105-soup.json",
     "prompt": "Name a soup.",
     "pack": "daily",
-    "totalDistinct": 1045
+    "totalDistinct": 1045,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-142-procedure-you-can-get-at-the-dentist.json",
     "prompt": "Name a procedure you can get at the dentist",
     "pack": "science",
-    "totalDistinct": 994
+    "totalDistinct": 994,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-122-astronaut-who-has-traveled-into-space.json",
     "prompt": "Name an astronaut who has traveled into space.",
     "pack": "science",
-    "totalDistinct": 951
+    "totalDistinct": 951,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-076-boxing-world-champion.json",
     "prompt": "Name a boxing world champion.",
     "pack": "sports",
-    "totalDistinct": 873
+    "totalDistinct": 873,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-077-fairy-tale.json",
     "prompt": "Name a fairy tale.",
     "pack": "words",
-    "totalDistinct": 870
+    "totalDistinct": 870,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-057-formula-1-grand-prix-driver.json",
     "prompt": "Name a Formula 1 Grand Prix driver.",
     "pack": "sports",
-    "totalDistinct": 860
+    "totalDistinct": 860,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-148-tv-channel-for-kids.json",
     "prompt": "Name a TV channel for kids",
     "pack": "daily",
-    "totalDistinct": 839
+    "totalDistinct": 839,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-102-musical-duo.json",
     "prompt": "Name a musical duo.",
     "pack": "words",
-    "totalDistinct": 774
+    "totalDistinct": 774,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-109-rice-dish.json",
     "prompt": "Name a rice dish.",
     "pack": "daily",
-    "totalDistinct": 749
+    "totalDistinct": 749,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-114-type-of-cookie.json",
     "prompt": "Name a type of cookie.",
     "pack": "daily",
-    "totalDistinct": 605
+    "totalDistinct": 605,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-078-horse-breed.json",
     "prompt": "Name a horse breed.",
     "pack": "science",
-    "totalDistinct": 564
+    "totalDistinct": 564,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-106-sandwich.json",
     "prompt": "Name a sandwich.",
     "pack": "daily",
-    "totalDistinct": 429
+    "totalDistinct": 429,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-110-dish-made-with-potatoes.json",
     "prompt": "Name a dish made with potatoes.",
     "pack": "daily",
-    "totalDistinct": 376
+    "totalDistinct": 376,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-079-character-from-a-shakespeare-play.json",
     "prompt": "Name a character from a Shakespeare play.",
     "pack": "words",
-    "totalDistinct": 337
+    "totalDistinct": 337,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-111-type-of-sausage.json",
     "prompt": "Name a type of sausage.",
     "pack": "daily",
-    "totalDistinct": 306
+    "totalDistinct": 306,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-108-salad.json",
     "prompt": "Name a salad.",
     "pack": "daily",
-    "totalDistinct": 234
+    "totalDistinct": 234,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-080-basketball-player-who-has-played-in-the-wnba.json",
     "prompt": "Name a basketball player who has played in the WNBA.",
     "pack": "sports",
-    "totalDistinct": 162
+    "totalDistinct": 162,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-101-cat-breed.json",
     "prompt": "Name a cat breed.",
     "pack": "science",
-    "totalDistinct": 153
+    "totalDistinct": 153,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-031-chemical-element.json",
     "prompt": "Name a chemical element.",
     "pack": "science",
-    "totalDistinct": 118
+    "totalDistinct": 118,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-032-constellation.json",
     "prompt": "Name a constellation.",
     "pack": "science",
-    "totalDistinct": 88
+    "totalDistinct": 88,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+    "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+    "pack": "geography",
+    "totalDistinct": 46,
+    "limitedScopeAtLimit": true
   }
 ]

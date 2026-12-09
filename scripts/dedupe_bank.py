@@ -105,6 +105,10 @@ def main():
         }
         if d.get("doubleChecked"):
             entry_dev["doubleChecked"] = True
+        if d.get("flare"):
+            entry_dev["flare"] = d["flare"]
+        if d.get("limitedScopeAtLimit") or d.get("coverageClass") == "limited":
+            entry_dev["limitedScopeAtLimit"] = True
         dev_index_entries.append(entry_dev)
 
     # 3. Staged
