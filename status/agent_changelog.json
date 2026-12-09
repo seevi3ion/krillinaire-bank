@@ -1,0 +1,152 @@
+{
+  "runs": [
+    {
+      "timestamp": "2026-12-09T06:01:09+02:00",
+      "processed": 20,
+      "autoPushedDev": 0,
+      "stagedNew": 18,
+      "items": [
+        {
+          "prompt": "Name a clothing brand.",
+          "pack": "daily",
+          "before": 0,
+          "after": 2155,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a city in the United States.",
+          "pack": "geography",
+          "before": 0,
+          "after": 768,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a city in Europe.",
+          "pack": "geography",
+          "before": 0,
+          "after": 1090,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a bridge.",
+          "pack": "geography",
+          "before": 0,
+          "after": 366,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a museum.",
+          "pack": "geography",
+          "before": 0,
+          "after": 2604,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a stadium.",
+          "pack": "geography",
+          "before": 0,
+          "after": 696,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a desert.",
+          "pack": "geography",
+          "before": 0,
+          "after": 1746,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a beach.",
+          "pack": "geography",
+          "before": 0,
+          "after": 803,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name an animal that can fly.",
+          "pack": "science",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a venomous animal.",
+          "pack": "science",
+          "before": 0,
+          "after": 492,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a nocturnal animal.",
+          "pack": "science",
+          "before": 0,
+          "after": 1103,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a carnivorous animal.",
+          "pack": "science",
+          "before": 0,
+          "after": 714,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a snake.",
+          "pack": "science",
+          "before": 0,
+          "after": 330,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name an animal that lays eggs.",
+          "pack": "science",
+          "before": 0,
+          "after": 75,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a herbivorous animal.",
+          "pack": "science",
+          "before": 0,
+          "after": 895,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name an animal that lives in a rainforest.",
+          "pack": "science",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a horror movie.",
+          "pack": "cinema",
+          "before": 0,
+          "after": 1962,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a science fiction movie.",
+          "pack": "cinema",
+          "before": 0,
+          "after": 2568,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a romantic comedy movie.",
+          "pack": "cinema",
+          "before": 0,
+          "after": 407,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a war movie.",
+          "pack": "cinema",
+          "before": 0,
+          "after": 3043,
+          "status": "staged"
+        }
+      ]
+    }
+  ]
+}
