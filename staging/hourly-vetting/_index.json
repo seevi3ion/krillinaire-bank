@@ -1,147 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-09-05.json",
-    "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
-    "pack": "daily",
-    "totalDistinct": 13101,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-09-04.json",
-    "prompt": "Name a car model (like Honda Civic)",
-    "pack": "daily",
-    "totalDistinct": 8604,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "approved-mountain-range-5519.json",
-    "prompt": "Name a mountain range.",
-    "pack": "geography",
-    "totalDistinct": 8138,
-    "flare": "approved idea"
-  },
-  {
-    "file": "krillion-io-2026-12-09-07.json",
-    "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
-    "pack": "daily",
-    "totalDistinct": 7743,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "approved-country-music-singer-2003.json",
-    "prompt": "Name a country music singer.",
-    "pack": "words",
-    "totalDistinct": 7053,
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-town-or-city-in-australia-3755.json",
-    "prompt": "Name a town or city in Australia.",
-    "pack": "geography",
-    "totalDistinct": 7026,
-    "flare": "approved idea"
-  },
-  {
-    "file": "krillion-io-2026-12-09-01.json",
-    "prompt": "Name a watch brand",
-    "pack": "daily",
-    "totalDistinct": 4047,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-09-03.json",
-    "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
-    "pack": "cinema",
-    "totalDistinct": 2702,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "remake-country-singer.json",
-    "prompt": "Name a country singer.",
-    "pack": "words",
-    "totalDistinct": 2484,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-constellation.json",
-    "prompt": "Name a constellation.",
-    "pack": "science",
-    "totalDistinct": 1551,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-nobel-prize-laureate-6961.json",
-    "prompt": "Name a Nobel Prize laureate.",
-    "pack": "words",
-    "totalDistinct": 1213,
-    "flare": "approved idea"
-  },
-  {
-    "file": "krillion-io-2026-12-09-06.json",
-    "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
-    "pack": "daily",
-    "totalDistinct": 1136,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "approved-valley-7441.json",
-    "prompt": "Name a valley.",
-    "pack": "geography",
-    "totalDistinct": 985,
-    "flare": "approved idea"
-  },
-  {
-    "file": "941-expand-41.json",
-    "prompt": "Name a blues musician.",
-    "pack": "words",
-    "totalDistinct": 379
-  },
-  {
-    "file": "152-v11-expansion-152.json",
-    "prompt": "Name a first-person shooter video game.",
-    "pack": "cinema",
-    "totalDistinct": 373
-  },
-  {
-    "file": "175-v11-expansion-175.json",
-    "prompt": "Name a virus.",
-    "pack": "daily",
-    "totalDistinct": 370
-  },
-  {
-    "file": "103-v11-expansion-103.json",
-    "prompt": "Name a bridge.",
-    "pack": "geography",
-    "totalDistinct": 366
-  },
-  {
-    "file": "approved-historic-battlefield-0961.json",
-    "prompt": "Name a historic battlefield.",
-    "pack": "geography",
-    "totalDistinct": 344,
-    "flare": "approved idea"
-  },
-  {
-    "file": "199-v11-expansion-199.json",
-    "prompt": "Name a video game console.",
-    "pack": "daily",
-    "totalDistinct": 334
-  },
-  {
-    "file": "116-v11-expansion-116.json",
-    "prompt": "Name a snake.",
-    "pack": "science",
-    "totalDistinct": 330
-  },
-  {
-    "file": "krillion-io-2026-12-09-02.json",
-    "prompt": "Name two countries that share a land border (like USA, Mexico)",
-    "pack": "geography",
-    "totalDistinct": 321,
-    "flare": "from krillion.io"
-  },
-  {
     "file": "919-expand-19.json",
     "prompt": "Name a stew.",
     "pack": "daily",
@@ -369,31 +227,6 @@
     "totalDistinct": 45
   },
   {
-    "file": "904-expand-4.json",
-    "prompt": "Name a type of pie.",
-    "pack": "daily",
-    "totalDistinct": 43
-  },
-  {
-    "file": "902-expand-2.json",
-    "prompt": "Name a metal band.",
-    "pack": "words",
-    "totalDistinct": 29
-  },
-  {
-    "file": "308-idea-308.json",
-    "prompt": "Name a crime drama TV series.",
-    "pack": "cinema",
-    "totalDistinct": 26
-  },
-  {
-    "file": "approved-hip-hop-or-rap-album-8519.json",
-    "prompt": "Name a hip-hop or rap album.",
-    "pack": "words",
-    "totalDistinct": 23,
-    "flare": "approved idea"
-  },
-  {
     "file": "approved-rock-album-0094.json",
     "prompt": "Name a rock album.",
     "pack": "words",
@@ -401,9 +234,33 @@
     "flare": "approved idea"
   },
   {
+    "file": "remake-character-from-a-shakespeare-play.json",
+    "prompt": "Name a character from a Shakespeare play.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-chemical-element.json",
     "prompt": "Name a chemical element.",
     "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-dish-made-with-potatoes.json",
+    "prompt": "Name a dish made with potatoes.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-type-of-sausage.json",
+    "prompt": "Name a type of sausage.",
+    "pack": "daily",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true

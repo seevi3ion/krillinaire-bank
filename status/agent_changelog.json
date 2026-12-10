@@ -1,6 +1,49 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-10T09:26:31+02:00",
+      "processed": 5,
+      "autoPushedDev": 0,
+      "stagedNew": 0,
+      "items": [
+        {
+          "prompt": "Name a rock album.",
+          "pack": "words",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a character from a Shakespeare play.",
+          "pack": "words",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a chemical element.",
+          "pack": "science",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a dish made with potatoes.",
+          "pack": "daily",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a type of sausage.",
+          "pack": "daily",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-10T06:00:56+02:00",
       "processed": 14,
       "autoPushedDev": 0,

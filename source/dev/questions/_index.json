@@ -63,6 +63,13 @@
     "totalDistinct": 13479
   },
   {
+    "file": "v11-vetted-153-current-or-former-member-of-a-band-or-music-grou.json",
+    "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+    "pack": "daily",
+    "totalDistinct": 13101,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "v11-vetted-096-pop-singer.json",
     "prompt": "Name a pop singer.",
     "pack": "words",
@@ -111,6 +118,13 @@
     "totalDistinct": 9014
   },
   {
+    "file": "v11-vetted-154-car-model-like-honda-civic.json",
+    "prompt": "Name a car model (like Honda Civic)",
+    "pack": "daily",
+    "totalDistinct": 8604,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "v11-vetted-144-programming-language-or-a-fictional-language.json",
     "prompt": "Name a programming language or a fictional language",
     "pack": "daily",
@@ -121,6 +135,27 @@
     "prompt": "Name a playable character in a video game.",
     "pack": "cinema",
     "totalDistinct": 8393
+  },
+  {
+    "file": "v11-vetted-155-mountain-range.json",
+    "prompt": "Name a mountain range.",
+    "pack": "geography",
+    "totalDistinct": 8138,
+    "flare": "approved idea"
+  },
+  {
+    "file": "v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+    "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+    "pack": "daily",
+    "totalDistinct": 7743,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "v11-vetted-169-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+    "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+    "pack": "daily",
+    "totalDistinct": 7743,
+    "flare": "from krillion.io"
   },
   {
     "file": "v11-vetted-090-tree.json",
@@ -139,6 +174,13 @@
     "prompt": "Name a documentary film.",
     "pack": "cinema",
     "totalDistinct": 7274
+  },
+  {
+    "file": "v11-vetted-157-town-or-city-in-australia.json",
+    "prompt": "Name a town or city in Australia.",
+    "pack": "geography",
+    "totalDistinct": 7026,
+    "flare": "approved idea"
   },
   {
     "file": "v11-vetted-064-mammal.json",
@@ -238,6 +280,14 @@
     "prompt": "Name a movie with a one-word title.",
     "pack": "cinema",
     "totalDistinct": 4419,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-158-watch-brand.json",
+    "prompt": "Name a watch brand",
+    "pack": "daily",
+    "totalDistinct": 4047,
+    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -346,6 +396,14 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-159-actor-who-played-a-protagonist-in-a-movie-releas.json",
+    "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+    "pack": "cinema",
+    "totalDistinct": 2702,
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-128-volcano.json",
     "prompt": "Name a volcano.",
     "pack": "geography",
@@ -378,6 +436,14 @@
     "prompt": "Name an island.",
     "pack": "geography",
     "totalDistinct": 2501,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-160-country-singer.json",
+    "prompt": "Name a country singer.",
+    "pack": "words",
+    "totalDistinct": 2484,
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -451,6 +517,14 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-161-constellation.json",
+    "prompt": "Name a constellation.",
+    "pack": "science",
+    "totalDistinct": 1551,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-056-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
     "prompt": "Name a player who scored in a men's FIFA World Cup match.",
     "pack": "sports",
@@ -479,6 +553,14 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-162-nobel-prize-laureate.json",
+    "prompt": "Name a Nobel Prize laureate.",
+    "pack": "words",
+    "totalDistinct": 1213,
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-103-song-with-a-number-in-its-title.json",
     "prompt": "Name a song with a number in its title.",
     "pack": "words",
@@ -493,6 +575,14 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
+    "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+    "pack": "daily",
+    "totalDistinct": 1136,
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-105-soup.json",
     "prompt": "Name a soup.",
     "pack": "daily",
@@ -504,6 +594,14 @@
     "prompt": "Name a procedure you can get at the dentist",
     "pack": "science",
     "totalDistinct": 994,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-164-valley.json",
+    "prompt": "Name a valley.",
+    "pack": "geography",
+    "totalDistinct": 985,
+    "flare": "approved idea",
     "limitedScopeAtLimit": true
   },
   {
@@ -584,24 +682,45 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-110-dish-made-with-potatoes.json",
-    "prompt": "Name a dish made with potatoes.",
-    "pack": "daily",
-    "totalDistinct": 376,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-079-character-from-a-shakespeare-play.json",
-    "prompt": "Name a character from a Shakespeare play.",
+    "file": "v11-vetted-165-blues-musician.json",
+    "prompt": "Name a blues musician.",
     "pack": "words",
-    "totalDistinct": 337,
+    "totalDistinct": 379,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-111-type-of-sausage.json",
-    "prompt": "Name a type of sausage.",
+    "file": "v11-vetted-166-first-person-shooter-video-game.json",
+    "prompt": "Name a first-person shooter video game.",
+    "pack": "cinema",
+    "totalDistinct": 373,
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-167-virus.json",
+    "prompt": "Name a virus.",
     "pack": "daily",
-    "totalDistinct": 306,
+    "totalDistinct": 370,
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-168-historic-battlefield.json",
+    "prompt": "Name a historic battlefield.",
+    "pack": "geography",
+    "totalDistinct": 344,
+    "doubleChecked": true,
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-170-name-two-countries-that-share-a-land-border-like.json",
+    "prompt": "Name two countries that share a land border (like USA, Mexico)",
+    "pack": "geography",
+    "totalDistinct": 321,
+    "doubleChecked": true,
+    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -609,6 +728,7 @@
     "prompt": "Name a movie that won an Oscar.",
     "pack": "cinema",
     "totalDistinct": 50,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
@@ -616,6 +736,7 @@
     "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
     "pack": "geography",
     "totalDistinct": 46,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   }
 ]
