@@ -46,16 +46,18 @@
 `Ideas` → `Staging (0 answers)` → `Checking (1+ answers)` → `Dev` → `Prod`
 
 ### What the AI Agent MUST Do
-1. **ONLY work on `0`-answer questions in `staging/hourly-vetting/` (Staging).**
-   - Never touch questions that already have `>= 1` answers (those are in **Checking** for the owner).
+1. **Work on 5 Questions Per Run (Staging First → Checking Fallback):**
+   - First pick `0`-answer questions from **Staging** (`staging/hourly-vetting/` with `0` answers).
+   - **If Staging is empty** (or has fewer than 5 questions), fill the remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers that are NOT marked `"limitedScopeAtLimit": true`), sorted strictly from **least answers to most answers**, and expand them further!
    - Never touch `source/questions/`, `source/schedule.json`, or `revisions/` (**Prod is owner-only**).
-   - Process up to **20 questions per run**, sequentially, finishing each question completely before moving to the next.
+   - Process **5 questions per run**, sequentially, finishing each question thoroughly before moving to the next.
    - As soon as you write answers (`>= 1`) into a Staging file, it automatically moves to **Checking** in the Admin Board.
 2. **Read Owner Notes:** Check `staging/question_notes.json` for any note matching the question's `prompt` and follow its guidance.
-3. **Strict Scope Discipline (Quality > Quantity):**
+3. **Hundreds / Thousands of Answers Expected + Strict Scope Discipline:**
+   - **Hundreds to thousands of valid answers are expected** for open/broad questions — the bank should eventually reach **thousands of answers** per broad question so players can dive deep!
    - Research the true real-world scope of the question ("how many X exist?").
-   - **Fill the true scope, NEVER go over it with unrelated/bullshit answers.** A clean question with 40 accurate answers is far better than 2,000 polluted answers.
-   - If the question has a naturally limited scope and you reached its limit, set `"limitedScopeAtLimit": true`.
+   - **Fill the true scope deeply, NEVER pad with unrelated/bullshit answers.**
+   - Only stop early if you determine the question is genuinely a **limited scope** question (e.g., countries in Africa, chemical elements, NBA teams) — in that case, fill its true scope completely and set `"limitedScopeAtLimit": true`.
 4. **Preserve Flairs Across All Stages:**
    - NEVER strip `"flare"` (e.g. `"from krillion.io"`, `"user submitted"`, `"remake (0 ans)"`) or `"limitedScopeAtLimit"` when updating or moving a question file or rebuilding `_index.json`.
 5. **Global Player Familiarity, Niche Evaluation & Data-Analyst Rarity Curve:**
