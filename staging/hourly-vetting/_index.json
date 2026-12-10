@@ -1,5 +1,36 @@
 [
   {
+    "file": "remake-chemical-element.json",
+    "prompt": "Name a chemical element.",
+    "pack": "science",
+    "totalDistinct": 4096,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-rock-album-0094.json",
+    "prompt": "Name a rock album.",
+    "pack": "words",
+    "totalDistinct": 746,
+    "flare": "approved idea"
+  },
+  {
+    "file": "remake-dish-made-with-potatoes.json",
+    "prompt": "Name a dish made with potatoes.",
+    "pack": "daily",
+    "totalDistinct": 652,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-type-of-sausage.json",
+    "prompt": "Name a type of sausage.",
+    "pack": "daily",
+    "totalDistinct": 434,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "919-expand-19.json",
     "prompt": "Name a stew.",
     "pack": "daily",
@@ -16,6 +47,14 @@
     "prompt": "Name a professional wrestler who has competed in WWE.",
     "pack": "sports",
     "totalDistinct": 291
+  },
+  {
+    "file": "remake-character-from-a-shakespeare-play.json",
+    "prompt": "Name a character from a Shakespeare play.",
+    "pack": "words",
+    "totalDistinct": 269,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "178-v11-expansion-178.json",
@@ -225,44 +264,5 @@
     "prompt": "Name a galaxy or nebula.",
     "pack": "science",
     "totalDistinct": 45
-  },
-  {
-    "file": "approved-rock-album-0094.json",
-    "prompt": "Name a rock album.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "approved idea"
-  },
-  {
-    "file": "remake-character-from-a-shakespeare-play.json",
-    "prompt": "Name a character from a Shakespeare play.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-chemical-element.json",
-    "prompt": "Name a chemical element.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-dish-made-with-potatoes.json",
-    "prompt": "Name a dish made with potatoes.",
-    "pack": "daily",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-type-of-sausage.json",
-    "prompt": "Name a type of sausage.",
-    "pack": "daily",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
   }
 ]
