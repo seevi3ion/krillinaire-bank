@@ -570,6 +570,13 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-152-game-released-for-the-playstation-2.json",
+    "prompt": "Name a game released for the PlayStation 2.",
+    "pack": "cinema",
+    "totalDistinct": 522,
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-106-sandwich.json",
     "prompt": "Name a sandwich.",
     "pack": "daily",
@@ -598,38 +605,10 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-108-salad.json",
-    "prompt": "Name a salad.",
-    "pack": "daily",
-    "totalDistinct": 234,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-080-basketball-player-who-has-played-in-the-wnba.json",
-    "prompt": "Name a basketball player who has played in the WNBA.",
-    "pack": "sports",
-    "totalDistinct": 162,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-101-cat-breed.json",
-    "prompt": "Name a cat breed.",
-    "pack": "science",
-    "totalDistinct": 153,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-031-chemical-element.json",
-    "prompt": "Name a chemical element.",
-    "pack": "science",
-    "totalDistinct": 118,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-032-constellation.json",
-    "prompt": "Name a constellation.",
-    "pack": "science",
-    "totalDistinct": 88,
+    "file": "v11-vetted-151-movie-that-won-an-oscar.json",
+    "prompt": "Name a movie that won an Oscar.",
+    "pack": "cinema",
+    "totalDistinct": 50,
     "limitedScopeAtLimit": true
   },
   {

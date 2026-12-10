@@ -1,177 +1,45 @@
 [
   {
-    "file": "124-v11-expansion-124.json",
-    "prompt": "Name a war movie.",
+    "file": "krillion-io-2026-12-09-05.json",
+    "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+    "pack": "daily",
+    "totalDistinct": 13101,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-09-04.json",
+    "prompt": "Name a car model (like Honda Civic)",
+    "pack": "daily",
+    "totalDistinct": 8604,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-09-07.json",
+    "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+    "pack": "daily",
+    "totalDistinct": 7743,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-09-01.json",
+    "prompt": "Name a watch brand",
+    "pack": "daily",
+    "totalDistinct": 4047,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-09-03.json",
+    "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
     "pack": "cinema",
-    "totalDistinct": 3043
+    "totalDistinct": 2702,
+    "flare": "from krillion.io"
   },
   {
-    "file": "104-v11-expansion-104.json",
-    "prompt": "Name a museum.",
-    "pack": "geography",
-    "totalDistinct": 2604
-  },
-  {
-    "file": "122-v11-expansion-122.json",
-    "prompt": "Name a science fiction movie.",
-    "pack": "cinema",
-    "totalDistinct": 2568
-  },
-  {
-    "file": "100-v11-expansion-100.json",
-    "prompt": "Name a clothing brand.",
+    "file": "krillion-io-2026-12-09-06.json",
+    "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
     "pack": "daily",
-    "totalDistinct": 2155
-  },
-  {
-    "file": "121-v11-expansion-121.json",
-    "prompt": "Name a horror movie.",
-    "pack": "cinema",
-    "totalDistinct": 1962
-  },
-  {
-    "file": "108-v11-expansion-108.json",
-    "prompt": "Name a desert.",
-    "pack": "geography",
-    "totalDistinct": 1746
-  },
-  {
-    "file": "114-v11-expansion-114.json",
-    "prompt": "Name a nocturnal animal.",
-    "pack": "science",
-    "totalDistinct": 1103
-  },
-  {
-    "file": "102-v11-expansion-102.json",
-    "prompt": "Name a city in Europe.",
-    "pack": "geography",
-    "totalDistinct": 1090
-  },
-  {
-    "file": "119-v11-expansion-119.json",
-    "prompt": "Name a herbivorous animal.",
-    "pack": "science",
-    "totalDistinct": 895
-  },
-  {
-    "file": "109-v11-expansion-109.json",
-    "prompt": "Name a beach.",
-    "pack": "geography",
-    "totalDistinct": 803
-  },
-  {
-    "file": "151-v11-expansion-151.json",
-    "prompt": "Name a platform video game.",
-    "pack": "cinema",
-    "totalDistinct": 776
-  },
-  {
-    "file": "101-v11-expansion-101.json",
-    "prompt": "Name a city in the United States.",
-    "pack": "geography",
-    "totalDistinct": 768
-  },
-  {
-    "file": "945-expand-45.json",
-    "prompt": "Name a type of cake.",
-    "pack": "daily",
-    "totalDistinct": 732
-  },
-  {
-    "file": "302-idea-302.json",
-    "prompt": "Name a strait or channel.",
-    "pack": "geography",
-    "totalDistinct": 723
-  },
-  {
-    "file": "115-v11-expansion-115.json",
-    "prompt": "Name a carnivorous animal.",
-    "pack": "science",
-    "totalDistinct": 714
-  },
-  {
-    "file": "180-v11-expansion-180.json",
-    "prompt": "Name a space telescope.",
-    "pack": "daily",
-    "totalDistinct": 711
-  },
-  {
-    "file": "105-v11-expansion-105.json",
-    "prompt": "Name a stadium.",
-    "pack": "geography",
-    "totalDistinct": 696
-  },
-  {
-    "file": "303-idea-303.json",
-    "prompt": "Name a subway or metro station.",
-    "pack": "geography",
-    "totalDistinct": 677
-  },
-  {
-    "file": "183-v11-expansion-183.json",
-    "prompt": "Name a science fiction novel.",
-    "pack": "daily",
-    "totalDistinct": 605
-  },
-  {
-    "file": "188-v11-expansion-188.json",
-    "prompt": "Name a stage play.",
-    "pack": "daily",
-    "totalDistinct": 591
-  },
-  {
-    "file": "179-v11-expansion-179.json",
-    "prompt": "Name a human body part.",
-    "pack": "daily",
-    "totalDistinct": 551
-  },
-  {
-    "file": "197-v11-expansion-197.json",
-    "prompt": "Name a cruise ship.",
-    "pack": "daily",
-    "totalDistinct": 546
-  },
-  {
-    "file": "942-expand-42.json",
-    "prompt": "Name a state or province.",
-    "pack": "geography",
-    "totalDistinct": 529
-  },
-  {
-    "file": "155-v11-expansion-155.json",
-    "prompt": "Name a game released for the PlayStation 2.",
-    "pack": "cinema",
-    "totalDistinct": 522
-  },
-  {
-    "file": "113-v11-expansion-113.json",
-    "prompt": "Name a venomous animal.",
-    "pack": "science",
-    "totalDistinct": 492
-  },
-  {
-    "file": "915-expand-15.json",
-    "prompt": "Name a type of tea.",
-    "pack": "daily",
-    "totalDistinct": 461
-  },
-  {
-    "file": "158-v11-expansion-158.json",
-    "prompt": "Name a video game released in the 1990s.",
-    "pack": "cinema",
-    "totalDistinct": 458
-  },
-  {
-    "file": "200-v11-expansion-200.json",
-    "prompt": "Name a watch brand.",
-    "pack": "daily",
-    "totalDistinct": 451
-  },
-  {
-    "file": "123-v11-expansion-123.json",
-    "prompt": "Name a romantic comedy movie.",
-    "pack": "cinema",
-    "totalDistinct": 407
+    "totalDistinct": 1136,
+    "flare": "from krillion.io"
   },
   {
     "file": "941-expand-41.json",
@@ -208,6 +76,13 @@
     "prompt": "Name a snake.",
     "pack": "science",
     "totalDistinct": 330
+  },
+  {
+    "file": "krillion-io-2026-12-09-02.json",
+    "prompt": "Name two countries that share a land border (like USA, Mexico)",
+    "pack": "geography",
+    "totalDistinct": 321,
+    "flare": "from krillion.io"
   },
   {
     "file": "919-expand-19.json",
@@ -378,12 +253,6 @@
     "totalDistinct": 50
   },
   {
-    "file": "025-v11-expansion-025.json",
-    "prompt": "Name a movie that won an Oscar.",
-    "pack": "cinema",
-    "totalDistinct": 50
-  },
-  {
     "file": "026-v11-expansion-026.json",
     "prompt": "Name a superhero movie.",
     "pack": "cinema",
@@ -438,10 +307,105 @@
     "totalDistinct": 26
   },
   {
+    "file": "approved-country-music-singer-2003.json",
+    "prompt": "Name a country music singer.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-famous-poem-4320.json",
+    "prompt": "Name a famous poem.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-hip-hop-or-rap-album-8519.json",
+    "prompt": "Name a hip-hop or rap album.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-historic-battlefield-0961.json",
+    "prompt": "Name a historic battlefield.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-mountain-range-5519.json",
+    "prompt": "Name a mountain range.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-nobel-prize-laureate-6961.json",
+    "prompt": "Name a Nobel Prize laureate.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-rock-album-0094.json",
+    "prompt": "Name a rock album.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-town-or-city-in-australia-3755.json",
+    "prompt": "Name a town or city in Australia.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-valley-7441.json",
+    "prompt": "Name a valley.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "remake-cat-breed.json",
+    "prompt": "Name a cat breed.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-chemical-element.json",
+    "prompt": "Name a chemical element.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-constellation.json",
+    "prompt": "Name a constellation.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-country-singer.json",
     "prompt": "Name a country singer.",
     "pack": "words",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-salad.json",
+    "prompt": "Name a salad.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
   }
 ]
