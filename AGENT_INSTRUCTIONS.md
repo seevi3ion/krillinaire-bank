@@ -58,17 +58,14 @@
    - If the question has a naturally limited scope and you reached its limit, set `"limitedScopeAtLimit": true`.
 4. **Preserve Flairs Across All Stages:**
    - NEVER strip `"flare"` (e.g. `"from krillion.io"`, `"user submitted"`, `"remake (0 ans)"`) or `"limitedScopeAtLimit"` when updating or moving a question file or rebuilding `_index.json`.
-5. **Popularity Ranking (NEVER Alphabetical):**
-   - Rank answers from **most famous/obvious → most obscure** using real popularity signals (e.g., Wikipedia article byte length / pageviews, or `krillion.io` player popularity). Never assign rarities by A–Z order.
-6. **Forgiving Probability-Curve Rarity Distribution:**
-   - Tiers (most common → rarest): `plankton`, `tooclever`, `schooler`, `rare`, `deepcut`, `krillion`.
-   - Target curve:
-     - `plankton` (Common): ~12% (only the most obvious/simple answers)
-     - `tooclever`: ~22%
-     - `schooler` (curve peak): ~28%
-     - `rare`: ~24%
-     - `deepcut`: ~14%
-     - `krillion` (1-in-a-Krillion): **strictly 1 to 4 answers total**
+5. **Global Player Familiarity, Niche Evaluation & Data-Analyst Rarity Curve:**
+   - **Evaluate the Question Globally First:** Before assigning rarities, evaluate how likely a **regular person from anywhere in the world** (who plays Krillinaire) is to know an answer to this question, and roughly how many answers they would know.
+   - **Keep Niche Questions Very Rare:** If a question itself is niche (most global players barely know 1–2 answers), there should be a **very, very small number** of such niche questions in the bank, and its rarity curve must be extra forgiving (`plankton`/common `~6%`).
+   - **Data-Analyst `from krillion.io` Calibration:** Analyze the `from krillion.io` questions in the bank (which range from `~320` tight-scope answers to `13,100+` broad-scope answers) and calibrate the rarity spread to the question's total answer count:
+     - **Small/Tight Scope (`< 500` ans):** `plankton` ~8–10%, `tooclever` ~18–20%, `schooler` ~28–30%, `rare` ~26–28%, `deepcut` ~14–16%, `krillion` `1–2` answers.
+     - **Medium Scope (`500 – 4,000` ans):** `plankton` ~10%, `tooclever` ~20%, `schooler` ~28%, `rare` ~26%, `deepcut` ~16%, `krillion` `2–3` answers.
+     - **Broad Scope (`4,000+` ans):** `plankton` ~8–10%, `tooclever` ~20%, `schooler` ~28%, `rare` ~26%, `deepcut` ~16–18%, `krillion` `3–4` answers.
+   - **Probability-Curve Shape Rule:** If plotted on a bar/poll chart, the rarity spread MUST form a **probability curve** with **fewer Common (`plankton`) answers than Rare (`rare`) answers**, and **NEVER** assign rarities alphabetically (always rank by real global popularity — Wikipedia article length/pageviews or `krillion.io` player popularity).
 7. **Deduplicate & Rebuild Indexes:**
    - After modifying files, run `python scripts/dedupe_bank.py --fix` so no duplicate questions exist and both `_index.json` files are up to date.
 8. **Log Your Work:**
