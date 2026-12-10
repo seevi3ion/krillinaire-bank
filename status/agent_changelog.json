@@ -1,6 +1,112 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-10T06:00:56+02:00",
+      "processed": 14,
+      "autoPushedDev": 0,
+      "stagedNew": 12,
+      "items": [
+        {
+          "prompt": "Name a country music singer.",
+          "pack": "words",
+          "before": 0,
+          "after": 7053,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a famous poem.",
+          "pack": "words",
+          "before": 0,
+          "after": 103,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a hip-hop or rap album.",
+          "pack": "words",
+          "before": 0,
+          "after": 23,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a historic battlefield.",
+          "pack": "geography",
+          "before": 0,
+          "after": 344,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a mountain range.",
+          "pack": "geography",
+          "before": 0,
+          "after": 8138,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a Nobel Prize laureate.",
+          "pack": "words",
+          "before": 0,
+          "after": 1213,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a rock album.",
+          "pack": "words",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a town or city in Australia.",
+          "pack": "geography",
+          "before": 0,
+          "after": 7026,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a valley.",
+          "pack": "geography",
+          "before": 0,
+          "after": 985,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a cat breed.",
+          "pack": "science",
+          "before": 0,
+          "after": 130,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a chemical element.",
+          "pack": "science",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a constellation.",
+          "pack": "science",
+          "before": 0,
+          "after": 1551,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a country singer.",
+          "pack": "words",
+          "before": 0,
+          "after": 2484,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a salad.",
+          "pack": "daily",
+          "before": 0,
+          "after": 213,
+          "status": "staged"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-09T06:01:09+02:00",
       "processed": 20,
       "autoPushedDev": 0,
