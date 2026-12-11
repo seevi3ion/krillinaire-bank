@@ -28,6 +28,12 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "021-v11-expansion-021.json",
+    "prompt": "Name an animated TV series.",
+    "pack": "cinema",
+    "totalDistinct": 5439
+  },
+  {
     "file": "remake-chemical-element.json",
     "prompt": "Name a chemical element.",
     "pack": "science",
@@ -36,11 +42,29 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "022-v11-expansion-022.json",
+    "prompt": "Name a sitcom.",
+    "pack": "cinema",
+    "totalDistinct": 3351
+  },
+  {
     "file": "krillion-io-2026-12-10-07.json",
     "prompt": "Name a game you can play without any equipment",
     "pack": "daily",
     "totalDistinct": 2517,
     "flare": "from krillion.io"
+  },
+  {
+    "file": "023-v11-expansion-023.json",
+    "prompt": "Name a television game show.",
+    "pack": "cinema",
+    "totalDistinct": 1426
+  },
+  {
+    "file": "024-v11-expansion-024.json",
+    "prompt": "Name a movie based on a book.",
+    "pack": "cinema",
+    "totalDistinct": 943
   },
   {
     "file": "krillion-io-2026-12-10-03.json",
@@ -243,6 +267,12 @@
     "totalDistinct": 75
   },
   {
+    "file": "304-idea-304.json",
+    "prompt": "Name a galaxy or nebula.",
+    "pack": "science",
+    "totalDistinct": 62
+  },
+  {
     "file": "196-v11-expansion-196.json",
     "prompt": "Name a locomotive model.",
     "pack": "daily",
@@ -253,30 +283,6 @@
     "prompt": "Name an album with a one-word title.",
     "pack": "words",
     "totalDistinct": 52
-  },
-  {
-    "file": "021-v11-expansion-021.json",
-    "prompt": "Name an animated TV series.",
-    "pack": "cinema",
-    "totalDistinct": 50
-  },
-  {
-    "file": "022-v11-expansion-022.json",
-    "prompt": "Name a sitcom.",
-    "pack": "cinema",
-    "totalDistinct": 50
-  },
-  {
-    "file": "023-v11-expansion-023.json",
-    "prompt": "Name a television game show.",
-    "pack": "cinema",
-    "totalDistinct": 50
-  },
-  {
-    "file": "024-v11-expansion-024.json",
-    "prompt": "Name a movie based on a book.",
-    "pack": "cinema",
-    "totalDistinct": 50
   },
   {
     "file": "026-v11-expansion-026.json",
@@ -307,11 +313,5 @@
     "prompt": "Name a Marvel Comics character.",
     "pack": "cinema",
     "totalDistinct": 50
-  },
-  {
-    "file": "304-idea-304.json",
-    "prompt": "Name a galaxy or nebula.",
-    "pack": "science",
-    "totalDistinct": 45
   }
 ]
