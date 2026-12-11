@@ -1,131 +1,39 @@
 [
   {
-    "file": "krillion-io-2026-12-10-02.json",
-    "prompt": "Name a city that ends in O",
+    "file": "remake-city-in-china-or-russia-towns-count-too.json",
+    "prompt": "Name a city in China or Russia (towns count too)",
     "pack": "geography",
-    "totalDistinct": 20170,
-    "flare": "from krillion.io"
+    "totalDistinct": 3018,
+    "flare": "remake (0 ans)"
   },
   {
-    "file": "krillion-io-2026-12-10-06.json",
-    "prompt": "Name a field of science",
-    "pack": "science",
-    "totalDistinct": 8804,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-10-01.json",
-    "prompt": "Name a fizzy drink",
-    "pack": "daily",
-    "totalDistinct": 8650,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-10-04.json",
-    "prompt": "Name an East Asian food or drink",
-    "pack": "daily",
-    "totalDistinct": 7923,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "021-v11-expansion-021.json",
-    "prompt": "Name an animated TV series.",
-    "pack": "cinema",
-    "totalDistinct": 5439
-  },
-  {
-    "file": "remake-chemical-element.json",
-    "prompt": "Name a chemical element.",
-    "pack": "science",
-    "totalDistinct": 4096,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "022-v11-expansion-022.json",
-    "prompt": "Name a sitcom.",
-    "pack": "cinema",
-    "totalDistinct": 3351
-  },
-  {
-    "file": "krillion-io-2026-12-10-07.json",
-    "prompt": "Name a game you can play without any equipment",
-    "pack": "daily",
-    "totalDistinct": 2517,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "023-v11-expansion-023.json",
-    "prompt": "Name a television game show.",
-    "pack": "cinema",
-    "totalDistinct": 1426
-  },
-  {
-    "file": "024-v11-expansion-024.json",
-    "prompt": "Name a movie based on a book.",
-    "pack": "cinema",
-    "totalDistinct": 943
-  },
-  {
-    "file": "krillion-io-2026-12-10-03.json",
-    "prompt": "Name an electronic device you wear",
-    "pack": "daily",
-    "totalDistinct": 875,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "approved-rock-album-0094.json",
-    "prompt": "Name a rock album.",
-    "pack": "words",
-    "totalDistinct": 746,
-    "flare": "approved idea"
-  },
-  {
-    "file": "remake-dish-made-with-potatoes.json",
-    "prompt": "Name a dish made with potatoes.",
-    "pack": "daily",
-    "totalDistinct": 652,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "krillion-io-2026-12-10-05.json",
-    "prompt": "Name something you rub or wipe your body with to get clean",
-    "pack": "daily",
-    "totalDistinct": 568,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "remake-type-of-sausage.json",
-    "prompt": "Name a type of sausage.",
-    "pack": "daily",
-    "totalDistinct": 434,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "919-expand-19.json",
-    "prompt": "Name a stew.",
-    "pack": "daily",
-    "totalDistinct": 319
-  },
-  {
-    "file": "107-v11-expansion-107.json",
-    "prompt": "Name a city in Asia.",
-    "pack": "geography",
-    "totalDistinct": 297
-  },
-  {
-    "file": "169-v11-expansion-169.json",
-    "prompt": "Name a professional wrestler who has competed in WWE.",
+    "file": "remake-boxing-world-champion.json",
+    "prompt": "Name a boxing world champion.",
     "pack": "sports",
-    "totalDistinct": 291
+    "totalDistinct": 1901,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
   },
   {
-    "file": "remake-character-from-a-shakespeare-play.json",
-    "prompt": "Name a character from a Shakespeare play.",
+    "file": "remake-fictional-character-from-a-novel.json",
+    "prompt": "Name a fictional character from a novel.",
     "pack": "words",
-    "totalDistinct": 269,
+    "totalDistinct": 1867,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-fairy-tale.json",
+    "prompt": "Name a fairy tale.",
+    "pack": "words",
+    "totalDistinct": 757,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-astronaut-who-has-traveled-into-space.json",
+    "prompt": "Name an astronaut who has traveled into space.",
+    "pack": "science",
+    "totalDistinct": 748,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
@@ -313,5 +221,104 @@
     "prompt": "Name a Marvel Comics character.",
     "pack": "cinema",
     "totalDistinct": 50
+  },
+  {
+    "file": "remake-formula-1-grand-prix-driver.json",
+    "prompt": "Name a Formula 1 Grand Prix driver.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-freshwater-fish.json",
+    "prompt": "Name a freshwater fish.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-horse-breed.json",
+    "prompt": "Name a horse breed.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-lego-set.json",
+    "prompt": "Name a LEGO set.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-manga-series.json",
+    "prompt": "Name a manga series.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-musical-duo.json",
+    "prompt": "Name a musical duo.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-procedure-you-can-get-at-the-dentist.json",
+    "prompt": "Name a procedure you can get at the dentist",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-programming-language-or-a-fictional-language.json",
+    "prompt": "Name a programming language or a fictional language",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-rice-dish.json",
+    "prompt": "Name a rice dish.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-sandwich.json",
+    "prompt": "Name a sandwich.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-soup.json",
+    "prompt": "Name a soup.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-type-of-candy.json",
+    "prompt": "Name a type of candy.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-valley.json",
+    "prompt": "Name a valley.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
   }
 ]

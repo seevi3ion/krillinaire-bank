@@ -1,6 +1,51 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-11T19:10:44+02:00",
+      "processed": 5,
+      "autoPushedDev": 0,
+      "stagedNew": 5,
+      "newUnapprovedIdeasAdded": 10,
+      "items": [
+        {
+          "prompt": "Name an astronaut who has traveled into space.",
+          "pack": "science",
+          "before": 0,
+          "after": 748,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a boxing world champion.",
+          "pack": "sports",
+          "before": 0,
+          "after": 1901,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "pack": "geography",
+          "before": 0,
+          "after": 3018,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a fairy tale.",
+          "pack": "words",
+          "before": 0,
+          "after": 757,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a fictional character from a novel.",
+          "pack": "words",
+          "before": 0,
+          "after": 1867,
+          "status": "staged"
+        }
+      ],
+      "validationNote": "Both indexes rebuilt. One pre-existing duplicate prompt remains in Dev (FIFA World Cup player, questions 156 and 169)."
+    },
+    {
       "timestamp": "2026-12-11T06:00:59+02:00",
       "processed": 5,
       "autoPushedDev": 0,

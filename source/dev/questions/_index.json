@@ -14,47 +14,18 @@
     "doubleChecked": true
   },
   {
+    "file": "v11-vetted-171-city-that-ends-in-o.json",
+    "prompt": "Name a city that ends in O",
+    "pack": "geography",
+    "totalDistinct": 20170,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "v11-vetted-060-baseball-player-who-has-played-in-mlb.json",
     "prompt": "Name a baseball player who has played in MLB.",
     "pack": "sports",
     "totalDistinct": 20009,
     "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-134-city-in-china-or-russia-towns-count-too.json",
-    "prompt": "Name a city in China or Russia (towns count too)",
-    "pack": "geography",
-    "totalDistinct": 16972
-  },
-  {
-    "file": "v11-vetted-085-manga-series.json",
-    "prompt": "Name a manga series.",
-    "pack": "words",
-    "totalDistinct": 16922
-  },
-  {
-    "file": "v11-vetted-086-fictional-character-from-a-novel.json",
-    "prompt": "Name a fictional character from a novel.",
-    "pack": "words",
-    "totalDistinct": 16548
-  },
-  {
-    "file": "v11-vetted-082-freshwater-fish.json",
-    "prompt": "Name a freshwater fish.",
-    "pack": "science",
-    "totalDistinct": 15941
-  },
-  {
-    "file": "v11-vetted-061-lego-set.json",
-    "prompt": "Name a LEGO set.",
-    "pack": "daily",
-    "totalDistinct": 14705
-  },
-  {
-    "file": "v11-vetted-143-type-of-candy.json",
-    "prompt": "Name a type of candy.",
-    "pack": "daily",
-    "totalDistinct": 14411
   },
   {
     "file": "v11-vetted-083-spider.json",
@@ -118,17 +89,25 @@
     "totalDistinct": 9014
   },
   {
+    "file": "v11-vetted-172-field-of-science.json",
+    "prompt": "Name a field of science",
+    "pack": "science",
+    "totalDistinct": 8804,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "v11-vetted-173-fizzy-drink.json",
+    "prompt": "Name a fizzy drink",
+    "pack": "daily",
+    "totalDistinct": 8650,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "v11-vetted-154-car-model-like-honda-civic.json",
     "prompt": "Name a car model (like Honda Civic)",
     "pack": "daily",
     "totalDistinct": 8604,
     "flare": "from krillion.io"
-  },
-  {
-    "file": "v11-vetted-144-programming-language-or-a-fictional-language.json",
-    "prompt": "Name a programming language or a fictional language",
-    "pack": "daily",
-    "totalDistinct": 8422
   },
   {
     "file": "v11-vetted-115-playable-character-in-a-video-game.json",
@@ -539,6 +518,13 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-177-television-game-show.json",
+    "prompt": "Name a television game show.",
+    "pack": "cinema",
+    "totalDistinct": 1426,
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-141-national-park.json",
     "prompt": "Name a national park.",
     "pack": "geography",
@@ -579,57 +565,23 @@
     "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
     "pack": "daily",
     "totalDistinct": 1136,
+    "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-105-soup.json",
-    "prompt": "Name a soup.",
+    "file": "v11-vetted-176-movie-based-on-a-book.json",
+    "prompt": "Name a movie based on a book.",
+    "pack": "cinema",
+    "totalDistinct": 943,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-174-electronic-device-you-wear.json",
+    "prompt": "Name an electronic device you wear",
     "pack": "daily",
-    "totalDistinct": 1045,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-142-procedure-you-can-get-at-the-dentist.json",
-    "prompt": "Name a procedure you can get at the dentist",
-    "pack": "science",
-    "totalDistinct": 994,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-164-valley.json",
-    "prompt": "Name a valley.",
-    "pack": "geography",
-    "totalDistinct": 985,
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-122-astronaut-who-has-traveled-into-space.json",
-    "prompt": "Name an astronaut who has traveled into space.",
-    "pack": "science",
-    "totalDistinct": 951,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-076-boxing-world-champion.json",
-    "prompt": "Name a boxing world champion.",
-    "pack": "sports",
-    "totalDistinct": 873,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-077-fairy-tale.json",
-    "prompt": "Name a fairy tale.",
-    "pack": "words",
-    "totalDistinct": 870,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-057-formula-1-grand-prix-driver.json",
-    "prompt": "Name a Formula 1 Grand Prix driver.",
-    "pack": "sports",
-    "totalDistinct": 860,
+    "totalDistinct": 875,
+    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -637,20 +589,15 @@
     "prompt": "Name a TV channel for kids",
     "pack": "daily",
     "totalDistinct": 839,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-102-musical-duo.json",
-    "prompt": "Name a musical duo.",
-    "pack": "words",
-    "totalDistinct": 774,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-109-rice-dish.json",
-    "prompt": "Name a rice dish.",
+    "file": "v11-vetted-175-dish-made-with-potatoes.json",
+    "prompt": "Name a dish made with potatoes.",
     "pack": "daily",
-    "totalDistinct": 749,
+    "totalDistinct": 652,
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -658,13 +605,7 @@
     "prompt": "Name a type of cookie.",
     "pack": "daily",
     "totalDistinct": 605,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-078-horse-breed.json",
-    "prompt": "Name a horse breed.",
-    "pack": "science",
-    "totalDistinct": 564,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
@@ -672,13 +613,16 @@
     "prompt": "Name a game released for the PlayStation 2.",
     "pack": "cinema",
     "totalDistinct": 522,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-106-sandwich.json",
-    "prompt": "Name a sandwich.",
+    "file": "v11-vetted-178-type-of-sausage.json",
+    "prompt": "Name a type of sausage.",
     "pack": "daily",
-    "totalDistinct": 429,
+    "totalDistinct": 434,
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -721,6 +665,22 @@
     "totalDistinct": 321,
     "doubleChecked": true,
     "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-179-stew.json",
+    "prompt": "Name a stew.",
+    "pack": "daily",
+    "totalDistinct": 319,
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-180-professional-wrestler-who-has-competed-in-wwe.json",
+    "prompt": "Name a professional wrestler who has competed in WWE.",
+    "pack": "sports",
+    "totalDistinct": 291,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
