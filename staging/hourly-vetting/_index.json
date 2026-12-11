@@ -21,12 +21,40 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-national-park.json",
+    "prompt": "Name a national park.",
+    "pack": "geography",
+    "totalDistinct": 2097,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-lake.json",
+    "prompt": "Name a lake.",
+    "pack": "geography",
+    "totalDistinct": 1793,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-island.json",
+    "prompt": "Name an island.",
+    "pack": "geography",
+    "totalDistinct": 1730,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-formula-1-grand-prix-driver.json",
     "prompt": "Name a Formula 1 Grand Prix driver.",
     "pack": "sports",
     "totalDistinct": 690,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-musical-performed-on-broadway.json",
+    "prompt": "Name a musical performed on Broadway.",
+    "pack": "words",
+    "totalDistinct": 644,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-game-released-for-the-nintendo-ds.json",
@@ -40,6 +68,13 @@
     "prompt": "Name a figure from Greek mythology.",
     "pack": "words",
     "totalDistinct": 525,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-historical-person-depicted-on-a-banknote.json",
+    "prompt": "Name a historical person depicted on a banknote.",
+    "pack": "words",
+    "totalDistinct": 514,
     "flare": "remake (0 ans)"
   },
   {
@@ -257,47 +292,12 @@
     "totalDistinct": 50
   },
   {
-    "file": "remake-historical-person-depicted-on-a-banknote.json",
-    "prompt": "Name a historical person depicted on a banknote.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-island.json",
-    "prompt": "Name an island.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-lake.json",
-    "prompt": "Name a lake.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-musical-duo.json",
     "prompt": "Name a musical duo.",
     "pack": "words",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-musical-performed-on-broadway.json",
-    "prompt": "Name a musical performed on Broadway.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-national-park.json",
-    "prompt": "Name a national park.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-non-alcoholic-drink.json",

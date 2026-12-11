@@ -1,6 +1,51 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-11T22:14:16+02:00",
+      "processed": 5,
+      "autoPushedDev": 0,
+      "stagedNew": 5,
+      "newUnapprovedIdeasAdded": 10,
+      "items": [
+        {
+          "prompt": "Name a historical person depicted on a banknote.",
+          "pack": "words",
+          "before": 0,
+          "after": 514,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name an island.",
+          "pack": "geography",
+          "before": 0,
+          "after": 1730,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a lake.",
+          "pack": "geography",
+          "before": 0,
+          "after": 1793,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a musical performed on Broadway.",
+          "pack": "words",
+          "before": 0,
+          "after": 644,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a national park.",
+          "pack": "geography",
+          "before": 0,
+          "after": 2097,
+          "status": "staged"
+        }
+      ],
+      "validationNote": "Manual single run, independent of schedules. Source lists consulted (world banknotes, NASA lakes, country island/lake lists, IBDB, national park listings); individual obscure entries and measured popularity still require review. Rankings are editorial/global-recognition estimates, not verified pageviews. Banks not exhaustive; no new limited-scope flags. Skipped zero-answer musical-duo file carrying a pre-existing limitedScopeAtLimit flag. Exact Python command unavailable: local GitHub DNS blocked; recreated index/dedupe behavior against current index metadata and tree listing; pre-existing Dev duplicate left unchanged."
+    },
+    {
       "timestamp": "2026-12-11T21:31:00+02:00",
       "processed": 5,
       "autoPushedDev": 0,
