@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-11T15:20:00+02:00",
+  "tasks": {
+    "daily_7_dev_to_prod": {
+      "name": "Daily 7 Dev → Prod Publisher",
+      "windowsTask": "Krillinaire-Daily-7-Dev-To-Prod",
+      "script": "scripts/daily_promote_7_to_prod.py",
+      "schedule": "Daily",
+      "enabled": false,
+      "runNow": false,
+      "lastRun": ""
+    },
+    "daily_krillion_io_sync": {
+      "name": "Daily Krillion.io Sync (0 Tokens)",
+      "windowsTask": "Krillinaire-Daily-KrillionIO-Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "schedule": "Daily at 05:00 AM",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": ""
+    },
+    "daily_agent_pipeline": {
+      "name": "Autonomous 5-Q Agent Pipeline",
+      "windowsTask": "Antigravity-Cron-0600",
+      "script": "run_2h_batch.py",
+      "schedule": "Daily at 06:00 AM",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": ""
+    },
+    "dedupe_bank": {
+      "name": "Bank Dedupe & Index Rebuild",
+      "windowsTask": "",
+      "script": "scripts/dedupe_bank.py --fix",
+      "schedule": "On Demand",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": ""
+    }
+  }
+}
