@@ -1,5 +1,44 @@
 [
   {
+    "file": "v11-vetted-184-city-in-china-or-russia-towns-count-too.json",
+    "id": "v11-vetted-184-city-in-china-or-russia-towns-count-too",
+    "pack": "geography",
+    "prompt": "Name a city in China or Russia (towns count too)",
+    "totalDistinct": 3018,
+    "flare": "remake (0 ans)",
+    "doubleChecked": true
+  },
+  {
+    "file": "v11-vetted-183-boxing-world-champion.json",
+    "id": "v11-vetted-183-boxing-world-champion",
+    "pack": "sports",
+    "prompt": "Name a boxing world champion.",
+    "totalDistinct": 1901,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true,
+    "doubleChecked": true
+  },
+  {
+    "file": "v11-vetted-182-fairy-tale.json",
+    "id": "v11-vetted-182-fairy-tale",
+    "pack": "words",
+    "prompt": "Name a fairy tale.",
+    "totalDistinct": 757,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true,
+    "doubleChecked": true
+  },
+  {
+    "file": "v11-vetted-181-astronaut-who-has-traveled-into-space.json",
+    "id": "v11-vetted-181-astronaut-who-has-traveled-into-space",
+    "pack": "science",
+    "prompt": "Name an astronaut who has traveled into space.",
+    "totalDistinct": 748,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true,
+    "doubleChecked": true
+  },
+  {
     "file": "v11-vetted-059-soccer-club.json",
     "prompt": "Name a soccer club.",
     "pack": "sports",
