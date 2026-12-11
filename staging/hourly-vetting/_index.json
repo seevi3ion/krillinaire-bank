@@ -29,12 +29,33 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-game-released-for-the-nintendo-ds.json",
+    "prompt": "Name a game released for the Nintendo DS.",
+    "pack": "cinema",
+    "totalDistinct": 581,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-figure-from-greek-mythology.json",
+    "prompt": "Name a figure from Greek mythology.",
+    "pack": "words",
+    "totalDistinct": 525,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-horse-breed.json",
     "prompt": "Name a horse breed.",
     "pack": "science",
     "totalDistinct": 420,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-fighting-video-game.json",
+    "prompt": "Name a fighting video game.",
+    "pack": "cinema",
+    "totalDistinct": 292,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "178-v11-expansion-178.json",
@@ -91,6 +112,20 @@
     "prompt": "Name a professional sports league.",
     "pack": "sports",
     "totalDistinct": 176
+  },
+  {
+    "file": "remake-area-of-law-a-lawyer-can-specialize-in.json",
+    "prompt": "Name an area of law a lawyer can specialize in",
+    "pack": "daily",
+    "totalDistinct": 165,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-herb-or-spice-used-in-cooking.json",
+    "prompt": "Name a herb or spice used in cooking.",
+    "pack": "daily",
+    "totalDistinct": 161,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "307-idea-307.json",
@@ -220,41 +255,6 @@
     "prompt": "Name a Marvel Comics character.",
     "pack": "cinema",
     "totalDistinct": 50
-  },
-  {
-    "file": "remake-area-of-law-a-lawyer-can-specialize-in.json",
-    "prompt": "Name an area of law a lawyer can specialize in",
-    "pack": "daily",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-fighting-video-game.json",
-    "prompt": "Name a fighting video game.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-figure-from-greek-mythology.json",
-    "prompt": "Name a figure from Greek mythology.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-game-released-for-the-nintendo-ds.json",
-    "prompt": "Name a game released for the Nintendo DS.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-herb-or-spice-used-in-cooking.json",
-    "prompt": "Name a herb or spice used in cooking.",
-    "pack": "daily",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-historical-person-depicted-on-a-banknote.json",
