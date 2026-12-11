@@ -1,11 +1,53 @@
 [
   {
+    "file": "krillion-io-2026-12-10-02.json",
+    "prompt": "Name a city that ends in O",
+    "pack": "geography",
+    "totalDistinct": 20170,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-10-06.json",
+    "prompt": "Name a field of science",
+    "pack": "science",
+    "totalDistinct": 8804,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-10-01.json",
+    "prompt": "Name a fizzy drink",
+    "pack": "daily",
+    "totalDistinct": 8650,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-10-04.json",
+    "prompt": "Name an East Asian food or drink",
+    "pack": "daily",
+    "totalDistinct": 7923,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "remake-chemical-element.json",
     "prompt": "Name a chemical element.",
     "pack": "science",
     "totalDistinct": 4096,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-10-07.json",
+    "prompt": "Name a game you can play without any equipment",
+    "pack": "daily",
+    "totalDistinct": 2517,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-10-03.json",
+    "prompt": "Name an electronic device you wear",
+    "pack": "daily",
+    "totalDistinct": 875,
+    "flare": "from krillion.io"
   },
   {
     "file": "approved-rock-album-0094.json",
@@ -21,6 +63,13 @@
     "totalDistinct": 652,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-10-05.json",
+    "prompt": "Name something you rub or wipe your body with to get clean",
+    "pack": "daily",
+    "totalDistinct": 568,
+    "flare": "from krillion.io"
   },
   {
     "file": "remake-type-of-sausage.json",
