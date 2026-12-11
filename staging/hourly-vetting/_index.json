@@ -1,39 +1,38 @@
 [
   {
-    "file": "remake-city-in-china-or-russia-towns-count-too.json",
-    "prompt": "Name a city in China or Russia (towns count too)",
-    "pack": "geography",
-    "totalDistinct": 3018,
+    "file": "remake-manga-series.json",
+    "prompt": "Name a manga series.",
+    "pack": "words",
+    "totalDistinct": 14000,
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-boxing-world-champion.json",
-    "prompt": "Name a boxing world champion.",
-    "pack": "sports",
-    "totalDistinct": 1901,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-fictional-character-from-a-novel.json",
-    "prompt": "Name a fictional character from a novel.",
-    "pack": "words",
-    "totalDistinct": 1867,
+    "file": "remake-lego-set.json",
+    "prompt": "Name a LEGO set.",
+    "pack": "daily",
+    "totalDistinct": 11419,
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-fairy-tale.json",
-    "prompt": "Name a fairy tale.",
-    "pack": "words",
-    "totalDistinct": 757,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-astronaut-who-has-traveled-into-space.json",
-    "prompt": "Name an astronaut who has traveled into space.",
+    "file": "remake-freshwater-fish.json",
+    "prompt": "Name a freshwater fish.",
     "pack": "science",
-    "totalDistinct": 748,
+    "totalDistinct": 7763,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-formula-1-grand-prix-driver.json",
+    "prompt": "Name a Formula 1 Grand Prix driver.",
+    "pack": "sports",
+    "totalDistinct": 690,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-horse-breed.json",
+    "prompt": "Name a horse breed.",
+    "pack": "science",
+    "totalDistinct": 420,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
@@ -223,39 +222,58 @@
     "totalDistinct": 50
   },
   {
-    "file": "remake-formula-1-grand-prix-driver.json",
-    "prompt": "Name a Formula 1 Grand Prix driver.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-freshwater-fish.json",
-    "prompt": "Name a freshwater fish.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-horse-breed.json",
-    "prompt": "Name a horse breed.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-lego-set.json",
-    "prompt": "Name a LEGO set.",
+    "file": "remake-area-of-law-a-lawyer-can-specialize-in.json",
+    "prompt": "Name an area of law a lawyer can specialize in",
     "pack": "daily",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-manga-series.json",
-    "prompt": "Name a manga series.",
+    "file": "remake-fighting-video-game.json",
+    "prompt": "Name a fighting video game.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-figure-from-greek-mythology.json",
+    "prompt": "Name a figure from Greek mythology.",
     "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-game-released-for-the-nintendo-ds.json",
+    "prompt": "Name a game released for the Nintendo DS.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-herb-or-spice-used-in-cooking.json",
+    "prompt": "Name a herb or spice used in cooking.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-historical-person-depicted-on-a-banknote.json",
+    "prompt": "Name a historical person depicted on a banknote.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-island.json",
+    "prompt": "Name an island.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-lake.json",
+    "prompt": "Name a lake.",
+    "pack": "geography",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -266,6 +284,34 @@
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-musical-performed-on-broadway.json",
+    "prompt": "Name a musical performed on Broadway.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-national-park.json",
+    "prompt": "Name a national park.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-non-alcoholic-drink.json",
+    "prompt": "Name a non-alcoholic drink.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
+    "prompt": "Name a player who scored in a men's FIFA World Cup match.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-procedure-you-can-get-at-the-dentist.json",
@@ -279,6 +325,20 @@
     "file": "remake-programming-language-or-a-fictional-language.json",
     "prompt": "Name a programming language or a fictional language",
     "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-puzzle-video-game.json",
+    "prompt": "Name a puzzle video game.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-racing-video-game.json",
+    "prompt": "Name a racing video game.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -299,6 +359,20 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-shark.json",
+    "prompt": "Name a shark.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-song-with-a-number-in-its-title.json",
+    "prompt": "Name a song with a number in its title.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-soup.json",
     "prompt": "Name a soup.",
     "pack": "daily",
@@ -307,9 +381,30 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-tv-show-that-has-a-movie-based-on-it.json",
+    "prompt": "Name a TV show that has a movie based on it",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-type-of-bread.json",
+    "prompt": "Name a type of bread.",
+    "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-type-of-candy.json",
     "prompt": "Name a type of candy.",
     "pack": "daily",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-unesco-world-heritage-site.json",
+    "prompt": "Name a UNESCO World Heritage Site.",
+    "pack": "geography",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -320,5 +415,12 @@
     "totalDistinct": 0,
     "flare": "approved idea",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-volcano.json",
+    "prompt": "Name a volcano.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
   }
 ]

@@ -1,44 +1,5 @@
 [
   {
-    "file": "v11-vetted-184-city-in-china-or-russia-towns-count-too.json",
-    "id": "v11-vetted-184-city-in-china-or-russia-towns-count-too",
-    "pack": "geography",
-    "prompt": "Name a city in China or Russia (towns count too)",
-    "totalDistinct": 3018,
-    "flare": "remake (0 ans)",
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-183-boxing-world-champion.json",
-    "id": "v11-vetted-183-boxing-world-champion",
-    "pack": "sports",
-    "prompt": "Name a boxing world champion.",
-    "totalDistinct": 1901,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-182-fairy-tale.json",
-    "id": "v11-vetted-182-fairy-tale",
-    "pack": "words",
-    "prompt": "Name a fairy tale.",
-    "totalDistinct": 757,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-181-astronaut-who-has-traveled-into-space.json",
-    "id": "v11-vetted-181-astronaut-who-has-traveled-into-space",
-    "pack": "science",
-    "prompt": "Name an astronaut who has traveled into space.",
-    "totalDistinct": 748,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
     "file": "v11-vetted-059-soccer-club.json",
     "prompt": "Name a soccer club.",
     "pack": "sports",
@@ -386,6 +347,15 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-184-city-in-china-or-russia-towns-count-too.json",
+    "prompt": "Name a city in China or Russia (towns count too)",
+    "pack": "geography",
+    "totalDistinct": 3018,
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-146-type-of-pepper.json",
     "prompt": "Name a type of pepper",
     "pack": "daily",
@@ -422,139 +392,21 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-128-volcano.json",
-    "prompt": "Name a volcano.",
-    "pack": "geography",
-    "totalDistinct": 2662,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-117-fighting-video-game.json",
-    "prompt": "Name a fighting video game.",
-    "pack": "cinema",
-    "totalDistinct": 2641,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-140-lake.json",
-    "prompt": "Name a lake.",
-    "pack": "geography",
-    "totalDistinct": 2567,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-104-musical-performed-on-broadway.json",
-    "prompt": "Name a musical performed on Broadway.",
-    "pack": "words",
-    "totalDistinct": 2524,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-127-island.json",
-    "prompt": "Name an island.",
-    "pack": "geography",
-    "totalDistinct": 2501,
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "v11-vetted-160-country-singer.json",
     "prompt": "Name a country singer.",
     "pack": "words",
     "totalDistinct": 2484,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-119-game-released-for-the-nintendo-ds.json",
-    "prompt": "Name a game released for the Nintendo DS.",
-    "pack": "cinema",
-    "totalDistinct": 2358,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-138-area-of-law-a-lawyer-can-specialize-in.json",
-    "prompt": "Name an area of law a lawyer can specialize in",
-    "pack": "daily",
-    "totalDistinct": 2136,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-113-non-alcoholic-drink.json",
-    "prompt": "Name a non-alcoholic drink.",
-    "pack": "daily",
-    "totalDistinct": 2121,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-139-tv-show-that-has-a-movie-based-on-it.json",
-    "prompt": "Name a TV show that has a movie based on it",
-    "pack": "cinema",
-    "totalDistinct": 2110,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-073-figure-from-greek-mythology.json",
-    "prompt": "Name a figure from Greek mythology.",
-    "pack": "words",
-    "totalDistinct": 2063,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-074-shark.json",
-    "prompt": "Name a shark.",
-    "pack": "science",
-    "totalDistinct": 2030,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-120-puzzle-video-game.json",
-    "prompt": "Name a puzzle video game.",
-    "pack": "cinema",
-    "totalDistinct": 2028,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-094-historical-person-depicted-on-a-banknote.json",
-    "prompt": "Name a historical person depicted on a banknote.",
-    "pack": "words",
-    "totalDistinct": 1853,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-116-racing-video-game.json",
-    "prompt": "Name a racing video game.",
-    "pack": "cinema",
-    "totalDistinct": 1680,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-112-herb-or-spice-used-in-cooking.json",
-    "prompt": "Name a herb or spice used in cooking.",
-    "pack": "daily",
-    "totalDistinct": 1570,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-161-constellation.json",
-    "prompt": "Name a constellation.",
-    "pack": "science",
-    "totalDistinct": 1551,
+    "doubleChecked": true,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-056-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
-    "prompt": "Name a player who scored in a men's FIFA World Cup match.",
+    "file": "v11-vetted-183-boxing-world-champion.json",
+    "prompt": "Name a boxing world champion.",
     "pack": "sports",
-    "totalDistinct": 1539,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-107-type-of-bread.json",
-    "prompt": "Name a type of bread.",
-    "pack": "daily",
-    "totalDistinct": 1463,
+    "totalDistinct": 1901,
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -562,21 +414,7 @@
     "prompt": "Name a television game show.",
     "pack": "cinema",
     "totalDistinct": 1426,
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-141-national-park.json",
-    "prompt": "Name a national park.",
-    "pack": "geography",
-    "totalDistinct": 1352,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-055-unesco-world-heritage-site.json",
-    "prompt": "Name a UNESCO World Heritage Site.",
-    "pack": "geography",
-    "totalDistinct": 1273,
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
@@ -584,15 +422,8 @@
     "prompt": "Name a Nobel Prize laureate.",
     "pack": "words",
     "totalDistinct": 1213,
+    "doubleChecked": true,
     "flare": "approved idea",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-103-song-with-a-number-in-its-title.json",
-    "prompt": "Name a song with a number in its title.",
-    "pack": "words",
-    "totalDistinct": 1173,
     "limitedScopeAtLimit": true
   },
   {
@@ -600,8 +431,8 @@
     "prompt": "Name a newspaper comic strip.",
     "pack": "words",
     "totalDistinct": 1155,
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
@@ -617,17 +448,17 @@
     "prompt": "Name a movie based on a book.",
     "pack": "cinema",
     "totalDistinct": 943,
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-174-electronic-device-you-wear.json",
     "prompt": "Name an electronic device you wear",
     "pack": "daily",
     "totalDistinct": 875,
+    "doubleChecked": true,
     "flare": "from krillion.io",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-148-tv-channel-for-kids.json",
@@ -638,13 +469,31 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-182-fairy-tale.json",
+    "prompt": "Name a fairy tale.",
+    "pack": "words",
+    "totalDistinct": 757,
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-181-astronaut-who-has-traveled-into-space.json",
+    "prompt": "Name an astronaut who has traveled into space.",
+    "pack": "science",
+    "totalDistinct": 748,
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-175-dish-made-with-potatoes.json",
     "prompt": "Name a dish made with potatoes.",
     "pack": "daily",
     "totalDistinct": 652,
+    "doubleChecked": true,
     "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-114-type-of-cookie.json",
