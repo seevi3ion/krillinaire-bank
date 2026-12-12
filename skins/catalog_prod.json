@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-11T23:05:28.989Z",
+  "version": 14,
+  "updatedAt": "2026-12-12T13:18:40.050Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -26,8 +26,8 @@
       "id": "krill-phantom",
       "name": "Phantom Krill",
       "subtitle": "14-day streak or 240 Pearls",
-      "rarity": "rare",
-      "price": 300,
+      "rarity": "epic",
+      "price": 550,
       "file": "krill-phantom.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-phantom.png",
       "bundled": true
@@ -50,26 +50,6 @@
       "price": 900,
       "file": "krill-magma.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-magma.png",
-      "bundled": true
-    },
-    {
-      "id": "neon-cuttlefish",
-      "name": "Neon Cuttlefish",
-      "subtitle": "Electric violet cuttlefish",
-      "rarity": "rare",
-      "price": 300,
-      "file": "neon-cuttlefish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/neon-cuttlefish.png",
-      "bundled": true
-    },
-    {
-      "id": "cyber-jellyfish",
-      "name": "Cyber Jellyfish",
-      "subtitle": "Neon bio-synth jelly ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ· Exclusive",
-      "rarity": "rare",
-      "price": 300,
-      "file": "cyber-jellyfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/cyber-jellyfish.png",
       "bundled": true
     },
     {
@@ -100,16 +80,6 @@
       "price": 900,
       "file": "mecha-lobster.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/mecha-lobster.png",
-      "bundled": true
-    },
-    {
-      "id": "celestial-oarfish-sovereign",
-      "name": "Celestial Oarfish Sovereign",
-      "subtitle": "Regal ribbon-like giant oarfish draped in starlight scales & crimson crest",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-celestial-oarfish-sovereign.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-celestial-oarfish-sovereign.png",
       "bundled": true
     },
     {
@@ -153,16 +123,6 @@
       "bundled": true
     },
     {
-      "id": "charybdis-whirlpool-maw",
-      "name": "Charybdis Whirlpool Maw",
-      "subtitle": "Monstrous spiral-toothed abyssal vortex beast crackling with cyan energy",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-charybdis-whirlpool-maw.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-charybdis-whirlpool-maw.png",
-      "bundled": true
-    },
-    {
       "id": "cyber-sawfish",
       "name": "Cyber Sawfish",
       "subtitle": "Sleek armored sawfish with a laser-edged neon blue chainsaw rostrum",
@@ -203,16 +163,6 @@
       "bundled": true
     },
     {
-      "id": "lightning-moray",
-      "name": "Lightning Moray",
-      "subtitle": "Snarling dark-indigo moray eel crackling with bright electricity",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-lightning-moray.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-lightning-moray.png",
-      "bundled": true
-    },
-    {
       "id": "venomous-blue-ringed-octopus",
       "name": "Venomous Blue-Ringed Octopus",
       "subtitle": "Golden octopus covered in pulsating neon electric-blue warning rings",
@@ -240,16 +190,6 @@
       "price": 550,
       "file": "skin-samurai-swordfish.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-samurai-swordfish.png",
-      "bundled": true
-    },
-    {
-      "id": "sunken-diver-helmet-hermit",
-      "name": "Sunken Diver Helmet Hermit",
-      "subtitle": "Giant hermit crab inside a haunted brass deep-sea diving helmet",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-sunken-diver-helmet-hermit.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-sunken-diver-helmet-hermit.png",
       "bundled": true
     },
     {
@@ -340,16 +280,6 @@
       "price": 900,
       "file": "skin-cobalt-sunfish.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cobalt-sunfish.png",
-      "bundled": true
-    },
-    {
-      "id": "golden-puffer-king",
-      "name": "Golden Puffer King",
-      "subtitle": "Regal golden-armored pufferfish wearing a jeweled coral crown",
-      "rarity": "legendary",
-      "price": 900,
-      "file": "skin-golden-puffer-king.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-golden-puffer-king.png",
       "bundled": true
     },
     {
