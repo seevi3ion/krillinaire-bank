@@ -22,7 +22,7 @@ SCHEDULE_PATH = SOURCE / "schedule.json"
 LATEST_PATH = REPO / "latest.json"
 
 TIER_ORDER = {"plankton": 0, "tooclever": 1, "schooler": 2, "rare": 3, "deepcut": 4, "krillion": 5}
-VALID_PACKS = {"daily", "words", "cinema", "geography", "science", "sports"}
+VALID_PACKS = {"cinema", "geography", "science", "sports", "words", "food", "brands", "history", "music", "gaming"}
 
 
 def normalize(text: str) -> str:
@@ -238,9 +238,9 @@ def main() -> int:
             "aliasOwners": alias_owners,
         })
 
-        pack = src.get("pack", "daily")
+        pack = src.get("pack") or src.get("themeId")
         if pack not in VALID_PACKS:
-            pack = "daily"
+            raise RuntimeError(f"Question {qid} has invalid category: {pack!r}")
         theme_id = re.sub(r"[^a-z-]", "-", str(src.get("themeId") or pack).lower()).strip("-") or pack
         if not re.match(r"^[a-z][a-z-]*$", theme_id):
             theme_id = pack

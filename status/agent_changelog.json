@@ -1,6 +1,105 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-12T01:56:27.821Z",
+      "processed": 20,
+      "autoPushedDev": 0,
+      "stagedNew": 0,
+      "summary": "Corrected live production categories in immutable bank-6: 18 of 20 published questions updated; all answer payloads, identity fields, counts and schedules preserved. Publisher now accepts exactly the ten owner categories and rejects invalid daily categories.",
+      "items": [
+        {
+          "prompt": "Name a video game franchise.",
+          "pack": "gaming",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a breakfast food.",
+          "pack": "food",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name an African country.",
+          "pack": "geography",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a bird.",
+          "pack": "science",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a Batman villain.",
+          "pack": "cinema",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a cheese.",
+          "pack": "food",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a percussion instrument.",
+          "pack": "music",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a flower.",
+          "pack": "science",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a card game.",
+          "pack": "gaming",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a Disney animated movie.",
+          "pack": "cinema",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a fruit.",
+          "pack": "food",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a European country.",
+          "pack": "geography",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a musical instrument.",
+          "pack": "music",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a superhero.",
+          "pack": "cinema",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a dog breed.",
+          "pack": "science",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a type of pasta.",
+          "pack": "food",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a planet or moon in our solar system.",
+          "pack": "science",
+          "status": "production category corrected"
+        },
+        {
+          "prompt": "Name a board game.",
+          "pack": "gaming",
+          "status": "production category corrected"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-12T01:42:19.386769+00:00",
       "processed": 93,
       "autoPushedDev": 0,
