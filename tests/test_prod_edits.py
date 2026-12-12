@@ -71,6 +71,12 @@ class ProdEditTests(unittest.TestCase):
     def test_published_request_is_idempotent(self):
         req=self.request('edit');path=self.root/'source/admin_requests/once.json';path.parent.mkdir();path.write_bytes(mod.encode(req));mod.process(self.root,path);mod.process(self.root,path)
         self.assertEqual(mod.read(self.root/'latest.json')['revision'],2);self.assertFalse((self.root/'revisions/bank-3').exists())
+    def test_added_answers_get_unique_persistent_ids(self):
+        req=self.request('edit');raw=req['changes'][0]['question'];raw['answers'].append({'text':'New answer','aliases':[],'tier':'plankton'});raw['answers'][0]['id']='q1-admin-0'
+        writes,_,_=mod.plan(self.root,req);saved=json.loads(writes[self.root/'source/questions/q1.json']);ids=[a['id'] for a in saved['answers']];self.assertEqual(len(ids),len(set(ids)));self.assertTrue(saved['answers'][-1]['id'].startswith('q1-admin-'))
+    def test_duplicate_answer_ids_are_rejected(self):
+        req=self.request('edit');raw=req['changes'][0]['question'];raw['answers'][1]['id']=raw['answers'][0]['id']
+        with self.assertRaisesRegex(ValueError,'Answer IDs'):mod.plan(self.root,req)
     def test_theme_number_collisions_are_resolved_without_changing_identities(self):
         req=self.request('edit');req['changes'][0]['question']['themeNumber']=2;writes,_,_=mod.plan(self.root,req);new=self.new_manifest(writes);keys=[(q['themeId'],q['themeNumber']) for q in new['questions']+new['archiveQuestions']];self.assertEqual(len(keys),len(set(keys)))
 

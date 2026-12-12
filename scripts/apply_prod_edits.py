@@ -67,12 +67,15 @@ def validate_question(raw,qid,old=None,publish=True):
     if type(raw.get('creationNumber')) is not int or raw['creationNumber']<1: raise ValueError('Missing creation number')
     ans=raw.get('answers')
     if not isinstance(ans,list) or (publish and len(ans)<21): raise ValueError('Prod needs at least 21 answers')
-    seen=set()
+    seen=set(); answer_ids=set()
     for a in ans:
         if not isinstance(a,dict) or not isinstance(a.get('text'),str) or not a['text'].strip(): raise ValueError('Every answer needs text')
         key=a['text'].strip().casefold()
         if key in seen: raise ValueError(f'Duplicate answer: {a["text"]}')
         seen.add(key)
+        if 'id' in a:
+            if not isinstance(a['id'],str) or not a['id'] or a['id'] in answer_ids: raise ValueError('Answer IDs must be unique nonempty strings')
+            answer_ids.add(a['id'])
         if 'score' in a and (not isinstance(a['score'],(int,float)) or not math.isfinite(a['score'])): raise ValueError('Answer scores must be finite numbers')
         if a.get('tier') not in TIERS: raise ValueError(f'Invalid rarity: {a["text"]}')
         if not isinstance(a.get('aliases',[]),list) or any(not isinstance(x,str) for x in a.get('aliases',[])):
@@ -83,7 +86,13 @@ def compile_question(raw,old,revision_dir,writes):
     q.setdefault('historyKey',q['id']);q.setdefault('themeNumber',1);q.setdefault('themeId',q['pack'])
     answers=sorted(raw['answers'],key=lambda a:TIERS.index(a['tier']))
     rows=[];tiers={};special={};clever=[];counts={t:0 for t in TIERS};claims={}
+    answer_ids={a['id'] for a in answers if a.get('id')}
     for i,a in enumerate(answers):
+        if not a.get('id'):
+            suffix=i; candidate=f'{q["id"]}-admin-{suffix}'
+            while candidate in answer_ids:
+                suffix+=1; candidate=f'{q["id"]}-admin-{suffix}'
+            a['id']=candidate; answer_ids.add(candidate)
         rows.append([a.get('id') or f'{q["id"]}-{i}',a['text'],a.get('aliases',[]),a.get('source',raw.get('source','https://www.wikidata.org/')),a.get('score',len(answers)-i)])
         tiers[str(i)]=a['tier'];counts[a['tier']]+=1
         if a['tier']=='krillion': special[str(i)]=a.get('note') or f'Rare gem: {a["text"]}.'
