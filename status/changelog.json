@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "chg-1797081522372",
+      "date": "2026-12-12T13:18:42.372Z",
+      "title": "Trench Store Update (Refunds Issued)",
+      "note": "",
+      "notify": true,
+      "addedSkins": [],
+      "updatedSkins": [
+        {
+          "id": "krill-phantom",
+          "name": "Phantom Krill",
+          "rarity": "epic",
+          "price": 550,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-phantom.png"
+        }
+      ],
+      "removedSkins": [
+        {
+          "id": "celestial-oarfish-sovereign",
+          "name": "Celestial Oarfish Sovereign",
+          "rarity": "krillion",
+          "price": 1500,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-celestial-oarfish-sovereign.png"
+        },
+        {
+          "id": "charybdis-whirlpool-maw",
+          "name": "Charybdis Whirlpool Maw",
+          "rarity": "krillion",
+          "price": 1500,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-charybdis-whirlpool-maw.png"
+        },
+        {
+          "id": "golden-puffer-king",
+          "name": "Golden Puffer King",
+          "rarity": "legendary",
+          "price": 900,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-golden-puffer-king.png"
+        },
+        {
+          "id": "sunken-diver-helmet-hermit",
+          "name": "Sunken Diver Helmet Hermit",
+          "rarity": "epic",
+          "price": 550,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-sunken-diver-helmet-hermit.png"
+        },
+        {
+          "id": "lightning-moray",
+          "name": "Lightning Moray",
+          "rarity": "epic",
+          "price": 550,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-lightning-moray.png"
+        },
+        {
+          "id": "neon-cuttlefish",
+          "name": "Neon Cuttlefish",
+          "rarity": "rare",
+          "price": 300,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/neon-cuttlefish.png"
+        },
+        {
+          "id": "cyber-jellyfish",
+          "name": "Cyber Jellyfish",
+          "rarity": "rare",
+          "price": 300,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/cyber-jellyfish.png"
+        }
+      ]
+    },
+    {
       "id": "chg-1797030331149",
       "date": "2026-12-11T23:05:31.149Z",
       "title": "Trench Store Update",
