@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-12T13:18:40.050Z",
+  "version": 15,
+  "updatedAt": "2026-12-12T13:21:22.828Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -46,8 +46,8 @@
       "id": "krill-magma",
       "name": "Magma Krill",
       "subtitle": "Volcanic vent crowned krill",
-      "rarity": "legendary",
-      "price": 900,
+      "rarity": "common",
+      "price": 50,
       "file": "krill-magma.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-magma.png",
       "bundled": true
@@ -60,16 +60,6 @@
       "price": 300,
       "file": "ghost-shark.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/ghost-shark.png",
-      "bundled": true
-    },
-    {
-      "id": "golden-nautilus",
-      "name": "Golden Nautilus",
-      "subtitle": "Gilded ancient trench relic",
-      "rarity": "legendary",
-      "price": 900,
-      "file": "golden-nautilus.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/golden-nautilus.png",
       "bundled": true
     },
     {
@@ -90,16 +80,6 @@
       "price": 1500,
       "file": "skin-megalodon-bone-titan.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-megalodon-bone-titan.png",
-      "bundled": true
-    },
-    {
-      "id": "void-leviathan-serpent",
-      "name": "Void Leviathan Serpent",
-      "subtitle": "Shadowy cosmic sea serpent cracking with violet plasma & luminous eyes",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-void-leviathan-serpent.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-void-leviathan-serpent.png",
       "bundled": true
     },
     {
