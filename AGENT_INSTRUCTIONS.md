@@ -68,6 +68,20 @@
      - **Medium Scope (`500 – 4,000` ans):** `plankton` ~10%, `tooclever` ~20%, `schooler` ~28%, `rare` ~26%, `deepcut` ~16%, `krillion` `2–3` answers.
      - **Broad Scope (`4,000+` ans):** `plankton` ~8–10%, `tooclever` ~20%, `schooler` ~28%, `rare` ~26%, `deepcut` ~16–18%, `krillion` `3–4` answers.
    - **Probability-Curve Shape Rule:** If plotted on a bar/poll chart, the rarity spread MUST form a **probability curve** with **fewer Common (`plankton`) answers than Rare (`rare`) answers**, and **NEVER** assign rarities alphabetically (always rank by real global popularity — Wikipedia article length/pageviews or `krillion.io` player popularity).
+6. **Persisted Rarity Is Mandatory Before Completion:**
+
+### REQUIRED PER-ANSWER RARITY — COMPLETION GATE
+- Before working, read the complete current AGENT_INSTRUCTIONS.md in seevi3ion/krillinaire-bank on main.
+- Every answer in each populated question you create or expand MUST be an object with its own persisted "tier" field. Use exactly one lowercase value: plankton, tooclever, schooler, rare, deepcut, krillion.
+- Display labels such as Common/Rare, a question-level tier, a "rarity" key, bare answer strings, null/empty tiers, "unassigned", and a UI-only fallback do NOT satisfy this requirement.
+- Example answer shape: {"text":"A real answer","aliases":[],"source":"https://example.org/source","tier":"plankton"}. Replace the example with a real sourced answer; preserve all other answer metadata.
+- Rank canonical answers by defensible global familiarity or real player-popularity evidence BEFORE applying the scope-dependent probability-curve targets in AGENT_INSTRUCTIONS.md. Familiar answers go toward plankton; obscure answers toward deepcut/krillion. Never assign tiers alphabetically, randomly, by hash, or solely by original file order. Do not fabricate popularity measurements.
+- Preserve existing valid tiers unless the owner explicitly requests recalibration. Assign defensible tiers to every newly added answer AND every previously missing/invalid tier in a question you touch; leave unrelated questions alone.
+- Preserve text, aliases, source, IDs, score, note, flare, doubleChecked, and limitedScopeAtLimit while adding tier fields. Never add or delete answers to manufacture a rarity distribution.
+- Before reporting completion, run: python scripts/validate_answer_rarity.py <each completed staging/hourly-vetting/question.json>. Validate the full saved arrays, not a sample. Run it again after deduplication/index rebuilding for every surviving completed question.
+- The validator must exit 0 with missingTier=0 and invalidTier=0. A failed validation means unfinished work: repair the actual saved data before committing a completed question. Do not defer rarity assignment to Dev promotion or hide Unassigned in the admin.
+- Report each completed question's answer count and counts for all six tiers, plus the validation result. Untouched zero-answer drafts and unapproved ideas may remain empty but must never be claimed as completed questions.
+
 7. **Deduplicate & Rebuild Indexes:**
    - After modifying files, run `python scripts/dedupe_bank.py --fix` so no duplicate questions exist and both `_index.json` files are up to date.
 8. **Log Your Work:**
