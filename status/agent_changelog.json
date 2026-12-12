@@ -1,6 +1,49 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-12T06:01:20+02:00",
+      "processed": 5,
+      "autoPushedDev": 1,
+      "stagedNew": 4,
+      "items": [
+        {
+          "prompt": "Name a webcomic.",
+          "pack": "words",
+          "before": 0,
+          "after": 1968,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a baseball player who has played in MLB.",
+          "pack": "sports",
+          "before": 0,
+          "after": 176,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a basketball player who has played in the NBA.",
+          "pack": "sports",
+          "before": 0,
+          "after": 6914,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a documentary film.",
+          "pack": "cinema",
+          "before": 0,
+          "after": 10338,
+          "status": "dev"
+        },
+        {
+          "prompt": "Name a mammal.",
+          "pack": "science",
+          "before": 0,
+          "after": 5078,
+          "status": "staged"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-12T01:56:27.821Z",
       "processed": 20,
       "autoPushedDev": 0,

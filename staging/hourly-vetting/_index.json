@@ -14,11 +14,32 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-basketball-player-who-has-played-in-the-nba.json",
+    "prompt": "Name a basketball player who has played in the NBA.",
+    "pack": "sports",
+    "totalDistinct": 6914,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-mammal.json",
+    "prompt": "Name a mammal.",
+    "pack": "science",
+    "totalDistinct": 5078,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-national-park.json",
     "prompt": "Name a national park.",
     "pack": "geography",
     "totalDistinct": 2097,
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-webcomic-5864.json",
+    "prompt": "Name a webcomic.",
+    "pack": "words",
+    "totalDistinct": 1968,
+    "flare": "approved idea"
   },
   {
     "file": "remake-lake.json",
@@ -154,6 +175,13 @@
     "prompt": "Name a professional sports league.",
     "pack": "sports",
     "totalDistinct": 176
+  },
+  {
+    "file": "remake-baseball-player-who-has-played-in-mlb.json",
+    "prompt": "Name a baseball player who has played in MLB.",
+    "pack": "sports",
+    "totalDistinct": 176,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-area-of-law-a-lawyer-can-specialize-in.json",
@@ -297,41 +325,6 @@
     "prompt": "Name a Marvel Comics character.",
     "pack": "cinema",
     "totalDistinct": 50
-  },
-  {
-    "file": "approved-webcomic-5864.json",
-    "prompt": "Name a webcomic.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "approved idea"
-  },
-  {
-    "file": "remake-baseball-player-who-has-played-in-mlb.json",
-    "prompt": "Name a baseball player who has played in MLB.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-basketball-player-who-has-played-in-the-nba.json",
-    "prompt": "Name a basketball player who has played in the NBA.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-documentary-film.json",
-    "prompt": "Name a documentary film.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-mammal.json",
-    "prompt": "Name a mammal.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-mountain-range.json",

@@ -1,13 +1,27 @@
 {
-  "status": "ACTIVE (Every 2h · 4x Batch)",
-  "updatedAt": "2026-12-11T22:55:33+02:00",
-  "devCount": 83,
+  "status": "ACTIVE (Every 2h \u00b7 4x Batch)",
+  "updatedAt": "2026-12-12T06:01:20+02:00",
+  "devCount": 67,
   "prodDay": 1,
   "prodDateKey": "2026-12-07",
   "archiveDays": [],
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-12T06:01:20+02:00",
+      "batchSize": 5,
+      "autoPushedOver10k": [
+        {
+          "id": "v11-vetted-186-documentary-film",
+          "prompt": "Name a documentary film.",
+          "count": 10338,
+          "pack": "cinema"
+        }
+      ],
+      "stagedNew": 4,
+      "newUnapprovedIdeasAdded": 7
+    },
     {
       "time": "2026-12-11T22:55:33+02:00",
       "runKey": "Agent B rerun",
@@ -106,57 +120,8 @@
       "autoPushedOver10k": [],
       "stagedNew": 5,
       "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-08T01:54:22+02:00",
-      "batchSize": 70,
-      "autoPushedOver10k": [],
-      "stagedNew": 7,
-      "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-07T23:54:05+02:00",
-      "batchSize": 80,
-      "autoPushedOver10k": [],
-      "stagedNew": 14,
-      "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-07T21:54:06+02:00",
-      "batchSize": 80,
-      "autoPushedOver10k": [],
-      "stagedNew": 6,
-      "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-07T19:54:07+02:00",
-      "batchSize": 80,
-      "autoPushedOver10k": [],
-      "stagedNew": 8,
-      "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-07T18:32:15+02:00",
-      "batchSize": 80,
-      "autoPushedOver10k": [
-        {
-          "id": "v11-vetted-143-type-of-candy",
-          "prompt": "Name a type of candy.",
-          "count": 14411,
-          "pack": "daily"
-        }
-      ],
-      "stagedNew": 6,
-      "newUnapprovedIdeasAdded": 0
-    },
-    {
-      "time": "2026-12-07T16:31:33+02:00",
-      "batchSize": 80,
-      "autoPushedOver10k": [],
-      "stagedNew": 10,
-      "newUnapprovedIdeasAdded": 0
     }
   ],
-  "unapprovedIdeasCount": 254,
-  "stagedForVettingCount": 63
+  "unapprovedIdeasCount": 260,
+  "stagedForVettingCount": 76
 }
