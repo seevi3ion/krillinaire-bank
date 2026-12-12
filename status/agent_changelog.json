@@ -1,6 +1,677 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-12T01:42:19.386769+00:00",
+      "processed": 93,
+      "autoPushedDev": 0,
+      "stagedNew": 0,
+      "summary": "Reclassified all 93 daily-category questions/ideas; preserved answers, flare, doubleChecked and limitedScopeAtLimit; rebuilt both indexes.",
+      "categoryCounts": {
+        "brands": 35,
+        "food": 40,
+        "gaming": 4,
+        "cinema": 1,
+        "music": 1,
+        "sports": 1,
+        "science": 4,
+        "words": 3,
+        "history": 4
+      },
+      "items": [
+        {
+          "prompt": "Name a motorcycle model.",
+          "pack": "brands",
+          "before": 6391,
+          "after": 6391,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a car model.",
+          "pack": "brands",
+          "before": 6004,
+          "after": 6004,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a mobile phone model.",
+          "pack": "brands",
+          "before": 5534,
+          "after": 5534,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a car manufacturer.",
+          "pack": "brands",
+          "before": 5408,
+          "after": 5408,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a type of cookie.",
+          "pack": "food",
+          "before": 605,
+          "after": 605,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name an aircraft model.",
+          "pack": "brands",
+          "before": 4468,
+          "after": 4468,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a programming language.",
+          "pack": "brands",
+          "before": 6397,
+          "after": 6397,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a camera model.",
+          "pack": "brands",
+          "before": 3994,
+          "after": 3994,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+          "pack": "brands",
+          "before": 4486,
+          "after": 4486,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a brand of headphones or earbuds",
+          "pack": "brands",
+          "before": 3524,
+          "after": 3524,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name something that comes in pairs",
+          "pack": "brands",
+          "before": 3451,
+          "after": 3451,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a type of pepper",
+          "pack": "food",
+          "before": 2965,
+          "after": 2965,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "pack": "gaming",
+          "before": 2859,
+          "after": 2859,
+          "status": "recategorized daily to gaming"
+        },
+        {
+          "prompt": "Name a TV channel for kids",
+          "pack": "cinema",
+          "before": 839,
+          "after": 839,
+          "status": "recategorized daily to cinema"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "pack": "music",
+          "before": 13101,
+          "after": 13101,
+          "status": "recategorized daily to music"
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "pack": "brands",
+          "before": 8604,
+          "after": 8604,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "pack": "sports",
+          "before": 7743,
+          "after": 7743,
+          "status": "recategorized daily to sports"
+        },
+        {
+          "prompt": "Name a watch brand",
+          "pack": "brands",
+          "before": 4047,
+          "after": 4047,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "pack": "brands",
+          "before": 1136,
+          "after": 1136,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a virus.",
+          "pack": "science",
+          "before": 370,
+          "after": 370,
+          "status": "recategorized daily to science"
+        },
+        {
+          "prompt": "Name a fizzy drink",
+          "pack": "food",
+          "before": 8650,
+          "after": 8650,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "pack": "brands",
+          "before": 875,
+          "after": 875,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a dish made with potatoes.",
+          "pack": "food",
+          "before": 652,
+          "after": 652,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of sausage.",
+          "pack": "food",
+          "before": 434,
+          "after": 434,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a stew.",
+          "pack": "food",
+          "before": 319,
+          "after": 319,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a houseplant.",
+          "pack": "science",
+          "before": 267,
+          "after": 267,
+          "status": "recategorized daily to science"
+        },
+        {
+          "prompt": "Name a type of rock.",
+          "pack": "science",
+          "before": 133,
+          "after": 133,
+          "status": "recategorized daily to science"
+        },
+        {
+          "prompt": "Name a unit of measurement.",
+          "pack": "science",
+          "before": 268,
+          "after": 268,
+          "status": "recategorized daily to science"
+        },
+        {
+          "prompt": "Name a graphic novel.",
+          "pack": "words",
+          "before": 133,
+          "after": 133,
+          "status": "recategorized daily to words"
+        },
+        {
+          "prompt": "Name a tractor model.",
+          "pack": "brands",
+          "before": 87,
+          "after": 87,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a locomotive model.",
+          "pack": "brands",
+          "before": 58,
+          "after": 58,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a curry.",
+          "pack": "food",
+          "before": 217,
+          "after": 217,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "pack": "words",
+          "before": 165,
+          "after": 165,
+          "status": "recategorized daily to words"
+        },
+        {
+          "prompt": "Name a herb or spice used in cooking.",
+          "pack": "food",
+          "before": 161,
+          "after": 161,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a LEGO set.",
+          "pack": "brands",
+          "before": 11419,
+          "after": 11419,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a non-alcoholic drink.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a programming language or a fictional language",
+          "pack": "words",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to words"
+        },
+        {
+          "prompt": "Name a rice dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a salad.",
+          "pack": "food",
+          "before": 213,
+          "after": 213,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a sandwich.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a soup.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of bread.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of candy.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of pastry or cake.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a cocktail or mocktail.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a board game publisher or designer.",
+          "pack": "gaming",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to gaming"
+        },
+        {
+          "prompt": "Name a camera model or brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a world cuisine or regional food.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of noodle.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of curry.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of taco or Mexican dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a Japanese dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a Chinese dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name an Italian dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a French dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name an Indian dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a Middle Eastern dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a Korean dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a Thai dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a Greek dish.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of pie or tart.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of ice cream flavor.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a candy or chocolate bar.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a snack food or chip brand.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a fast food restaurant chain.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a coffee shop chain.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a supermarket or grocery chain.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a shoe or sneaker brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a luxury fashion brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a perfume or fragrance brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a toy brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a video game studio.",
+          "pack": "gaming",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to gaming"
+        },
+        {
+          "prompt": "Name a software company.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a hardware or PC brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a headphone or audio brand.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a motorcycle manufacturer.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a ship or boat type.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a train or locomotive model.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a kitchen appliance or utensil.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name an apple cultivar.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a food traditionally made by fermentation.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a real ship sunk during World War II.",
+          "pack": "history",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to history"
+        },
+        {
+          "prompt": "Name a public holiday observed nationwide in at least one country.",
+          "pack": "history",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to history"
+        },
+        {
+          "prompt": "Name a handheld video game console.",
+          "pack": "gaming",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to gaming"
+        },
+        {
+          "prompt": "Name a type of cheese.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of dumpling.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a type of traditional hat or headwear.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a variety of edible bean.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a named sewing or embroidery stitch.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a named knot.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to brands"
+        },
+        {
+          "prompt": "Name a traditional festival celebrated in a specific city or region.",
+          "pack": "history",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to history"
+        },
+        {
+          "prompt": "Name a named variety of grape.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to food"
+        },
+        {
+          "prompt": "Name a named style of architecture.",
+          "pack": "history",
+          "before": 0,
+          "after": 0,
+          "status": "recategorized daily to history"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-11T22:55:33+02:00",
       "runKey": "Agent B rerun",
       "processed": 2,

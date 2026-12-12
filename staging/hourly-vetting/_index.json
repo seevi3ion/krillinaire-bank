@@ -1,15 +1,8 @@
 [
   {
-    "file": "remake-manga-series.json",
-    "prompt": "Name a manga series.",
-    "pack": "words",
-    "totalDistinct": 14000,
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-lego-set.json",
     "prompt": "Name a LEGO set.",
-    "pack": "daily",
+    "pack": "brands",
     "totalDistinct": 11419,
     "flare": "remake (0 ans)"
   },
@@ -102,13 +95,13 @@
   {
     "file": "178-v11-expansion-178.json",
     "prompt": "Name a unit of measurement.",
-    "pack": "daily",
+    "pack": "science",
     "totalDistinct": 268
   },
   {
     "file": "173-v11-expansion-173.json",
     "prompt": "Name a houseplant.",
-    "pack": "daily",
+    "pack": "science",
     "totalDistinct": 267
   },
   {
@@ -139,7 +132,7 @@
   {
     "file": "913-expand-13.json",
     "prompt": "Name a curry.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 217
   },
   {
@@ -151,7 +144,7 @@
   {
     "file": "remake-salad.json",
     "prompt": "Name a salad.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 213,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -165,14 +158,14 @@
   {
     "file": "remake-area-of-law-a-lawyer-can-specialize-in.json",
     "prompt": "Name an area of law a lawyer can specialize in",
-    "pack": "daily",
+    "pack": "words",
     "totalDistinct": 165,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-herb-or-spice-used-in-cooking.json",
     "prompt": "Name a herb or spice used in cooking.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 161,
     "flare": "remake (0 ans)"
   },
@@ -191,13 +184,13 @@
   {
     "file": "176-v11-expansion-176.json",
     "prompt": "Name a type of rock.",
-    "pack": "daily",
+    "pack": "science",
     "totalDistinct": 133
   },
   {
     "file": "185-v11-expansion-185.json",
     "prompt": "Name a graphic novel.",
-    "pack": "daily",
+    "pack": "words",
     "totalDistinct": 133
   },
   {
@@ -242,7 +235,7 @@
   {
     "file": "195-v11-expansion-195.json",
     "prompt": "Name a tractor model.",
-    "pack": "daily",
+    "pack": "brands",
     "totalDistinct": 87
   },
   {
@@ -266,7 +259,7 @@
   {
     "file": "196-v11-expansion-196.json",
     "prompt": "Name a locomotive model.",
-    "pack": "daily",
+    "pack": "brands",
     "totalDistinct": 58
   },
   {
@@ -306,6 +299,48 @@
     "totalDistinct": 50
   },
   {
+    "file": "approved-webcomic-5864.json",
+    "prompt": "Name a webcomic.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "remake-baseball-player-who-has-played-in-mlb.json",
+    "prompt": "Name a baseball player who has played in MLB.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-basketball-player-who-has-played-in-the-nba.json",
+    "prompt": "Name a basketball player who has played in the NBA.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-documentary-film.json",
+    "prompt": "Name a documentary film.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-mammal.json",
+    "prompt": "Name a mammal.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-mountain-range.json",
+    "prompt": "Name a mountain range.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-musical-duo.json",
     "prompt": "Name a musical duo.",
     "pack": "words",
@@ -316,7 +351,21 @@
   {
     "file": "remake-non-alcoholic-drink.json",
     "prompt": "Name a non-alcoholic drink.",
-    "pack": "daily",
+    "pack": "food",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-olympic-gold-medalist.json",
+    "prompt": "Name an Olympic gold medalist.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-playable-character-in-a-video-game.json",
+    "prompt": "Name a playable character in a video game.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -324,6 +373,13 @@
     "file": "remake-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
     "prompt": "Name a player who scored in a men's FIFA World Cup match.",
     "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-pop-singer.json",
+    "prompt": "Name a pop singer.",
+    "pack": "words",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -338,22 +394,36 @@
   {
     "file": "remake-programming-language-or-a-fictional-language.json",
     "prompt": "Name a programming language or a fictional language",
-    "pack": "daily",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-reptile.json",
+    "prompt": "Name a reptile.",
+    "pack": "science",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-rice-dish.json",
     "prompt": "Name a rice dish.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-rock-band.json",
+    "prompt": "Name a rock band.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-sandwich.json",
     "prompt": "Name a sandwich.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -362,6 +432,13 @@
     "file": "remake-shark.json",
     "prompt": "Name a shark.",
     "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-soccer-club.json",
+    "prompt": "Name a soccer club.",
+    "pack": "sports",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -375,10 +452,24 @@
   {
     "file": "remake-soup.json",
     "prompt": "Name a soup.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-star-wars-character.json",
+    "prompt": "Name a Star Wars character.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-tree.json",
+    "prompt": "Name a tree.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-tv-show-that-has-a-movie-based-on-it.json",
@@ -390,14 +481,14 @@
   {
     "file": "remake-type-of-bread.json",
     "prompt": "Name a type of bread.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-type-of-candy.json",
     "prompt": "Name a type of candy.",
-    "pack": "daily",
+    "pack": "food",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
