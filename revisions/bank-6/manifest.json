@@ -1,1 +1,729 @@
-{"schema":2,"version":11,"edition":"vetted-launch-2026-12-05","revision":6,"totalCount":10,"approvedRelease":{"schema":1,"activeRevision":6,"approvedCount":20,"expectedCount":20},"beta":{"day":1,"dateKey":"2026-12-07","dailyId":"beta-day-1","themesLocked":true,"daily":["v11-vetted-001-disney-animated-movie","v11-vetted-002-fruit","v11-vetted-003-european-country","v11-vetted-004-musical-instrument","v11-vetted-005-superhero","v11-vetted-006-ball-sport","v11-vetted-007-dog-breed","v11-vetted-008-pasta","v11-vetted-009-solar-system-planet-moon","v11-vetted-010-board-game"],"archives":{},"firstEndless":["v11-vetted-021-video-game-franchise","v11-vetted-022-breakfast-food","v11-vetted-023-african-country","v11-vetted-024-bird","v11-vetted-025-batman-villain","v11-vetted-026-olympic-sport","v11-vetted-027-cheese","v11-vetted-028-percussion-instrument","v11-vetted-029-flower","v11-vetted-030-card-game"]},"dailySchedule":{"archives":{"1":["v11-vetted-001-disney-animated-movie","v11-vetted-002-fruit","v11-vetted-003-european-country","v11-vetted-004-musical-instrument","v11-vetted-005-superhero","v11-vetted-006-ball-sport","v11-vetted-007-dog-breed","v11-vetted-008-pasta","v11-vetted-009-solar-system-planet-moon","v11-vetted-010-board-game"]}},"sourceMetadata":{"autoPublishedFrom":"seevi3ion/krillinaire-bank/source"},"datasets":{"vetted-001":{"path":"entities/vetted-001.json.bin","sha256":"5b07db9b73be2dc9e763a1f259decfd6a84882c1d7f7f1799d8ff84b115cc5ca","bytes":3298,"count":162},"vetted-002":{"path":"entities/vetted-002.json.bin","sha256":"1a72659ec6492066dd8e731ab28e3f9e9b689b8a711482804f0372bf88357003","bytes":7046,"count":440},"vetted-003":{"path":"entities/vetted-003.json.bin","sha256":"596ff220f321df756849b323b7cd3c0f16233d760d3c5fb0df415625bb24a263","bytes":916,"count":51},"vetted-004":{"path":"entities/vetted-004.json.bin","sha256":"d3706fb004b36724e7d1cc97fd53d218039050184f3436b8ea2e4a13fe66735a","bytes":31586,"count":2102},"vetted-005":{"path":"entities/vetted-005.json.bin","sha256":"bc71d2bf63ca68715a0609e37575809ae61acd7746b8f21aeaca1b10f5642253","bytes":6235,"count":277},"vetted-006":{"path":"entities/vetted-006.json.bin","sha256":"f4155052b6e344c50d1251fb0ec61f4fea85e73a3ad5a4e0a7ed93196e7a7050","bytes":3369,"count":254},"vetted-007":{"path":"entities/vetted-007.json.bin","sha256":"cbd1bae161269cb93727b7fab06bc8eaac9914d4e76c16881e1e40b5b412fd4a","bytes":8111,"count":397},"vetted-008":{"path":"entities/vetted-008.json.bin","sha256":"fc9d7f2803c701335388533260b0550729a7ebc3615d15e035f600e6a6d1a473","bytes":3588,"count":235},"vetted-009":{"path":"entities/vetted-009.json.bin","sha256":"95b1ab198b5a6e4e5377a150c3113a0927134b77bb6bf2295020935dbe0bd31a","bytes":6928,"count":529},"vetted-010":{"path":"entities/vetted-010.json.bin","sha256":"5e74e5fbc64fd2de1329e0eea312a51e0b7c710b880b4e10dd16f47824440521","bytes":144969,"count":7033},"vetted-021":{"path":"entities/vetted-021.json.bin","sha256":"6aa8e9300f105c106672a8ff8a8a24630401ec41d3b30776742678dc56e4a229","bytes":13884,"count":942},"vetted-022":{"path":"entities/vetted-022.json.bin","sha256":"d84894360b6bd361a626346f707413850c53cfc4041fe9688d83e98c2102ef53","bytes":8123,"count":577},"vetted-023":{"path":"entities/vetted-023.json.bin","sha256":"ae2c5c315b37aca053f594c81a79e929f8f77165914403b7d97aa0b4b38ed980","bytes":1202,"count":55},"vetted-024":{"path":"entities/vetted-024.json.bin","sha256":"9df339447c37565962b6476cf36e9d1f4ab144fedfa3594b61f175a10ed62ea3","bytes":316163,"count":11020},"vetted-025":{"path":"entities/vetted-025.json.bin","sha256":"1cccfb4611fa5d0144169df7a306824ee125adbc858d7999965cba3ec8e1f1f6","bytes":3306,"count":192},"vetted-026":{"path":"entities/vetted-026.json.bin","sha256":"66cdc9b737528e41a50a090d7fb32536daee3ab0aea8564079157bb55e517c73","bytes":1610,"count":91},"vetted-027":{"path":"entities/vetted-027.json.bin","sha256":"b7b72deae300837eb839988825ed6fbe1411bfa906991cfc4e5aeecf6c88c792","bytes":18739,"count":1302},"vetted-028":{"path":"entities/vetted-028.json.bin","sha256":"817f20aff31e05c792f4061a95ea3ea53248c6376879c4c8c7fbe73797903cec","bytes":8551,"count":547},"vetted-029":{"path":"entities/vetted-029.json.bin","sha256":"fdd068186d332a7d70fa6a1240050558e69d88db4f7fb3f4dbabd21894724e74","bytes":112843,"count":5771},"vetted-030":{"path":"entities/vetted-030.json.bin","sha256":"42456e1bc5d10abb6825ba65bb447407837db31d1fdda8db8200170434a7b804","bytes":93929,"count":5663}},"questions":[{"id":"v11-vetted-021-video-game-franchise","historyKey":"v11-vetted-021-video-game-franchise","creationNumber":21,"themeId":"gaming","themeNumber":2,"pack":"gaming","prompt":"Name a video game franchise.","dataset":"vetted-021","answerCount":942,"minimumAnswers":21,"tierCounts":{"plankton":341,"tooclever":244,"schooler":169,"rare":103,"deepcut":66,"krillion":19},"shard":{"path":"questions/v11-vetted-021-video-game-franchise.json.bin","sha256":"5a5f9bc2324d568a186dbd770c93b911297baa118b6c887ab102b8ccf9924a65","bytes":2490},"scope":"Name a video game franchise.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-022-breakfast-food","historyKey":"v11-vetted-022-breakfast-food","creationNumber":22,"themeId":"food","themeNumber":5,"pack":"food","prompt":"Name a breakfast food.","dataset":"vetted-022","answerCount":577,"minimumAnswers":21,"tierCounts":{"plankton":210,"tooclever":149,"schooler":103,"rare":63,"deepcut":40,"krillion":12},"shard":{"path":"questions/v11-vetted-022-breakfast-food.json.bin","sha256":"2b787dccfd1db25632fa8e322bed0de2db3e2e2b1968be823ca2382b2b016611","bytes":2597},"scope":"Name a breakfast food.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-023-african-country","historyKey":"v11-vetted-023-african-country","creationNumber":23,"themeId":"geography","themeNumber":2,"pack":"geography","prompt":"Name an African country.","dataset":"vetted-023","answerCount":55,"minimumAnswers":21,"tierCounts":{"plankton":22,"tooclever":13,"schooler":9,"rare":6,"deepcut":4,"krillion":1},"shard":{"path":"questions/v11-vetted-023-african-country.json.bin","sha256":"3d0a7a0c731485dc08b7d8d7df0fec40cad7179594948fa09a53a7195556be04","bytes":810},"scope":"Name an African country.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-024-bird","historyKey":"v11-vetted-024-bird","creationNumber":24,"themeId":"science","themeNumber":3,"pack":"science","prompt":"Name a bird.","dataset":"vetted-024","answerCount":11020,"minimumAnswers":21,"tierCounts":{"plankton":3969,"tooclever":2864,"schooler":1983,"rare":1212,"deepcut":771,"krillion":221},"shard":{"path":"questions/v11-vetted-024-bird.json.bin","sha256":"906f0ddea753a8d9e1bce3812eab94e6da0f35179dbd7e45a7af307469a8898d","bytes":138340},"scope":"Name a bird.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-025-batman-villain","historyKey":"v11-vetted-025-batman-villain","creationNumber":25,"themeId":"cinema","themeNumber":3,"pack":"cinema","prompt":"Name a Batman villain.","dataset":"vetted-025","answerCount":192,"minimumAnswers":21,"tierCounts":{"plankton":70,"tooclever":49,"schooler":34,"rare":21,"deepcut":14,"krillion":4},"shard":{"path":"questions/v11-vetted-025-batman-villain.json.bin","sha256":"85bf5d750ef0d3ebd36269acc04abb9def8b6f31bf6c09adf2825776a1413a00","bytes":1224},"scope":"Name a Batman villain.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-026-olympic-sport","historyKey":"v11-vetted-026-olympic-sport","creationNumber":26,"themeId":"sports","themeNumber":3,"pack":"sports","prompt":"Name an Olympic sport.","dataset":"vetted-026","answerCount":91,"minimumAnswers":21,"tierCounts":{"plankton":34,"tooclever":23,"schooler":16,"rare":10,"deepcut":6,"krillion":2},"shard":{"path":"questions/v11-vetted-026-olympic-sport.json.bin","sha256":"20e73d337cdeaab53d5ef1ebe5db2f6335838d4f98960d039fbc91a57d89d9ef","bytes":830},"scope":"Name an Olympic sport.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-027-cheese","historyKey":"v11-vetted-027-cheese","creationNumber":27,"themeId":"food","themeNumber":6,"pack":"food","prompt":"Name a cheese.","dataset":"vetted-027","answerCount":1302,"minimumAnswers":21,"tierCounts":{"plankton":471,"tooclever":337,"schooler":234,"rare":143,"deepcut":91,"krillion":26},"shard":{"path":"questions/v11-vetted-027-cheese.json.bin","sha256":"60a54da6c3e9203ac0f9afd8393c17b3cca58241360698a431d486776e1e19a6","bytes":3419},"scope":"Name a cheese.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-028-percussion-instrument","historyKey":"v11-vetted-028-percussion-instrument","creationNumber":28,"themeId":"music","themeNumber":2,"pack":"music","prompt":"Name a percussion instrument.","dataset":"vetted-028","answerCount":547,"minimumAnswers":21,"tierCounts":{"plankton":199,"tooclever":141,"schooler":98,"rare":60,"deepcut":38,"krillion":11},"shard":{"path":"questions/v11-vetted-028-percussion-instrument.json.bin","sha256":"882337e5caa4821fd2f8ed6d3d223ff9d1aa737ca458f3c4d5f643bb9c08be7e","bytes":3160},"scope":"Name a percussion instrument.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-029-flower","historyKey":"v11-vetted-029-flower","creationNumber":29,"themeId":"science","themeNumber":1,"pack":"science","prompt":"Name a flower.","dataset":"vetted-029","answerCount":5771,"minimumAnswers":21,"tierCounts":{"plankton":2079,"tooclever":1499,"schooler":1038,"rare":635,"deepcut":404,"krillion":116},"shard":{"path":"questions/v11-vetted-029-flower.json.bin","sha256":"efe76cd34c6b365040b61de18a78cec541e54460e7dd9c8eafe3f2733aa7c420","bytes":57139},"scope":"Name a flower.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-030-card-game","historyKey":"v11-vetted-030-card-game","creationNumber":30,"themeId":"gaming","themeNumber":3,"pack":"gaming","prompt":"Name a card game.","dataset":"vetted-030","answerCount":5663,"minimumAnswers":21,"tierCounts":{"plankton":2040,"tooclever":1471,"schooler":1019,"rare":623,"deepcut":396,"krillion":114},"shard":{"path":"questions/v11-vetted-030-card-game.json.bin","sha256":"fdd9fe6550dc84e4bbc5b05de554822889701690b3302a5f781f607fd6880d02","bytes":13077},"scope":"Name a card game.","source":"https://www.wikidata.org/"}],"archiveQuestions":[{"id":"v11-vetted-001-disney-animated-movie","historyKey":"v11-vetted-001-disney-animated-movie","creationNumber":1,"themeId":"cinema","themeNumber":1,"pack":"cinema","prompt":"Name a Disney animated movie.","dataset":"vetted-001","answerCount":162,"minimumAnswers":21,"tierCounts":{"plankton":59,"tooclever":41,"schooler":29,"rare":18,"deepcut":11,"krillion":4},"shard":{"path":"questions/v11-vetted-001-disney-animated-movie.json.bin","sha256":"6970f7f8be9d1046a667fb61ec7c9829f06343d202b7e7e7823d951863d96b9c","bytes":841},"scope":"Name a Disney animated movie.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-002-fruit","historyKey":"v11-vetted-002-fruit","creationNumber":2,"themeId":"food","themeNumber":1,"pack":"food","prompt":"Name a fruit.","dataset":"vetted-002","answerCount":440,"minimumAnswers":21,"tierCounts":{"plankton":160,"tooclever":113,"schooler":79,"rare":48,"deepcut":31,"krillion":9},"shard":{"path":"questions/v11-vetted-002-fruit.json.bin","sha256":"c67a3ed5fe74d798633c415d8b6da10d00654099f2030f7366b1b516d4f54364","bytes":2452},"scope":"Name a fruit.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-003-european-country","historyKey":"v11-vetted-003-european-country","creationNumber":3,"themeId":"geography","themeNumber":1,"pack":"geography","prompt":"Name a European country.","dataset":"vetted-003","answerCount":51,"minimumAnswers":21,"tierCounts":{"plankton":20,"tooclever":12,"schooler":9,"rare":5,"deepcut":4,"krillion":1},"shard":{"path":"questions/v11-vetted-003-european-country.json.bin","sha256":"a06bf4e85a2e628f75afa239f3ddd88b46e8c35fc7bf942f445d5d36888aec0c","bytes":480},"scope":"Name a European country.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-004-musical-instrument","historyKey":"v11-vetted-004-musical-instrument","creationNumber":4,"themeId":"music","themeNumber":1,"pack":"music","prompt":"Name a musical instrument.","dataset":"vetted-004","answerCount":2102,"minimumAnswers":21,"tierCounts":{"plankton":759,"tooclever":545,"schooler":378,"rare":231,"deepcut":147,"krillion":42},"shard":{"path":"questions/v11-vetted-004-musical-instrument.json.bin","sha256":"31d90e38c17c4366782cb5925908a58989c70902c6613245f66a3cef124fb52e","bytes":12078},"scope":"Name a musical instrument.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-005-superhero","historyKey":"v11-vetted-005-superhero","creationNumber":5,"themeId":"cinema","themeNumber":1,"pack":"cinema","prompt":"Name a superhero.","dataset":"vetted-005","answerCount":277,"minimumAnswers":21,"tierCounts":{"plankton":102,"tooclever":71,"schooler":49,"rare":30,"deepcut":19,"krillion":6},"shard":{"path":"questions/v11-vetted-005-superhero.json.bin","sha256":"324f97e9df1cb83f9997240723340809ac3735a597b48a0eac2ba584afbe3e8c","bytes":3723},"scope":"Name a superhero.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-006-ball-sport","historyKey":"v11-vetted-006-ball-sport","creationNumber":6,"themeId":"sports","themeNumber":1,"pack":"sports","prompt":"Name a sport played with a ball.","dataset":"vetted-006","answerCount":254,"minimumAnswers":21,"tierCounts":{"plankton":93,"tooclever":65,"schooler":45,"rare":28,"deepcut":18,"krillion":5},"shard":{"path":"questions/v11-vetted-006-ball-sport.json.bin","sha256":"4f053d355ab52fe548386052d223d4c5bd36b1e14482bf32fda562fc2fe55baf","bytes":1109},"scope":"Name a sport played with a ball.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-007-dog-breed","historyKey":"v11-vetted-007-dog-breed","creationNumber":7,"themeId":"science","themeNumber":1,"pack":"science","prompt":"Name a dog breed.","dataset":"vetted-007","answerCount":397,"minimumAnswers":21,"tierCounts":{"plankton":144,"tooclever":102,"schooler":71,"rare":44,"deepcut":28,"krillion":8},"shard":{"path":"questions/v11-vetted-007-dog-breed.json.bin","sha256":"e425511300987b6c00315e539249c5bc8c0e9c4b158ec890c3fab5ded920dac8","bytes":3137},"scope":"Name a dog breed.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-008-pasta","historyKey":"v11-vetted-008-pasta","creationNumber":8,"themeId":"food","themeNumber":2,"pack":"food","prompt":"Name a type of pasta.","dataset":"vetted-008","answerCount":235,"minimumAnswers":21,"tierCounts":{"plankton":85,"tooclever":60,"schooler":42,"rare":26,"deepcut":17,"krillion":5},"shard":{"path":"questions/v11-vetted-008-pasta.json.bin","sha256":"7cc53c585c32030689a09ed23c4d9f250e256bc4ae5451e3f0432d5a64b69863","bytes":1712},"scope":"Name a type of pasta.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-009-solar-system-planet-moon","historyKey":"v11-vetted-009-solar-system-planet-moon","creationNumber":9,"themeId":"science","themeNumber":1,"pack":"science","prompt":"Name a planet or moon in our solar system.","dataset":"vetted-009","answerCount":529,"minimumAnswers":21,"tierCounts":{"plankton":192,"tooclever":136,"schooler":95,"rare":58,"deepcut":37,"krillion":11},"shard":{"path":"questions/v11-vetted-009-solar-system-planet-moon.json.bin","sha256":"e01e84c0b43fe9d14a94384132948656cc2bf9dc66fa7f6b759bbf2e27733cb8","bytes":5371},"scope":"Name a planet or moon in our solar system.","source":"https://www.wikidata.org/"},{"id":"v11-vetted-010-board-game","historyKey":"v11-vetted-010-board-game","creationNumber":10,"themeId":"gaming","themeNumber":1,"pack":"gaming","prompt":"Name a board game.","dataset":"vetted-010","answerCount":7033,"minimumAnswers":21,"tierCounts":{"plankton":2534,"tooclever":1828,"schooler":1265,"rare":773,"deepcut":492,"krillion":141},"shard":{"path":"questions/v11-vetted-010-board-game.json.bin","sha256":"b5f010918153d59f53d7d230a672bd2ae958fd052f3d8e751c6e8bf6d4e0fce7","bytes":16251},"scope":"Name a board game.","source":"https://www.wikidata.org/"}]}
+{
+  "schema": 2,
+  "version": 11,
+  "edition": "vetted-launch-2026-12-05",
+  "revision": 6,
+  "totalCount": 10,
+  "approvedRelease": {
+    "schema": 1,
+    "activeRevision": 6,
+    "approvedCount": 20,
+    "expectedCount": 20
+  },
+  "beta": {
+    "day": 1,
+    "dateKey": "2026-12-07",
+    "dailyId": "beta-day-1",
+    "themesLocked": true,
+    "daily": [
+      "v11-vetted-001-disney-animated-movie",
+      "v11-vetted-002-fruit",
+      "v11-vetted-003-european-country",
+      "v11-vetted-004-musical-instrument",
+      "v11-vetted-005-superhero",
+      "v11-vetted-006-ball-sport",
+      "v11-vetted-007-dog-breed",
+      "v11-vetted-008-pasta",
+      "v11-vetted-009-solar-system-planet-moon",
+      "v11-vetted-010-board-game"
+    ],
+    "archives": {},
+    "firstEndless": [
+      "v11-vetted-021-video-game-franchise",
+      "v11-vetted-022-breakfast-food",
+      "v11-vetted-023-african-country",
+      "v11-vetted-024-bird",
+      "v11-vetted-025-batman-villain",
+      "v11-vetted-026-olympic-sport",
+      "v11-vetted-027-cheese",
+      "v11-vetted-028-percussion-instrument",
+      "v11-vetted-029-flower",
+      "v11-vetted-030-card-game"
+    ]
+  },
+  "dailySchedule": {
+    "archives": {
+      "1": [
+        "v11-vetted-001-disney-animated-movie",
+        "v11-vetted-002-fruit",
+        "v11-vetted-003-european-country",
+        "v11-vetted-004-musical-instrument",
+        "v11-vetted-005-superhero",
+        "v11-vetted-006-ball-sport",
+        "v11-vetted-007-dog-breed",
+        "v11-vetted-008-pasta",
+        "v11-vetted-009-solar-system-planet-moon",
+        "v11-vetted-010-board-game"
+      ]
+    }
+  },
+  "sourceMetadata": {
+    "autoPublishedFrom": "seevi3ion/krillinaire-bank/source"
+  },
+  "datasets": {
+    "vetted-001": {
+      "path": "entities/vetted-001.json.bin",
+      "sha256": "5b07db9b73be2dc9e763a1f259decfd6a84882c1d7f7f1799d8ff84b115cc5ca",
+      "bytes": 3298,
+      "count": 162
+    },
+    "vetted-002": {
+      "path": "entities/vetted-002.json.bin",
+      "sha256": "1a72659ec6492066dd8e731ab28e3f9e9b689b8a711482804f0372bf88357003",
+      "bytes": 7046,
+      "count": 440
+    },
+    "vetted-003": {
+      "path": "entities/vetted-003.json.bin",
+      "sha256": "596ff220f321df756849b323b7cd3c0f16233d760d3c5fb0df415625bb24a263",
+      "bytes": 916,
+      "count": 51
+    },
+    "vetted-004": {
+      "path": "entities/vetted-004.json.bin",
+      "sha256": "d3706fb004b36724e7d1cc97fd53d218039050184f3436b8ea2e4a13fe66735a",
+      "bytes": 31586,
+      "count": 2102
+    },
+    "vetted-005": {
+      "path": "entities/vetted-005.json.bin",
+      "sha256": "bc71d2bf63ca68715a0609e37575809ae61acd7746b8f21aeaca1b10f5642253",
+      "bytes": 6235,
+      "count": 277
+    },
+    "vetted-006": {
+      "path": "entities/vetted-006.json.bin",
+      "sha256": "f4155052b6e344c50d1251fb0ec61f4fea85e73a3ad5a4e0a7ed93196e7a7050",
+      "bytes": 3369,
+      "count": 254
+    },
+    "vetted-007": {
+      "path": "entities/vetted-007.json.bin",
+      "sha256": "cbd1bae161269cb93727b7fab06bc8eaac9914d4e76c16881e1e40b5b412fd4a",
+      "bytes": 8111,
+      "count": 397
+    },
+    "vetted-008": {
+      "path": "entities/vetted-008.json.bin",
+      "sha256": "fc9d7f2803c701335388533260b0550729a7ebc3615d15e035f600e6a6d1a473",
+      "bytes": 3588,
+      "count": 235
+    },
+    "vetted-009": {
+      "path": "entities/vetted-009.json.bin",
+      "sha256": "95b1ab198b5a6e4e5377a150c3113a0927134b77bb6bf2295020935dbe0bd31a",
+      "bytes": 6928,
+      "count": 529
+    },
+    "vetted-010": {
+      "path": "entities/vetted-010.json.bin",
+      "sha256": "5e74e5fbc64fd2de1329e0eea312a51e0b7c710b880b4e10dd16f47824440521",
+      "bytes": 144969,
+      "count": 7033
+    },
+    "vetted-021": {
+      "path": "entities/vetted-021.json.bin",
+      "sha256": "6aa8e9300f105c106672a8ff8a8a24630401ec41d3b30776742678dc56e4a229",
+      "bytes": 13884,
+      "count": 942
+    },
+    "vetted-022": {
+      "path": "entities/vetted-022.json.bin",
+      "sha256": "d84894360b6bd361a626346f707413850c53cfc4041fe9688d83e98c2102ef53",
+      "bytes": 8123,
+      "count": 577
+    },
+    "vetted-023": {
+      "path": "entities/vetted-023.json.bin",
+      "sha256": "ae2c5c315b37aca053f594c81a79e929f8f77165914403b7d97aa0b4b38ed980",
+      "bytes": 1202,
+      "count": 55
+    },
+    "vetted-024": {
+      "path": "entities/vetted-024.json.bin",
+      "sha256": "9df339447c37565962b6476cf36e9d1f4ab144fedfa3594b61f175a10ed62ea3",
+      "bytes": 316163,
+      "count": 11020
+    },
+    "vetted-025": {
+      "path": "entities/vetted-025.json.bin",
+      "sha256": "1cccfb4611fa5d0144169df7a306824ee125adbc858d7999965cba3ec8e1f1f6",
+      "bytes": 3306,
+      "count": 192
+    },
+    "vetted-026": {
+      "path": "entities/vetted-026.json.bin",
+      "sha256": "66cdc9b737528e41a50a090d7fb32536daee3ab0aea8564079157bb55e517c73",
+      "bytes": 1610,
+      "count": 91
+    },
+    "vetted-027": {
+      "path": "entities/vetted-027.json.bin",
+      "sha256": "b7b72deae300837eb839988825ed6fbe1411bfa906991cfc4e5aeecf6c88c792",
+      "bytes": 18739,
+      "count": 1302
+    },
+    "vetted-028": {
+      "path": "entities/vetted-028.json.bin",
+      "sha256": "817f20aff31e05c792f4061a95ea3ea53248c6376879c4c8c7fbe73797903cec",
+      "bytes": 8551,
+      "count": 547
+    },
+    "vetted-029": {
+      "path": "entities/vetted-029.json.bin",
+      "sha256": "fdd068186d332a7d70fa6a1240050558e69d88db4f7fb3f4dbabd21894724e74",
+      "bytes": 112843,
+      "count": 5771
+    },
+    "vetted-030": {
+      "path": "entities/vetted-030.json.bin",
+      "sha256": "42456e1bc5d10abb6825ba65bb447407837db31d1fdda8db8200170434a7b804",
+      "bytes": 93929,
+      "count": 5663
+    }
+  },
+  "questions": [
+    {
+      "id": "v11-vetted-021-video-game-franchise",
+      "historyKey": "v11-vetted-021-video-game-franchise",
+      "creationNumber": 21,
+      "themeId": "gaming",
+      "themeNumber": 1,
+      "pack": "gaming",
+      "prompt": "Name a video game franchise.",
+      "dataset": "vetted-021",
+      "answerCount": 942,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 341,
+        "tooclever": 244,
+        "schooler": 169,
+        "rare": 103,
+        "deepcut": 66,
+        "krillion": 19
+      },
+      "shard": {
+        "path": "questions/v11-vetted-021-video-game-franchise.json.bin",
+        "sha256": "5a5f9bc2324d568a186dbd770c93b911297baa118b6c887ab102b8ccf9924a65",
+        "bytes": 2490
+      },
+      "scope": "Name a video game franchise.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-022-breakfast-food",
+      "historyKey": "v11-vetted-022-breakfast-food",
+      "creationNumber": 22,
+      "themeId": "food",
+      "themeNumber": 1,
+      "pack": "food",
+      "prompt": "Name a breakfast food.",
+      "dataset": "vetted-022",
+      "answerCount": 577,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 210,
+        "tooclever": 149,
+        "schooler": 103,
+        "rare": 63,
+        "deepcut": 40,
+        "krillion": 12
+      },
+      "shard": {
+        "path": "questions/v11-vetted-022-breakfast-food.json.bin",
+        "sha256": "2b787dccfd1db25632fa8e322bed0de2db3e2e2b1968be823ca2382b2b016611",
+        "bytes": 2597
+      },
+      "scope": "Name a breakfast food.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-023-african-country",
+      "historyKey": "v11-vetted-023-african-country",
+      "creationNumber": 23,
+      "themeId": "geography",
+      "themeNumber": 1,
+      "pack": "geography",
+      "prompt": "Name an African country.",
+      "dataset": "vetted-023",
+      "answerCount": 55,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 22,
+        "tooclever": 13,
+        "schooler": 9,
+        "rare": 6,
+        "deepcut": 4,
+        "krillion": 1
+      },
+      "shard": {
+        "path": "questions/v11-vetted-023-african-country.json.bin",
+        "sha256": "3d0a7a0c731485dc08b7d8d7df0fec40cad7179594948fa09a53a7195556be04",
+        "bytes": 810
+      },
+      "scope": "Name an African country.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-024-bird",
+      "historyKey": "v11-vetted-024-bird",
+      "creationNumber": 24,
+      "themeId": "science",
+      "themeNumber": 1,
+      "pack": "science",
+      "prompt": "Name a bird.",
+      "dataset": "vetted-024",
+      "answerCount": 11020,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 3969,
+        "tooclever": 2864,
+        "schooler": 1983,
+        "rare": 1212,
+        "deepcut": 771,
+        "krillion": 221
+      },
+      "shard": {
+        "path": "questions/v11-vetted-024-bird.json.bin",
+        "sha256": "906f0ddea753a8d9e1bce3812eab94e6da0f35179dbd7e45a7af307469a8898d",
+        "bytes": 138340
+      },
+      "scope": "Name a bird.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-025-batman-villain",
+      "historyKey": "v11-vetted-025-batman-villain",
+      "creationNumber": 25,
+      "themeId": "cinema",
+      "themeNumber": 1,
+      "pack": "cinema",
+      "prompt": "Name a Batman villain.",
+      "dataset": "vetted-025",
+      "answerCount": 192,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 70,
+        "tooclever": 49,
+        "schooler": 34,
+        "rare": 21,
+        "deepcut": 14,
+        "krillion": 4
+      },
+      "shard": {
+        "path": "questions/v11-vetted-025-batman-villain.json.bin",
+        "sha256": "85bf5d750ef0d3ebd36269acc04abb9def8b6f31bf6c09adf2825776a1413a00",
+        "bytes": 1224
+      },
+      "scope": "Name a Batman villain.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-026-olympic-sport",
+      "historyKey": "v11-vetted-026-olympic-sport",
+      "creationNumber": 26,
+      "themeId": "sports",
+      "themeNumber": 1,
+      "pack": "sports",
+      "prompt": "Name an Olympic sport.",
+      "dataset": "vetted-026",
+      "answerCount": 91,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 34,
+        "tooclever": 23,
+        "schooler": 16,
+        "rare": 10,
+        "deepcut": 6,
+        "krillion": 2
+      },
+      "shard": {
+        "path": "questions/v11-vetted-026-olympic-sport.json.bin",
+        "sha256": "20e73d337cdeaab53d5ef1ebe5db2f6335838d4f98960d039fbc91a57d89d9ef",
+        "bytes": 830
+      },
+      "scope": "Name an Olympic sport.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-027-cheese",
+      "historyKey": "v11-vetted-027-cheese",
+      "creationNumber": 27,
+      "themeId": "food",
+      "themeNumber": 2,
+      "pack": "food",
+      "prompt": "Name a cheese.",
+      "dataset": "vetted-027",
+      "answerCount": 1302,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 471,
+        "tooclever": 337,
+        "schooler": 234,
+        "rare": 143,
+        "deepcut": 91,
+        "krillion": 26
+      },
+      "shard": {
+        "path": "questions/v11-vetted-027-cheese.json.bin",
+        "sha256": "60a54da6c3e9203ac0f9afd8393c17b3cca58241360698a431d486776e1e19a6",
+        "bytes": 3419
+      },
+      "scope": "Name a cheese.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-028-percussion-instrument",
+      "historyKey": "v11-vetted-028-percussion-instrument",
+      "creationNumber": 28,
+      "themeId": "music",
+      "themeNumber": 1,
+      "pack": "music",
+      "prompt": "Name a percussion instrument.",
+      "dataset": "vetted-028",
+      "answerCount": 547,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 199,
+        "tooclever": 141,
+        "schooler": 98,
+        "rare": 60,
+        "deepcut": 38,
+        "krillion": 11
+      },
+      "shard": {
+        "path": "questions/v11-vetted-028-percussion-instrument.json.bin",
+        "sha256": "882337e5caa4821fd2f8ed6d3d223ff9d1aa737ca458f3c4d5f643bb9c08be7e",
+        "bytes": 3160
+      },
+      "scope": "Name a percussion instrument.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-029-flower",
+      "historyKey": "v11-vetted-029-flower",
+      "creationNumber": 29,
+      "themeId": "science",
+      "themeNumber": 2,
+      "pack": "science",
+      "prompt": "Name a flower.",
+      "dataset": "vetted-029",
+      "answerCount": 5771,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 2079,
+        "tooclever": 1499,
+        "schooler": 1038,
+        "rare": 635,
+        "deepcut": 404,
+        "krillion": 116
+      },
+      "shard": {
+        "path": "questions/v11-vetted-029-flower.json.bin",
+        "sha256": "efe76cd34c6b365040b61de18a78cec541e54460e7dd9c8eafe3f2733aa7c420",
+        "bytes": 57139
+      },
+      "scope": "Name a flower.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-030-card-game",
+      "historyKey": "v11-vetted-030-card-game",
+      "creationNumber": 30,
+      "themeId": "gaming",
+      "themeNumber": 2,
+      "pack": "gaming",
+      "prompt": "Name a card game.",
+      "dataset": "vetted-030",
+      "answerCount": 5663,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 2040,
+        "tooclever": 1471,
+        "schooler": 1019,
+        "rare": 623,
+        "deepcut": 396,
+        "krillion": 114
+      },
+      "shard": {
+        "path": "questions/v11-vetted-030-card-game.json.bin",
+        "sha256": "fdd9fe6550dc84e4bbc5b05de554822889701690b3302a5f781f607fd6880d02",
+        "bytes": 13077
+      },
+      "scope": "Name a card game.",
+      "source": "https://www.wikidata.org/"
+    }
+  ],
+  "archiveQuestions": [
+    {
+      "id": "v11-vetted-001-disney-animated-movie",
+      "historyKey": "v11-vetted-001-disney-animated-movie",
+      "creationNumber": 1,
+      "themeId": "cinema",
+      "themeNumber": 2,
+      "pack": "cinema",
+      "prompt": "Name a Disney animated movie.",
+      "dataset": "vetted-001",
+      "answerCount": 162,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 59,
+        "tooclever": 41,
+        "schooler": 29,
+        "rare": 18,
+        "deepcut": 11,
+        "krillion": 4
+      },
+      "shard": {
+        "path": "questions/v11-vetted-001-disney-animated-movie.json.bin",
+        "sha256": "6970f7f8be9d1046a667fb61ec7c9829f06343d202b7e7e7823d951863d96b9c",
+        "bytes": 841
+      },
+      "scope": "Name a Disney animated movie.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-002-fruit",
+      "historyKey": "v11-vetted-002-fruit",
+      "creationNumber": 2,
+      "themeId": "food",
+      "themeNumber": 3,
+      "pack": "food",
+      "prompt": "Name a fruit.",
+      "dataset": "vetted-002",
+      "answerCount": 440,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 160,
+        "tooclever": 113,
+        "schooler": 79,
+        "rare": 48,
+        "deepcut": 31,
+        "krillion": 9
+      },
+      "shard": {
+        "path": "questions/v11-vetted-002-fruit.json.bin",
+        "sha256": "c67a3ed5fe74d798633c415d8b6da10d00654099f2030f7366b1b516d4f54364",
+        "bytes": 2452
+      },
+      "scope": "Name a fruit.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-003-european-country",
+      "historyKey": "v11-vetted-003-european-country",
+      "creationNumber": 3,
+      "themeId": "geography",
+      "themeNumber": 2,
+      "pack": "geography",
+      "prompt": "Name a European country.",
+      "dataset": "vetted-003",
+      "answerCount": 51,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 20,
+        "tooclever": 12,
+        "schooler": 9,
+        "rare": 5,
+        "deepcut": 4,
+        "krillion": 1
+      },
+      "shard": {
+        "path": "questions/v11-vetted-003-european-country.json.bin",
+        "sha256": "a06bf4e85a2e628f75afa239f3ddd88b46e8c35fc7bf942f445d5d36888aec0c",
+        "bytes": 480
+      },
+      "scope": "Name a European country.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-004-musical-instrument",
+      "historyKey": "v11-vetted-004-musical-instrument",
+      "creationNumber": 4,
+      "themeId": "music",
+      "themeNumber": 2,
+      "pack": "music",
+      "prompt": "Name a musical instrument.",
+      "dataset": "vetted-004",
+      "answerCount": 2102,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 759,
+        "tooclever": 545,
+        "schooler": 378,
+        "rare": 231,
+        "deepcut": 147,
+        "krillion": 42
+      },
+      "shard": {
+        "path": "questions/v11-vetted-004-musical-instrument.json.bin",
+        "sha256": "31d90e38c17c4366782cb5925908a58989c70902c6613245f66a3cef124fb52e",
+        "bytes": 12078
+      },
+      "scope": "Name a musical instrument.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-005-superhero",
+      "historyKey": "v11-vetted-005-superhero",
+      "creationNumber": 5,
+      "themeId": "cinema",
+      "themeNumber": 3,
+      "pack": "cinema",
+      "prompt": "Name a superhero.",
+      "dataset": "vetted-005",
+      "answerCount": 277,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 102,
+        "tooclever": 71,
+        "schooler": 49,
+        "rare": 30,
+        "deepcut": 19,
+        "krillion": 6
+      },
+      "shard": {
+        "path": "questions/v11-vetted-005-superhero.json.bin",
+        "sha256": "324f97e9df1cb83f9997240723340809ac3735a597b48a0eac2ba584afbe3e8c",
+        "bytes": 3723
+      },
+      "scope": "Name a superhero.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-006-ball-sport",
+      "historyKey": "v11-vetted-006-ball-sport",
+      "creationNumber": 6,
+      "themeId": "sports",
+      "themeNumber": 2,
+      "pack": "sports",
+      "prompt": "Name a sport played with a ball.",
+      "dataset": "vetted-006",
+      "answerCount": 254,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 93,
+        "tooclever": 65,
+        "schooler": 45,
+        "rare": 28,
+        "deepcut": 18,
+        "krillion": 5
+      },
+      "shard": {
+        "path": "questions/v11-vetted-006-ball-sport.json.bin",
+        "sha256": "4f053d355ab52fe548386052d223d4c5bd36b1e14482bf32fda562fc2fe55baf",
+        "bytes": 1109
+      },
+      "scope": "Name a sport played with a ball.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-007-dog-breed",
+      "historyKey": "v11-vetted-007-dog-breed",
+      "creationNumber": 7,
+      "themeId": "science",
+      "themeNumber": 3,
+      "pack": "science",
+      "prompt": "Name a dog breed.",
+      "dataset": "vetted-007",
+      "answerCount": 397,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 144,
+        "tooclever": 102,
+        "schooler": 71,
+        "rare": 44,
+        "deepcut": 28,
+        "krillion": 8
+      },
+      "shard": {
+        "path": "questions/v11-vetted-007-dog-breed.json.bin",
+        "sha256": "e425511300987b6c00315e539249c5bc8c0e9c4b158ec890c3fab5ded920dac8",
+        "bytes": 3137
+      },
+      "scope": "Name a dog breed.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-008-pasta",
+      "historyKey": "v11-vetted-008-pasta",
+      "creationNumber": 8,
+      "themeId": "food",
+      "themeNumber": 4,
+      "pack": "food",
+      "prompt": "Name a type of pasta.",
+      "dataset": "vetted-008",
+      "answerCount": 235,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 85,
+        "tooclever": 60,
+        "schooler": 42,
+        "rare": 26,
+        "deepcut": 17,
+        "krillion": 5
+      },
+      "shard": {
+        "path": "questions/v11-vetted-008-pasta.json.bin",
+        "sha256": "7cc53c585c32030689a09ed23c4d9f250e256bc4ae5451e3f0432d5a64b69863",
+        "bytes": 1712
+      },
+      "scope": "Name a type of pasta.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-009-solar-system-planet-moon",
+      "historyKey": "v11-vetted-009-solar-system-planet-moon",
+      "creationNumber": 9,
+      "themeId": "science",
+      "themeNumber": 4,
+      "pack": "science",
+      "prompt": "Name a planet or moon in our solar system.",
+      "dataset": "vetted-009",
+      "answerCount": 529,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 192,
+        "tooclever": 136,
+        "schooler": 95,
+        "rare": 58,
+        "deepcut": 37,
+        "krillion": 11
+      },
+      "shard": {
+        "path": "questions/v11-vetted-009-solar-system-planet-moon.json.bin",
+        "sha256": "e01e84c0b43fe9d14a94384132948656cc2bf9dc66fa7f6b759bbf2e27733cb8",
+        "bytes": 5371
+      },
+      "scope": "Name a planet or moon in our solar system.",
+      "source": "https://www.wikidata.org/"
+    },
+    {
+      "id": "v11-vetted-010-board-game",
+      "historyKey": "v11-vetted-010-board-game",
+      "creationNumber": 10,
+      "themeId": "gaming",
+      "themeNumber": 3,
+      "pack": "gaming",
+      "prompt": "Name a board game.",
+      "dataset": "vetted-010",
+      "answerCount": 7033,
+      "minimumAnswers": 21,
+      "tierCounts": {
+        "plankton": 2534,
+        "tooclever": 1828,
+        "schooler": 1265,
+        "rare": 773,
+        "deepcut": 492,
+        "krillion": 141
+      },
+      "shard": {
+        "path": "questions/v11-vetted-010-board-game.json.bin",
+        "sha256": "b5f010918153d59f53d7d230a672bd2ae958fd052f3d8e751c6e8bf6d4e0fce7",
+        "bytes": 16251
+      },
+      "scope": "Name a board game.",
+      "source": "https://www.wikidata.org/"
+    }
+  ]
+}
