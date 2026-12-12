@@ -160,27 +160,28 @@
     "file": "306-idea-306.json",
     "prompt": "Name a horror TV series.",
     "pack": "cinema",
-    "totalDistinct": 216
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-salad.json",
     "prompt": "Name a salad.",
     "pack": "food",
-    "totalDistinct": 213,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "170-v11-expansion-170.json",
     "prompt": "Name a professional sports league.",
     "pack": "sports",
-    "totalDistinct": 176
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-baseball-player-who-has-played-in-mlb.json",
     "prompt": "Name a baseball player who has played in MLB.",
     "pack": "sports",
-    "totalDistinct": 176,
+    "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
