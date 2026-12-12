@@ -1,6 +1,39 @@
 {
   "entries": [
     {
+      "id": "chg-1797081684805",
+      "date": "2026-12-12T13:21:24.805Z",
+      "title": "Trench Store Update (Refunds Issued)",
+      "note": "",
+      "notify": true,
+      "addedSkins": [],
+      "updatedSkins": [
+        {
+          "id": "krill-magma",
+          "name": "Magma Krill",
+          "rarity": "common",
+          "price": 50,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-magma.png"
+        }
+      ],
+      "removedSkins": [
+        {
+          "id": "golden-nautilus",
+          "name": "Golden Nautilus",
+          "rarity": "legendary",
+          "price": 900,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/golden-nautilus.png"
+        },
+        {
+          "id": "void-leviathan-serpent",
+          "name": "Void Leviathan Serpent",
+          "rarity": "krillion",
+          "price": 1500,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-void-leviathan-serpent.png"
+        }
+      ]
+    },
+    {
       "id": "chg-1797081522372",
       "date": "2026-12-12T13:18:42.372Z",
       "title": "Trench Store Update (Refunds Issued)",
