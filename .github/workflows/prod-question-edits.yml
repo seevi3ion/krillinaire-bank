@@ -1,0 +1,39 @@
+name: Publish owner Prod question edits
+on:
+  push:
+    branches: [main]
+    paths: ['source/admin_requests/*.json', 'scripts/apply_prod_edits.py', 'tests/test_prod_edits.py', '.github/workflows/prod-question-edits.yml']
+permissions:
+  contents: write
+concurrency:
+  group: krillinaire-bank-publish-main
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify edit and return invariants
+        run: python -m unittest discover -s tests -p 'test_prod_edits.py' -v
+      - name: Publish complete edits or a conflict result atomically
+        if: hashFiles('source/admin_requests/*.json') != ''
+        run: |
+          git config user.name "krillinaire-bank-bot"
+          git config user.email "playvisionstudios@gmail.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/apply_prod_edits.py
+            git add source revisions latest.json status/prod_edits
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "chore(prod): publish owner question edits and Dev returns"
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
