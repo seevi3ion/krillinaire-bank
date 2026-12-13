@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:20:00+02:00",
+  "updatedAt": "2026-12-13T11:18:26.525Z",
   "tasks": {
     "daily_7_dev_to_prod": {
       "name": "Daily 7 Dev → Prod Publisher",
@@ -16,7 +16,7 @@
       "script": "scripts/sync_krillion_io_daily.py",
       "schedule": "Daily at 05:00 AM",
       "enabled": true,
-      "runNow": false,
+      "runNow": true,
       "lastRun": ""
     },
     "daily_agent_pipeline": {
