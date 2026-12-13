@@ -1,14 +1,5 @@
 [
   {
-    "file": "v11-vetted-189-superhero-movie.json",
-    "id": "v11-vetted-189-superhero-movie",
-    "pack": "cinema",
-    "prompt": "Name a superhero movie.",
-    "totalDistinct": 1081,
-    "flare": "remake (0 ans)",
-    "doubleChecked": true
-  },
-  {
     "file": "v11-vetted-171-city-that-ends-in-o.json",
     "prompt": "Name a city that ends in O",
     "pack": "geography",
@@ -27,7 +18,7 @@
   {
     "file": "v11-vetted-153-current-or-former-member-of-a-band-or-music-grou.json",
     "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
-    "pack": "music",
+    "pack": "words",
     "totalDistinct": 13101,
     "doubleChecked": true,
     "flare": "from krillion.io"
@@ -50,7 +41,7 @@
   {
     "file": "v11-vetted-173-fizzy-drink.json",
     "prompt": "Name a fizzy drink",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 8650,
     "doubleChecked": true,
     "flare": "from krillion.io"
@@ -58,7 +49,7 @@
   {
     "file": "v11-vetted-154-car-model-like-honda-civic.json",
     "prompt": "Name a car model (like Honda Civic)",
-    "pack": "brands",
+    "pack": "general",
     "totalDistinct": 8604,
     "doubleChecked": true,
     "flare": "from krillion.io"
@@ -72,12 +63,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "v11-vetted-098-jazz-musician.json",
-    "prompt": "Name a jazz musician.",
-    "pack": "words",
-    "totalDistinct": 7349
-  },
-  {
     "file": "v11-vetted-157-town-or-city-in-australia.json",
     "prompt": "Name a town or city in Australia.",
     "pack": "geography",
@@ -86,177 +71,12 @@
     "flare": "approved idea"
   },
   {
-    "file": "v11-vetted-126-programming-language.json",
-    "prompt": "Name a programming language.",
-    "pack": "brands",
-    "totalDistinct": 6397
-  },
-  {
-    "file": "v11-vetted-065-motorcycle-model.json",
-    "prompt": "Name a motorcycle model.",
-    "pack": "brands",
-    "totalDistinct": 6391
-  },
-  {
-    "file": "v11-vetted-066-car-model.json",
-    "prompt": "Name a car model.",
-    "pack": "brands",
-    "totalDistinct": 6004
-  },
-  {
-    "file": "v11-vetted-125-castle.json",
-    "prompt": "Name a castle.",
-    "pack": "geography",
-    "totalDistinct": 5562
-  },
-  {
-    "file": "v11-vetted-067-mobile-phone-model.json",
-    "prompt": "Name a mobile phone model.",
-    "pack": "brands",
-    "totalDistinct": 5534
-  },
-  {
-    "file": "v11-vetted-099-car-manufacturer.json",
-    "prompt": "Name a car manufacturer.",
-    "pack": "brands",
-    "totalDistinct": 5408
-  },
-  {
-    "file": "v11-vetted-068-airport.json",
-    "prompt": "Name an airport.",
-    "pack": "geography",
-    "totalDistinct": 5249
-  },
-  {
-    "file": "v11-vetted-058-mountain.json",
-    "prompt": "Name a mountain.",
-    "pack": "geography",
-    "totalDistinct": 5208
-  },
-  {
-    "file": "v11-vetted-145-pro-sports-team-that-has-won-its-league-champion.json",
-    "prompt": "Name a pro sports team that has won its league championship since 2000",
-    "pack": "sports",
-    "totalDistinct": 5069
-  },
-  {
-    "file": "v11-vetted-100-role-playing-video-game.json",
-    "prompt": "Name a role-playing video game.",
-    "pack": "cinema",
-    "totalDistinct": 5048
-  },
-  {
-    "file": "v11-vetted-135-app-with-at-least-100-000-ratings-on-the-app-sto.json",
-    "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
-    "pack": "brands",
-    "totalDistinct": 4486,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-123-aircraft-model.json",
-    "prompt": "Name an aircraft model.",
-    "pack": "brands",
-    "totalDistinct": 4468,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-132-classical-music-composer.json",
-    "prompt": "Name a classical music composer.",
-    "pack": "words",
-    "totalDistinct": 4454,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-091-movie-with-a-one-word-title.json",
-    "prompt": "Name a movie with a one-word title.",
-    "pack": "cinema",
-    "totalDistinct": 4419,
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "v11-vetted-158-watch-brand.json",
     "prompt": "Name a watch brand",
-    "pack": "brands",
+    "pack": "general",
     "totalDistinct": 4047,
+    "doubleChecked": true,
     "flare": "from krillion.io",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
-    "file": "v11-vetted-092-novel-with-a-one-word-title.json",
-    "prompt": "Name a novel with a one-word title.",
-    "pack": "words",
-    "totalDistinct": 4033,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-131-camera-model.json",
-    "prompt": "Name a camera model.",
-    "pack": "brands",
-    "totalDistinct": 3994,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-069-dinosaur.json",
-    "prompt": "Name a dinosaur.",
-    "pack": "science",
-    "totalDistinct": 3968,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-121-mineral.json",
-    "prompt": "Name a mineral.",
-    "pack": "science",
-    "totalDistinct": 3960,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-133-cyclist-who-competed-in-the-tour-de-france.json",
-    "prompt": "Name a cyclist who competed in the Tour de France.",
-    "pack": "sports",
-    "totalDistinct": 3945,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-070-tennis-player-who-competed-in-a-grand-slam-singl.json",
-    "prompt": "Name a tennis player who competed in a Grand Slam singles tournament.",
-    "pack": "sports",
-    "totalDistinct": 3939,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-118-game-released-for-the-original-playstation.json",
-    "prompt": "Name a game released for the original PlayStation.",
-    "pack": "cinema",
-    "totalDistinct": 3567,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-136-brand-of-headphones-or-earbuds.json",
-    "prompt": "Name a brand of headphones or earbuds",
-    "pack": "brands",
-    "totalDistinct": 3524,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-137-name-something-that-comes-in-pairs.json",
-    "prompt": "Name something that comes in pairs",
-    "pack": "brands",
-    "totalDistinct": 3451,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-071-opera.json",
-    "prompt": "Name an opera.",
-    "pack": "words",
-    "totalDistinct": 3413,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-130-movie-released-in-the-1990s.json",
-    "prompt": "Name a movie released in the 1990s.",
-    "pack": "cinema",
-    "totalDistinct": 3180,
     "limitedScopeAtLimit": true
   },
   {
@@ -269,46 +89,18 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "v11-vetted-146-type-of-pepper.json",
-    "prompt": "Name a type of pepper",
-    "pack": "food",
-    "totalDistinct": 2965,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-072-painting-held-in-a-museum-collection.json",
-    "prompt": "Name a painting held in a museum collection.",
-    "pack": "words",
-    "totalDistinct": 2959,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-129-crustacean.json",
-    "prompt": "Name a crustacean.",
-    "pack": "science",
-    "totalDistinct": 2949,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-147-game-you-can-play-with-a-standard-deck-of-cards.json",
-    "prompt": "Name a game you can play with a standard deck of cards",
-    "pack": "gaming",
-    "totalDistinct": 2859,
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "v11-vetted-159-actor-who-played-a-protagonist-in-a-movie-releas.json",
     "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
     "pack": "cinema",
     "totalDistinct": 2702,
+    "doubleChecked": true,
     "flare": "from krillion.io",
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-160-country-singer.json",
     "prompt": "Name a country singer.",
-    "pack": "words",
+    "pack": "geography",
     "totalDistinct": 2484,
     "doubleChecked": true,
     "flare": "remake (0 ans)",
@@ -351,10 +143,19 @@
   {
     "file": "v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
     "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
-    "pack": "brands",
+    "pack": "general",
     "totalDistinct": 1136,
     "doubleChecked": true,
     "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-189-superhero-movie.json",
+    "prompt": "Name a superhero movie.",
+    "pack": "cinema",
+    "totalDistinct": 1081,
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -368,7 +169,7 @@
   {
     "file": "v11-vetted-174-electronic-device-you-wear.json",
     "prompt": "Name an electronic device you wear",
-    "pack": "brands",
+    "pack": "general",
     "totalDistinct": 875,
     "doubleChecked": true,
     "flare": "from krillion.io",
@@ -403,7 +204,7 @@
   {
     "file": "v11-vetted-175-dish-made-with-potatoes.json",
     "prompt": "Name a dish made with potatoes.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 652,
     "doubleChecked": true,
     "flare": "remake (0 ans)",
@@ -412,7 +213,7 @@
   {
     "file": "v11-vetted-114-type-of-cookie.json",
     "prompt": "Name a type of cookie.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 605,
     "doubleChecked": true,
     "limitedScopeAtLimit": true
@@ -428,7 +229,7 @@
   {
     "file": "v11-vetted-178-type-of-sausage.json",
     "prompt": "Name a type of sausage.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 434,
     "doubleChecked": true,
     "flare": "remake (0 ans)",
@@ -461,7 +262,7 @@
   {
     "file": "v11-vetted-168-historic-battlefield.json",
     "prompt": "Name a historic battlefield.",
-    "pack": "geography",
+    "pack": "words",
     "totalDistinct": 344,
     "doubleChecked": true,
     "flare": "approved idea",
@@ -479,7 +280,7 @@
   {
     "file": "v11-vetted-179-stew.json",
     "prompt": "Name a stew.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 319,
     "doubleChecked": true,
     "limitedScopeAtLimit": true
@@ -504,7 +305,7 @@
   {
     "file": "v11-vetted-187-herb-or-spice-used-in-cooking.json",
     "prompt": "Name a herb or spice used in cooking.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 161,
     "doubleChecked": true,
     "flare": "remake (0 ans)",

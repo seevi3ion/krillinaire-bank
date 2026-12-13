@@ -47,27 +47,19 @@ def assign_bell_curve_tiers(n: int) -> list[str]:
 
 
 def guess_pack(prompt: str) -> str:
-    # Real categories ONLY — 'daily' is NEVER a question category!
+    # Strictly the 6 official categories: general, cinema, geography, science, sports, words (NEVER 'daily'!)
     p = re.sub(r"\([^)]*\)", "", (prompt or "")).lower()
-    if re.search(r"\b(video game|board game|card game|console|pokemon|minecraft|nintendo|playstation|xbox|esports)\b", p):
-        return "gaming"
-    if re.search(r"\b(band|singer|musician|song|album|rapper|instrument|genre|composer|pop star|music)\b", p):
-        return "music"
-    if re.search(r"\b(food|drink|dish|fruit|vegetable|cheese|pasta|pizza|dessert|cuisine|cake|pie|sausage|bread|sauce|snack|cocktail|coffee|tea)\b", p):
-        return "food"
-    if re.search(r"\b(brand|company|car|vehicle|app|app store|phone|watch|fashion|shoe|sneaker|headphones|earbuds|product|store|chain|airline|restaurant)\b", p):
-        return "brands"
-    if re.search(r"\b(movie|film|tv show|series|actor|actress|director|cinema|netflix|disney|anime|cartoon|sitcom|protagonist|character)\b", p):
+    if re.search(r"\b(movie|film|tv show|series|actor|actress|director|cinema|netflix|disney|anime|cartoon|sitcom|protagonist|character|superhero|oscar|documentary)\b", p):
         return "cinema"
+    if re.search(r"\b(sport|nba|nfl|mlb|nhl|fifa|world cup|olympic|soccer|football|tennis|golf|baseball|basketball|athlete|team|player|stadium)\b", p):
+        return "sports"
     if re.search(r"\b(city|country|countries|state|capital|river|mountain|lake|ocean|sea|island|continent|border|national park|europe|asia|africa|china|russia|town)\b", p):
         return "geography"
     if re.search(r"\b(planet|moon|element|animal|bird|dog|cat|fish|flower|tree|species|science|biology|chemistry|physics|medical|dentist|organ|bone|disease|drug|space)\b", p):
         return "science"
-    if re.search(r"\b(sport|nba|nfl|mlb|nhl|fifa|world cup|olympic|soccer|football|tennis|golf|baseball|basketball|athlete|team|player|stadium)\b", p):
-        return "sports"
-    if re.search(r"\b(war|president|king|queen|emperor|empire|historical|century|ancient|revolution|battle|mythology|god|goddess|history|law|lawyer)\b", p):
-        return "history"
-    return "words"
+    if re.search(r"\b(word|letter|verb|noun|adjective|slang|rhyme|book|novel|poem|author|song|album|band|singer|musician|rapper|instrument|music|painting|art|history|war|king|queen|president|mythology|culture)\b", p):
+        return "words"
+    return "general"
 
 
 def fetch_json(url: str) -> dict:
@@ -136,6 +128,7 @@ def main():
             "themeId": pack,
             "scope": f"krillion.io {date_str}",
             "flare": "from krillion.io",
+            "needsCategoryReview": True,
             "source": pop_url,
             "sourceAuthoringId": f"krillion-io-{date_str}-{pid}",
             "dayNumber": today.get("dayNumber"),

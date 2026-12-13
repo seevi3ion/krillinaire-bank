@@ -34,19 +34,23 @@ def main():
         print(f"Not enough Dev questions ({len(dev_files)} < 7). Aborting.")
         return 1
 
-    # Prefer owner double-checked questions first, then highest answer count
+    # STRICT: ONLY promote owner double-checked Dev questions (never unchecked!)
     scored = []
     for p in dev_files:
         try:
             d = json.load(open(p, encoding="utf-8"))
-            scored.append((1 if d.get("doubleChecked") else 0, len(d.get("answers") or []), p, d))
+            if d.get("doubleChecked") is True:
+                scored.append((len(d.get("answers") or []), p, d))
         except Exception:
             pass
-    scored.sort(key=lambda x: (-x[0], -x[1]))
+    if len(scored) < 7:
+        print(f"Not enough DOUBLE-CHECKED Dev questions ({len(scored)} < 7). Aborting.")
+        return 1
+    scored.sort(key=lambda x: -x[0])
     chosen = scored[:7]
 
     promoted_ids = []
-    for _, _, src_path, data in chosen:
+    for _, src_path, data in chosen:
         fname = os.path.basename(src_path)
         dst_path = os.path.join(PROD_DIR, fname)
         shutil.move(src_path, dst_path)

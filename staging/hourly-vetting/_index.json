@@ -2,28 +2,21 @@
   {
     "file": "remake-lego-set.json",
     "prompt": "Name a LEGO set.",
-    "pack": "brands",
+    "pack": "general",
     "totalDistinct": 11419,
     "flare": "remake (0 ans)"
   },
   {
-    "file": "krillion-io-2026-12-12-07.json",
-    "prompt": "Name an action movie (1,000+ IMDb votes)",
-    "pack": "cinema",
-    "totalDistinct": 9884,
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-12-01.json",
     "prompt": "Name an app that shows your location on a map",
-    "pack": "daily",
+    "pack": "general",
     "totalDistinct": 9076,
     "flare": "from krillion.io"
   },
   {
     "file": "krillion-io-2026-12-12-06.json",
     "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
-    "pack": "daily",
+    "pack": "general",
     "totalDistinct": 7870,
     "flare": "from krillion.io"
   },
@@ -56,6 +49,13 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "krillion-io-2026-12-13-05.json",
+    "prompt": "Name an object with a hinge",
+    "pack": "general",
+    "totalDistinct": 3385,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "remake-national-park.json",
     "prompt": "Name a national park.",
     "pack": "geography",
@@ -79,23 +79,16 @@
   {
     "file": "krillion-io-2026-12-12-03.json",
     "prompt": "Name something designed to be swung by hand",
-    "pack": "daily",
+    "pack": "general",
     "totalDistinct": 1594,
     "flare": "from krillion.io"
   },
   {
     "file": "krillion-io-2026-12-12-02.json",
     "prompt": "Name something a waiter brings to your table other than food or drinks",
-    "pack": "daily",
+    "pack": "general",
     "totalDistinct": 1316,
     "flare": "from krillion.io"
-  },
-  {
-    "file": "026-v11-expansion-026.json",
-    "prompt": "Name a superhero movie.",
-    "pack": "cinema",
-    "totalDistinct": 1081,
-    "flare": "remake (0 ans)"
   },
   {
     "file": "030-v11-expansion-030.json",
@@ -105,11 +98,25 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "krillion-io-2026-12-12-05.json",
-    "prompt": "Name a kind of suit you can wear",
-    "pack": "daily",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
+    "file": "krillion-io-2026-12-13-01.json",
+    "prompt": "Name a body part in the human digestive system",
+    "pack": "general",
+    "totalDistinct": 1002,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-13-06.json",
+    "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+    "pack": "sports",
+    "totalDistinct": 908,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-13-03.json",
+    "prompt": "Name a brown or black sauce, dip, or condiment",
+    "pack": "general",
+    "totalDistinct": 774,
+    "flare": "from krillion.io"
   },
   {
     "file": "remake-formula-1-grand-prix-driver.json",
@@ -154,6 +161,13 @@
     "totalDistinct": 420,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-13-07.json",
+    "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+    "pack": "general",
+    "totalDistinct": 383,
+    "flare": "from krillion.io"
   },
   {
     "file": "remake-racing-video-game.json",
@@ -209,15 +223,22 @@
   {
     "file": "913-expand-13.json",
     "prompt": "Name a curry.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 217
   },
   {
-    "file": "krillion-io-2026-12-12-04.json",
-    "prompt": "Name a country entirely south of the equator",
+    "file": "krillion-io-2026-12-13-02.json",
+    "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+    "pack": "science",
+    "totalDistinct": 88,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-13-04.json",
+    "prompt": "Name a country that starts and ends with a consonant (Y counts)",
     "pack": "geography",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
+    "totalDistinct": 68,
+    "flare": "from krillion.io"
   },
   {
     "file": "036-v11-expansion-036.json",
@@ -320,7 +341,7 @@
   {
     "file": "approved-camera-model-or-brand-2674.json",
     "prompt": "Name a camera model or brand.",
-    "pack": "brands",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -341,7 +362,7 @@
   {
     "file": "approved-cocktail-or-mocktail-1084.json",
     "prompt": "Name a cocktail or mocktail.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -404,7 +425,7 @@
   {
     "file": "approved-palace-8676.json",
     "prompt": "Name a palace.",
-    "pack": "geography",
+    "pack": "words",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -432,7 +453,7 @@
   {
     "file": "approved-tour-de-france-cyclist-8194.json",
     "prompt": "Name a Tour de France cyclist.",
-    "pack": "sports",
+    "pack": "geography",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -474,7 +495,7 @@
   {
     "file": "approved-type-of-pastry-or-cake-9474.json",
     "prompt": "Name a type of pastry or cake.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -500,6 +521,41 @@
     "flare": "approved idea"
   },
   {
+    "file": "krillion-io-2026-12-12-04.json",
+    "prompt": "Name a country entirely south of the equator",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "krillion-io-2026-12-12-05.json",
+    "prompt": "Name a kind of suit you can wear",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-aircraft-model.json",
+    "prompt": "Name an aircraft model.",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-airport.json",
+    "prompt": "Name an airport.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+    "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-baseball-player-who-has-played-in-mlb.json",
     "prompt": "Name a baseball player who has played in MLB.",
     "pack": "sports",
@@ -514,6 +570,34 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-camera-model.json",
+    "prompt": "Name a camera model.",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-car-manufacturer.json",
+    "prompt": "Name a car manufacturer.",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-car-model.json",
+    "prompt": "Name a car model.",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-castle.json",
+    "prompt": "Name a castle.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-cat-breed.json",
     "prompt": "Name a cat breed.",
     "pack": "science",
@@ -521,9 +605,86 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-classical-music-composer.json",
+    "prompt": "Name a classical music composer.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-cyclist-who-competed-in-the-tour-de-france.json",
+    "prompt": "Name a cyclist who competed in the Tour de France.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-dinosaur.json",
+    "prompt": "Name a dinosaur.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-game-released-for-the-original-playstation.json",
+    "prompt": "Name a game released for the original PlayStation.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+    "prompt": "Name a game you can play with a standard deck of cards",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-jazz-musician.json",
+    "prompt": "Name a jazz musician.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-mobile-phone-model.json",
+    "prompt": "Name a mobile phone model.",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-motorcycle-model.json",
+    "prompt": "Name a motorcycle model.",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-mountain-range.json",
     "prompt": "Name a mountain range.",
     "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-mountain.json",
+    "prompt": "Name a mountain.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-movie-released-in-the-1990s.json",
+    "prompt": "Name a movie released in the 1990s.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-movie-with-a-one-word-title.json",
+    "prompt": "Name a movie with a one-word title.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -536,9 +697,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-name-something-that-comes-in-pairs.json",
+    "prompt": "Name something that comes in pairs",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-non-alcoholic-drink.json",
     "prompt": "Name a non-alcoholic drink.",
-    "pack": "food",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-novel-with-a-one-word-title.json",
+    "prompt": "Name a novel with a one-word title.",
+    "pack": "words",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -546,6 +721,13 @@
     "file": "remake-olympic-gold-medalist.json",
     "prompt": "Name an Olympic gold medalist.",
     "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-painting-held-in-a-museum-collection.json",
+    "prompt": "Name a painting held in a museum collection.",
+    "pack": "words",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -571,6 +753,13 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-pro-sports-team-that-has-won-its-league-champion.json",
+    "prompt": "Name a pro sports team that has won its league championship since 2000",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-procedure-you-can-get-at-the-dentist.json",
     "prompt": "Name a procedure you can get at the dentist",
     "pack": "science",
@@ -586,6 +775,13 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-programming-language.json",
+    "prompt": "Name a programming language.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-reptile.json",
     "prompt": "Name a reptile.",
     "pack": "science",
@@ -595,7 +791,7 @@
   {
     "file": "remake-rice-dish.json",
     "prompt": "Name a rice dish.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -603,21 +799,28 @@
   {
     "file": "remake-rock-band.json",
     "prompt": "Name a rock band.",
-    "pack": "words",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-role-playing-video-game.json",
+    "prompt": "Name a role-playing video game.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-salad.json",
     "prompt": "Name a salad.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-sandwich.json",
     "prompt": "Name a sandwich.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -646,7 +849,7 @@
   {
     "file": "remake-soup.json",
     "prompt": "Name a soup.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -655,6 +858,13 @@
     "file": "remake-star-wars-character.json",
     "prompt": "Name a Star Wars character.",
     "pack": "cinema",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
+    "prompt": "Name a tennis player who competed in a Grand Slam singles tournament.",
+    "pack": "sports",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -675,14 +885,21 @@
   {
     "file": "remake-type-of-bread.json",
     "prompt": "Name a type of bread.",
-    "pack": "food",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-type-of-candy.json",
     "prompt": "Name a type of candy.",
-    "pack": "food",
+    "pack": "general",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-type-of-pepper.json",
+    "prompt": "Name a type of pepper",
+    "pack": "general",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
