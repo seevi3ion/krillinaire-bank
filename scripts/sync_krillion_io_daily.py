@@ -47,17 +47,25 @@ def assign_bell_curve_tiers(n: int) -> list[str]:
 
 
 def guess_pack(prompt: str) -> str:
-    # Strictly the 6 official categories: general, cinema, geography, science, sports, words (NEVER 'daily'!)
+    # Strictly the 10 Detailed Categories: general, cinema, music, gaming, geography, science, sports, history, words, food-brands
     p = re.sub(r"\([^)]*\)", "", (prompt or "")).lower()
-    if re.search(r"\b(movie|film|tv show|series|actor|actress|director|cinema|netflix|disney|anime|cartoon|sitcom|protagonist|character|superhero|oscar|documentary)\b", p):
+    if re.search(r"\b(video game|game|nintendo|playstation|xbox|pokemon|pokémon|minecraft|fortnite|mario|zelda|esports|steam|rpg|console|arcade)\b", p):
+        return "gaming"
+    if re.search(r"\b(song|album|band|singer|musician|rapper|instrument|music|spotify|grammy|concert|lyrics|composer|genre|rock|pop|jazz|hip hop)\b", p):
+        return "music"
+    if re.search(r"\b(movie|film|tv show|series|actor|actress|director|cinema|netflix|disney|anime|cartoon|sitcom|protagonist|character|superhero|oscar|documentary|pixar|marvel)\b", p):
         return "cinema"
-    if re.search(r"\b(sport|nba|nfl|mlb|nhl|fifa|world cup|olympic|soccer|football|tennis|golf|baseball|basketball|athlete|team|player|stadium)\b", p):
+    if re.search(r"\b(food|drink|fruit|vegetable|dessert|pizza|burger|snack|candy|chocolate|cheese|bread|coffee|tea|soda|beer|wine|restaurant|fast food|brand|company|logo|car|airline|shoe|clothing|app|store|supermarket|cereal|flavor|sauce|soup|pie|cake|dish|cuisine)\b", p):
+        return "food-brands"
+    if re.search(r"\b(sport|nba|nfl|mlb|nhl|fifa|world cup|olympic|soccer|football|tennis|golf|baseball|basketball|athlete|team|player|stadium|boxing|ufc|hockey|cricket|rugby)\b", p):
         return "sports"
-    if re.search(r"\b(city|country|countries|state|capital|river|mountain|lake|ocean|sea|island|continent|border|national park|europe|asia|africa|china|russia|town)\b", p):
+    if re.search(r"\b(city|country|countries|state|capital|river|mountain|lake|ocean|sea|island|continent|border|national park|europe|asia|africa|china|russia|town|landmark|desert|volcano|bridge)\b", p):
         return "geography"
-    if re.search(r"\b(planet|moon|element|animal|bird|dog|cat|fish|flower|tree|species|science|biology|chemistry|physics|medical|dentist|organ|bone|disease|drug|space)\b", p):
+    if re.search(r"\b(history|historical|war|king|queen|president|empire|ancient|century|battle|dynasty|revolution|monarch|pharaoh|civilization|treaty|explorer|inventor|mythology)\b", p):
+        return "history"
+    if re.search(r"\b(planet|moon|element|animal|bird|dog|cat|fish|flower|tree|species|science|biology|chemistry|physics|medical|dentist|organ|bone|disease|drug|space|insect|reptile|mammal|weather|dinosaur)\b", p):
         return "science"
-    if re.search(r"\b(word|letter|verb|noun|adjective|slang|rhyme|book|novel|poem|author|song|album|band|singer|musician|rapper|instrument|music|painting|art|history|war|king|queen|president|mythology|culture)\b", p):
+    if re.search(r"\b(word|letter|verb|noun|adjective|slang|rhyme|book|novel|poem|author|writer|literature|language|alphabet|idiom|phrase|dictionary|palindrome|vowel|consonant)\b", p):
         return "words"
     return "general"
 

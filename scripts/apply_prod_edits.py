@@ -8,7 +8,8 @@ import copy, gzip, hashlib, json, re, sys, math
 from pathlib import Path
 from datetime import datetime, timezone
 
-CATEGORIES = {'cinema','geography','science','sports','words','food','brands','history','music','gaming'}
+CATEGORIES = {'general','cinema','music','gaming','geography','science','sports','history','words','food-brands'}
+LEGACY_CAT_MAP = {'food':'food-brands','brands':'food-brands','daily':'general','staged':'general','prod':'general','uncategorized':'general'}
 TIERS = ['plankton','tooclever','schooler','rare','deepcut','krillion']
 COMPILED = {'dataset','shard','answerCount','minimumAnswers','tierCounts'}
 IDENTITY = ('id','creationNumber','historyKey')
@@ -155,9 +156,28 @@ def plan(root,request):
             if replacement:
                 safe_id(replacement)
                 if replacement in current or replacement in touched: raise ValueError('Replacement is already in Prod or this batch')
-                candidates=[p for p in devdir.glob('*.json') if p.name!='_index.json' and read(p).get('id',p.stem)==replacement]
+                candidates=[p for p in devdir.glob('*.json') if p.name!='_index.json' and (p.stem==replacement or read(p).get('id',p.stem)==replacement)]
                 if len(candidates)!=1: raise ValueError('Replacement is no longer in Dev')
-                rp=candidates[0];rr=read(rp);validate_question(rr,replacement,publish=True)
+                rp=candidates[0];rr=read(rp)
+                rr['id']=replacement
+                rr.setdefault('historyKey',replacement)
+                if type(rr.get('creationNumber')) is not int or rr['creationNumber']<1:
+                    used_nums=[int(q.get('creationNumber') or 0) for q in live.values()]
+                    rr['creationNumber']=max(used_nums,default=0)+1
+                cat=LEGACY_CAT_MAP.get(str(rr.get('pack') or rr.get('themeId') or 'general').strip().lower(), str(rr.get('pack') or rr.get('themeId') or 'general').strip().lower())
+                if cat not in CATEGORIES: cat='general'
+                rr['pack']=cat; rr['themeId']=cat
+                raw_ans=rr.get('answers') or []
+                norm_ans=[]
+                n_ans=len(raw_ans)
+                for idx_a,item_a in enumerate(raw_ans):
+                    obj_a={'text':item_a,'aliases':[]} if isinstance(item_a,str) else dict(item_a)
+                    if obj_a.get('tier') not in TIERS:
+                        pct=(idx_a/max(1,n_ans))
+                        obj_a['tier']='plankton' if pct<0.10 else 'tooclever' if pct<0.24 else 'schooler' if pct<0.50 else 'rare' if pct<0.80 else 'deepcut' if idx_a<max(1,n_ans-3) else 'krillion'
+                    norm_ans.append(obj_a)
+                rr['answers']=norm_ans
+                validate_question(rr,replacement,publish=True)
                 compiled,dsref=compile_question(rr,None,new_dir,writes);live[replacement]=compiled;new['datasets'][compiled['dataset']]=dsref
                 writes[root/'source/questions'/f'{replacement}.json']=encode(rr);deletes.add(rp);touched.add(replacement)
             update_refs(qid,replacement)

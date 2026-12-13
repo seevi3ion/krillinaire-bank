@@ -29,9 +29,9 @@ class ProdEditTests(unittest.TestCase):
         return {'schema':1,'baseRevision':1,'changes':[{'kind':kind,'id':qid,'baseSourceSha':mod.git_sha(self.root/f'source/questions/{qid}.json'),'question':raw,**more}]}
     def new_manifest(self,writes):return json.loads(writes[self.root/'revisions/bank-2/manifest.json'])
     def test_edit_preserves_flags_unknown_fields_and_unchanged_payload_bytes(self):
-        req=self.request('edit');raw=req['changes'][0]['question'];raw['prompt']='Edited question';raw['pack']=raw['themeId']='food';raw['answers'][0]['aliases'].append('New alias')
+        req=self.request('edit');raw=req['changes'][0]['question'];raw['prompt']='Edited question';raw['pack']=raw['themeId']='food-brands';raw['answers'][0]['aliases'].append('New alias')
         writes,deletes,rev=mod.plan(self.root,req);new=self.new_manifest(writes);q=next(q for q in new['archiveQuestions'] if q['id']=='q1')
-        self.assertEqual(q['prompt'],'Edited question');self.assertEqual(q['pack'],'food');self.assertEqual(q['flare'],'from krillion.io');self.assertTrue(q['doubleChecked']);self.assertEqual(q['custom'],{'keep':True});self.assertEqual(q['historyKey'],'history-1');self.assertEqual(sum(q['tierCounts'].values()),24)
+        self.assertEqual(q['prompt'],'Edited question');self.assertEqual(q['pack'],'food-brands');self.assertEqual(q['flare'],'from krillion.io');self.assertTrue(q['doubleChecked']);self.assertEqual(q['custom'],{'keep':True});self.assertEqual(q['historyKey'],'history-1');self.assertEqual(sum(q['tierCounts'].values()),24)
         saved=json.loads(writes[self.root/'source/questions/q1.json']);self.assertEqual(saved['answers'][0]['aliases'][-1],'New alias')
         other=self.manifest['questions'][0]['shard']['path'];self.assertEqual(writes[self.root/'revisions/bank-2'/other],(self.rev/other).read_bytes());self.assertEqual(deletes,set())
         for record in new['questions']+new['archiveQuestions']:
