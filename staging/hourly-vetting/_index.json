@@ -7,17 +7,31 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "krillion-io-2026-12-12-07.json",
+    "prompt": "Name an action movie (1,000+ IMDb votes)",
+    "pack": "cinema",
+    "totalDistinct": 9884,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-12-01.json",
+    "prompt": "Name an app that shows your location on a map",
+    "pack": "daily",
+    "totalDistinct": 9076,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-12-06.json",
+    "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+    "pack": "daily",
+    "totalDistinct": 7870,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "remake-freshwater-fish.json",
     "prompt": "Name a freshwater fish.",
     "pack": "science",
     "totalDistinct": 7763,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-basketball-player-who-has-played-in-the-nba.json",
-    "prompt": "Name a basketball player who has played in the NBA.",
-    "pack": "sports",
-    "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
@@ -35,13 +49,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "approved-webcomic-5864.json",
-    "prompt": "Name a webcomic.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-lake.json",
     "prompt": "Name a lake.",
     "pack": "geography",
@@ -54,6 +61,27 @@
     "pack": "geography",
     "totalDistinct": 1730,
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "krillion-io-2026-12-12-03.json",
+    "prompt": "Name something designed to be swung by hand",
+    "pack": "daily",
+    "totalDistinct": 1594,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-12-02.json",
+    "prompt": "Name something a waiter brings to your table other than food or drinks",
+    "pack": "daily",
+    "totalDistinct": 1316,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-12-05.json",
+    "prompt": "Name a kind of suit you can wear",
+    "pack": "daily",
+    "totalDistinct": 982,
+    "flare": "from krillion.io"
   },
   {
     "file": "remake-formula-1-grand-prix-driver.json",
@@ -157,46 +185,11 @@
     "totalDistinct": 217
   },
   {
-    "file": "306-idea-306.json",
-    "prompt": "Name a horror TV series.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-salad.json",
-    "prompt": "Name a salad.",
-    "pack": "food",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "170-v11-expansion-170.json",
-    "prompt": "Name a professional sports league.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-baseball-player-who-has-played-in-mlb.json",
-    "prompt": "Name a baseball player who has played in MLB.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-area-of-law-a-lawyer-can-specialize-in.json",
-    "prompt": "Name an area of law a lawyer can specialize in",
-    "pack": "words",
-    "totalDistinct": 165,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-herb-or-spice-used-in-cooking.json",
-    "prompt": "Name a herb or spice used in cooking.",
-    "pack": "food",
-    "totalDistinct": 161,
-    "flare": "remake (0 ans)"
+    "file": "krillion-io-2026-12-12-04.json",
+    "prompt": "Name a country entirely south of the equator",
+    "pack": "geography",
+    "totalDistinct": 34,
+    "flare": "from krillion.io"
   },
   {
     "file": "026-v11-expansion-026.json",
@@ -262,6 +255,13 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "170-v11-expansion-170.json",
+    "prompt": "Name a professional sports league.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "176-v11-expansion-176.json",
     "prompt": "Name a type of rock.",
     "pack": "science",
@@ -272,6 +272,13 @@
     "file": "185-v11-expansion-185.json",
     "prompt": "Name a graphic novel.",
     "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "306-idea-306.json",
+    "prompt": "Name a horror TV series.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -307,6 +314,202 @@
     "file": "933-expand-33.json",
     "prompt": "Name an insect.",
     "pack": "science",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-camera-model-or-brand-2674.json",
+    "prompt": "Name a camera model or brand.",
+    "pack": "brands",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-canal-4522.json",
+    "prompt": "Name a canal.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-canyon-or-gorge-2916.json",
+    "prompt": "Name a canyon or gorge.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-cocktail-or-mocktail-1084.json",
+    "prompt": "Name a cocktail or mocktail.",
+    "pack": "food",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-comic-book-publisher-or-imprint-2437.json",
+    "prompt": "Name a comic book publisher or imprint.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-electronic-music-artist-or-dj-0836.json",
+    "prompt": "Name an electronic music artist or DJ.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-gemstone-or-crystal-6828.json",
+    "prompt": "Name a gemstone or crystal.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-human-bone-4115.json",
+    "prompt": "Name a human bone.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-human-muscle-2521.json",
+    "prompt": "Name a human muscle.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-medical-drug-or-medication-5492.json",
+    "prompt": "Name a medical drug or medication.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-nfl-football-player-5315.json",
+    "prompt": "Name an NFL football player.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-nhl-ice-hockey-player-3885.json",
+    "prompt": "Name an NHL ice hockey player.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-palace-8676.json",
+    "prompt": "Name a palace.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-pga-tour-golfer-6925.json",
+    "prompt": "Name a PGA Tour golfer.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-primate-species-9956.json",
+    "prompt": "Name a primate species.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-square-or-plaza-5795.json",
+    "prompt": "Name a square or plaza.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-tour-de-france-cyclist-8194.json",
+    "prompt": "Name a Tour de France cyclist.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-town-or-city-in-china-1170.json",
+    "prompt": "Name a town or city in China.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-town-or-city-in-india-9323.json",
+    "prompt": "Name a town or city in India.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-town-or-city-in-japan-5416.json",
+    "prompt": "Name a town or city in Japan.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-town-or-city-in-mexico-7194.json",
+    "prompt": "Name a town or city in Mexico.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-town-or-village-in-england-3955.json",
+    "prompt": "Name a town or village in England.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-type-of-pastry-or-cake-9474.json",
+    "prompt": "Name a type of pastry or cake.",
+    "pack": "food",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-webcomic-5864.json",
+    "prompt": "Name a webcomic.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-wild-cat-species-1234.json",
+    "prompt": "Name a wild cat species.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-zoo-or-aquarium-7077.json",
+    "prompt": "Name a zoo or aquarium.",
+    "pack": "geography",
+    "totalDistinct": 0,
+    "flare": "approved idea"
+  },
+  {
+    "file": "remake-baseball-player-who-has-played-in-mlb.json",
+    "prompt": "Name a baseball player who has played in MLB.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-basketball-player-who-has-played-in-the-nba.json",
+    "prompt": "Name a basketball player who has played in the NBA.",
+    "pack": "sports",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -401,6 +604,13 @@
     "file": "remake-rock-band.json",
     "prompt": "Name a rock band.",
     "pack": "words",
+    "totalDistinct": 0,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-salad.json",
+    "prompt": "Name a salad.",
+    "pack": "food",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
