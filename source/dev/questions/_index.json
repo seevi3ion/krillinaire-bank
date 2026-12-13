@@ -18,7 +18,7 @@
   {
     "file": "v11-vetted-153-current-or-former-member-of-a-band-or-music-grou.json",
     "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 13101,
     "doubleChecked": true,
     "flare": "from krillion.io"
@@ -41,7 +41,7 @@
   {
     "file": "v11-vetted-173-fizzy-drink.json",
     "prompt": "Name a fizzy drink",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 8650,
     "doubleChecked": true,
     "flare": "from krillion.io"
@@ -49,7 +49,7 @@
   {
     "file": "v11-vetted-154-car-model-like-honda-civic.json",
     "prompt": "Name a car model (like Honda Civic)",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 8604,
     "doubleChecked": true,
     "flare": "from krillion.io"
@@ -73,7 +73,7 @@
   {
     "file": "v11-vetted-158-watch-brand.json",
     "prompt": "Name a watch brand",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 4047,
     "doubleChecked": true,
     "flare": "from krillion.io",
@@ -100,7 +100,7 @@
   {
     "file": "v11-vetted-160-country-singer.json",
     "prompt": "Name a country singer.",
-    "pack": "geography",
+    "pack": "music",
     "totalDistinct": 2484,
     "doubleChecked": true,
     "flare": "remake (0 ans)",
@@ -126,7 +126,7 @@
   {
     "file": "v11-vetted-162-nobel-prize-laureate.json",
     "prompt": "Name a Nobel Prize laureate.",
-    "pack": "words",
+    "pack": "history",
     "totalDistinct": 1213,
     "doubleChecked": true,
     "flare": "approved idea",
@@ -204,7 +204,7 @@
   {
     "file": "v11-vetted-175-dish-made-with-potatoes.json",
     "prompt": "Name a dish made with potatoes.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 652,
     "doubleChecked": true,
     "flare": "remake (0 ans)",
@@ -221,7 +221,7 @@
   {
     "file": "v11-vetted-152-game-released-for-the-playstation-2.json",
     "prompt": "Name a game released for the PlayStation 2.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 522,
     "doubleChecked": true,
     "limitedScopeAtLimit": true
@@ -229,7 +229,7 @@
   {
     "file": "v11-vetted-178-type-of-sausage.json",
     "prompt": "Name a type of sausage.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 434,
     "doubleChecked": true,
     "flare": "remake (0 ans)",
@@ -238,7 +238,7 @@
   {
     "file": "v11-vetted-165-blues-musician.json",
     "prompt": "Name a blues musician.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 379,
     "doubleChecked": true,
     "limitedScopeAtLimit": true
@@ -246,7 +246,7 @@
   {
     "file": "v11-vetted-166-first-person-shooter-video-game.json",
     "prompt": "Name a first-person shooter video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 373,
     "doubleChecked": true,
     "limitedScopeAtLimit": true
@@ -262,7 +262,7 @@
   {
     "file": "v11-vetted-168-historic-battlefield.json",
     "prompt": "Name a historic battlefield.",
-    "pack": "words",
+    "pack": "history",
     "totalDistinct": 344,
     "doubleChecked": true,
     "flare": "approved idea",

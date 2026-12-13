@@ -9,14 +9,14 @@
   {
     "file": "krillion-io-2026-12-12-01.json",
     "prompt": "Name an app that shows your location on a map",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 9076,
     "flare": "from krillion.io"
   },
   {
     "file": "krillion-io-2026-12-12-06.json",
     "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 7870,
     "flare": "from krillion.io"
   },
@@ -86,7 +86,7 @@
   {
     "file": "krillion-io-2026-12-12-02.json",
     "prompt": "Name something a waiter brings to your table other than food or drinks",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 1316,
     "flare": "from krillion.io"
   },
@@ -100,7 +100,7 @@
   {
     "file": "krillion-io-2026-12-13-01.json",
     "prompt": "Name a body part in the human digestive system",
-    "pack": "general",
+    "pack": "science",
     "totalDistinct": 1002,
     "flare": "from krillion.io"
   },
@@ -114,7 +114,7 @@
   {
     "file": "krillion-io-2026-12-13-03.json",
     "prompt": "Name a brown or black sauce, dip, or condiment",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 774,
     "flare": "from krillion.io"
   },
@@ -136,21 +136,21 @@
   {
     "file": "remake-game-released-for-the-nintendo-ds.json",
     "prompt": "Name a game released for the Nintendo DS.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 581,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-figure-from-greek-mythology.json",
     "prompt": "Name a figure from Greek mythology.",
-    "pack": "words",
+    "pack": "history",
     "totalDistinct": 525,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-historical-person-depicted-on-a-banknote.json",
     "prompt": "Name a historical person depicted on a banknote.",
-    "pack": "words",
+    "pack": "history",
     "totalDistinct": 514,
     "flare": "remake (0 ans)"
   },
@@ -165,21 +165,21 @@
   {
     "file": "krillion-io-2026-12-13-07.json",
     "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 383,
     "flare": "from krillion.io"
   },
   {
     "file": "remake-racing-video-game.json",
     "prompt": "Name a racing video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 340,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-fighting-video-game.json",
     "prompt": "Name a fighting video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 292,
     "flare": "remake (0 ans)"
   },
@@ -198,7 +198,7 @@
   {
     "file": "943-expand-43.json",
     "prompt": "Name a music festival.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 260
   },
   {
@@ -210,26 +210,26 @@
   {
     "file": "159-v11-expansion-159.json",
     "prompt": "Name a boss character in a video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 229
   },
   {
     "file": "remake-puzzle-video-game.json",
     "prompt": "Name a puzzle video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 224,
     "flare": "remake (0 ans)"
   },
   {
     "file": "913-expand-13.json",
     "prompt": "Name a curry.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 217
   },
   {
     "file": "krillion-io-2026-12-13-02.json",
     "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
-    "pack": "science",
+    "pack": "history",
     "totalDistinct": 88,
     "flare": "from krillion.io"
   },
@@ -243,7 +243,7 @@
   {
     "file": "036-v11-expansion-036.json",
     "prompt": "Name a song with a color in its title.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -257,14 +257,14 @@
   {
     "file": "153-v11-expansion-153.json",
     "prompt": "Name a strategy video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "156-v11-expansion-156.json",
     "prompt": "Name a game released for the Nintendo Switch.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -285,7 +285,7 @@
   {
     "file": "176-v11-expansion-176.json",
     "prompt": "Name a type of rock.",
-    "pack": "science",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -313,14 +313,14 @@
   {
     "file": "908-expand-8.json",
     "prompt": "Name an album with a one-word title.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "911-expand-11.json",
     "prompt": "Name a song that reached number one on the UK Singles Chart.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -341,7 +341,7 @@
   {
     "file": "approved-camera-model-or-brand-2674.json",
     "prompt": "Name a camera model or brand.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -376,7 +376,7 @@
   {
     "file": "approved-electronic-music-artist-or-dj-0836.json",
     "prompt": "Name an electronic music artist or DJ.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -425,7 +425,7 @@
   {
     "file": "approved-palace-8676.json",
     "prompt": "Name a palace.",
-    "pack": "words",
+    "pack": "history",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -495,7 +495,7 @@
   {
     "file": "approved-type-of-pastry-or-cake-9474.json",
     "prompt": "Name a type of pastry or cake.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "approved idea"
   },
@@ -551,7 +551,7 @@
   {
     "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
     "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -579,14 +579,14 @@
   {
     "file": "remake-car-manufacturer.json",
     "prompt": "Name a car manufacturer.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-car-model.json",
     "prompt": "Name a car model.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -607,7 +607,7 @@
   {
     "file": "remake-classical-music-composer.json",
     "prompt": "Name a classical music composer.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -628,7 +628,7 @@
   {
     "file": "remake-game-released-for-the-original-playstation.json",
     "prompt": "Name a game released for the original PlayStation.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -642,21 +642,21 @@
   {
     "file": "remake-jazz-musician.json",
     "prompt": "Name a jazz musician.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-mobile-phone-model.json",
     "prompt": "Name a mobile phone model.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-motorcycle-model.json",
     "prompt": "Name a motorcycle model.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -706,7 +706,7 @@
   {
     "file": "remake-non-alcoholic-drink.json",
     "prompt": "Name a non-alcoholic drink.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -734,7 +734,7 @@
   {
     "file": "remake-playable-character-in-a-video-game.json",
     "prompt": "Name a playable character in a video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -748,7 +748,7 @@
   {
     "file": "remake-pop-singer.json",
     "prompt": "Name a pop singer.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -791,7 +791,7 @@
   {
     "file": "remake-rice-dish.json",
     "prompt": "Name a rice dish.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -799,21 +799,21 @@
   {
     "file": "remake-rock-band.json",
     "prompt": "Name a rock band.",
-    "pack": "science",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-role-playing-video-game.json",
     "prompt": "Name a role-playing video game.",
-    "pack": "cinema",
+    "pack": "gaming",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-salad.json",
     "prompt": "Name a salad.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -842,7 +842,7 @@
   {
     "file": "remake-song-with-a-number-in-its-title.json",
     "prompt": "Name a song with a number in its title.",
-    "pack": "words",
+    "pack": "music",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
@@ -885,14 +885,14 @@
   {
     "file": "remake-type-of-bread.json",
     "prompt": "Name a type of bread.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
   {
     "file": "remake-type-of-candy.json",
     "prompt": "Name a type of candy.",
-    "pack": "general",
+    "pack": "food-brands",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },

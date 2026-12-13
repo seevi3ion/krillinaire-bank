@@ -18,30 +18,19 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(r"C:\Users\nijui\.gemini\antigravity\scratch\krillinaire-bank")
-VALID_CATS = {"general", "cinema", "geography", "science", "sports", "words"}
+VALID_CATS = {"general", "cinema", "music", "gaming", "geography", "science", "sports", "history", "words", "food-brands"}
 
 # Ordered from most specific to most general
 RULES: list[tuple[str, re.Pattern]] = [
-    ("cinema", re.compile(
-        r"\b(movie|movies|film|films|tv\s*show|tv\s*series|television|sitcom|actor|actress|director|cinema|netflix|disney|pixar|ghibli|marvel|dc\s*comics|superhero|batman|star\s*wars|anime|cartoon|simpsons|spongebob|looney\s*tunes|game\s*show|oscar|documentary|sequel|protagonist|soap\s*opera|drama\s*series|comedy\s*series|horror|sci-fi\s*movie|animated)\b",
-        re.I,
-    )),
-    ("sports", re.compile(
-        r"\b(sport|sports|nba|nfl|mlb|nhl|ncaa|fifa|world\s*cup|premier\s*league|la\s*liga|serie\s*a|bundesliga|champions\s*league|olympic|soccer|football|basketball|baseball|tennis|golf|cricket|rugby|hockey|boxing|wrestl|martial\s*art|formula\s*1|f1|motogp|nascar|swimmer|gymnast|athlete|marathon|ski\s*resort|stadium|grand\s*prix|snooker|billiards|chess\s*grandmaster|racehorse|yacht|sailing|ball\s*sport)\b",
-        re.I,
-    )),
-    ("geography", re.compile(
-        r"\b(city|cities|town|towns|village|country|countries|state|states|province|capital|river|mountain|lake|ocean|sea|island|continent|border|national\s*park|desert|volcano|waterfall|canyon|gorge|valley|plateau|reef|lagoon|fjord|cape|headland|dam|reservoir|canal|seaport|harbor|bay|gulf|cave|cavern|glacier|europe|asia|africa|australia|america|china|russia|japan|germany|france|italy|spain|brazil|canada|mexico|india|england|u\.?s\.?\s*state|landmark|skyscraper|street|avenue|square|plaza|zoo|aquarium|botanical\s*garden|university)\b",
-        re.I,
-    )),
-    ("science", re.compile(
-        r"\b(planet|moon|solar\s*system|galaxy|nebula|constellation|exoplanet|star|space|chemical\s*element|element|periodic\s*table|animal|mammal|bird|songbird|raptor|dog|cat|fish|shark|whale|dolphin|reptile|snake|lizard|turtle|tortoise|frog|toad|insect|ant|bee|wasp|butterfly|spider|jellyfish|crab|shrimp|prawn|snail|slug|octopus|squid|cephalopod|dinosaur|primate|rodent|bat|wild\s*cat|nocturnal|plant|flower|tree|palm|pine|conifer|grass|bamboo|moss|lichen|seaweed|algae|mushroom|fungus|bacterium|microbe|virus|disease|organ|bone|muscle|medical|medicine|drug|dentist|biology|chemistry|physics|rock|mineral|gemstone|crystal|cloud|weather|climate|scientist|science)\b",
-        re.I,
-    )),
-    ("words", re.compile(
-        r"\b(word|words|letter|letters|verb|noun|adjective|slang|rhyme|palindrome|acronym|idiom|phrase|book|novel|poem|poet|author|writer|playwright|shakespeare|literature|mythology|myth|folklore|god|goddess|comic|webcomic|graphic\s*novel|pulitzer|booker|short\s*story|fairy\s*tale|song|album|band|singer|musician|rapper|hip[\s-]?hop|rock|metal|punk|indie|k-pop|pop\s*star|blues|folk|reggae|soul|r&b|country\s*singer|country\s*music|guitarist|drummer|pianist|composer|musical\s*instrument|percussion|instrument|grammy|painting|painter|sculpture|architect|photographer|art|museum|history|historical|battlefield|archaeological|cathedral|basilica|mosque|temple|palace|fortress|citadel|war|president|king|queen|emperor|empire|nobel\s*prize|language|culture|religion|philosophy)\b",
-        re.I,
-    )),
+    ("gaming", re.compile(r"\b(video\s*game|board\s*game|card\s*game|console|pokemon|minecraft|nintendo|playstation|xbox|esports|roguelike|shooter|indie\s*game|snes|sega|game\s*boy|video\s*game\s*studio)\b", re.I)),
+    ("music", re.compile(r"\b(song|songs|album|albums|band|bands|singer|singers|musician|rapper|hip[\s-]?hop|rock|metal|punk|indie|k-pop|pop\s*star|blues|folk|reggae|soul|r&b|country\s*singer|country\s*music|guitarist|drummer|pianist|composer|musical\s*instrument|percussion|instrument|grammy|music)\b", re.I)),
+    ("cinema", re.compile(r"\b(movie|movies|film|films|tv\s*show|tv\s*series|television|sitcom|actor|actress|director|cinema|netflix|disney|pixar|ghibli|marvel|dc\s*comics|superhero|batman|star\s*wars|anime|cartoon|simpsons|spongebob|looney\s*tunes|game\s*show|oscar|documentary|sequel|protagonist|soap\s*opera|drama\s*series|comedy\s*series|horror|sci-fi\s*movie|animated)\b", re.I)),
+    ("sports", re.compile(r"\b(sport|sports|nba|nfl|mlb|nhl|ncaa|fifa|world\s*cup|premier\s*league|la\s*liga|serie\s*a|bundesliga|champions\s*league|olympic|soccer|football|basketball|baseball|tennis|golf|cricket|rugby|hockey|boxing|wrestl|martial\s*art|formula\s*1|f1|motogp|nascar|swimmer|gymnast|athlete|marathon|ski\s*resort|stadium|grand\s*prix|snooker|billiards|chess\s*grandmaster|racehorse|yacht|sailing|ball\s*sport)\b", re.I)),
+    ("history", re.compile(r"\b(history|historical|battlefield|archaeological|war|president|king|queen|emperor|empire|nobel\s*prize|century|ancient|revolution|battle|mythology|myth|folklore|god|goddess|cathedral|basilica|mosque|temple|palace|fortress|citadel)\b", re.I)),
+    ("food-brands", re.compile(r"\b(food|drink|dish|fruit|vegetable|cheese|pasta|pizza|dessert|cuisine|cake|pie|sausage|bread|sauce|condiment|dip|salad|dumpling|noodle|curry|taco|ice\s*cream|candy|chocolate|snack|breakfast|brand|company|car|vehicle|bicycle|motorcycle|app|app\s*store|phone|watch|fashion|shoe|sneaker|headphones|earbuds|product|store|chain|restaurant|coffee\s*shop|supermarket|perfume|toy\s*brand|software|hardware)\b", re.I)),
+    ("geography", re.compile(r"\b(city|cities|town|towns|village|country|countries|state|states|province|capital|river|mountain|lake|ocean|sea|island|continent|border|national\s*park|desert|volcano|waterfall|canyon|gorge|valley|plateau|reef|lagoon|fjord|cape|headland|dam|reservoir|canal|seaport|harbor|bay|gulf|cave|cavern|glacier|europe|asia|africa|australia|america|china|russia|japan|germany|france|italy|spain|brazil|canada|mexico|india|england|u\.?s\.?\s*state|landmark|skyscraper|street|avenue|square|plaza|zoo|aquarium|botanical\s*garden|university)\b", re.I)),
+    ("science", re.compile(r"\b(planet|moon|solar\s*system|galaxy|nebula|constellation|exoplanet|star|space|chemical\s*element|element|periodic\s*table|animal|mammal|bird|songbird|raptor|dog|cat|fish|shark|whale|dolphin|reptile|snake|lizard|turtle|tortoise|frog|toad|insect|ant|bee|wasp|butterfly|spider|jellyfish|crab|shrimp|prawn|snail|slug|octopus|squid|cephalopod|dinosaur|primate|rodent|bat|wild\s*cat|nocturnal|plant|flower|tree|palm|pine|conifer|grass|bamboo|moss|lichen|seaweed|algae|mushroom|fungus|bacterium|microbe|virus|disease|organ|bone|muscle|body\s*part|digestive|medical|medicine|drug|dentist|biology|chemistry|physics|rock|mineral|gemstone|crystal|cloud|weather|climate|scientist|science)\b", re.I)),
+    ("words", re.compile(r"\b(word|words|letter|letters|verb|noun|adjective|slang|rhyme|palindrome|acronym|idiom|phrase|book|novel|poem|poet|author|writer|playwright|shakespeare|literature|comic|webcomic|graphic\s*novel|pulitzer|booker|short\s*story|fairy\s*tale|painting|painter|sculpture|architect|photographer|art|language)\b", re.I)),
 ]
 
 
@@ -50,13 +39,11 @@ def classify_prompt(prompt: str, current_pack: str = "") -> str:
     for cat, rx in RULES:
         if rx.search(p):
             return cat
-    # Map legacy known categories cleanly
     cp = (current_pack or "").strip().lower()
-    if cp in ("music", "history", "words"):
-        return "words"
-    if cp in ("cinema", "geography", "science", "sports"):
+    if cp in VALID_CATS:
         return cp
-    # Food, brands, everyday items, games, apps, law, clothing -> 'general'
+    if cp in ("food", "brands"):
+        return "food-brands"
     return "general"
 
 
