@@ -67,7 +67,7 @@
      - **Small/Tight Scope (`< 500` ans):** `plankton` ~8–10%, `tooclever` ~18–20%, `schooler` ~28–30%, `rare` ~26–28%, `deepcut` ~14–16%, `krillion` `1–2` answers.
      - **Medium Scope (`500 – 4,000` ans):** `plankton` ~10%, `tooclever` ~20%, `schooler` ~28%, `rare` ~26%, `deepcut` ~16%, `krillion` `2–3` answers.
      - **Broad Scope (`4,000+` ans):** `plankton` ~8–10%, `tooclever` ~20%, `schooler` ~28%, `rare` ~26%, `deepcut` ~16–18%, `krillion` `3–4` answers.
-   - **Probability-Curve Shape Rule:** If plotted on a bar/poll chart, the rarity spread MUST form a **probability curve** with **fewer Common (`plankton`) answers than Rare (`rare`) answers**, and **NEVER** assign rarities alphabetically (always rank by real global popularity — Wikipedia article length/pageviews or `krillion.io` player popularity).
+   - **Probability-Curve (Bell-Curve) Shape & Persisted Tier Gate:** If plotted on a bar/poll chart, the rarity spread MUST form a clean **bell curve** with **fewer Common (`plankton`) answers than Rare (`rare`) answers**, and **NEVER** assign rarities alphabetically. Every single answer object MUST have its own persisted lowercase `"tier"` (`plankton`, `tooclever`, `schooler`, `rare`, `deepcut`, `krillion`) and pass `python scripts/validate_answer_rarity.py <file>` (`missingTier=0`, `invalidTier=0`) before committing. Also ensure JSON format matches the Admin Board schema (`prompt`, `pack` — NEVER `"daily"`, `scope`, `totalDistinct`, `answers`).
 6. **Persisted Rarity Is Mandatory Before Completion:**
 
 ### REQUIRED PER-ANSWER RARITY — COMPLETION GATE

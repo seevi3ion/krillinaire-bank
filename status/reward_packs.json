@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-13T12:30:00+02:00",
+  "packs": [
+    {
+      "id": "founders-welcome-7d",
+      "name": "7-Day Diver Login Pass",
+      "subtitle": "Daily pearls, boosters, and a Day-7 Legendary Chest",
+      "days": 7,
+      "repeatable": true,
+      "active": true,
+      "rewards": [
+        { "day": 1, "type": "pearls", "amount": 150, "label": "+150 Pearls" },
+        { "day": 2, "type": "hints", "amount": 3, "label": "+3 Sonar Hints" },
+        { "day": 3, "type": "pearls", "amount": 250, "label": "+250 Pearls" },
+        { "day": 4, "type": "shields", "amount": 2, "label": "+2 Freeze Shields" },
+        { "day": 5, "type": "pearls", "amount": 400, "label": "+400 Pearls" },
+        { "day": 6, "type": "chest", "rarity": "epic", "label": "Epic Chest" },
+        { "day": 7, "type": "chest", "rarity": "legendary", "label": "Legendary Chest" }
+      ]
+    },
+    {
+      "id": "founders-limited-pack",
+      "name": "First 1,000 Founders Pack",
+      "subtitle": "Limited-Time Golden Krill + Golden Abyss Theme + 1,000 Pearls + Krillion Chest",
+      "days": 1,
+      "repeatable": false,
+      "active": true,
+      "rewards": [
+        { "day": 1, "type": "skin", "skinId": "krill-gold", "amount": 1000, "label": "Golden Krill + Golden Abyss + 1,000 Pearls + Krillion Chest" }
+      ]
+    }
+  ]
+}
