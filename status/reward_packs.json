@@ -1,32 +1,106 @@
 {
-  "updatedAt": "2026-12-13T12:30:00+02:00",
+  "updatedAt": "2026-12-13T16:25:00Z",
   "packs": [
     {
-      "id": "founders-welcome-7d",
-      "name": "7-Day Diver Login Pass",
-      "subtitle": "Daily pearls, boosters, and a Day-7 Legendary Chest",
+      "id": "daily-login-7d",
+      "name": "7-Day Login Pass",
       "days": 7,
-      "repeatable": true,
+      "repeat": true,
       "active": true,
       "rewards": [
-        { "day": 1, "type": "pearls", "amount": 150, "label": "+150 Pearls" },
-        { "day": 2, "type": "hints", "amount": 3, "label": "+3 Sonar Hints" },
-        { "day": 3, "type": "pearls", "amount": 250, "label": "+250 Pearls" },
-        { "day": 4, "type": "shields", "amount": 2, "label": "+2 Freeze Shields" },
-        { "day": 5, "type": "pearls", "amount": 400, "label": "+400 Pearls" },
-        { "day": 6, "type": "chest", "rarity": "epic", "label": "Epic Chest" },
-        { "day": 7, "type": "chest", "rarity": "legendary", "label": "Legendary Chest" }
+        {
+          "day": 1,
+          "type": "pearls",
+          "value": 100
+        },
+        {
+          "day": 2,
+          "type": "chest",
+          "value": "common"
+        },
+        {
+          "day": 3,
+          "type": "pearls",
+          "value": 150
+        },
+        {
+          "day": 4,
+          "type": "chest",
+          "value": "rare"
+        },
+        {
+          "day": 5,
+          "type": "pearls",
+          "value": 200
+        },
+        {
+          "day": 6,
+          "type": "chest",
+          "value": "epic"
+        },
+        {
+          "day": 7,
+          "type": "chest",
+          "value": "legendary"
+        }
       ]
     },
     {
-      "id": "founders-limited-pack",
-      "name": "First 1,000 Founders Pack",
-      "subtitle": "Limited-Time Golden Krill + Golden Abyss Theme + 1,000 Pearls + Krillion Chest",
-      "days": 1,
-      "repeatable": false,
+      "id": "founder-streak-7d",
+      "name": "Founder 7-Day Streak Gift",
+      "days": 7,
+      "repeat": false,
       "active": true,
       "rewards": [
-        { "day": 1, "type": "skin", "skinId": "krill-gold", "amount": 1000, "label": "Golden Krill + Golden Abyss + 1,000 Pearls + Krillion Chest" }
+        {
+          "day": 1,
+          "type": "pearls",
+          "value": 200
+        },
+        {
+          "day": 2,
+          "type": "pearls",
+          "value": 300
+        },
+        {
+          "day": 3,
+          "type": "theme",
+          "value": "amethyst-grotto"
+        },
+        {
+          "day": 4,
+          "type": "pearls",
+          "value": 400
+        },
+        {
+          "day": 5,
+          "type": "pearls",
+          "value": 500
+        },
+        {
+          "day": 6,
+          "type": "pearls",
+          "value": 750
+        },
+        {
+          "day": 7,
+          "type": "skin",
+          "value": "shadow-thresher-shark"
+        }
+      ]
+    },
+    {
+      "id": "founder-1day-gold-krill",
+      "name": "Founder 1-Day Golden Krill Gift",
+      "days": 1,
+      "repeat": false,
+      "active": true,
+      "rewards": [
+        {
+          "day": 1,
+          "type": "skin",
+          "value": "krill-gold"
+        }
       ]
     }
   ]

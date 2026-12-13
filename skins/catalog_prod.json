@@ -1,396 +1,175 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-12T13:21:22.828Z",
+  "updatedAt": "2026-12-13T16:25:00Z",
   "skins": [
     {
       "id": "krill-classic",
       "name": "Classic Krill",
-      "subtitle": "Original bioluminescent neon krill",
+      "subtitle": "Original bioluminescent pink krill",
       "rarity": "starter",
-      "price": 0,
+      "pearlPrice": 0,
       "file": "krill-classic.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-classic.png",
-      "bundled": true
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-classic.png",
+      "isCustomArt": true
     },
     {
-      "id": "krill-cyber",
-      "name": "Cyber Krill",
-      "subtitle": "5-day streak or 140 Pearls",
+      "id": "krill-cyan",
+      "name": "Cyan Krill",
+      "subtitle": "Lumen-charged rare cyan krill",
       "rarity": "rare",
-      "price": 300,
-      "file": "krill-cyber.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-cyber.png",
-      "bundled": true
+      "pearlPrice": 350,
+      "file": "krill-cyan.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-cyan.png",
+      "isCustomArt": true
     },
     {
-      "id": "krill-phantom",
-      "name": "Phantom Krill",
-      "subtitle": "14-day streak or 240 Pearls",
+      "id": "krill-purple",
+      "name": "Abyssal Purple Krill",
+      "subtitle": "Deep-trench epic purple krill",
       "rarity": "epic",
-      "price": 550,
-      "file": "krill-phantom.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-phantom.png",
-      "bundled": true
+      "pearlPrice": 750,
+      "file": "krill-purple.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-purple.png",
+      "isCustomArt": true
     },
     {
       "id": "krill-gold",
-      "name": "King Krillinaire",
-      "subtitle": "Crowned 24K golden trench royalty",
-      "rarity": "legendary",
-      "price": 900,
+      "name": "Golden Krill",
+      "subtitle": "Limited Founder 1-Day Pass Exclusive",
+      "rarity": "limited",
+      "pearlPrice": 0,
       "file": "krill-gold.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-gold.png",
-      "bundled": true
-    },
-    {
-      "id": "krill-magma",
-      "name": "Magma Krill",
-      "subtitle": "Volcanic vent crowned krill",
-      "rarity": "common",
-      "price": 50,
-      "file": "krill-magma.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-magma.png",
-      "bundled": true
-    },
-    {
-      "id": "ghost-shark",
-      "name": "Abyssal Ghost Shark",
-      "subtitle": "Spectral midnight-zone phantom",
-      "rarity": "rare",
-      "price": 300,
-      "file": "ghost-shark.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/ghost-shark.png",
-      "bundled": true
-    },
-    {
-      "id": "mecha-lobster",
-      "name": "Mecha Lobster",
-      "subtitle": "Armored CRT plasma crustacean",
-      "rarity": "legendary",
-      "price": 900,
-      "file": "mecha-lobster.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/mecha-lobster.png",
-      "bundled": true
-    },
-    {
-      "id": "megalodon-bone-titan",
-      "name": "Megalodon Bone Titan",
-      "subtitle": "Prehistoric armored megalodon with glowing cyan spirit ribs & golden jaws",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-megalodon-bone-titan.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-megalodon-bone-titan.png",
-      "bundled": true
-    },
-    {
-      "id": "solar-phoenix-jellyfish",
-      "name": "Solar Phoenix Jellyfish",
-      "subtitle": "Radiant molten-gold immortal jellyfish trailing fiery plasma tendrils",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-solar-phoenix-jellyfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-solar-phoenix-jellyfish.png",
-      "bundled": true
-    },
-    {
-      "id": "atlantean-mech-whale",
-      "name": "Atlantean Mech-Whale",
-      "subtitle": "Ancient sunken brass-and-crystal guardian whale with blue reactor core",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-atlantean-mech-whale.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-atlantean-mech-whale.png",
-      "bundled": true
-    },
-    {
-      "id": "cyber-sawfish",
-      "name": "Cyber Sawfish",
-      "subtitle": "Sleek armored sawfish with a laser-edged neon blue chainsaw rostrum",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-cyber-sawfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cyber-sawfish.png",
-      "bundled": true
-    },
-    {
-      "id": "neon-goblin-shark",
-      "name": "Neon Goblin Shark",
-      "subtitle": "Eerie deep-sea goblin shark with extending jaws & electric-pink scars",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-neon-goblin-shark.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-neon-goblin-shark.png",
-      "bundled": true
-    },
-    {
-      "id": "phantom-frilled-shark",
-      "name": "Phantom Frilled Shark",
-      "subtitle": "Ghostly prehistoric shark with spectral cyan gills & glowing teeth",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-phantom-frilled-shark.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-phantom-frilled-shark.png",
-      "bundled": true
-    },
-    {
-      "id": "bioluminescent-leafy-seadragon",
-      "name": "Bioluminescent Leafy Seadragon",
-      "subtitle": "Ornate emerald and electric-cyan seadragon with glowing leafy fronds",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-bioluminescent-leafy-seadragon.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-bioluminescent-leafy-seadragon.png",
-      "bundled": true
-    },
-    {
-      "id": "venomous-blue-ringed-octopus",
-      "name": "Venomous Blue-Ringed Octopus",
-      "subtitle": "Golden octopus covered in pulsating neon electric-blue warning rings",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-venomous-blue-ringed-octopus.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-venomous-blue-ringed-octopus.png",
-      "bundled": true
-    },
-    {
-      "id": "armored-dunkleosteus",
-      "name": "Armored Dunkleosteus",
-      "subtitle": "Prehistoric bone-plated sea predator with glowing teal skull fissures",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-armored-dunkleosteus.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-armored-dunkleosteus.png",
-      "bundled": true
-    },
-    {
-      "id": "samurai-swordfish",
-      "name": "Samurai Swordfish",
-      "subtitle": "Sleek indigo swordfish wearing crimson fin-armor & katana bill",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-samurai-swordfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-samurai-swordfish.png",
-      "bundled": true
-    },
-    {
-      "id": "plasma-comb-jelly",
-      "name": "Plasma Comb Jelly",
-      "subtitle": "Translucent alien comb jelly pulsing with neon rainbow light waves",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-plasma-comb-jelly.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-plasma-comb-jelly.png",
-      "bundled": true
-    },
-    {
-      "id": "shadow-thresher-shark",
-      "name": "Shadow Thresher Shark",
-      "subtitle": "Midnight-black thresher shark with glowing electric-violet whip tail",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-shadow-thresher-shark.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-shadow-thresher-shark.png",
-      "bundled": true
-    },
-    {
-      "id": "emerald-mosasaur",
-      "name": "Emerald Mosasaur",
-      "subtitle": "Ferocious prehistoric sea lizard with glowing sea-green scales",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-emerald-mosasaur.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-emerald-mosasaur.png",
-      "bundled": true
-    },
-    {
-      "id": "ghostly-sea-angel",
-      "name": "Ghostly Sea Angel",
-      "subtitle": "Translucent icy-cyan sea angel with luminous starry nebula core",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-ghostly-sea-angel.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-ghostly-sea-angel.png",
-      "bundled": true
-    },
-    {
-      "id": "ironclad-horseshoe-crab",
-      "name": "Ironclad Horseshoe Crab",
-      "subtitle": "Ancient obsidian-and-bronze armored crab etched with cyan runes",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-ironclad-horseshoe-crab.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-ironclad-horseshoe-crab.png",
-      "bundled": true
-    },
-    {
-      "id": "stargazer-ambush-fish",
-      "name": "Stargazer Ambush Fish",
-      "subtitle": "Indigo ambush predator with golden constellations & lightning lure",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-stargazer-ambush-fish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-stargazer-ambush-fish.png",
-      "bundled": true
-    },
-    {
-      "id": "coral-golem-turtle",
-      "name": "Coral Golem Turtle",
-      "subtitle": "Ancient sea turtle carrying a bioluminescent crystal reef fortress",
-      "rarity": "legendary",
-      "price": 900,
-      "file": "skin-coral-golem-turtle.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-coral-golem-turtle.png",
-      "bundled": true
-    },
-    {
-      "id": "glacier-leopard-seal",
-      "name": "Glacier Leopard Seal",
-      "subtitle": "Arctic marine hunter clad in jagged sapphire ice-crystal armor",
-      "rarity": "epic",
-      "price": 550,
-      "file": "skin-glacier-leopard-seal.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-glacier-leopard-seal.png",
-      "bundled": true
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/krill-gold.png",
+      "isCustomArt": true
     },
     {
       "id": "cobalt-sunfish",
       "name": "Cobalt Sunfish",
-      "subtitle": "Cosmic royal-blue mola mola glowing with golden celestial runes",
-      "rarity": "legendary",
-      "price": 900,
+      "subtitle": "Deep cobalt ocean sunfish",
+      "rarity": "common",
+      "pearlPrice": 120,
       "file": "skin-cobalt-sunfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cobalt-sunfish.png",
-      "bundled": true
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cobalt-sunfish.png",
+      "isCustomArt": true
     },
     {
-      "id": "silver-sardine",
-      "name": "Silver Sardine",
-      "subtitle": "Sleek shimmering blue-silver schooling sardine",
+      "id": "frostbite-beluga",
+      "name": "Frostbite Beluga",
+      "subtitle": "Arctic trench beluga diver",
       "rarity": "common",
-      "price": 120,
-      "file": "skin-silver-sardine.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-silver-sardine.png",
-      "bundled": true
+      "pearlPrice": 120,
+      "file": "skin-frostbite-beluga.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-frostbite-beluga.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-spotted-stingray",
-      "name": "Spotted Stingray",
-      "subtitle": "Common Deep-Sea Diver",
+      "id": "glacier-leopard-seal",
+      "name": "Glacier Leopard Seal",
+      "subtitle": "Sleek polar predator",
       "rarity": "common",
-      "price": 120,
-      "file": "skin-spotted-stingray.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-spotted-stingray.png",
-      "addedAt": "2026-12-07T15:20:30.707Z"
+      "pearlPrice": 120,
+      "file": "skin-glacier-leopard-seal.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-glacier-leopard-seal.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-sunny-starfish",
-      "name": "Sunny Starfish",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-sunny-starfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-sunny-starfish.png",
-      "addedAt": "2026-12-07T15:20:36.148Z"
+      "id": "coral-golem-turtle",
+      "name": "Coral Golem Turtle",
+      "subtitle": "Ancient reef-armored sea turtle",
+      "rarity": "rare",
+      "pearlPrice": 350,
+      "file": "skin-coral-golem-turtle.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-coral-golem-turtle.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-coral-clownfish",
-      "name": "Coral Clownfish",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-coral-clownfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-coral-clownfish.png",
-      "addedAt": "2026-12-07T15:20:40.056Z"
+      "id": "ghostly-sea-angel",
+      "name": "Ghostly Sea Angel",
+      "subtitle": "Translucent bioluminescent sea angel",
+      "rarity": "rare",
+      "pearlPrice": 350,
+      "file": "skin-ghostly-sea-angel.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-ghostly-sea-angel.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-pearl-scallop",
-      "name": "Pearl Scallop",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-pearl-scallop.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pearl-scallop.png",
-      "addedAt": "2026-12-07T15:20:44.467Z"
+      "id": "plasma-comb-jelly",
+      "name": "Plasma Comb Jelly",
+      "subtitle": "Electric rainbow comb jellyfish",
+      "rarity": "rare",
+      "pearlPrice": 350,
+      "file": "skin-plasma-comb-jelly.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-plasma-comb-jelly.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-yellow-boxfish",
-      "name": "Yellow Boxfish",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-yellow-boxfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-yellow-boxfish.png",
-      "addedAt": "2026-12-08T04:22:44.066Z"
-    },
-    {
-      "id": "skin-sandy-flounder",
-      "name": "Sandy Flounder",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-sandy-flounder.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-sandy-flounder.png",
-      "addedAt": "2026-12-08T04:22:47.756Z"
-    },
-    {
-      "id": "skin-hermit-crab",
-      "name": "Hermit Crab",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-hermit-crab.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-hermit-crab.png",
-      "addedAt": "2026-12-08T04:22:51.816Z"
-    },
-    {
-      "id": "skin-pajama-cardinalfish",
-      "name": "Pajama Cardinalfish",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-pajama-cardinalfish.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pajama-cardinalfish.png",
-      "addedAt": "2026-12-08T04:22:55.399Z"
-    },
-    {
-      "id": "skin-bloomtitan-sovereign",
-      "name": "Bloomtitan Sovereign",
-      "subtitle": "Krillion Deep-Sea Diver",
-      "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-bloomtitan-sovereign.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-bloomtitan-sovereign.png",
-      "addedAt": "2026-12-08T09:43:04.554Z"
-    },
-    {
-      "id": "skin-cinder-paw",
-      "name": "Cinder Paw",
-      "subtitle": "Epic Deep-Sea Diver",
+      "id": "ghost-shark",
+      "name": "Ghost Shark",
+      "subtitle": "Spectral abyssal chimaera",
       "rarity": "epic",
-      "price": 550,
-      "file": "skin-cinder-paw.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cinder-paw.png",
-      "addedAt": "2026-12-08T21:03:20.296Z"
+      "pearlPrice": 750,
+      "file": "ghost-shark.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/ghost-shark.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-nebula-whiskers",
-      "name": "Nebula Whiskers",
-      "subtitle": "Legendary Deep-Sea Diver",
+      "id": "cyber-sawfish",
+      "name": "Cyber Sawfish",
+      "subtitle": "Neon-bladed trench sawfish",
+      "rarity": "epic",
+      "pearlPrice": 750,
+      "file": "skin-cyber-sawfish.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cyber-sawfish.png",
+      "isCustomArt": true
+    },
+    {
+      "id": "phantom-frilled-shark",
+      "name": "Phantom Frilled Shark",
+      "subtitle": "Living fossil of the midnight zone",
+      "rarity": "epic",
+      "pearlPrice": 750,
+      "file": "skin-phantom-frilled-shark.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-phantom-frilled-shark.png",
+      "isCustomArt": true
+    },
+    {
+      "id": "emerald-mosasaur",
+      "name": "Emerald Mosasaur",
+      "subtitle": "Ancient glowing emerald sea titan",
+      "rarity": "legendary",
+      "pearlPrice": 1500,
+      "file": "skin-emerald-mosasaur.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-emerald-mosasaur.png",
+      "isCustomArt": true
+    },
+    {
+      "id": "solar-phoenix-jellyfish",
+      "name": "Solar Phoenix Jellyfish",
+      "subtitle": "Radiant fiery golden jellyfish",
+      "rarity": "legendary",
+      "pearlPrice": 1500,
+      "file": "skin-solar-phoenix-jellyfish.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-solar-phoenix-jellyfish.png",
+      "isCustomArt": true
+    },
+    {
+      "id": "charybdis-whirlpool-maw",
+      "name": "Charybdis Whirlpool Maw",
+      "subtitle": "Mythic 1-in-a-Krillion abyssal vortex",
       "rarity": "krillion",
-      "price": 1500,
-      "file": "skin-nebula-whiskers.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-nebula-whiskers.png",
-      "addedAt": "2026-12-08T21:04:03.109Z"
+      "pearlPrice": 3000,
+      "file": "skin-charybdis-whirlpool-maw.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-charybdis-whirlpool-maw.png",
+      "isCustomArt": true
     },
     {
-      "id": "skin-pebble-purr",
-      "name": "Pebble Purr",
-      "subtitle": "Common Deep-Sea Diver",
-      "rarity": "common",
-      "price": 120,
-      "file": "skin-pebble-purr.png",
-      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pebble-purr.png",
-      "addedAt": "2026-12-09T11:11:24.683Z"
+      "id": "shadow-thresher-shark",
+      "name": "Shadow Thresher Shark",
+      "subtitle": "Limited Founder 7-Day Streak Exclusive",
+      "rarity": "limited",
+      "pearlPrice": 0,
+      "file": "skin-shadow-thresher-shark.png",
+      "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-shadow-thresher-shark.png",
+      "isCustomArt": true
     }
   ]
 }
