@@ -35,10 +35,24 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "058-v11-expansion-058.json",
+    "prompt": "Name a Marvel Comics character.",
+    "pack": "cinema",
+    "totalDistinct": 6072,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-mammal.json",
     "prompt": "Name a mammal.",
     "pack": "science",
     "totalDistinct": 5078,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "029-v11-expansion-029.json",
+    "prompt": "Name a movie sequel.",
+    "pack": "cinema",
+    "totalDistinct": 3858,
     "flare": "remake (0 ans)"
   },
   {
@@ -75,6 +89,20 @@
     "pack": "daily",
     "totalDistinct": 1316,
     "flare": "from krillion.io"
+  },
+  {
+    "file": "026-v11-expansion-026.json",
+    "prompt": "Name a superhero movie.",
+    "pack": "cinema",
+    "totalDistinct": 1081,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "030-v11-expansion-030.json",
+    "prompt": "Name a movie featuring time travel.",
+    "pack": "cinema",
+    "totalDistinct": 1009,
+    "flare": "remake (0 ans)"
   },
   {
     "file": "krillion-io-2026-12-12-05.json",
@@ -192,37 +220,9 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "026-v11-expansion-026.json",
-    "prompt": "Name a superhero movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "029-v11-expansion-029.json",
-    "prompt": "Name a movie sequel.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "030-v11-expansion-030.json",
-    "prompt": "Name a movie featuring time travel.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "036-v11-expansion-036.json",
     "prompt": "Name a song with a color in its title.",
     "pack": "words",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "058-v11-expansion-058.json",
-    "prompt": "Name a Marvel Comics character.",
-    "pack": "cinema",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
