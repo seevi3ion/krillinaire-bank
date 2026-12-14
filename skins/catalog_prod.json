@@ -1,5 +1,6 @@
 {
-  "updatedAt": "2026-12-14T08:58:00Z",
+  "version": 2,
+  "updatedAt": "2026-12-14T18:10:17.642Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -204,6 +205,46 @@
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-shadow-thresher-shark.png",
       "sprite": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-shadow-thresher-shark.png",
       "isCustomArt": true
+    },
+    {
+      "id": "skin-pleco",
+      "name": "Pleco",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-pleco.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pleco.png",
+      "addedAt": "2026-12-14T18:10:04.183Z"
+    },
+    {
+      "id": "skin-mullet",
+      "name": "Mullet",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-mullet.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-mullet.png",
+      "addedAt": "2026-12-14T18:10:08.013Z"
+    },
+    {
+      "id": "skin-mackerel",
+      "name": "Mackerel",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-mackerel.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-mackerel.png",
+      "addedAt": "2026-12-14T18:10:11.928Z"
+    },
+    {
+      "id": "skin-grouper",
+      "name": "Grouper",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-grouper.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-grouper.png",
+      "addedAt": "2026-12-14T18:10:16.335Z"
     }
   ]
 }
