@@ -55,7 +55,15 @@ class ProdEditTests(unittest.TestCase):
         req=self.request('edit');req['changes'][0]['question']['creationNumber']=99
         with self.assertRaisesRegex(ValueError,'cannot change'):mod.plan(self.root,req)
     def test_return_requires_replacement_when_dive_would_be_incomplete(self):
-        with self.assertRaisesRegex(ValueError,'replacement'):mod.plan(self.root,self.request('return'))
+        # Owner explicitly allowed returning/remaking Prod questions without a replacement (even from Today's Dive)
+        writes,deletes,_=mod.plan(self.root,self.request('return'))
+        new=self.new_manifest(writes)
+        self.assertNotIn('q1', new['beta']['daily'])
+        self.assertIn(self.dev/'q1.json', writes)
+        writes2,_,_=mod.plan(self.root,self.request('remake'))
+        new2=self.new_manifest(writes2)
+        self.assertNotIn('q1', new2['beta']['daily'])
+        self.assertIn(self.root/'staging/hourly-vetting/q1.json', writes2)
     def test_reject_too_few_answers_and_invalid_category(self):
         req=self.request('edit');req['changes'][0]['question']['answers']=[]
         with self.assertRaisesRegex(ValueError,'21 answers'):mod.plan(self.root,req)
