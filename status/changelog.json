@@ -1,3 +1,43 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "id": "chg-1797271819865",
+      "date": "2026-12-14T18:10:19.865Z",
+      "title": "New Skins in Trench Store!",
+      "note": "",
+      "notify": true,
+      "addedSkins": [
+        {
+          "id": "skin-pleco",
+          "name": "Pleco",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-pleco.png"
+        },
+        {
+          "id": "skin-mullet",
+          "name": "Mullet",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-mullet.png"
+        },
+        {
+          "id": "skin-mackerel",
+          "name": "Mackerel",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-mackerel.png"
+        },
+        {
+          "id": "skin-grouper",
+          "name": "Grouper",
+          "rarity": "common",
+          "price": 120,
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-grouper.png"
+        }
+      ],
+      "updatedSkins": [],
+      "removedSkins": []
+    }
+  ]
 }
