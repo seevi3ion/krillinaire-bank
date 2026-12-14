@@ -1,12 +1,5 @@
 [
   {
-    "file": "remake-disney-animated-movie.json",
-    "prompt": "Name a Disney animated movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-lego-set.json",
     "prompt": "Name a LEGO set.",
     "pack": "general",
@@ -49,18 +42,18 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "krillion-io-2026-12-13-05.json",
+    "prompt": "Name an object with a hinge",
+    "pack": "general",
+    "totalDistinct": 3869,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "029-v11-expansion-029.json",
     "prompt": "Name a movie sequel.",
     "pack": "cinema",
     "totalDistinct": 3858,
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "krillion-io-2026-12-13-05.json",
-    "prompt": "Name an object with a hinge",
-    "pack": "general",
-    "totalDistinct": 3385,
-    "flare": "from krillion.io"
   },
   {
     "file": "remake-national-park.json",
@@ -98,6 +91,20 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "krillion-io-2026-12-13-01.json",
+    "prompt": "Name a body part in the human digestive system",
+    "pack": "general",
+    "totalDistinct": 1253,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-13-06.json",
+    "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+    "pack": "sports",
+    "totalDistinct": 1024,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "030-v11-expansion-030.json",
     "prompt": "Name a movie featuring time travel.",
     "pack": "cinema",
@@ -105,24 +112,10 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "krillion-io-2026-12-13-01.json",
-    "prompt": "Name a body part in the human digestive system",
-    "pack": "science",
-    "totalDistinct": 1002,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-13-06.json",
-    "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
-    "pack": "sports",
-    "totalDistinct": 908,
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-13-03.json",
     "prompt": "Name a brown or black sauce, dip, or condiment",
     "pack": "food-brands",
-    "totalDistinct": 774,
+    "totalDistinct": 807,
     "flare": "from krillion.io"
   },
   {
@@ -173,7 +166,7 @@
     "file": "krillion-io-2026-12-13-07.json",
     "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
     "pack": "food-brands",
-    "totalDistinct": 383,
+    "totalDistinct": 394,
     "flare": "from krillion.io"
   },
   {
