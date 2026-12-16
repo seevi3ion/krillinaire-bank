@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-14T18:10:17.642Z",
+  "version": 3,
+  "updatedAt": "2026-12-16T22:35:56.924Z",
   "skins": [
     {
       "id": "krill-classic",
@@ -245,6 +245,36 @@
       "file": "skin-grouper.png",
       "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-grouper.png",
       "addedAt": "2026-12-14T18:10:16.335Z"
+    },
+    {
+      "id": "skin-yin",
+      "name": "Yin",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-yin.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-yin.png",
+      "addedAt": "2026-12-16T22:35:46.782Z"
+    },
+    {
+      "id": "skin-new-skin-1",
+      "name": "New Skin 1",
+      "subtitle": "Common Deep-Sea Diver",
+      "rarity": "common",
+      "price": 120,
+      "file": "skin-new-skin-1.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-new-skin-1.png",
+      "addedAt": "2026-12-16T22:35:50.315Z"
+    },
+    {
+      "id": "skin-yin-yang",
+      "name": "Yin Yang",
+      "subtitle": "Rare Deep-Sea Diver",
+      "rarity": "rare",
+      "price": 350,
+      "file": "skin-yin-yang.png",
+      "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-yin-yang.png",
+      "addedAt": "2026-12-16T22:35:54.441Z"
     }
   ]
 }
