@@ -105,6 +105,13 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "912-expand-12.json",
+    "prompt": "Name a railway station.",
+    "pack": "geography",
+    "totalDistinct": 2378,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-national-park.json",
     "prompt": "Name a national park.",
     "pack": "geography",
@@ -304,6 +311,13 @@
     "totalDistinct": 217
   },
   {
+    "file": "307-idea-307.json",
+    "prompt": "Name a sci-fi TV series.",
+    "pack": "cinema",
+    "totalDistinct": 197,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "118-v11-expansion-118.json",
     "prompt": "Name an animal that lays eggs.",
     "pack": "science",
@@ -318,37 +332,23 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "036-v11-expansion-036.json",
-    "prompt": "Name a song with a color in its title.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "307-idea-307.json",
-    "prompt": "Name a sci-fi TV series.",
-    "pack": "cinema",
-    "totalDistinct": 0,
+    "file": "911-expand-11.json",
+    "prompt": "Name a song that reached number one on the UK Singles Chart.",
+    "pack": "daily",
+    "totalDistinct": 86,
     "flare": "remake (0 ans)"
   },
   {
     "file": "908-expand-8.json",
     "prompt": "Name an album with a one-word title.",
-    "pack": "music",
-    "totalDistinct": 0,
+    "pack": "daily",
+    "totalDistinct": 52,
     "flare": "remake (0 ans)"
   },
   {
-    "file": "911-expand-11.json",
-    "prompt": "Name a song that reached number one on the UK Singles Chart.",
+    "file": "036-v11-expansion-036.json",
+    "prompt": "Name a song with a color in its title.",
     "pack": "music",
-    "totalDistinct": 0,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "912-expand-12.json",
-    "prompt": "Name a railway station.",
-    "pack": "geography",
     "totalDistinct": 0,
     "flare": "remake (0 ans)"
   },
