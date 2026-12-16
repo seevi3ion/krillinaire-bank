@@ -128,6 +128,52 @@ def plan(root,request):
         path=ref['path']
         if not re.fullmatch(r'(entities|questions)/[a-z0-9-]+\.json\.bin',path):raise ValueError('Invalid payload path')
         writes[new_dir/path]=(old_dir/path).read_bytes()
+    def normalize_raw_question(rr, qid, live_map):
+        rr=copy.deepcopy(rr)
+        rr['id']=qid
+        rr.setdefault('historyKey',qid)
+        if type(rr.get('creationNumber')) is not int or rr['creationNumber']<1:
+            used_nums=[int(q.get('creationNumber') or 0) for q in live_map.values()]
+            rr['creationNumber']=max(used_nums,default=0)+1
+        cat=LEGACY_CAT_MAP.get(str(rr.get('pack') or rr.get('themeId') or 'general').strip().lower(), str(rr.get('pack') or rr.get('themeId') or 'general').strip().lower())
+        if cat not in CATEGORIES: cat='general'
+        rr['pack']=cat; rr['themeId']=cat
+        raw_ans=rr.get('answers') or []
+        norm_ans=[]
+        seen_t=set()
+        n_ans=len(raw_ans)
+        for idx_a,item_a in enumerate(raw_ans):
+            obj_a={'text':item_a,'aliases':[]} if isinstance(item_a,str) else dict(item_a)
+            txt=str(obj_a.get('text') or '').strip()
+            if not txt: continue
+            k=txt.casefold()
+            if k in seen_t: continue
+            seen_t.add(k)
+            obj_a['text']=txt
+            if not isinstance(obj_a.get('aliases'),list): obj_a['aliases']=[]
+            if obj_a.get('tier') not in TIERS:
+                pct=(idx_a/max(1,n_ans))
+                obj_a['tier']='plankton' if pct<0.10 else 'tooclever' if pct<0.24 else 'schooler' if pct<0.50 else 'rare' if pct<0.80 else 'deepcut' if idx_a<max(1,n_ans-3) else 'krillion'
+            norm_ans.append(obj_a)
+        rr['answers']=norm_ans
+        return rr
+    # Auto-ingest any uncompiled source/questions/*.json files into live so Today/Edit/Remake work on ALL Prod questions!
+    skip_ingest={c.get('id') for c in changes if c.get('kind') in ('remake','return')}
+    src_q_dir=root/'source/questions'
+    if src_q_dir.exists():
+        for sp in sorted(src_q_dir.glob('*.json')):
+            if sp.name=='_index.json': continue
+            try:
+                sr=read(sp); sqid=safe_id(sr.get('id') or sp.stem)
+                if sqid in live or sqid in skip_ingest: continue
+                nr=normalize_raw_question(sr, sqid, live)
+                if len(nr.get('answers',[]))>=21:
+                    validate_question(nr, sqid, publish=True)
+                    compiled,dsref=compile_question(nr, None, new_dir, writes)
+                    live[sqid]=compiled; new['datasets'][compiled['dataset']]=dsref
+                    writes[sp]=encode(nr)
+            except Exception:
+                pass
     devdir=root/'source/dev/questions'
     def replace_ids(value,old_id,new_id):
         if isinstance(value,list):return [new_id if x==old_id else x for x in value] if new_id else [x for x in value if x!=old_id]
@@ -151,6 +197,10 @@ def plan(root,request):
                     if qid in live and qid not in daily: daily.append(qid)
                 else:
                     daily=[x for x in daily if x!=qid]
+                    if qid in live and qid not in (obj.get('firstEndless') or []):
+                        ex=list(obj.get('extraEndless') or [])
+                        if qid not in ex: ex.append(qid)
+                        obj['extraEndless']=ex
                 obj['daily']=daily
             continue
         if kind=='edit' and git_sha(src)!=c.get('baseSourceSha'):
