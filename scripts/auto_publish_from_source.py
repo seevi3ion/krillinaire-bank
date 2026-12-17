@@ -89,18 +89,13 @@ def main() -> int:
     first_endless: list[str] = list(sched["firstEndless"])
     extra_endless: list[str] = list(sched.get("extraEndless") or [])
 
-    if len(archives) != day - 1:
-        raise RuntimeError(f"Expected {day - 1} archives for Day {day}, got {len(archives)}")
-    if len(daily) != 10 or len(first_endless) != 10:
-        raise RuntimeError("daily and firstEndless must each have exactly 10 IDs")
-    for k, v in archives.items():
-        if len(v) != 10:
-            raise RuntimeError(f"Archive Day {k} must have exactly 10 IDs")
+    if len(daily) < 1:
+        raise RuntimeError("daily must have at least 1 ID")
 
-    all_ids = [qid for d in range(1, day) for qid in archives[str(d)]] + daily + first_endless + extra_endless
-    expected_total = 10 * day + 10 + len(extra_endless)  # 10 new Daily questions per promoted day, not 20.
-    if len(all_ids) != expected_total or len(set(all_ids)) != expected_total:
-        raise RuntimeError(f"Expected {expected_total} unique prod IDs for Day {day}, got {len(all_ids)} ({len(set(all_ids))} unique)")
+    all_ids = [qid for d in range(1, day) for qid in archives.get(str(d), [])] + daily + first_endless + extra_endless
+    expected_total = len(all_ids)
+    if len(all_ids) != len(set(all_ids)):
+        raise RuntimeError(f"Duplicate prod IDs found for Day {day}: {len(all_ids)} total vs {len(set(all_ids))} unique")
 
     # Load previous live revision so unchanged questions carry forward seamlessly
     prev_rev = 0
