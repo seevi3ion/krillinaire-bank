@@ -1,13 +1,27 @@
 {
   "status": "ACTIVE (Every 2h \u00b7 4x Batch)",
-  "updatedAt": "2026-12-16T06:01:37+02:00",
-  "devCount": 51,
+  "updatedAt": "2026-12-17T06:01:08+02:00",
+  "devCount": 45,
   "prodDay": 1,
   "prodDateKey": "2026-12-07",
   "archiveDays": [],
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-17T06:01:08+02:00",
+      "batchSize": 5,
+      "autoPushedOver10k": [
+        {
+          "id": "v11-vetted-201-insect",
+          "prompt": "Name an insect.",
+          "count": 10038,
+          "pack": "science"
+        }
+      ],
+      "stagedNew": 2,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-16T06:01:37+02:00",
       "batchSize": 5,
@@ -113,15 +127,8 @@
       "autoPushedOver10k": [],
       "stagedNew": 12,
       "newUnapprovedIdeasAdded": 7
-    },
-    {
-      "time": "2026-12-09T06:01:09+02:00",
-      "batchSize": 20,
-      "autoPushedOver10k": [],
-      "stagedNew": 18,
-      "newUnapprovedIdeasAdded": 0
     }
   ],
   "unapprovedIdeasCount": 250,
-  "stagedForVettingCount": 141
+  "stagedForVettingCount": 162
 }

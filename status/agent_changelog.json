@@ -1,6 +1,49 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-17T06:01:08+02:00",
+      "processed": 5,
+      "autoPushedDev": 1,
+      "stagedNew": 2,
+      "items": [
+        {
+          "prompt": "Name a song with a color in its title.",
+          "pack": "daily",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name an insect.",
+          "pack": "science",
+          "before": 0,
+          "after": 10038,
+          "status": "dev"
+        },
+        {
+          "prompt": "Name a camera model or brand.",
+          "pack": "daily",
+          "before": 0,
+          "after": 0,
+          "status": "skipped"
+        },
+        {
+          "prompt": "Name a canal.",
+          "pack": "geography",
+          "before": 0,
+          "after": 1778,
+          "status": "staged"
+        },
+        {
+          "prompt": "Name a canyon or gorge.",
+          "pack": "geography",
+          "before": 0,
+          "after": 229,
+          "status": "staged"
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-16T06:01:37+02:00",
       "processed": 5,
       "autoPushedDev": 0,
