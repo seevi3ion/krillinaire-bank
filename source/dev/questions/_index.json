@@ -3,13 +3,33 @@
     "file": "v11-vetted-201-insect.json",
     "prompt": "Name an insect.",
     "pack": "science",
-    "totalDistinct": 10038
+    "totalDistinct": 10038,
+    "tierCounts": {
+      "plankton": 1003,
+      "tooclever": 2006,
+      "schooler": 2812,
+      "rare": 2608,
+      "deepcut": 1605,
+      "krillion": 4
+    },
+    "scope": "Name an insect.",
+    "updatedAt": "2026-12-17T06:01:08+02:00"
   },
   {
     "file": "v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
     "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
     "pack": "sports",
     "totalDistinct": 7743,
+    "tierCounts": {
+      "plankton": 773,
+      "tooclever": 1547,
+      "schooler": 2169,
+      "rare": 2012,
+      "deepcut": 1238,
+      "krillion": 4
+    },
+    "scope": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+    "updatedAt": "2026-12-10T06:03:01.302Z",
     "doubleChecked": true,
     "flare": "from krillion.io"
   },
@@ -18,6 +38,16 @@
     "prompt": "Name a town or city in Australia.",
     "pack": "geography",
     "totalDistinct": 7026,
+    "tierCounts": {
+      "plankton": 702,
+      "tooclever": 1404,
+      "schooler": 1968,
+      "rare": 1825,
+      "deepcut": 1123,
+      "krillion": 4
+    },
+    "scope": "Name a town or city in Australia.",
+    "updatedAt": "2026-12-10T06:03:26.472Z",
     "doubleChecked": true,
     "flare": "approved idea"
   },
@@ -26,6 +56,16 @@
     "prompt": "Name a watch brand",
     "pack": "food-brands",
     "totalDistinct": 4047,
+    "tierCounts": {
+      "plankton": 404,
+      "tooclever": 808,
+      "schooler": 1134,
+      "rare": 1051,
+      "deepcut": 646,
+      "krillion": 4
+    },
+    "scope": "Name a watch brand",
+    "updatedAt": "2026-12-10T06:03:30.414Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -35,6 +75,16 @@
     "prompt": "Name an object with a hinge",
     "pack": "general",
     "totalDistinct": 3869,
+    "tierCounts": {
+      "plankton": 386,
+      "tooclever": 773,
+      "schooler": 1084,
+      "rare": 1004,
+      "deepcut": 618,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -44,6 +94,16 @@
     "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
     "pack": "cinema",
     "totalDistinct": 2702,
+    "tierCounts": {
+      "plankton": 269,
+      "tooclever": 539,
+      "schooler": 758,
+      "rare": 701,
+      "deepcut": 431,
+      "krillion": 4
+    },
+    "scope": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+    "updatedAt": "2026-12-10T06:03:34.821Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -53,6 +113,16 @@
     "prompt": "Name a country singer.",
     "pack": "music",
     "totalDistinct": 2484,
+    "tierCounts": {
+      "plankton": 248,
+      "tooclever": 496,
+      "schooler": 696,
+      "rare": 644,
+      "deepcut": 396,
+      "krillion": 4
+    },
+    "scope": "Name a country singer.",
+    "updatedAt": "2026-12-10T06:03:38.377Z",
     "doubleChecked": true,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -62,6 +132,16 @@
     "prompt": "Name something designed to be swung by hand",
     "pack": "general",
     "totalDistinct": 1594,
+    "tierCounts": {
+      "plankton": 159,
+      "tooclever": 318,
+      "schooler": 446,
+      "rare": 413,
+      "deepcut": 254,
+      "krillion": 4
+    },
+    "scope": "Name something designed to be swung by hand",
+    "updatedAt": "2026-12-14T18:35:39.069Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -71,6 +151,16 @@
     "prompt": "Name a television game show.",
     "pack": "cinema",
     "totalDistinct": 1426,
+    "tierCounts": {
+      "plankton": 142,
+      "tooclever": 284,
+      "schooler": 400,
+      "rare": 369,
+      "deepcut": 227,
+      "krillion": 4
+    },
+    "scope": "Name a television game show.",
+    "updatedAt": "2026-12-11T13:06:08.288Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -79,6 +169,16 @@
     "prompt": "Name something a waiter brings to your table other than food or drinks",
     "pack": "food-brands",
     "totalDistinct": 1316,
+    "tierCounts": {
+      "plankton": 131,
+      "tooclever": 262,
+      "schooler": 369,
+      "rare": 341,
+      "deepcut": 209,
+      "krillion": 4
+    },
+    "scope": "Name something a waiter brings to your table other than food or drinks",
+    "updatedAt": "2026-12-14T18:35:33.644Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -88,6 +188,16 @@
     "prompt": "Name a body part in the human digestive system",
     "pack": "science",
     "totalDistinct": 1253,
+    "tierCounts": {
+      "plankton": 124,
+      "tooclever": 249,
+      "schooler": 353,
+      "rare": 324,
+      "deepcut": 199,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -97,6 +207,16 @@
     "prompt": "Name a Nobel Prize laureate.",
     "pack": "history",
     "totalDistinct": 1213,
+    "tierCounts": {
+      "plankton": 120,
+      "tooclever": 241,
+      "schooler": 341,
+      "rare": 314,
+      "deepcut": 193,
+      "krillion": 4
+    },
+    "scope": "Name a Nobel Prize laureate.",
+    "updatedAt": "2026-12-10T06:03:46.149Z",
     "doubleChecked": true,
     "flare": "approved idea",
     "limitedScopeAtLimit": true
@@ -106,6 +226,16 @@
     "prompt": "Name a newspaper comic strip.",
     "pack": "words",
     "totalDistinct": 1155,
+    "tierCounts": {
+      "plankton": 574,
+      "tooclever": 288,
+      "schooler": 174,
+      "rare": 88,
+      "deepcut": 29,
+      "krillion": 2
+    },
+    "scope": "Name a newspaper comic strip.",
+    "updatedAt": "2026-12-06T19:50:36+02:00",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -114,6 +244,16 @@
     "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
     "pack": "general",
     "totalDistinct": 1136,
+    "tierCounts": {
+      "plankton": 113,
+      "tooclever": 226,
+      "schooler": 318,
+      "rare": 294,
+      "deepcut": 181,
+      "krillion": 4
+    },
+    "scope": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+    "updatedAt": "2026-12-10T06:03:49.511Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -123,6 +263,16 @@
     "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
     "pack": "sports",
     "totalDistinct": 1024,
+    "tierCounts": {
+      "plankton": 102,
+      "tooclever": 204,
+      "schooler": 286,
+      "rare": 265,
+      "deepcut": 163,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -132,6 +282,16 @@
     "prompt": "Name a movie based on a book.",
     "pack": "cinema",
     "totalDistinct": 943,
+    "tierCounts": {
+      "plankton": 93,
+      "tooclever": 187,
+      "schooler": 265,
+      "rare": 244,
+      "deepcut": 150,
+      "krillion": 4
+    },
+    "scope": "Name a movie based on a book.",
+    "updatedAt": "2026-12-11T13:06:05.041Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -140,6 +300,16 @@
     "prompt": "Name an electronic device you wear",
     "pack": "general",
     "totalDistinct": 875,
+    "tierCounts": {
+      "plankton": 87,
+      "tooclever": 174,
+      "schooler": 245,
+      "rare": 226,
+      "deepcut": 139,
+      "krillion": 4
+    },
+    "scope": "Name an electronic device you wear",
+    "updatedAt": "2026-12-11T13:05:57.081Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -149,6 +319,16 @@
     "prompt": "Name a TV channel for kids",
     "pack": "cinema",
     "totalDistinct": 839,
+    "tierCounts": {
+      "plankton": 100,
+      "tooclever": 183,
+      "schooler": 236,
+      "rare": 200,
+      "deepcut": 117,
+      "krillion": 3
+    },
+    "scope": "Name a TV channel for kids",
+    "updatedAt": "2026-12-08T21:44:06.738Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -157,6 +337,16 @@
     "prompt": "Name a brown or black sauce, dip, or condiment",
     "pack": "food-brands",
     "totalDistinct": 807,
+    "tierCounts": {
+      "plankton": 80,
+      "tooclever": 160,
+      "schooler": 227,
+      "rare": 209,
+      "deepcut": 128,
+      "krillion": 3
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -166,6 +356,16 @@
     "prompt": "Name a fairy tale.",
     "pack": "words",
     "totalDistinct": 757,
+    "tierCounts": {
+      "plankton": 75,
+      "tooclever": 150,
+      "schooler": 213,
+      "rare": 196,
+      "deepcut": 120,
+      "krillion": 3
+    },
+    "scope": "Name a fairy tale.",
+    "updatedAt": "2026-12-11T17:46:53.692Z",
     "doubleChecked": true,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -175,6 +375,16 @@
     "prompt": "Name an astronaut who has traveled into space.",
     "pack": "science",
     "totalDistinct": 748,
+    "tierCounts": {
+      "plankton": 74,
+      "tooclever": 149,
+      "schooler": 210,
+      "rare": 193,
+      "deepcut": 119,
+      "krillion": 3
+    },
+    "scope": "Name an astronaut who has traveled into space.",
+    "updatedAt": "2026-12-11T17:46:49.558Z",
     "doubleChecked": true,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -184,6 +394,16 @@
     "prompt": "Name a dish made with potatoes.",
     "pack": "food-brands",
     "totalDistinct": 652,
+    "tierCounts": {
+      "plankton": 64,
+      "tooclever": 129,
+      "schooler": 185,
+      "rare": 168,
+      "deepcut": 103,
+      "krillion": 3
+    },
+    "scope": "Name a dish made with potatoes.",
+    "updatedAt": "2026-12-11T13:06:01.882Z",
     "doubleChecked": true,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -193,6 +413,16 @@
     "prompt": "Name a type of cookie.",
     "pack": "general",
     "totalDistinct": 605,
+    "tierCounts": {
+      "plankton": 300,
+      "tooclever": 151,
+      "schooler": 91,
+      "rare": 46,
+      "deepcut": 16,
+      "krillion": 1
+    },
+    "scope": "Name a type of cookie.",
+    "updatedAt": "2026-12-06T22:27:31+02:00",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -201,6 +431,16 @@
     "prompt": "Name a game released for the PlayStation 2.",
     "pack": "gaming",
     "totalDistinct": 522,
+    "tierCounts": {
+      "plankton": 62,
+      "tooclever": 114,
+      "schooler": 148,
+      "rare": 124,
+      "deepcut": 72,
+      "krillion": 2
+    },
+    "scope": "Name a game released for the PlayStation 2.",
+    "updatedAt": "2026-12-09T11:16:23.503Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -209,6 +449,16 @@
     "prompt": "Name a type of sausage.",
     "pack": "food-brands",
     "totalDistinct": 434,
+    "tierCounts": {
+      "plankton": 43,
+      "tooclever": 86,
+      "schooler": 122,
+      "rare": 112,
+      "deepcut": 69,
+      "krillion": 2
+    },
+    "scope": "Name a type of sausage.",
+    "updatedAt": "2026-12-11T13:06:12.763Z",
     "doubleChecked": true,
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
@@ -218,6 +468,16 @@
     "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
     "pack": "general",
     "totalDistinct": 394,
+    "tierCounts": {
+      "plankton": 39,
+      "tooclever": 78,
+      "schooler": 112,
+      "rare": 101,
+      "deepcut": 62,
+      "krillion": 2
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -227,6 +487,16 @@
     "prompt": "Name a blues musician.",
     "pack": "music",
     "totalDistinct": 379,
+    "tierCounts": {
+      "plankton": 37,
+      "tooclever": 75,
+      "schooler": 107,
+      "rare": 98,
+      "deepcut": 60,
+      "krillion": 2
+    },
+    "scope": "Name a blues musician.",
+    "updatedAt": "2026-12-10T06:03:55.887Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -235,6 +505,16 @@
     "prompt": "Name a first-person shooter video game.",
     "pack": "gaming",
     "totalDistinct": 373,
+    "tierCounts": {
+      "plankton": 37,
+      "tooclever": 74,
+      "schooler": 106,
+      "rare": 96,
+      "deepcut": 59,
+      "krillion": 1
+    },
+    "scope": "Name a first-person shooter video game.",
+    "updatedAt": "2026-12-10T06:03:59.498Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -243,6 +523,16 @@
     "prompt": "Name a virus.",
     "pack": "science",
     "totalDistinct": 370,
+    "tierCounts": {
+      "plankton": 36,
+      "tooclever": 73,
+      "schooler": 106,
+      "rare": 95,
+      "deepcut": 59,
+      "krillion": 1
+    },
+    "scope": "Name a virus.",
+    "updatedAt": "2026-12-10T06:04:03.055Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -251,6 +541,16 @@
     "prompt": "Name a historic battlefield.",
     "pack": "history",
     "totalDistinct": 344,
+    "tierCounts": {
+      "plankton": 34,
+      "tooclever": 68,
+      "schooler": 98,
+      "rare": 89,
+      "deepcut": 54,
+      "krillion": 1
+    },
+    "scope": "Name a historic battlefield.",
+    "updatedAt": "2026-12-10T06:04:08.370Z",
     "doubleChecked": true,
     "flare": "approved idea",
     "limitedScopeAtLimit": true
@@ -260,6 +560,16 @@
     "prompt": "Name two countries that share a land border (like USA, Mexico)",
     "pack": "geography",
     "totalDistinct": 321,
+    "tierCounts": {
+      "plankton": 32,
+      "tooclever": 64,
+      "schooler": 90,
+      "rare": 83,
+      "deepcut": 51,
+      "krillion": 1
+    },
+    "scope": "Name two countries that share a land border (like USA, Mexico)",
+    "updatedAt": "2026-12-10T06:16:02.483Z",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -269,6 +579,16 @@
     "prompt": "Name a stew.",
     "pack": "general",
     "totalDistinct": 319,
+    "tierCounts": {
+      "plankton": 31,
+      "tooclever": 63,
+      "schooler": 92,
+      "rare": 82,
+      "deepcut": 50,
+      "krillion": 1
+    },
+    "scope": "Name a stew.",
+    "updatedAt": "2026-12-11T13:06:15.642Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -277,6 +597,16 @@
     "prompt": "Name a professional wrestler who has competed in WWE.",
     "pack": "sports",
     "totalDistinct": 291,
+    "tierCounts": {
+      "plankton": 29,
+      "tooclever": 58,
+      "schooler": 82,
+      "rare": 75,
+      "deepcut": 46,
+      "krillion": 1
+    },
+    "scope": "Name a professional wrestler who has competed in WWE.",
+    "updatedAt": "2026-12-11T13:06:18.525Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -285,6 +615,16 @@
     "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
     "pack": "cinema",
     "totalDistinct": 88,
+    "tierCounts": {
+      "plankton": 8,
+      "tooclever": 17,
+      "schooler": 27,
+      "rare": 22,
+      "deepcut": 13,
+      "krillion": 1
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -294,6 +634,16 @@
     "prompt": "Name a country that starts and ends with a consonant (Y counts)",
     "pack": "geography",
     "totalDistinct": 68,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 13,
+      "schooler": 21,
+      "rare": 17,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "krillion.io 2026-12-13",
+    "updatedAt": "2026-12-14T03:00:06.597972+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
     "limitedScopeAtLimit": true
@@ -303,6 +653,16 @@
     "prompt": "Name a movie that won an Oscar.",
     "pack": "cinema",
     "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 10,
+      "schooler": 17,
+      "rare": 11,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Name a movie that won an Oscar.",
+    "updatedAt": "2026-12-09T11:12:47.009Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
@@ -311,6 +671,16 @@
     "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
     "pack": "geography",
     "totalDistinct": 46,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 9,
+      "schooler": 15,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+    "updatedAt": "2026-12-09T04:51:47.015Z",
     "doubleChecked": true,
     "limitedScopeAtLimit": true
   }

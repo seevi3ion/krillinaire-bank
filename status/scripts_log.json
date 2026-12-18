@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-12-18T13:56:21Z",
+  "runs": [
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "manual_dispatch",
+      "timestamp": "2026-12-18T13:56:21Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.33,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (161) & dev _index.json (37)."
+    }
+  ]
+}

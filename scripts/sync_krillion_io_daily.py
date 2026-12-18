@@ -30,16 +30,30 @@ def norm(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
 
 
+def compute_common_cap(n: int) -> int:
+    if n <= 0:
+        return 0
+    if n < 50:
+        return max(1, min(3, round(n * 0.05)))
+    if n < 300:
+        return max(2, min(7, round(n * 0.025)))
+    if n < 2000:
+        return max(5, min(18, round(n * 0.01)))
+    return max(10, min(50, round(n * 0.003)))
+
+
 def assign_bell_curve_tiers(n: int) -> list[str]:
-    """Bell-curve probability distribution (always fewer Common than Rare, 1-4 krillion)."""
+    """Bell-curve distribution with measly Common (plankton: 10-50 on huge sets, <10 on small sets)."""
     if n <= 0:
         return []
-    krillion_c = min(4, max(1, round(n * 0.004)))
-    rem = max(0, n - krillion_c)
-    weights = [10, 20, 28, 26, 16]
-    counts = [(rem * w) // 100 for w in weights]
-    counts[2] += rem - sum(counts)
-    counts.append(krillion_c)
+    krillion_c = min(4, max(1, round(n * 0.003)))
+    plankton_c = min(max(1, n - krillion_c), compute_common_cap(n))
+    rem = max(0, n - krillion_c - plankton_c)
+    # Remaining distributed across tooclever, schooler, rare, deepcut
+    weights = [14, 30, 34, 22]
+    mid_counts = [(rem * w) // 100 for w in weights]
+    mid_counts[2] += rem - sum(mid_counts)
+    counts = [plankton_c, *mid_counts, krillion_c]
     out: list[str] = []
     for tier, c in zip(TIERS, counts):
         out.extend([tier] * c)

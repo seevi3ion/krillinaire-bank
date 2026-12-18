@@ -1,0 +1,75 @@
+name: Krillinaire Python Scripts Worker
+on:
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+    inputs:
+      task_key:
+        description: 'Task key in status/scripts_control.json to run immediately'
+        required: false
+        default: ''
+      script_cmd:
+        description: 'Direct Python script command (e.g. scripts/dedupe_bank.py --fix)'
+        required: false
+        default: ''
+  push:
+    branches: [main]
+    paths:
+      - 'status/scripts_control.json'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: krillinaire-scripts-worker
+  cancel-in-progress: false
+
+jobs:
+  run-scripts:
+    if: github.actor != 'krillinaire-bank-bot' && (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'chore(worker):'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Execute due or manually triggered Python scripts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "krillinaire-bank-bot"
+          git config user.email "playvisionstudios@gmail.com"
+          TASK_KEY="${{ inputs.task_key }}"
+          SCRIPT_CMD="${{ inputs.script_cmd }}"
+          if [ -n "$TASK_KEY" ]; then
+            python scripts/cloud_worker.py --task "$TASK_KEY"
+          elif [ -n "$SCRIPT_CMD" ]; then
+            python scripts/cloud_worker.py --script "$SCRIPT_CMD"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/cloud_worker.py --scheduled
+          else
+            python scripts/cloud_worker.py
+          fi
+      - name: Commit & push updated bank files and execution logs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3; do
+            git add -A
+            if git diff --cached --quiet; then
+              echo "No file changes to commit."
+              exit 0
+            fi
+            git commit -m "chore(worker): execute scheduled/manual Python scripts & update logs"
+            if git push origin HEAD:main; then
+              gh api --method POST repos/seevi3ion/krillinaire-bank/pages/builds --silent || true
+              exit 0
+            fi
+            git pull --rebase --autostash origin main
+          done
+          exit 1

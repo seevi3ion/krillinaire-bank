@@ -45,29 +45,35 @@
 ### Stage Flow
 `Ideas` → `Staging (0 answers)` → `Checking (1+ answers)` → `Dev` → `Prod`
 
-### What the AI Agent MUST Do
-1. **Work on 5 Questions Per Run (Staging First → Checking Fallback):**
+### What the AI Agent MUST Do Every Run (Editable via Admin Page)
+1. **Active Run Workload (5 Questions + 10 New Ideas):**
+   - Always `git pull --rebase origin main` first so you read the latest `AGENT_INSTRUCTIONS.md` and bank state.
    - First pick `0`-answer questions from **Staging** (`staging/hourly-vetting/` with `0` answers).
-   - **If Staging is empty** (or has fewer than 5 questions), fill the remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers that are NOT marked `"limitedScopeAtLimit": true`), sorted strictly from **least answers to most answers**, and expand them further!
-   - Never touch `source/questions/`, `source/schedule.json`, or `revisions/` (**Prod is owner-only**).
+   - **If Staging has fewer than 5 questions**, fill the remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers that are NOT marked `"limitedScopeAtLimit": true`), sorted strictly from **least answers to most answers**, and expand them deeply!
+   - Also propose **10 brand-new, deduplicated question ideas** (`"approved": false`) and append them to `staging/unapproved_ideas.json` for owner approval.
+   - Never touch `source/questions/`, `source/schedule.json`, `revisions/`, or `status/changelog.json` (**Prod is owner-only**).
    - Process **5 questions per run**, sequentially, finishing each question thoroughly before moving to the next.
    - As soon as you write answers (`>= 1`) into a Staging file, it automatically moves to **Checking** in the Admin Board.
 2. **Read Owner Notes:** Check `staging/question_notes.json` for any note matching the question's `prompt` and follow its guidance.
 3. **Hundreds / Thousands of Answers Expected + Strict Scope Discipline:**
-   - **Hundreds to thousands of valid answers are expected** for open/broad questions — the bank should eventually reach **thousands of answers** per broad question so players can dive deep!
+   - **Hundreds to thousands of valid answers are expected** for open/broad questions — the bank should reach **thousands of answers** per broad question so players can dive deep!
    - Research the true real-world scope of the question ("how many X exist?").
    - **Fill the true scope deeply, NEVER pad with unrelated/bullshit answers.**
    - Only stop early if you determine the question is genuinely a **limited scope** question (e.g., countries in Africa, chemical elements, NBA teams) — in that case, fill its true scope completely and set `"limitedScopeAtLimit": true`.
 4. **Preserve Flairs Across All Stages:**
    - NEVER strip `"flare"` (e.g. `"from krillion.io"`, `"user submitted"`, `"remake (0 ans)"`) or `"limitedScopeAtLimit"` when updating or moving a question file or rebuilding `_index.json`.
-5. **Global Player Familiarity, Niche Evaluation & Data-Analyst Rarity Curve:**
-   - **Evaluate the Question Globally First:** Before assigning rarities, evaluate how likely a **regular person from anywhere in the world** (who plays Krillinaire) is to know an answer to this question, and roughly how many answers they would know.
-   - **Keep Niche Questions Very Rare:** If a question itself is niche (most global players barely know 1–2 answers), there should be a **very, very small number** of such niche questions in the bank, and its rarity curve must be extra forgiving (`plankton`/common `~6%`).
-   - **Keep Common (`plankton`) Answers Very, Very Small:** Only truly global household-name answers belong in `plankton`. Even if a question has tens of thousands of answers, 1,000 common answers is WAY too many — cap `plankton` strictly:
-     - **Small/Tight Scope (`< 500` ans):** `plankton` ~3–5% (max ~20), `tooclever` ~15–18%, `schooler` ~28–30%, `rare` ~30–32%, `deepcut` ~18–20%, `krillion` `1–2` answers.
-     - **Medium Scope (`500 – 4,000` ans):** `plankton` ~2–3% (max ~80), `tooclever` ~15–18%, `schooler` ~28–30%, `rare` ~30–32%, `deepcut` ~20–22%, `krillion` `2–3` answers.
-     - **Broad Scope (`4,000+` / tens of thousands of ans):** `plankton` ~0.5–1.5% (**hard cap <= 150–200 answers — NEVER 1,000+ common!**), `tooclever` ~12–15%, `schooler` ~28–30%, `rare` ~32–34%, `deepcut` ~22–24%, `krillion` `3–4` answers.
-   - **Probability-Curve (Bell-Curve) Shape & Persisted Tier Gate:** If plotted on a bar/poll chart, the rarity spread MUST form a clean **bell curve** with a **very, very small Common (`plankton`) tail** (far fewer Common than Rare), and **NEVER** assign rarities alphabetically. Every single answer object MUST have its own persisted lowercase `"tier"` (`plankton`, `tooclever`, `schooler`, `rare`, `deepcut`, `krillion`) and pass `python scripts/validate_answer_rarity.py <file>` (`missingTier=0`, `invalidTier=0`) before committing. Also ensure JSON format matches the Admin Board schema (`prompt`, `pack` — NEVER `"daily"`, `scope`, `totalDistinct`, `answers`).
+5. **Global Player Familiarity & MEASLY Common (`plankton`) Rule (CRITICAL):**
+   - **Evaluate the Question Globally First:** Before assigning rarities, evaluate how likely a **regular person from anywhere in the world** is to know an answer, and rank answers by real global popularity (Wikipedia pageviews/article prominence or `krillion.io` popularity — **NEVER alphabetical**).
+   - **Keep Niche Questions Very Rare:** Avoid niche prompts where regular global players barely know 1–2 answers.
+   - **Common (`plankton`) MUST Be a Measly Sliver — Barely More Than `1-in-a-krillion`!**
+     - `plankton` (Common) is reserved **ONLY for actual super-common household knowledge** that virtually everybody on Earth immediately blurts out first!
+     - **Common (`plankton`) MUST ALWAYS BE WAY LESS THAN 100 ANSWERS** — even on massive 10,000+ answer questions:
+       - **Tiny Scope (`< 50` ans):** `plankton` = **`1 – 3` answers** (~3–5%), `krillion` = `1` answer.
+       - **Small Scope (`50 – 300` ans):** `plankton` = **`2 – 7` answers** (~1.5–2.5%), `krillion` = `1 – 2` answers.
+       - **Medium Scope (`300 – 2,000` ans):** `plankton` = **`5 – 18` answers** (~0.8–1.5%), `krillion` = `2 – 3` answers.
+       - **Large / Massive Scope (`2,000+` / tens of thousands of ans):** `plankton` = **`10 – 50` answers MAX** (**HARD CAP 50 — NEVER 100+!**), `krillion` = `3 – 4` answers.
+     - Distribute all remaining answers across `tooclever` (~14%), `schooler` (~30%), `rare` (~34%), and `deepcut` (~22%).
+   - **Persisted Tier Gate:** Every single answer object MUST have its own persisted lowercase `"tier"` (`plankton`, `tooclever`, `schooler`, `rare`, `deepcut`, `krillion`) and pass `python scripts/validate_answer_rarity.py <file>` (`missingTier=0`, `invalidTier=0`) before committing. Ensure JSON format matches the Admin Board schema (`prompt`, `pack` — NEVER `"daily"`, `scope`, `totalDistinct`, `answers`).
 6. **Persisted Rarity Is Mandatory Before Completion:**
 
 ### REQUIRED PER-ANSWER RARITY — COMPLETION GATE

@@ -61,6 +61,19 @@ def audit_answers(answers: list) -> str:
     return "double_checked"
 
 
+VALID_TIERS = ("plankton", "tooclever", "schooler", "rare", "deepcut", "krillion")
+
+
+def compute_tier_counts(answers: list) -> dict:
+    counts = {t: 0 for t in VALID_TIERS}
+    for a in answers:
+        t = a.get("tier", "plankton") if isinstance(a, dict) else "plankton"
+        if t not in counts:
+            t = "plankton"
+        counts[t] += 1
+    return counts
+
+
 def load_json(path: str):
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
@@ -100,9 +113,14 @@ def main():
         entry_dev = {
             "file": fname,
             "prompt": prompt,
-            "pack": d.get("pack") or d.get("themeId") or "daily",
+            "pack": d.get("pack") or d.get("themeId") or "general",
             "totalDistinct": len(ans),
+            "tierCounts": compute_tier_counts(ans),
         }
+        if d.get("scope"):
+            entry_dev["scope"] = d["scope"]
+        if d.get("updatedAt") or d.get("devAdmittedAt"):
+            entry_dev["updatedAt"] = d.get("updatedAt") or d.get("devAdmittedAt")
         if d.get("doubleChecked"):
             entry_dev["doubleChecked"] = True
         if d.get("flare"):
@@ -135,9 +153,14 @@ def main():
         entry = {
             "file": fname,
             "prompt": prompt,
-            "pack": d.get("pack") or d.get("themeId") or "daily",
+            "pack": d.get("pack") or d.get("themeId") or "general",
             "totalDistinct": len(ans),
+            "tierCounts": compute_tier_counts(ans),
         }
+        if d.get("scope"):
+            entry["scope"] = d["scope"]
+        if d.get("updatedAt") or d.get("fetchedAt"):
+            entry["updatedAt"] = d.get("updatedAt") or d.get("fetchedAt")
         if d.get("flare"):
             entry["flare"] = d["flare"]
         if d.get("limitedScopeAtLimit") or d.get("coverageClass") == "limited":

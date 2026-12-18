@@ -17,7 +17,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\nijui\.gemini\antigravity\scratch\krillinaire-bank")
+ROOT = Path(__file__).resolve().parents[1]
 VALID_CATS = {"general", "cinema", "music", "gaming", "geography", "science", "sports", "history", "words", "food-brands"}
 
 # Ordered from most specific to most general

@@ -49,20 +49,20 @@ def pack_gzip(out_path: Path, payload) -> dict:
 def tier_counts(n: int) -> dict[str, int]:
     if n < 21:
         raise RuntimeError(f"Question has only {n} unique answers (minimum is 21)")
-    weights = [36, 26, 18, 11, 7, 2]
-    total_w = sum(weights)
-    counts = [1] * 6
-    rem = n - 6
-    for i, w in enumerate(weights):
-        counts[i] += int((rem * w) // total_w)
-    counts[0] += n - sum(counts)
-    for i in range(4, -1, -1):
-        if counts[i] <= counts[i + 1]:
-            diff = (counts[i + 1] + 1) - counts[i]
-            counts[i] += diff
-            counts[0] -= diff
-    if counts[0] <= counts[1]:
-        counts = [max(1, n - 15), 5, 4, 3, 2, 1]
+    krillion_c = min(4, max(1, round(n * 0.003)))
+    if n < 50:
+        plankton_c = max(1, min(3, round(n * 0.05)))
+    elif n < 300:
+        plankton_c = max(2, min(7, round(n * 0.025)))
+    elif n < 2000:
+        plankton_c = max(5, min(18, round(n * 0.01)))
+    else:
+        plankton_c = max(10, min(50, round(n * 0.003)))
+    rem = max(0, n - krillion_c - plankton_c)
+    weights = [14, 30, 34, 22]
+    mid = [(rem * w) // 100 for w in weights]
+    mid[2] += rem - sum(mid)
+    counts = [plankton_c, *mid, krillion_c]
     return dict(zip(["plankton", "tooclever", "schooler", "rare", "deepcut", "krillion"], counts))
 
 

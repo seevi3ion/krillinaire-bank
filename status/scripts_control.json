@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "updatedAt": "2026-12-18T13:27:59.296Z",
   "tasks": {
     "daily_7_dev_to_prod": {
@@ -9,34 +10,125 @@
       "enabled": false,
       "runNow": true,
       "lastRun": ""
+=======
+  "updatedAt": "2026-12-18T13:56:21Z",
+  "tasks": {
+    "dedupe_bank": {
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "description": "Deduplicates Staging/Dev/Prod questions and rebuilds _index.json with exact realtime tierCounts.",
+      "script": "scripts/dedupe_bank.py",
+      "args": "--fix",
+      "frequency": "hourly",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": "2026-12-18T13:56:21Z",
+      "lastStatus": "ok",
+      "lastDurationSec": 1.33
+>>>>>>> Stashed changes
     },
     "daily_krillion_io_sync": {
-      "name": "Daily Krillion.io Sync (0 Tokens)",
-      "windowsTask": "Krillinaire-Daily-KrillionIO-Sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "description": "Fetches krillion.io daily questions & popularity with tiny Common (plankton) cap.",
       "script": "scripts/sync_krillion_io_daily.py",
-      "schedule": "Daily at 05:00 AM",
-      "enabled": true,
-      "runNow": true,
-      "lastRun": ""
-    },
-    "daily_agent_pipeline": {
-      "name": "Autonomous 5-Q Agent Pipeline",
-      "windowsTask": "Antigravity-Cron-0600",
-      "script": "run_2h_batch.py",
-      "schedule": "Daily at 06:00 AM",
+      "args": "",
+      "frequency": "daily_05",
       "enabled": true,
       "runNow": false,
-      "lastRun": ""
+      "lastRun": "",
+      "lastStatus": ""
     },
-    "dedupe_bank": {
-      "name": "Bank Dedupe & Index Rebuild",
-      "windowsTask": "",
-      "script": "scripts/dedupe_bank.py --fix",
-      "schedule": "On Demand",
+    "daily_7_dev_to_prod": {
+      "name": "Daily 7 Dev → Prod Publisher",
+      "description": "Promotes 7 double-checked Dev questions to Today's Daily Dive and publishes a new live revision.",
+      "script": "scripts/daily_promote_7_to_prod.py",
+      "args": "",
+      "frequency": "daily_00",
+      "enabled": false,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "promote_daily_dev_to_prod": {
+      "name": "Promote Daily Dev → Prod (Full Validator)",
+      "description": "Validates and promotes Dev queue questions to Prod schedule.",
+      "script": "scripts/promote_daily_dev_to_prod.py",
+      "args": "",
+      "frequency": "manual",
+      "enabled": false,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "auto_publish_from_source": {
+      "name": "Compile & Publish Prod Bank Shards",
+      "description": "Compiles source/questions & source/schedule.json into compressed .json.bin revision shards + latest.json.",
+      "script": "scripts/auto_publish_from_source.py",
+      "args": "",
+      "frequency": "manual",
+      "enabled": false,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "recategorize_all_bank": {
+      "name": "Recategorize All Bank Questions",
+      "description": "Classifies every question across the bank into official categories.",
+      "script": "scripts/recategorize_all_bank.py",
+      "args": "",
+      "frequency": "manual",
+      "enabled": false,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "dev_coverage": {
+      "name": "Dev Queue Coverage & Readiness Report",
+      "description": "Prints answer count & category coverage summary across Dev questions.",
+      "script": "scripts/dev_coverage.py",
+      "args": "",
+      "frequency": "daily_19",
       "enabled": true,
       "runNow": false,
-      "lastRun": ""
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "validate_answer_rarity": {
+      "name": "Validate Persisted Answer Rarity Tiers",
+      "description": "Audits question files to ensure 0 missingTier and 0 invalidTier.",
+      "script": "scripts/validate_answer_rarity.py",
+      "args": "source/dev/questions",
+      "frequency": "daily_06",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "test_daily_selection": {
+      "name": "Run Daily Selection Unit Tests",
+      "description": "Verifies deterministic daily prompt selection invariants.",
+      "script": "scripts/test_daily_selection.py",
+      "args": "",
+      "frequency": "weekly",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "apply_prod_edits": {
+      "name": "Apply Pending Owner Prod Edit Requests",
+      "description": "Processes queued JSON requests in source/admin_requests/.",
+      "script": "scripts/apply_prod_edits.py",
+      "args": "",
+      "frequency": "manual",
+      "enabled": false,
+      "runNow": false,
+      "lastRun": "",
+      "lastStatus": ""
     }
+<<<<<<< Updated upstream
   },
   "dailyPromote7ToProd": true
+=======
+  }
+>>>>>>> Stashed changes
 }

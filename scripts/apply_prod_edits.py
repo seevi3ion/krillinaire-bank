@@ -152,8 +152,9 @@ def plan(root,request):
             obj_a['text']=txt
             if not isinstance(obj_a.get('aliases'),list): obj_a['aliases']=[]
             if obj_a.get('tier') not in TIERS:
+                p_cap = max(1, min(3, round(n_ans*0.05))) if n_ans<50 else max(2, min(7, round(n_ans*0.025))) if n_ans<300 else max(5, min(18, round(n_ans*0.01))) if n_ans<2000 else max(10, min(50, round(n_ans*0.003)))
                 pct=(idx_a/max(1,n_ans))
-                obj_a['tier']='plankton' if pct<0.10 else 'tooclever' if pct<0.24 else 'schooler' if pct<0.50 else 'rare' if pct<0.80 else 'deepcut' if idx_a<max(1,n_ans-3) else 'krillion'
+                obj_a['tier']='plankton' if idx_a<p_cap else 'tooclever' if pct<0.16 else 'schooler' if pct<0.46 else 'rare' if pct<0.78 else 'deepcut' if idx_a<max(1,n_ans-3) else 'krillion'
             norm_ans.append(obj_a)
         rr['answers']=norm_ans
         return rr
@@ -234,8 +235,9 @@ def plan(root,request):
                 for idx_a,item_a in enumerate(raw_ans):
                     obj_a={'text':item_a,'aliases':[]} if isinstance(item_a,str) else dict(item_a)
                     if obj_a.get('tier') not in TIERS:
+                        p_cap = max(1, min(3, round(n_ans*0.05))) if n_ans<50 else max(2, min(7, round(n_ans*0.025))) if n_ans<300 else max(5, min(18, round(n_ans*0.01))) if n_ans<2000 else max(10, min(50, round(n_ans*0.003)))
                         pct=(idx_a/max(1,n_ans))
-                        obj_a['tier']='plankton' if pct<0.10 else 'tooclever' if pct<0.24 else 'schooler' if pct<0.50 else 'rare' if pct<0.80 else 'deepcut' if idx_a<max(1,n_ans-3) else 'krillion'
+                        obj_a['tier']='plankton' if idx_a<p_cap else 'tooclever' if pct<0.16 else 'schooler' if pct<0.46 else 'rare' if pct<0.78 else 'deepcut' if idx_a<max(1,n_ans-3) else 'krillion'
                     norm_ans.append(obj_a)
                 rr['answers']=norm_ans
                 validate_question(rr,replacement,publish=True)
