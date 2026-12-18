@@ -1,17 +1,5 @@
 {
-<<<<<<< Updated upstream
-  "updatedAt": "2026-12-18T13:27:59.296Z",
-  "tasks": {
-    "daily_7_dev_to_prod": {
-      "name": "Daily 7 Dev → Prod Publisher",
-      "windowsTask": "Krillinaire-Daily-7-Dev-To-Prod",
-      "script": "scripts/daily_promote_7_to_prod.py",
-      "schedule": "Daily",
-      "enabled": false,
-      "runNow": true,
-      "lastRun": ""
-=======
-  "updatedAt": "2026-12-18T13:56:21Z",
+  "updatedAt": "2026-12-18T13:57:33Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -21,10 +9,20 @@
       "frequency": "hourly",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-18T13:56:21Z",
+      "lastRun": "",
+      "lastStatus": ""
+    },
+    "recalibrate_common_tiers": {
+      "name": "Recalibrate Common (Plankton <= 10-50) Tiers",
+      "description": "Caps Common (plankton) answers across Checking & Dev to 10-50 on huge sets and <10 on small sets.",
+      "script": "scripts/recalibrate_common_tiers.py",
+      "args": "",
+      "frequency": "daily_06",
+      "enabled": true,
+      "runNow": false,
+      "lastRun": "2026-12-18T13:57:33Z",
       "lastStatus": "ok",
-      "lastDurationSec": 1.33
->>>>>>> Stashed changes
+      "lastDurationSec": 4.63
     },
     "daily_krillion_io_sync": {
       "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
@@ -125,10 +123,5 @@
       "lastRun": "",
       "lastStatus": ""
     }
-<<<<<<< Updated upstream
-  },
-  "dailyPromote7ToProd": true
-=======
   }
->>>>>>> Stashed changes
 }
