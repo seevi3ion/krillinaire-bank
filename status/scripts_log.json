@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-18T13:57:33Z",
+  "updatedAt": "2026-12-18T18:39:53Z",
   "runs": [
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-18T18:39:53Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.41,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (36)."
+    },
     {
       "taskKey": "recalibrate_common_tiers",
       "name": "Recalibrate Common (Plankton <= 10-50) Tiers",
