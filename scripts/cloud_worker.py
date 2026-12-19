@@ -53,6 +53,13 @@ def should_run_on_schedule(task: dict, now: datetime.datetime) -> bool:
             pass
 
     h = now.hour
+    if freq == "daily_23_il":
+        try:
+            from zoneinfo import ZoneInfo
+            il_now = now.astimezone(ZoneInfo("Asia/Jerusalem"))
+            return il_now.hour == 23
+        except Exception:
+            return h == 21
     if freq == "hourly":
         return True
     if freq in ("every_2h", "2h"):

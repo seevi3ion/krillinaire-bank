@@ -11,7 +11,11 @@ import os
 import shutil
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+try:
+    from zoneinfo import ZoneInfo
+except Exception:
+    ZoneInfo = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEV_DIR = os.path.join(ROOT, "source", "dev", "questions")
@@ -26,8 +30,22 @@ def run(cmd, check=True):
     return res
 
 
+def target_israel_date_key() -> str:
+    now_utc = datetime.now(timezone.utc)
+    if ZoneInfo is not None:
+        now_il = now_utc.astimezone(ZoneInfo("Asia/Jerusalem"))
+    else:
+        now_il = now_utc + timedelta(hours=2)
+    # When running at 23:00 Israel time, we are publishing tomorrow's Daily Dive!
+    if now_il.hour >= 22:
+        now_il = now_il + timedelta(days=1)
+    return now_il.strftime("%Y-%m-%d")
+
+
 def main():
-    run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
+    in_ci = os.environ.get("GITHUB_ACTIONS") == "true"
+    if not in_ci:
+        run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
 
     dev_files = sorted(p for p in glob.glob(os.path.join(DEV_DIR, "*.json")) if os.path.basename(p) != "_index.json")
     if len(dev_files) < 7:
@@ -64,7 +82,7 @@ def main():
         if prev_daily:
             archives[str(prev_day)] = prev_daily
         sched["day"] = prev_day + 1
-        sched["dateKey"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        sched["dateKey"] = target_israel_date_key()
         sched["dailyId"] = f"beta-day-{sched['day']}"
         sched["daily"] = promoted_ids
         sched["archives"] = archives
@@ -77,10 +95,11 @@ def main():
     if os.path.exists(pub_script):
         run([sys.executable, pub_script])
 
-    run(["git", "add", "source", "revisions", "latest.json", "staging/hourly-vetting/_index.json"])
-    run(["git", "commit", "-m", f"chore(prod): promote 7 Dev questions to Today's Daily Dive ({len(promoted_ids)} Qs)"])
-    run(["git", "push", "origin", "main"])
-    print(f"PROMOTED 7 Dev questions to Prod: {promoted_ids}")
+    if not in_ci:
+        run(["git", "add", "source", "revisions", "latest.json", "staging/hourly-vetting/_index.json"])
+        run(["git", "commit", "-m", f"chore(prod): promote 7 Dev questions to Day {sched['day']} ({sched['dateKey']})"])
+        run(["git", "push", "origin", "main"])
+    print(f"PROMOTED 7 Dev questions to Prod (Day {sched['day']} / {sched['dateKey']}): {promoted_ids}")
     return 0
 
 
