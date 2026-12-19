@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-19T18:08:31Z",
+  "updatedAt": "2026-12-19T21:55:17Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7 Dev → Prod Publisher (23:00 Israel)",
+      "script": "scripts/daily_promote_7_to_prod.py",
+      "reason": "schedule:daily_23_il",
+      "timestamp": "2026-12-19T21:55:17Z",
+      "exitCode": 1,
+      "status": "error (exit 1)",
+      "durationSec": 1.2,
+      "output": "Traceback (most recent call last):\n  File \"/home/runner/work/krillinaire-bank/krillinaire-bank/scripts/daily_promote_7_to_prod.py\", line 107, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/home/runner/work/krillinaire-bank/krillinaire-bank/scripts/daily_promote_7_to_prod.py\", line 96, in main\n    run([sys.executable, pub_script])\n  File \"/home/runner/work/krillinaire-bank/krillinaire-bank/scripts/daily_promote_7_to_prod.py\", line 29, in run\n    raise RuntimeError(f\"Command failed: {' '.join(cmd)}\\n{res.stdout}\\n{res.stderr}\")\nRuntimeError: Command failed: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/krillinaire-bank/krillinaire-bank/scripts/auto_publish_from_source.py\n\nTraceback (most recent call last):\n  File \"/home/runner/work/krillinaire-bank/krillinaire-bank/scripts/auto_publish_from_source.py\", line 323, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/home/runner/work/krillinaire-bank/krillinaire-bank/scripts/auto_publish_from_source.py\", line 238, in main\n    raise RuntimeError(f\"Question {qid} has invalid category: {pack!r}\")\nRuntimeError: Question v11-vetted-158-watch-brand has invalid category: 'food-brands'"
+    },
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-19T21:55:16Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.58,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (36)."
+    },
     {
       "taskKey": "dedupe_bank",
       "name": "Bank Dedupe & Realtime Index Rebuild",

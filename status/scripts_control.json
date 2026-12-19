@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:08:31Z",
+  "updatedAt": "2026-12-19T21:55:17Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -9,9 +9,9 @@
       "frequency": "hourly",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-19T18:08:31Z",
+      "lastRun": "2026-12-19T21:55:16Z",
       "lastStatus": "ok",
-      "lastDurationSec": 0.43
+      "lastDurationSec": 0.58
     },
     "recalibrate_common_tiers": {
       "name": "Recalibrate Common (Plankton <= 10-50) Tiers",
@@ -44,8 +44,9 @@
       "frequency": "daily_23_il",
       "enabled": true,
       "runNow": false,
-      "lastRun": "",
-      "lastStatus": ""
+      "lastRun": "2026-12-19T21:55:17Z",
+      "lastStatus": "error (exit 1)",
+      "lastDurationSec": 1.2
     },
     "promote_daily_dev_to_prod": {
       "name": "Promote Daily Dev → Prod (Full Validator)",
