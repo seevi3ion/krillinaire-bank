@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-19T21:55:17Z",
+  "updatedAt": "2026-12-20T00:31:41Z",
   "runs": [
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-20T00:31:41Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.52,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (29)."
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7 Dev → Prod Publisher (23:00 Israel)",
