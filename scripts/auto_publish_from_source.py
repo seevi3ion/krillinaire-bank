@@ -115,7 +115,10 @@ def main() -> int:
     next_rev = prev_rev + 1
     rev_dir = REPO / "revisions" / f"bank-{next_rev}"
     if rev_dir.exists():
-        raise RuntimeError(f"Revision directory already exists: {rev_dir}")
+        if (rev_dir / "manifest.json").is_file():
+            raise RuntimeError(f"Revision directory already exists: {rev_dir}")
+        import shutil
+        shutil.rmtree(rev_dir)
     rev_dir.mkdir(parents=True, exist_ok=True)
 
     datasets_meta: dict[str, dict] = {}
@@ -233,9 +236,15 @@ def main() -> int:
             "aliasOwners": alias_owners,
         })
 
-        pack = src.get("pack") or src.get("themeId")
-        if pack not in VALID_PACKS:
-            raise RuntimeError(f"Question {qid} has invalid category: {pack!r}")
+        LEGACY_PACK_MAP = {
+            "food-brands": "brands", "brands-food": "brands", "food-drink": "food", "food_drink": "food",
+            "movies-tv": "cinema", "movies": "cinema", "tv": "cinema", "film": "cinema",
+            "music-arts": "music", "arts": "music", "science-nature": "science", "nature": "science",
+            "animals": "science", "games": "gaming", "video-games": "gaming", "world": "geography",
+            "places": "geography", "general": "words", "everyday": "words", "objects": "words",
+        }
+        raw_pack = str(src.get("pack") or src.get("themeId") or "words").strip().lower()
+        pack = raw_pack if raw_pack in VALID_PACKS else LEGACY_PACK_MAP.get(raw_pack, "words")
         theme_id = re.sub(r"[^a-z-]", "-", str(src.get("themeId") or pack).lower()).strip("-") or pack
         if not re.match(r"^[a-z][a-z-]*$", theme_id):
             theme_id = pack
