@@ -46,14 +46,23 @@
 `Ideas` → `Staging (0 answers)` → `Checking (1+ answers)` → `Dev` → `Prod`
 
 ### What the AI Agent MUST Do Every Run (Editable via Admin Page)
-1. **Active Run Workload (5 Questions + 10 New Ideas):**
+1. **Active Run Workload (5 Questions + 7 Checking → Dev + 7 Ideas → Staging + 10 New Ideas):**
    - Always `git pull --rebase origin main` first so you read the latest `AGENT_INSTRUCTIONS.md` and bank state.
-   - First pick `0`-answer questions from **Staging** (`staging/hourly-vetting/` with `0` answers).
-   - **If Staging has fewer than 5 questions**, fill the remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers that are NOT marked `"limitedScopeAtLimit": true`), sorted strictly from **least answers to most answers**, and expand them deeply!
-   - Also propose **10 brand-new, deduplicated question ideas** (`"approved": false`) and append them to `staging/unapproved_ideas.json` for owner approval.
-   - Never touch `source/questions/`, `source/schedule.json`, `revisions/`, or `status/changelog.json` (**Prod is owner-only**).
-   - Process **5 questions per run**, sequentially, finishing each question thoroughly before moving to the next.
-   - As soon as you write answers (`>= 1`) into a Staging file, it automatically moves to **Checking** in the Admin Board.
+   - **Populate / Expand 5 Questions:**
+     - First pick `0`-answer questions from **Staging** (`staging/hourly-vetting/` with `0` answers).
+     - **If Staging has fewer than 5 questions**, fill the remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers that are NOT marked `"limitedScopeAtLimit": true`), sorted strictly from **least answers to most answers**, and expand them deeply!
+     - Process **5 questions per run**, sequentially, finishing each question thoroughly before moving to the next.
+     - As soon as you write answers (`>= 1`) into a Staging file, it automatically moves to **Checking** in the Admin Board.
+   - **Promote 7 Checking → Dev (After Ratio & Quality Check):**
+     - Inspect populated **Checking** questions (`staging/hourly-vetting/*.json` with `>= 21` answers).
+     - Verify each candidate has: (a) clean, accurate answers matching its scope, (b) `missingTier=0` and `invalidTier=0` via `python scripts/validate_answer_rarity.py <file>`, and (c) the **correct rarity ratio** (specifically the measly Common/`plankton` cap: `1–3` for `<50`, `2–7` for `50–299`, `5–18` for `300–1999`, `10–50` MAX for `2000+`, never 100+). If a candidate's ratio is off, recalibrate it first!
+     - Move up to **7 verified Checking questions** into `source/dev/questions/`, setting `"doubleChecked": true` and preserving all metadata (`flare`, `limitedScopeAtLimit`, `scope`, etc.).
+   - **Promote 7 Unique & Good Ideas → Staging:**
+     - Review `staging/unapproved_ideas.json` and pick up to **7 ideas** that are **unique** (no duplicate or closely overlapping prompts in Prod, Dev, or Staging) and **good** (fun, globally recognizable, clear, verifiable trivia prompts).
+     - Remove those 7 from `staging/unapproved_ideas.json` and create their `0`-answer draft JSON files in `staging/hourly-vetting/` so they enter **Staging**!
+   - **Propose 10 New Ideas:**
+     - Also propose **10 brand-new, deduplicated question ideas** (`"approved": false`) and append them to `staging/unapproved_ideas.json` for review.
+   - Never touch `source/questions/`, `source/schedule.json`, `revisions/`, or `status/changelog.json` (**Prod is owner-only / handled by the 23:00 Israel daily publisher**).
 2. **Read Owner Notes:** Check `staging/question_notes.json` for any note matching the question's `prompt` and follow its guidance.
 3. **Hundreds / Thousands of Answers Expected + Strict Scope Discipline:**
    - **Hundreds to thousands of valid answers are expected** for open/broad questions — the bank should reach **thousands of answers** per broad question so players can dive deep!
