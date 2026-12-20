@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T00:31:41Z",
+  "updatedAt": "2026-12-20T05:55:45Z",
   "runs": [
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-20T05:55:45Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 2.95,
+      "output": "krillion-io-2026-12-20-01.json: 8,197 answers | [food-brands] scope=krillion.io 2026-12-20 | Name a seafood dish\n  krillion-io-2026-12-20-02.json: 8,606 answers | [food-brands] scope=krillion.io 2026-12-20 | Name an app with green in its icon\n  krillion-io-2026-12-20-03.json: 593 answers | [sports] scope=krillion.io 2026-12-20 | Name a sport played with a ball smaller than a soccer ball\n  krillion-io-2026-12-20-04.json: 6,361 answers | [geography] scope=krillion.io 2026-12-20 | Name a city or town in Canada, Australia or New Zealand\n  krillion-io-2026-12-20-05.json: 2,913 answers | [general] scope=krillion.io 2026-12-20 | Name something designed to be used once and thrown away\n  krillion-io-2026-12-20-06.json: 988 answers | [words] scope=krillion.io 2026-12-20 | Name a real-world spoken language that starts with a vowel\n  krillion-io-2026-12-20-07.json: 3,338 answers | [food-brands] scope=krillion.io 2026-12-20 | Name an app or product by Google, Microsoft or Adobe\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-01.json\", \"answers\": 8197, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 25, \"tooclever\": 1143, \"schooler\": 2450, \"rare\": 2779, \"deepcut\": 1796, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-02.json\", \"answers\": 8606, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 26, \"tooclever\": 1200, \"schooler\": 2572, \"rare\": 2918, \"deepcut\": 1886, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-03.json\", \"answers\": 593, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 6, \"tooclever\": 81, \"schooler\": 175, \"rare\": 201, \"deepcut\": 128, \"krillion\": 2}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-04.json\", \"answers\": 6361, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 19, \"tooclever\": 887, \"schooler\": 1901, \"rare\": 2156, \"deepcut\": 1394, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-05.json\", \"answers\": 2913, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 405, \"schooler\": 869, \"rare\": 988, \"deepcut\": 637, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-06.json\", \"answers\": 988, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 136, \"schooler\": 292, \"rare\": 333, \"deepcut\": 214, \"krillion\": 3}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-20-07.json\", \"answers\": 3338, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 465, \"schooler\": 997, \"rare\": 1131, \"deepcut\": 731, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (169) & dev _index.json (29).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-20!"
+    },
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-20T05:55:43Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.45,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (29)."
+    },
     {
       "taskKey": "dedupe_bank",
       "name": "Bank Dedupe & Realtime Index Rebuild",
