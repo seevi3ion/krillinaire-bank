@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T05:55:45Z",
+  "updatedAt": "2026-12-20T11:43:23Z",
   "runs": [
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-20T11:43:23Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.58,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (169) & dev _index.json (29)."
+    },
     {
       "taskKey": "daily_krillion_io_sync",
       "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
