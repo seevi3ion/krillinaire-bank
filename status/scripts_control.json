@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:56:49Z",
+  "updatedAt": "2026-12-21T16:40:36Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -9,7 +9,7 @@
       "frequency": "hourly",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-21T06:56:48Z",
+      "lastRun": "2026-12-21T16:40:36Z",
       "lastStatus": "ok",
       "lastDurationSec": 0.58
     },
