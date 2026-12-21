@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T20:29:00Z",
+  "updatedAt": "2026-12-21T00:13:55Z",
   "runs": [
+    {
+      "taskKey": "test_daily_selection",
+      "name": "Run Daily Selection Unit Tests",
+      "script": "scripts/test_daily_selection.py",
+      "reason": "schedule:weekly",
+      "timestamp": "2026-12-21T00:13:55Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.66,
+      "output": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.292s\n\nOK"
+    },
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-21T00:13:54Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.55,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (28)."
+    },
     {
       "taskKey": "dedupe_bank",
       "name": "Bank Dedupe & Realtime Index Rebuild",
