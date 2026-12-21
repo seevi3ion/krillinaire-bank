@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-21T00:13:55Z",
+  "updatedAt": "2026-12-21T06:56:49Z",
   "runs": [
+    {
+      "taskKey": "validate_answer_rarity",
+      "name": "Validate Persisted Answer Rarity Tiers",
+      "script": "scripts/validate_answer_rarity.py source/dev/questions",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-21T06:56:49Z",
+      "exitCode": 1,
+      "status": "error (exit 1)",
+      "durationSec": 0.03,
+      "output": "{\"file\": \"source/dev/questions\", \"answers\": 0, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 0, \"tooclever\": 0, \"schooler\": 0, \"rare\": 0, \"deepcut\": 0, \"krillion\": 0}, \"errors\": [\"[Errno 21] Is a directory: 'source/dev/questions'\"], \"ok\": false, \"errorCount\": 1}"
+    },
+    {
+      "taskKey": "recalibrate_common_tiers",
+      "name": "Recalibrate Common (Plankton <= 10-50) Tiers",
+      "script": "scripts/recalibrate_common_tiers.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-21T06:56:49Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.92,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (28).\nDone: recalibrated 0 question file(s) and rebuilt _index.json."
+    },
+    {
+      "taskKey": "dedupe_bank",
+      "name": "Bank Dedupe & Realtime Index Rebuild",
+      "script": "scripts/dedupe_bank.py --fix",
+      "reason": "schedule:hourly",
+      "timestamp": "2026-12-21T06:56:48Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.58,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (28)."
+    },
     {
       "taskKey": "test_daily_selection",
       "name": "Run Daily Selection Unit Tests",
