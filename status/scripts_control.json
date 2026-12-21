@@ -38,11 +38,11 @@
       "lastDurationSec": 2.95
     },
     "daily_7_dev_to_prod": {
-      "name": "Daily 7x4 Pipeline (Ideas->Staging, Krillion.io->Dev, Checking->Dev, Dev->Prod · 23:00 Israel)",
-      "description": "Every day at 23:00 Israel time: promotes 7 unique Ideas->Staging, 7 krillion.io->Dev, 7 Checking->Dev (with valid ratios), and 7 Dev->Prod.",
+      "name": "Daily 7x4 Pipeline (00:00 UTC / 02:00 Israel — Synced with Leaderboard Reset)",
+      "description": "Runs at 00:00 UTC (02:00 Israel) in exact sync with the Daily Leaderboard reset: 7 Ideas->Staging, 7 krillion.io->Dev, 7 Checking->Dev, 7 Dev->Prod.",
       "script": "scripts/daily_pipeline_7x4.py",
       "args": "",
-      "frequency": "daily_23_il",
+      "frequency": "daily_00",
       "enabled": true,
       "runNow": false,
       "lastRun": "2026-12-21T20:59:17Z",
