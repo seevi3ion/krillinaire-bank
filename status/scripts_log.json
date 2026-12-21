@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T16:40:36Z",
+  "updatedAt": "2026-12-21T20:59:17Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (Ideas->Staging, Krillion.io->Dev, Checking->Dev, Dev->Prod · 23:00 Israel)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "manual_dispatch",
+      "timestamp": "2026-12-21T20:59:17Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 13.02,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (163) & dev _index.json (42).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a UFC or MMA fighter.', 'Name a town or city in Germany.', 'Name a town or city in France.', 'Name a town or city in Italy.', 'Name a town or city in Spain.', 'Name a town or city in Brazil.', 'Name a town or city in Canada.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name a city or town in France, Spain, Germany, Switzerland, or Austria (43063 ans)', 'Name a movie where the main character is female (1,000+ IMDb votes) (13707 ans)', 'Name an animal with spots or stripes (11708 ans)', 'Name an app with green in its icon (8606 ans)', 'Name a seafood dish (8197 ans)', 'Name a fictional restaurant, café, or bar (8039 ans)', 'Name a city or town in Canada, Australia or New Zealand (6361 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a LEGO set. (11419 ans)', 'Name a type of rock. (8264 ans)', 'Name a freshwater fish. (7763 ans)', 'Name a Marvel Comics character. (6072 ans)', 'Name a mammal. (5078 ans)', 'Name a professional sports league. (4887 ans)', 'Name a movie sequel. (3858 ans)']\nPROMOTED 7 Dev questions to Prod (Day 4 / 2026-12-22): ['krillion-io-2026-12-14-04', 'krillion-io-2026-12-15-02', 'krillion-io-2026-12-15-05', 'remake-lego-set', 'krillion-io-2026-12-20-02', '176-v11-expansion-176', 'krillion-io-2026-12-20-01']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "dedupe_bank",
       "name": "Bank Dedupe & Realtime Index Rebuild",

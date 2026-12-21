@@ -57,7 +57,15 @@ def should_run_on_schedule(task: dict, now: datetime.datetime) -> bool:
         try:
             from zoneinfo import ZoneInfo
             il_now = now.astimezone(ZoneInfo("Asia/Jerusalem"))
-            return il_now.hour == 23
+            cycle_start = il_now.replace(hour=23, minute=0, second=0, microsecond=0)
+            if il_now.hour < 23:
+                cycle_start = cycle_start - datetime.timedelta(days=1)
+            if not last_raw:
+                return True
+            last_dt = datetime.datetime.fromisoformat(last_raw.replace("Z", "+00:00"))
+            if last_dt.tzinfo is None:
+                last_dt = last_dt.replace(tzinfo=datetime.timezone.utc)
+            return last_dt.astimezone(ZoneInfo("Asia/Jerusalem")) < cycle_start
         except Exception:
             return h == 21
     if freq == "hourly":

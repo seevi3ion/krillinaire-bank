@@ -1,5 +1,122 @@
 [
   {
+    "file": "krillion-io-2026-12-15-06.json",
+    "prompt": "Name a fictional restaurant, café, or bar",
+    "pack": "food-brands",
+    "totalDistinct": 8039,
+    "tierCounts": {
+      "plankton": 24,
+      "tooclever": 1121,
+      "schooler": 2403,
+      "rare": 2725,
+      "deepcut": 1762,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-15",
+    "updatedAt": "2026-12-16T03:00:07.410294+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-freshwater-fish.json",
+    "prompt": "Name a freshwater fish.",
+    "pack": "science",
+    "totalDistinct": 7763,
+    "tierCounts": {
+      "plankton": 23,
+      "tooclever": 1083,
+      "schooler": 2320,
+      "rare": 2632,
+      "deepcut": 1701,
+      "krillion": 4
+    },
+    "scope": "Named species documented in freshwater, including species that regularly occupy fresh water during their life cycle. Entries come from regional endemic fish checklists, FishBase's freshwater checklist, and freshwater aquarium references.",
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "krillion-io-2026-12-20-04.json",
+    "prompt": "Name a city or town in Canada, Australia or New Zealand",
+    "pack": "geography",
+    "totalDistinct": 6361,
+    "tierCounts": {
+      "plankton": 19,
+      "tooclever": 887,
+      "schooler": 1901,
+      "rare": 2156,
+      "deepcut": 1394,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-20",
+    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "058-v11-expansion-058.json",
+    "prompt": "Name a Marvel Comics character.",
+    "pack": "cinema",
+    "totalDistinct": 6072,
+    "tierCounts": {
+      "plankton": 18,
+      "tooclever": 847,
+      "schooler": 1815,
+      "rare": 2057,
+      "deepcut": 1331,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-mammal.json",
+    "prompt": "Name a mammal.",
+    "pack": "science",
+    "totalDistinct": 5078,
+    "tierCounts": {
+      "plankton": 15,
+      "tooclever": 708,
+      "schooler": 1517,
+      "rare": 1722,
+      "deepcut": 1112,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "170-v11-expansion-170.json",
+    "prompt": "Name a professional sports league.",
+    "pack": "sports",
+    "totalDistinct": 4887,
+    "tierCounts": {
+      "plankton": 15,
+      "tooclever": 681,
+      "schooler": 1460,
+      "rare": 1657,
+      "deepcut": 1070,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "029-v11-expansion-029.json",
+    "prompt": "Name a movie sequel.",
+    "pack": "cinema",
+    "totalDistinct": 3858,
+    "tierCounts": {
+      "plankton": 12,
+      "tooclever": 537,
+      "schooler": 1152,
+      "rare": 1308,
+      "deepcut": 845,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "v11-vetted-177-television-game-show.json",
     "prompt": "Name a television game show.",
     "pack": "cinema",
