@@ -278,6 +278,8 @@ def main() -> int:
             "tierCounts": tier_counts(n),
             "shard": sh_ref,
             "scope": str(src.get("scope") or src["prompt"]).strip(),
+            **({"submittedBy": str(src["submittedBy"]).strip()} if src.get("submittedBy") else {}),
+            **({"flare": str(src["flare"]).strip()} if src.get("flare") else {}),
             "source": "https://www.wikidata.org/",
         }
 
