@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:36:31Z",
+  "updatedAt": "2026-12-22T20:15:06Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -9,9 +9,9 @@
       "frequency": "hourly",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-22T13:36:31Z",
+      "lastRun": "2026-12-22T20:15:06Z",
       "lastStatus": "ok",
-      "lastDurationSec": 0.44
+      "lastDurationSec": 0.62
     },
     "recalibrate_common_tiers": {
       "name": "Recalibrate Common (Plankton <= 10-50) Tiers",
