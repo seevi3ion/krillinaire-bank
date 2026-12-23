@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-23T03:45:24Z",
+  "updatedAt": "2026-12-23T07:05:06Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-23T07:05:06Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.56,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (41).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (41).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-23T07:05:04Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 4.46,
+      "output": "krillion-io-2026-12-23-01.json: 15,230 answers | [music] scope=krillion.io 2026-12-23 | Name a Christmas song or carol\n  krillion-io-2026-12-23-02.json: 7,140 answers | [general] scope=krillion.io 2026-12-23 | Name something you trim\n  krillion-io-2026-12-23-03.json: 105 answers | [geography] scope=krillion.io 2026-12-23 | Name a country that has a coastline and isn’t an island nation\n  krillion-io-2026-12-23-04.json: 10,484 answers | [general] scope=krillion.io 2026-12-23 | Name a kind of bar (any meaning, like a chocolate bar or a salad bar)\n  krillion-io-2026-12-23-05.json: 4,176 answers | [cinema] scope=krillion.io 2026-12-23 | Name a TV show where the main character is female (1,000+ IMDb votes)\n  krillion-io-2026-12-23-06.json: 1,532 answers | [words] scope=krillion.io 2026-12-23 | Name a word for someone in a particular age group (like toddler)\n  krillion-io-2026-12-23-07.json: 1,878 answers | [general] scope=krillion.io 2026-12-23 | Name something animals can do that people can’t (natural abilities, like breathing underwater)\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-01.json\", \"answers\": 15230, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 46, \"tooclever\": 2125, \"schooler\": 4554, \"rare\": 5162, \"deepcut\": 3339, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-02.json\", \"answers\": 7140, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 21, \"tooclever\": 996, \"schooler\": 2134, \"rare\": 2420, \"deepcut\": 1565, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-03.json\", \"answers\": 105, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 3, \"tooclever\": 14, \"schooler\": 30, \"rare\": 35, \"deepcut\": 22, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-04.json\", \"answers\": 10484, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 31, \"tooclever\": 1462, \"schooler\": 3134, \"rare\": 3555, \"deepcut\": 2298, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-05.json\", \"answers\": 4176, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 13, \"tooclever\": 582, \"schooler\": 1247, \"rare\": 1416, \"deepcut\": 914, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-06.json\", \"answers\": 1532, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 15, \"tooclever\": 211, \"schooler\": 453, \"rare\": 517, \"deepcut\": 332, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-23-07.json\", \"answers\": 1878, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 18, \"tooclever\": 259, \"schooler\": 556, \"rare\": 633, \"deepcut\": 408, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (41).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-23!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 UTC / 02:00 Israel — Synced with Leaderboard Reset)",
