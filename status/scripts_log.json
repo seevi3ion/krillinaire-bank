@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T01:05:00Z",
+  "updatedAt": "2026-12-23T03:45:24Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 UTC / 02:00 Israel — Synced with Leaderboard Reset)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "manual_dispatch",
+      "timestamp": "2026-12-23T03:45:24Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 9.34,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (163) & dev _index.json (49).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a seaport or harbor.', 'Name a famous street or avenue.', 'Name a cathedral or basilica.', 'Name a jellyfish species.', 'Name a crab species.', 'Name a shrimp or prawn species.', 'Name a seaweed or algae.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name a fictional couple (like Romeo and Juliet) (14049 ans)', 'Name a publicly traded company (13495 ans)', 'Name something that has layers (7333 ans)', 'Name a real spoken language that doesn’t end in -an, -ish, or -ese (5640 ans)', 'Name a dessert with a one-word name (4940 ans)', 'Name a video game where you can fish (4077 ans)', 'Name a living bird smaller than a chicken (3608 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a strategy video game. (3188 ans)', 'Name a railway station. (2378 ans)', 'Name a national park. (2097 ans)', 'Name a horror TV series. (1812 ans)', 'Name a lake. (1793 ans)', 'Name a canal. (1778 ans)', 'Name an island. (1730 ans)']\nPROMOTED 7 Dev questions to Prod (Day 5 / 2026-12-23): ['krillion-io-2026-12-22-02', 'krillion-io-2026-12-22-03', 'krillion-io-2026-12-15-06', 'remake-freshwater-fish', 'krillion-io-2026-12-22-06', 'krillion-io-2026-12-20-04', '058-v11-expansion-058']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "dedupe_bank",
       "name": "Bank Dedupe & Realtime Index Rebuild",

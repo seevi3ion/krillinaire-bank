@@ -76,16 +76,30 @@ def should_run_on_schedule(task: dict, now: datetime.datetime) -> bool:
         return h % 6 == 0
     if freq in ("every_12h", "12h"):
         return h % 12 == 0
+    def missed_utc_cycle(target_hour: int) -> bool:
+        cycle_start = now.replace(hour=target_hour, minute=0, second=0, microsecond=0)
+        if now.hour < target_hour:
+            cycle_start = cycle_start - datetime.timedelta(days=1)
+        if not last_raw:
+            return True
+        try:
+            ldt = datetime.datetime.fromisoformat(last_raw.replace("Z", "+00:00"))
+            if ldt.tzinfo is None:
+                ldt = ldt.replace(tzinfo=datetime.timezone.utc)
+            return ldt < cycle_start
+        except Exception:
+            return h == target_hour
+
     if freq in ("daily_00", "daily"):
-        return h == 0
+        return missed_utc_cycle(0)
     if freq in ("daily_05", "daily at 05:00 am"):
-        return h == 5
+        return missed_utc_cycle(5)
     if freq in ("daily_06", "daily at 06:00 am"):
-        return h == 6
+        return missed_utc_cycle(6)
     if freq == "daily_12":
-        return h == 12
+        return missed_utc_cycle(12)
     if freq == "daily_19":
-        return h == 19
+        return missed_utc_cycle(19)
     if freq == "weekly":
         return now.weekday() == 0 and h == 0
     return False

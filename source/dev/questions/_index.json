@@ -1,72 +1,21 @@
 [
   {
-    "file": "krillion-io-2026-12-15-06.json",
-    "prompt": "Name a fictional restaurant, café, or bar",
-    "pack": "food-brands",
-    "totalDistinct": 8039,
+    "file": "krillion-io-2026-12-15-04.json",
+    "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+    "pack": "words",
+    "totalDistinct": 5640,
     "tierCounts": {
-      "plankton": 24,
-      "tooclever": 1121,
-      "schooler": 2403,
-      "rare": 2725,
-      "deepcut": 1762,
+      "plankton": 17,
+      "tooclever": 786,
+      "schooler": 1685,
+      "rare": 1912,
+      "deepcut": 1236,
       "krillion": 4
     },
     "scope": "krillion.io 2026-12-15",
     "updatedAt": "2026-12-16T03:00:07.410294+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io"
-  },
-  {
-    "file": "remake-freshwater-fish.json",
-    "prompt": "Name a freshwater fish.",
-    "pack": "science",
-    "totalDistinct": 7763,
-    "tierCounts": {
-      "plankton": 23,
-      "tooclever": 1083,
-      "schooler": 2320,
-      "rare": 2632,
-      "deepcut": 1701,
-      "krillion": 4
-    },
-    "scope": "Named species documented in freshwater, including species that regularly occupy fresh water during their life cycle. Entries come from regional endemic fish checklists, FishBase's freshwater checklist, and freshwater aquarium references.",
-    "doubleChecked": true,
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "krillion-io-2026-12-20-04.json",
-    "prompt": "Name a city or town in Canada, Australia or New Zealand",
-    "pack": "geography",
-    "totalDistinct": 6361,
-    "tierCounts": {
-      "plankton": 19,
-      "tooclever": 887,
-      "schooler": 1901,
-      "rare": 2156,
-      "deepcut": 1394,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-20",
-    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
-    "doubleChecked": true,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "058-v11-expansion-058.json",
-    "prompt": "Name a Marvel Comics character.",
-    "pack": "cinema",
-    "totalDistinct": 6072,
-    "tierCounts": {
-      "plankton": 18,
-      "tooclever": 847,
-      "schooler": 1815,
-      "rare": 2057,
-      "deepcut": 1331,
-      "krillion": 4
-    },
-    "doubleChecked": true,
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-mammal.json",
@@ -85,6 +34,24 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "krillion-io-2026-12-22-01.json",
+    "prompt": "Name a dessert with a one-word name",
+    "pack": "food-brands",
+    "totalDistinct": 4940,
+    "tierCounts": {
+      "plankton": 15,
+      "tooclever": 688,
+      "schooler": 1476,
+      "rare": 1675,
+      "deepcut": 1082,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-22",
+    "updatedAt": "2026-12-22T05:46:53.355772+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "170-v11-expansion-170.json",
     "prompt": "Name a professional sports league.",
     "pack": "sports",
@@ -101,6 +68,24 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "krillion-io-2026-12-16-05.json",
+    "prompt": "Name a video game where you can fish",
+    "pack": "gaming",
+    "totalDistinct": 4077,
+    "tierCounts": {
+      "plankton": 12,
+      "tooclever": 568,
+      "schooler": 1218,
+      "rare": 1382,
+      "deepcut": 893,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-16",
+    "updatedAt": "2026-12-17T03:00:08.834244+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "029-v11-expansion-029.json",
     "prompt": "Name a movie sequel.",
     "pack": "cinema",
@@ -112,6 +97,136 @@
       "rare": 1308,
       "deepcut": 845,
       "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "krillion-io-2026-12-22-04.json",
+    "prompt": "Name a living bird smaller than a chicken",
+    "pack": "science",
+    "totalDistinct": 3608,
+    "tierCounts": {
+      "plankton": 11,
+      "tooclever": 503,
+      "schooler": 1077,
+      "rare": 1223,
+      "deepcut": 790,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-22",
+    "updatedAt": "2026-12-22T05:46:53.355772+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "153-v11-expansion-153.json",
+    "prompt": "Name a strategy video game.",
+    "pack": "daily",
+    "totalDistinct": 3188,
+    "tierCounts": {
+      "plankton": 10,
+      "tooclever": 444,
+      "schooler": 952,
+      "rare": 1080,
+      "deepcut": 698,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "912-expand-12.json",
+    "prompt": "Name a railway station.",
+    "pack": "geography",
+    "totalDistinct": 2378,
+    "tierCounts": {
+      "plankton": 10,
+      "tooclever": 330,
+      "schooler": 709,
+      "rare": 805,
+      "deepcut": 520,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-national-park.json",
+    "prompt": "Name a national park.",
+    "pack": "geography",
+    "totalDistinct": 2097,
+    "tierCounts": {
+      "plankton": 10,
+      "tooclever": 291,
+      "schooler": 625,
+      "rare": 710,
+      "deepcut": 458,
+      "krillion": 3
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "306-idea-306.json",
+    "prompt": "Name a horror TV series.",
+    "pack": "cinema",
+    "totalDistinct": 1812,
+    "tierCounts": {
+      "plankton": 18,
+      "tooclever": 250,
+      "schooler": 537,
+      "rare": 610,
+      "deepcut": 393,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-lake.json",
+    "prompt": "Name a lake.",
+    "pack": "geography",
+    "totalDistinct": 1793,
+    "tierCounts": {
+      "plankton": 18,
+      "tooclever": 248,
+      "schooler": 531,
+      "rare": 604,
+      "deepcut": 389,
+      "krillion": 3
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-canal-4522.json",
+    "prompt": "Name a canal.",
+    "pack": "geography",
+    "totalDistinct": 1778,
+    "tierCounts": {
+      "plankton": 18,
+      "tooclever": 245,
+      "schooler": 526,
+      "rare": 599,
+      "deepcut": 386,
+      "krillion": 4
+    },
+    "doubleChecked": true,
+    "flare": "approved idea"
+  },
+  {
+    "file": "remake-island.json",
+    "prompt": "Name an island.",
+    "pack": "geography",
+    "totalDistinct": 1730,
+    "tierCounts": {
+      "plankton": 17,
+      "tooclever": 239,
+      "schooler": 513,
+      "rare": 582,
+      "deepcut": 376,
+      "krillion": 3
     },
     "doubleChecked": true,
     "flare": "remake (0 ans)"
