@@ -46,29 +46,29 @@
 `Ideas` → `Staging (0 answers)` → `Checking (1+ answers)` → `Dev` → `Prod`
 
 ### What the AI Agent MUST Do Every Run (Editable via Admin Page)
-1. **Active Run Workload (5 Questions + 7 Checking → Dev + 7 Ideas → Staging + 10 New Ideas):**
+1. **Active Run Workload (At Least 7 Questions + 7 Checking → Dev + 7 Ideas → Staging + 10 New Ideas + Error & Push Audit):**
    - Always `git pull --rebase origin main` first so you read the latest `AGENT_INSTRUCTIONS.md` and bank state.
-   - **Populate / Expand 5 Questions:**
+   - **Audit & Self-Heal Daily Push / Scripts FIRST (CRITICAL):**
+     - Check `status/scripts_log.json`, `source/schedule.json`, and `latest.json`. Questions **MUST** push to Prod daily without fail!
+     - If any script failed, stalled, or missed today's Daily Dive push, **diagnose and fix the script/error on the spot**, re-run it, and verify `latest.json` is live.
+   - **Review User Errors:**
+     - Fetch `https://hip-fusion-516616-f3-default-rtdb.firebaseio.com/reports.json` and review any open player error reports. Include a concise bullet summary of all open user errors in your final report to the owner.
+   - **Populate / Expand AT LEAST 7 Questions:**
+     - You **MUST complete at least 7 questions** every run. If you skip a question (e.g., broken/unverifiable/duplicate), immediately pick another from Staging or Checking so you still complete **at least 7 full questions**.
      - First pick `0`-answer questions from **Staging** (`staging/hourly-vetting/` with `0` answers).
-     - **If Staging has fewer than 5 questions**, fill the remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers that are NOT marked `"limitedScopeAtLimit": true`), sorted strictly from **least answers to most answers**, and expand them deeply!
-     - Process **5 questions per run**, sequentially, finishing each question thoroughly before moving to the next.
-     - As soon as you write answers (`>= 1`) into a Staging file, it automatically moves to **Checking** in the Admin Board.
+     - If Staging has fewer than 7, fill remaining slots from **Checking** (`staging/hourly-vetting/` with `>= 1` answers, NOT marked `"limitedScopeAtLimit": true`), sorted from least to most answers.
+     - Process sequentially, finishing each question thoroughly before moving to the next.
    - **Promote 7 Checking → Dev (After Ratio & Quality Check):**
-     - Inspect populated **Checking** questions (`staging/hourly-vetting/*.json` with `>= 21` answers).
-     - Verify each candidate has: (a) clean, accurate answers matching its scope, (b) `missingTier=0` and `invalidTier=0` via `python scripts/validate_answer_rarity.py <file>`, and (c) the **correct rarity ratio** (specifically the measly Common/`plankton` cap: `1–3` for `<50`, `2–7` for `50–299`, `5–18` for `300–1999`, `10–50` MAX for `2000+`, never 100+). If a candidate's ratio is off, recalibrate it first!
-     - Move up to **7 verified Checking questions** into `source/dev/questions/`, setting `"doubleChecked": true` and preserving all metadata (`flare`, `limitedScopeAtLimit`, `scope`, etc.).
-   - **Promote 7 Unique & Good Ideas → Staging:**
-     - Review `staging/unapproved_ideas.json` and pick up to **7 ideas** that are **unique** (no duplicate or closely overlapping prompts in Prod, Dev, or Staging) and **good** (fun, globally recognizable, clear, verifiable trivia prompts).
-     - Remove those 7 from `staging/unapproved_ideas.json` and create their `0`-answer draft JSON files in `staging/hourly-vetting/` so they enter **Staging**!
-   - **Propose 10 New Ideas:**
-     - Also propose **10 brand-new, deduplicated question ideas** (`"approved": false`) and append them to `staging/unapproved_ideas.json` for review.
-   - Never touch `source/questions/`, `source/schedule.json`, `revisions/`, or `status/changelog.json` (**Prod is owner-only / handled by the 23:00 Israel daily publisher**).
+     - Verify clean scope, `validate_answer_rarity.py` (`missingTier=0`, `invalidTier=0`), and correct measly Common/`plankton` ratio (`<= 50` max on huge sets, `<10` on small sets). Move up to 7 verified Checking questions into `source/dev/questions/` with `"doubleChecked": true`.
+   - **Promote 7 Unique & Good Ideas → Staging + Propose 10 New Ideas:**
+     - Move up to 7 unique, globally fun ideas from `staging/unapproved_ideas.json` into `staging/hourly-vetting/` (`0` answers), and append 10 fresh deduplicated ideas (`"approved": false`) to `staging/unapproved_ideas.json`.
+   - **End-of-Run Concise Owner Report:** Always output a crisp, concise summary covering: (1) Bank state (Staging / Checking / Dev / Prod Day #), (2) The 7+ questions completed & promoted, (3) Open user errors from `/reports.json`, and (4) Any script/push errors detected and fixed.
 2. **Read Owner Notes:** Check `staging/question_notes.json` for any note matching the question's `prompt` and follow its guidance.
-3. **Hundreds / Thousands of Answers Expected + Strict Scope Discipline:**
-   - **Hundreds to thousands of valid answers are expected** for open/broad questions — the bank should reach **thousands of answers** per broad question so players can dive deep!
-   - Research the true real-world scope of the question ("how many X exist?").
-   - **Fill the true scope deeply, NEVER pad with unrelated/bullshit answers.**
-   - Only stop early if you determine the question is genuinely a **limited scope** question (e.g., countries in Africa, chemical elements, NBA teams) — in that case, fill its true scope completely and set `"limitedScopeAtLimit": true`.
+3. **Focused Scope Discipline (NEVER Pick Overly Broad Scopes):**
+   - **Do NOT choose or expand into overly broad, vague scopes** (e.g., "Name a thing in a house" or "Name a person"), because overly broad scopes cause hallucinations, junk entries, and unrelated answers!
+   - Prefer crisp, concrete, verifiable real-world categories with clear boundaries (hundreds to a few thousand genuine, factual entries).
+   - **Fill the true scope accurately, NEVER pad with unrelated or hallucinated answers.**
+   - If a question has a genuinely **limited scope** (e.g., countries in Africa, chemical elements, NBA teams), fill its true scope completely and set `"limitedScopeAtLimit": true`.
 4. **Preserve Flairs Across All Stages:**
    - NEVER strip `"flare"` (e.g. `"from krillion.io"`, `"user submitted"`, `"remake (0 ans)"`) or `"limitedScopeAtLimit"` when updating or moving a question file or rebuilding `_index.json`.
 5. **Global Player Familiarity & MEASLY Common (`plankton`) Rule (CRITICAL):**

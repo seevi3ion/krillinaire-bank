@@ -64,7 +64,8 @@ def main():
     if len(scored) < 7:
         print(f"Not enough DOUBLE-CHECKED Dev questions ({len(scored)} < 7). Aborting.")
         return 1
-    scored.sort(key=lambda x: -x[0])
+    import random
+    random.shuffle(scored)
     chosen = scored[:7]
 
     promoted_ids = []
