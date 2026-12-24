@@ -1,124 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-24-04.json",
-    "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
-    "pack": "cinema",
-    "totalDistinct": 23820,
-    "tierCounts": {
-      "plankton": 50,
-      "tooclever": 3327,
-      "schooler": 7129,
-      "rare": 8082,
-      "deepcut": 5228,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-24-01.json",
-    "prompt": "Name a chewy candy",
-    "pack": "food-brands",
-    "totalDistinct": 5574,
-    "tierCounts": {
-      "plankton": 17,
-      "tooclever": 777,
-      "schooler": 1665,
-      "rare": 1890,
-      "deepcut": 1221,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-24-06.json",
-    "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
-    "pack": "general",
-    "totalDistinct": 5261,
-    "tierCounts": {
-      "plankton": 16,
-      "tooclever": 733,
-      "schooler": 1572,
-      "rare": 1783,
-      "deepcut": 1153,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-24-07.json",
-    "prompt": "Name a job where you visit people’s homes to provide a service",
-    "pack": "general",
-    "totalDistinct": 4370,
-    "tierCounts": {
-      "plankton": 13,
-      "tooclever": 609,
-      "schooler": 1305,
-      "rare": 1482,
-      "deepcut": 957,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-24-05.json",
-    "prompt": "Name something you apply with a brush",
-    "pack": "general",
-    "totalDistinct": 4062,
-    "tierCounts": {
-      "plankton": 12,
-      "tooclever": 566,
-      "schooler": 1213,
-      "rare": 1377,
-      "deepcut": 890,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-24-02.json",
-    "prompt": "Name a sport that ends in -ing",
-    "pack": "sports",
-    "totalDistinct": 3197,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 445,
-      "schooler": 954,
-      "rare": 1084,
-      "deepcut": 700,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-20-05.json",
-    "prompt": "Name something designed to be used once and thrown away",
-    "pack": "general",
-    "totalDistinct": 2913,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 405,
-      "schooler": 869,
-      "rare": 988,
-      "deepcut": 637,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-20",
-    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-16-01.json",
     "prompt": "Name something you wear on your head",
     "pack": "general",
@@ -406,110 +287,6 @@
     "scope": "krillion.io 2026-12-20",
     "updatedAt": "2026-12-20T05:55:43.525385+00:00",
     "flare": "from krillion.io"
-  },
-  {
-    "file": "remake-historical-person-depicted-on-a-banknote.json",
-    "prompt": "Name a historical person depicted on a banknote.",
-    "pack": "history",
-    "totalDistinct": 514,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 70,
-      "schooler": 151,
-      "rare": 174,
-      "deepcut": 111,
-      "krillion": 3
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-horse-breed.json",
-    "prompt": "Name a horse breed.",
-    "pack": "science",
-    "totalDistinct": 420,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 57,
-      "schooler": 123,
-      "rare": 143,
-      "deepcut": 90,
-      "krillion": 2
-    },
-    "scope": "Named domestic horse and pony breeds, including documented historical breeds. Cross-references are aliases. Generic horse types, color labels, associations, individual horses, and wild subspecies are excluded.",
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-racing-video-game.json",
-    "prompt": "Name a racing video game.",
-    "pack": "gaming",
-    "totalDistinct": 340,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 46,
-      "schooler": 99,
-      "rare": 115,
-      "deepcut": 73,
-      "krillion": 2
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-fighting-video-game.json",
-    "prompt": "Name a fighting video game.",
-    "pack": "gaming",
-    "totalDistinct": 292,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 39,
-      "schooler": 84,
-      "rare": 98,
-      "deepcut": 62,
-      "krillion": 2
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "178-v11-expansion-178.json",
-    "prompt": "Name a unit of measurement.",
-    "pack": "science",
-    "totalDistinct": 268,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 36,
-      "schooler": 78,
-      "rare": 89,
-      "deepcut": 57,
-      "krillion": 1
-    }
-  },
-  {
-    "file": "173-v11-expansion-173.json",
-    "prompt": "Name a houseplant.",
-    "pack": "science",
-    "totalDistinct": 267,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 36,
-      "schooler": 77,
-      "rare": 90,
-      "deepcut": 56,
-      "krillion": 1
-    }
-  },
-  {
-    "file": "943-expand-43.json",
-    "prompt": "Name a music festival.",
-    "pack": "music",
-    "totalDistinct": 260,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 35,
-      "schooler": 75,
-      "rare": 88,
-      "deepcut": 55,
-      "krillion": 1
-    }
   },
   {
     "file": "301-idea-301.json",
@@ -1144,6 +921,34 @@
     }
   },
   {
+    "file": "auto-staged-name-a-2010s-movie.json",
+    "prompt": "Name a 2010s movie.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-2020s-movie.json",
+    "prompt": "Name a 2020s movie.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-cathedral-or-basilica.json",
     "prompt": "Name a cathedral or basilica.",
     "pack": "history",
@@ -1186,9 +991,37 @@
     }
   },
   {
+    "file": "auto-staged-name-a-disaster-movie.json",
+    "prompt": "Name a disaster movie.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-famous-street-or-avenue.json",
     "prompt": "Name a famous street or avenue.",
     "pack": "geography",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-heist-movie.json",
+    "prompt": "Name a heist movie.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1217,6 +1050,20 @@
     "file": "auto-staged-name-a-moon-in-the-solar-system.json",
     "prompt": "Name a moon in the Solar System.",
     "pack": "science",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-musical-film.json",
+    "prompt": "Name a musical film.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1259,6 +1106,34 @@
     "file": "auto-staged-name-a-shrimp-or-prawn-species.json",
     "prompt": "Name a shrimp or prawn species.",
     "pack": "science",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-silent-film.json",
+    "prompt": "Name a silent film.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-sports-movie.json",
+    "prompt": "Name a sports movie.",
+    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T08:23:26Z",
+  "updatedAt": "2026-12-24T22:58:37Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "schedule:daily_00_il",
+      "timestamp": "2026-12-24T22:58:37Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 8.5,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (163) & dev _index.json (62).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a 2010s movie.', 'Name a 2020s movie.', 'Name a silent film.', 'Name a musical film.', 'Name a sports movie.', 'Name a heist movie.', 'Name a disaster movie.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name a character who dies in a movie released before 2020 (1,000+ IMDb votes) (23820 ans)', 'Name a chewy candy (5574 ans)', 'Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts (5261 ans)', 'Name a job where you visit people’s homes to provide a service (4370 ans)', 'Name something you apply with a brush (4062 ans)', 'Name a sport that ends in -ing (3197 ans)', 'Name something designed to be used once and thrown away (2913 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a historical person depicted on a banknote. (514 ans)', 'Name a horse breed. (420 ans)', 'Name a racing video game. (340 ans)', 'Name a fighting video game. (292 ans)', 'Name a unit of measurement. (268 ans)', 'Name a houseplant. (267 ans)', 'Name a music festival. (260 ans)']\nPROMOTED 7 Dev questions to Prod (Day 7 / 2026-12-25): ['165-v11-expansion-165', 'remake-historical-person-depicted-on-a-banknote', '178-v11-expansion-178', 'v11-vetted-166-first-person-shooter-video-game', 'krillion-io-2026-12-24-06', 'v11-vetted-195-body-part-in-the-human-digestive-system', 'v11-vetted-181-astronaut-who-has-traveled-into-space']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "nightly_maintenance",
       "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",

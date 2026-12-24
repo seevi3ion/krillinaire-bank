@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:23:26Z",
+  "updatedAt": "2026-12-24T22:58:37Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -38,16 +38,16 @@
       "lastDurationSec": 5.36
     },
     "daily_7_dev_to_prod": {
-      "name": "Daily 7x4 Pipeline (00:00 UTC / 02:00 Israel — Synced with Leaderboard Reset)",
-      "description": "Runs at 00:00 UTC (02:00 Israel) in sync with Leaderboard reset: 7 Ideas->Staging, 7 krillion.io->Dev, 7 Checking->Dev, and 7 RANDOM Dev->Prod.",
+      "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
+      "description": "Runs automatically at 00:00 Midnight Israel Time (Asia/Jerusalem, DST-aware): 7 Ideas->Staging, 7 krillion.io->Dev, 7 Checking->Dev, and 7 RANDOM Dev->Prod.",
       "script": "scripts/daily_pipeline_7x4.py",
       "args": "",
-      "frequency": "daily_00",
+      "frequency": "daily_00_il",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-24T01:12:33Z",
+      "lastRun": "2026-12-24T22:58:37Z",
       "lastStatus": "ok",
-      "lastDurationSec": 2.21
+      "lastDurationSec": 8.5
     },
     "promote_daily_dev_to_prod": {
       "name": "Promote Daily Dev → Prod (Full Validator)",
