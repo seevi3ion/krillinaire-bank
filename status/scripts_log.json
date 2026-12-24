@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T07:05:06Z",
+  "updatedAt": "2026-12-24T01:12:33Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 UTC / 02:00 Israel — Synced with Leaderboard Reset)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "schedule:daily_00",
+      "timestamp": "2026-12-24T01:12:33Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 2.21,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (163) & dev _index.json (55).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name an igneous or sedimentary rock.', 'Name a cloud type or weather phenomenon.', 'Name an exoplanet.', 'Name a moon in the Solar System.', 'Name a 1980s movie.', 'Name a 1990s movie.', 'Name a 2000s movie.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name a Christmas song or carol (15230 ans)', 'Name a kind of bar (any meaning, like a chocolate bar or a salad bar) (10484 ans)', 'Name something you trim (7140 ans)', 'Name a TV show where the main character is female (1,000+ IMDb votes) (4176 ans)', 'Name a type of cheese or a type of yogurt (flavors don’t count) (3582 ans)', 'Name an app or product by Google, Microsoft or Adobe (3338 ans)', 'Name a one-word animal with the same letter twice in a row (like rabbit) (3144 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a graphic novel. (1304 ans)', 'Name a professional basketball team. (1014 ans)', 'Name a movie featuring time travel. (1009 ans)', 'Name a Formula 1 Grand Prix driver. (690 ans)', 'Name a musical performed on Broadway. (644 ans)', 'Name a game released for the Nintendo DS. (581 ans)', 'Name a figure from Greek mythology. (525 ans)']\nPROMOTED 7 Dev questions to Prod (Day 6 / 2026-12-24): ['remake-musical-performed-on-broadway', 'v11-vetted-167-virus', 'v11-vetted-176-movie-based-on-a-book', '030-v11-expansion-030', 'v11-vetted-191-type-of-animal-that-talks-in-the-lion-king-findi', '029-v11-expansion-029', 'v11-vetted-151-movie-that-won-an-oscar']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "nightly_maintenance",
       "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",

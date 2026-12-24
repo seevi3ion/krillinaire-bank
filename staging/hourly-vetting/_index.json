@@ -1,124 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-23-01.json",
-    "prompt": "Name a Christmas song or carol",
-    "pack": "music",
-    "totalDistinct": 15230,
-    "tierCounts": {
-      "plankton": 46,
-      "tooclever": 2125,
-      "schooler": 4554,
-      "rare": 5162,
-      "deepcut": 3339,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-23",
-    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-23-04.json",
-    "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
-    "pack": "general",
-    "totalDistinct": 10484,
-    "tierCounts": {
-      "plankton": 31,
-      "tooclever": 1462,
-      "schooler": 3134,
-      "rare": 3555,
-      "deepcut": 2298,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-23",
-    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-23-02.json",
-    "prompt": "Name something you trim",
-    "pack": "general",
-    "totalDistinct": 7140,
-    "tierCounts": {
-      "plankton": 21,
-      "tooclever": 996,
-      "schooler": 2134,
-      "rare": 2420,
-      "deepcut": 1565,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-23",
-    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-23-05.json",
-    "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
-    "pack": "cinema",
-    "totalDistinct": 4176,
-    "tierCounts": {
-      "plankton": 13,
-      "tooclever": 582,
-      "schooler": 1247,
-      "rare": 1416,
-      "deepcut": 914,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-23",
-    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-14-03.json",
-    "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
-    "pack": "food-brands",
-    "totalDistinct": 3582,
-    "tierCounts": {
-      "plankton": 11,
-      "tooclever": 499,
-      "schooler": 1070,
-      "rare": 1214,
-      "deepcut": 784,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-14",
-    "updatedAt": "2026-12-15T03:00:07.858130+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-20-07.json",
-    "prompt": "Name an app or product by Google, Microsoft or Adobe",
-    "pack": "food-brands",
-    "totalDistinct": 3338,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 465,
-      "schooler": 997,
-      "rare": 1131,
-      "deepcut": 731,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-20",
-    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-14-06.json",
-    "prompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
-    "pack": "science",
-    "totalDistinct": 3144,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 438,
-      "schooler": 939,
-      "rare": 1065,
-      "deepcut": 688,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-14",
-    "updatedAt": "2026-12-15T03:00:07.858130+00:00",
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-20-05.json",
     "prompt": "Name something designed to be used once and thrown away",
     "pack": "general",
@@ -306,21 +187,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "185-v11-expansion-185.json",
-    "prompt": "Name a graphic novel.",
-    "pack": "words",
-    "totalDistinct": 1304,
-    "tierCounts": {
-      "plankton": 13,
-      "tooclever": 180,
-      "schooler": 386,
-      "rare": 438,
-      "deepcut": 283,
-      "krillion": 4
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "krillion-io-2026-12-16-07.json",
     "prompt": "Name a sport whose main competitive format is one-on-one",
     "pack": "sports",
@@ -336,36 +202,6 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
-  },
-  {
-    "file": "165-v11-expansion-165.json",
-    "prompt": "Name a professional basketball team.",
-    "pack": "sports",
-    "totalDistinct": 1014,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 140,
-      "schooler": 300,
-      "rare": 340,
-      "deepcut": 220,
-      "krillion": 4
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "030-v11-expansion-030.json",
-    "prompt": "Name a movie featuring time travel.",
-    "pack": "cinema",
-    "totalDistinct": 1009,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 139,
-      "schooler": 298,
-      "rare": 340,
-      "deepcut": 218,
-      "krillion": 4
-    },
-    "flare": "remake (0 ans)"
   },
   {
     "file": "krillion-io-2026-12-20-06.json",
@@ -419,38 +255,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "remake-formula-1-grand-prix-driver.json",
-    "prompt": "Name a Formula 1 Grand Prix driver.",
-    "pack": "sports",
-    "totalDistinct": 690,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 95,
-      "schooler": 204,
-      "rare": 232,
-      "deepcut": 149,
-      "krillion": 3
-    },
-    "scope": "Drivers credited with at least one Formula One World Championship Grand Prix start in the source snapshot. Indianapolis 500-only drivers and drivers with zero starts are excluded.",
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-musical-performed-on-broadway.json",
-    "prompt": "Name a musical performed on Broadway.",
-    "pack": "words",
-    "totalDistinct": 644,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 88,
-      "schooler": 190,
-      "rare": 218,
-      "deepcut": 139,
-      "krillion": 3
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "krillion-io-2026-12-15-01.json",
     "prompt": "Name something designed to spray water",
     "pack": "general",
@@ -483,36 +287,6 @@
     "scope": "krillion.io 2026-12-20",
     "updatedAt": "2026-12-20T05:55:43.525385+00:00",
     "flare": "from krillion.io"
-  },
-  {
-    "file": "remake-game-released-for-the-nintendo-ds.json",
-    "prompt": "Name a game released for the Nintendo DS.",
-    "pack": "gaming",
-    "totalDistinct": 581,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 80,
-      "schooler": 171,
-      "rare": 196,
-      "deepcut": 125,
-      "krillion": 3
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-figure-from-greek-mythology.json",
-    "prompt": "Name a figure from Greek mythology.",
-    "pack": "history",
-    "totalDistinct": 525,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 72,
-      "schooler": 155,
-      "rare": 177,
-      "deepcut": 113,
-      "krillion": 3
-    },
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-historical-person-depicted-on-a-banknote.json",
@@ -1209,9 +983,65 @@
     "flare": "approved idea"
   },
   {
+    "file": "auto-staged-name-a-1980s-movie.json",
+    "prompt": "Name a 1980s movie.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-1990s-movie.json",
+    "prompt": "Name a 1990s movie.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-2000s-movie.json",
+    "prompt": "Name a 2000s movie.",
+    "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-cathedral-or-basilica.json",
     "prompt": "Name a cathedral or basilica.",
     "pack": "history",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
+    "prompt": "Name a cloud type or weather phenomenon.",
+    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1253,6 +1083,20 @@
   {
     "file": "auto-staged-name-a-jellyfish-species.json",
     "prompt": "Name a jellyfish species.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-moon-in-the-solar-system.json",
+    "prompt": "Name a moon in the Solar System.",
     "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
@@ -1394,6 +1238,34 @@
     "file": "auto-staged-name-a-ufc-or-mma-fighter.json",
     "prompt": "Name a UFC or MMA fighter.",
     "pack": "sports",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-an-exoplanet.json",
+    "prompt": "Name an exoplanet.",
+    "pack": "science",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-an-igneous-or-sedimentary-rock.json",
+    "prompt": "Name an igneous or sedimentary rock.",
+    "pack": "music",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
