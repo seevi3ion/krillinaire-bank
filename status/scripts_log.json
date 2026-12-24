@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-24T01:12:33Z",
+  "updatedAt": "2026-12-24T08:23:26Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-24T08:23:26Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.75,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (48).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (48).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-24T08:23:24Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 5.36,
+      "output": "krillion-io-2026-12-24-01.json: 5,574 answers | [food-brands] scope=krillion.io 2026-12-24 | Name a chewy candy\n  krillion-io-2026-12-24-02.json: 3,197 answers | [sports] scope=krillion.io 2026-12-24 | Name a sport that ends in -ing\n  krillion-io-2026-12-24-03.json: 2,511 answers | [general] scope=krillion.io 2026-12-24 | Name a room or area in a hospital\n  krillion-io-2026-12-24-04.json: 23,820 answers | [cinema] scope=krillion.io 2026-12-24 | Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)\n  krillion-io-2026-12-24-05.json: 4,062 answers | [general] scope=krillion.io 2026-12-24 | Name something you apply with a brush\n  krillion-io-2026-12-24-06.json: 5,261 answers | [general] scope=krillion.io 2026-12-24 | Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts\n  krillion-io-2026-12-24-07.json: 4,370 answers | [general] scope=krillion.io 2026-12-24 | Name a job where you visit people’s homes to provide a service\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-01.json\", \"answers\": 5574, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 17, \"tooclever\": 777, \"schooler\": 1665, \"rare\": 1890, \"deepcut\": 1221, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-02.json\", \"answers\": 3197, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 445, \"schooler\": 954, \"rare\": 1084, \"deepcut\": 700, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-03.json\", \"answers\": 2511, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 349, \"schooler\": 749, \"rare\": 850, \"deepcut\": 549, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-04.json\", \"answers\": 23820, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 50, \"tooclever\": 3327, \"schooler\": 7129, \"rare\": 8082, \"deepcut\": 5228, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-05.json\", \"answers\": 4062, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 12, \"tooclever\": 566, \"schooler\": 1213, \"rare\": 1377, \"deepcut\": 890, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-06.json\", \"answers\": 5261, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 16, \"tooclever\": 733, \"schooler\": 1572, \"rare\": 1783, \"deepcut\": 1153, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-24-07.json\", \"answers\": 4370, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 13, \"tooclever\": 609, \"schooler\": 1305, \"rare\": 1482, \"deepcut\": 957, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (48).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-24!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 UTC / 02:00 Israel — Synced with Leaderboard Reset)",
