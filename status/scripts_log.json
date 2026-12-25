@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-24T22:58:37Z",
+  "updatedAt": "2026-12-25T06:53:30Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-25T06:53:30Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.08,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (55).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (55).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-25T06:53:29Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 3.3,
+      "output": "krillion-io-2026-12-25-01.json: 3,934 answers | [cinema] scope=krillion.io 2026-12-25 | Name a Christmas film\n  krillion-io-2026-12-25-02.json: 17,706 answers | [food-brands] scope=krillion.io 2026-12-25 | Name an app with red in its icon\n  krillion-io-2026-12-25-03.json: 8,816 answers | [geography] scope=krillion.io 2026-12-25 | Name a sea, gulf or bay\n  krillion-io-2026-12-25-04.json: 6,169 answers | [food-brands] scope=krillion.io 2026-12-25 | Name a food or drink served at Christmas (as part of an established cultural tradition)\n  krillion-io-2026-12-25-05.json: 1,595 answers | [general] scope=krillion.io 2026-12-25 | Name a type of place you pay to temporarily stay overnight\n  krillion-io-2026-12-25-06.json: 3,674 answers | [science] scope=krillion.io 2026-12-25 | Name something people get removed by a doctor or dentist (no external objects)\n  krillion-io-2026-12-25-07.json: 87 answers | [geography] scope=krillion.io 2026-12-25 | Name a country whose name contains at least 2 letters from the word “snow”.\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-01.json\", \"answers\": 3934, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 12, \"tooclever\": 548, \"schooler\": 1175, \"rare\": 1334, \"deepcut\": 861, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-02.json\", \"answers\": 17706, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 50, \"tooclever\": 2471, \"schooler\": 5295, \"rare\": 6003, \"deepcut\": 3883, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-03.json\", \"answers\": 8816, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 26, \"tooclever\": 1230, \"schooler\": 2635, \"rare\": 2989, \"deepcut\": 1932, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-04.json\", \"answers\": 6169, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 19, \"tooclever\": 860, \"schooler\": 1843, \"rare\": 2091, \"deepcut\": 1352, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-05.json\", \"answers\": 1595, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 16, \"tooclever\": 220, \"schooler\": 472, \"rare\": 537, \"deepcut\": 346, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-06.json\", \"answers\": 3674, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 11, \"tooclever\": 512, \"schooler\": 1097, \"rare\": 1246, \"deepcut\": 804, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-25-07.json\", \"answers\": 87, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 2, \"tooclever\": 11, \"schooler\": 25, \"rare\": 30, \"deepcut\": 18, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (55).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-25!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
