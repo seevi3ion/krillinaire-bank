@@ -1,5 +1,11 @@
 [
   {
+    "ts": "2026-12-26T07:23:39Z",
+    "agent": "Krillinaire Bank Agent (Manual + Maintenance Run)",
+    "summary": "Synced 7 fresh 2026-12-26 krillion.io questions (68,560 answers) + ran nightly maintenance & dedupe",
+    "details": "Day 8 (2026-12-26, rev 30) is live in Prod.\nChecking now has 7 new 2026-12-26 krillion.io questions ready for Dev (6,040–22,161 answers each, plankton capped at 18–50).\nDev queue: 61 validated questions (8+ days runway). Staging: 163 0-answer questions."
+  },
+  {
     "ts": "2026-12-26T01:03:05Z",
     "agent": "Daily 7x4 Auto-Pipeline",
     "summary": "Moved 7 Ideas->Staging, 7 Krillion.io->Dev, 7 Checking->Dev, 7 Dev->Prod",

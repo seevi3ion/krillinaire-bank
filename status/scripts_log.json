@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-26T01:03:05Z",
+  "updatedAt": "2026-12-26T07:23:10Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "manual_dispatch",
+      "timestamp": "2026-12-26T07:23:10Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 4.19,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (61).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (61).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "manual_dispatch",
+      "timestamp": "2026-12-26T07:23:05Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 7.63,
+      "output": "krillion-io-2026-12-26-01.json: 22,161 answers | [food-brands] scope=krillion.io 2026-12-26 | Name a makeup or haircare brand\n  krillion-io-2026-12-26-02.json: 7,627 answers | [general] scope=krillion.io 2026-12-26 | Name something that has an electric version and a non-electric version\n  krillion-io-2026-12-26-03.json: 12,449 answers | [music] scope=krillion.io 2026-12-26 | Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify\n  krillion-io-2026-12-26-04.json: 6,519 answers | [science] scope=krillion.io 2026-12-26 | Name a wild animal that lives in cities\n  krillion-io-2026-12-26-05.json: 6,040 answers | [geography] scope=krillion.io 2026-12-26 | Name something that's legal in some countries and illegal in others (no violence or abuse)\n  krillion-io-2026-12-26-06.json: 6,187 answers | [gaming] scope=krillion.io 2026-12-26 | Name a video game franchise with at least three games\n  krillion-io-2026-12-26-07.json: 7,577 answers | [food-brands] scope=krillion.io 2026-12-26 | Name a food that's smaller than a grape (one whole piece, not cut up)\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-01.json\", \"answers\": 22161, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 50, \"tooclever\": 3094, \"schooler\": 6632, \"rare\": 7518, \"deepcut\": 4863, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-02.json\", \"answers\": 7627, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 23, \"tooclever\": 1064, \"schooler\": 2280, \"rare\": 2584, \"deepcut\": 1672, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-03.json\", \"answers\": 12449, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 37, \"tooclever\": 1737, \"schooler\": 3722, \"rare\": 4220, \"deepcut\": 2729, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-04.json\", \"answers\": 6519, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 20, \"tooclever\": 909, \"schooler\": 1948, \"rare\": 2210, \"deepcut\": 1428, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-05.json\", \"answers\": 6040, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 18, \"tooclever\": 842, \"schooler\": 1805, \"rare\": 2048, \"deepcut\": 1323, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-06.json\", \"answers\": 6187, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 19, \"tooclever\": 862, \"schooler\": 1849, \"rare\": 2097, \"deepcut\": 1356, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/antigravity/seevi3ion/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-26-07.json\", \"answers\": 7577, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 23, \"tooclever\": 1057, \"schooler\": 2265, \"rare\": 2567, \"deepcut\": 1661, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (61).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-26!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
