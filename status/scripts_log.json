@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T07:23:10Z",
+  "updatedAt": "2026-12-26T22:31:16Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "schedule:daily_00_il",
+      "timestamp": "2026-12-26T22:31:16Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 10.98,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (163) & dev _index.json (75).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a music genre', 'Name a metal band', 'Name a type of non prescription drug', 'Name a Simpsons character.', 'Name a SpongeBob character.', 'Name a Pokemon ability.', 'Name a Nintendo Switch game.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name a makeup or haircare brand (22161 ans)', 'Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify (12449 ans)', 'Name something that has an electric version and a non-electric version (7627 ans)', \"Name a food that's smaller than a grape (one whole piece, not cut up) (7577 ans)\", 'Name a wild animal that lives in cities (6519 ans)', 'Name a video game franchise with at least three games (6187 ans)', \"Name something that's legal in some countries and illegal in others (no violence or abuse) (6040 ans)\"]\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a game released for the Nintendo Switch. (110 ans)', 'Name a song with a color in its title. (100 ans)', 'Name a gemstone or crystal. (100 ans)', 'Name a cocktail or mocktail. (99 ans)', 'Name a human muscle. (94 ans)', 'Name a camera model or brand. (91 ans)', 'Name a song that reached number one on the UK Singles Chart. (86 ans)']\nPROMOTED 7 Dev questions to Prod (Day 9 / 2026-12-27): ['v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does', 'v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y', 'krillion-io-2026-12-26-01', '173-v11-expansion-173', 'remake-horse-breed', 'krillion-io-2026-12-16-01', 'krillion-io-2026-12-16-05']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "nightly_maintenance",
       "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
