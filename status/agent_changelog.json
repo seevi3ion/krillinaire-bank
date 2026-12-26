@@ -1,5 +1,62 @@
 [
   {
+    "ts": "2026-12-26T12:44:50Z",
+    "agent": "Krillinaire Populating Agent (7 Questions + Clean Ideas)",
+    "summary": "Populated 7 clean 0-answer Staging questions & added 9 non-gibberish Ideas",
+    "details": "• Name a human bone. (0 -> 68 ans)\n• Name a human muscle. (0 -> 94 ans)\n• Name a gemstone or crystal. (0 -> 100 ans)\n• Name a cocktail or mocktail. (0 -> 99 ans)\n• Name a comic book publisher or imprint. (0 -> 86 ans)\n• Name a camera model or brand. (0 -> 91 ans)\n• Name a song with a color in its title. (0 -> 100 ans)\nNew Ideas (9): Name a chess opening. | Name a Pixar movie. | Name a famous bridge. | Name a constellation. | Name a pasta shape. | Name a musical instrument in an orchestra. | Name an Olympic track and field event. | Name a Shakespeare play. | Name a dog breed.",
+    "items": [
+      {
+        "prompt": "Name a human bone.",
+        "pack": "science",
+        "before": 0,
+        "after": 68,
+        "status": "populated"
+      },
+      {
+        "prompt": "Name a human muscle.",
+        "pack": "science",
+        "before": 0,
+        "after": 94,
+        "status": "populated"
+      },
+      {
+        "prompt": "Name a gemstone or crystal.",
+        "pack": "science",
+        "before": 0,
+        "after": 100,
+        "status": "populated"
+      },
+      {
+        "prompt": "Name a cocktail or mocktail.",
+        "pack": "general",
+        "before": 0,
+        "after": 99,
+        "status": "populated"
+      },
+      {
+        "prompt": "Name a comic book publisher or imprint.",
+        "pack": "words",
+        "before": 0,
+        "after": 86,
+        "status": "populated"
+      },
+      {
+        "prompt": "Name a camera model or brand.",
+        "pack": "food-brands",
+        "before": 0,
+        "after": 91,
+        "status": "populated"
+      },
+      {
+        "prompt": "Name a song with a color in its title.",
+        "pack": "music",
+        "before": 0,
+        "after": 100,
+        "status": "populated"
+      }
+    ]
+  },
+  {
     "ts": "2026-12-26T07:23:39Z",
     "agent": "Krillinaire Bank Agent (Manual + Maintenance Run)",
     "summary": "Synced 7 fresh 2026-12-26 krillion.io questions (68,560 answers) + ran nightly maintenance & dedupe",

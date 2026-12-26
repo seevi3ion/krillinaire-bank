@@ -440,6 +440,36 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "036-v11-expansion-036.json",
+    "prompt": "Name a song with a color in its title.",
+    "pack": "music",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 28,
+      "rare": 34,
+      "deepcut": 21,
+      "krillion": 2
+    },
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-gemstone-or-crystal-6828.json",
+    "prompt": "Name a gemstone or crystal.",
+    "pack": "science",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 28,
+      "rare": 34,
+      "deepcut": 21,
+      "krillion": 2
+    },
+    "flare": "approved idea"
+  },
+  {
     "file": "krillion-io-2026-12-22-07.json",
     "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
     "pack": "general",
@@ -455,6 +485,51 @@
     "scope": "krillion.io 2026-12-22",
     "updatedAt": "2026-12-22T05:46:53.355772+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "approved-cocktail-or-mocktail-1084.json",
+    "prompt": "Name a cocktail or mocktail.",
+    "pack": "general",
+    "totalDistinct": 99,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 28,
+      "rare": 34,
+      "deepcut": 20,
+      "krillion": 2
+    },
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-human-muscle-2521.json",
+    "prompt": "Name a human muscle.",
+    "pack": "science",
+    "totalDistinct": 94,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 12,
+      "schooler": 27,
+      "rare": 32,
+      "deepcut": 19,
+      "krillion": 2
+    },
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-camera-model-or-brand-2674.json",
+    "prompt": "Name a camera model or brand.",
+    "pack": "food-brands",
+    "totalDistinct": 91,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 12,
+      "schooler": 26,
+      "rare": 30,
+      "deepcut": 19,
+      "krillion": 2
+    },
+    "flare": "approved idea"
   },
   {
     "file": "krillion-io-2026-12-25-07.json",
@@ -489,6 +564,37 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "approved-comic-book-publisher-or-imprint-2437.json",
+    "prompt": "Name a comic book publisher or imprint.",
+    "pack": "words",
+    "totalDistinct": 86,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 11,
+      "schooler": 24,
+      "rare": 29,
+      "deepcut": 18,
+      "krillion": 2
+    },
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-human-bone-4115.json",
+    "prompt": "Name a human bone.",
+    "pack": "science",
+    "totalDistinct": 68,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 19,
+      "rare": 23,
+      "deepcut": 14,
+      "krillion": 2
+    },
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "908-expand-8.json",
     "prompt": "Name an album with a one-word title.",
     "pack": "daily",
@@ -521,114 +627,9 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "036-v11-expansion-036.json",
-    "prompt": "Name a song with a color in its title.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "approved-camera-model-or-brand-2674.json",
-    "prompt": "Name a camera model or brand.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-cocktail-or-mocktail-1084.json",
-    "prompt": "Name a cocktail or mocktail.",
-    "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-comic-book-publisher-or-imprint-2437.json",
-    "prompt": "Name a comic book publisher or imprint.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
     "file": "approved-electronic-music-artist-or-dj-0836.json",
     "prompt": "Name an electronic music artist or DJ.",
     "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-gemstone-or-crystal-6828.json",
-    "prompt": "Name a gemstone or crystal.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-human-bone-4115.json",
-    "prompt": "Name a human bone.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-human-muscle-2521.json",
-    "prompt": "Name a human muscle.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

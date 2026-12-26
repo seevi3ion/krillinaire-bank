@@ -64,7 +64,9 @@
      - Move up to 7 unique, globally fun ideas from `staging/unapproved_ideas.json` into `staging/hourly-vetting/` (`0` answers), and append 10 fresh deduplicated ideas (`"approved": false`) to `staging/unapproved_ideas.json`.
    - **End-of-Run Concise Owner Report:** Always output a crisp, concise summary covering: (1) Bank state (Staging / Checking / Dev / Prod Day #), (2) The 7+ questions completed & promoted, (3) Open user errors from `/reports.json`, and (4) Any script/push errors detected and fixed.
 2. **Read Owner Notes:** Check `staging/question_notes.json` for any note matching the question's `prompt` and follow its guidance.
-3. **Focused Scope Discipline (NEVER Pick Overly Broad Scopes):**
+3. **Focused Scope Discipline & STRICT ANTI-GIBBERISH RULE (CRITICAL):**
+   - **NEVER generate gibberish, nonsensical, contrived, awkwardly phrased, or AI-slop questions or answers!** Every question prompt MUST read like crisp, natural, unmistakable, fun trivia English that a real human player immediately understands in 2 seconds (e.g., *"Name a Pixar movie"*, *"Name a chess opening"*, *"Name a capital city in Europe"*).
+   - **NEVER generate gibberish, typo-ridden, made-up, or irrelevant answers.** Every single answer must be a genuine, verifiable, correctly spelled real-world entity matching the prompt's exact scope.
    - **Do NOT choose or expand into overly broad, vague scopes** (e.g., "Name a thing in a house" or "Name a person"), because overly broad scopes cause hallucinations, junk entries, and unrelated answers!
    - Prefer crisp, concrete, verifiable real-world categories with clear boundaries (hundreds to a few thousand genuine, factual entries).
    - **Fill the true scope accurately, NEVER pad with unrelated or hallucinated answers.**

@@ -3,5 +3,585 @@
   "prompt": "Name a comic book publisher or imprint.",
   "proposedAt": "2026-12-06T22:47:28+02:00",
   "flare": "approved idea",
-  "answers": []
+  "answers": [
+    {
+      "text": "Marvel Comics",
+      "aliases": [
+        "Marvel"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "plankton"
+    },
+    {
+      "text": "DC Comics",
+      "aliases": [
+        "DC"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "plankton"
+    },
+    {
+      "text": "Image Comics",
+      "aliases": [
+        "Image"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dark Horse Comics",
+      "aliases": [
+        "Dark Horse"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shueisha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "IDW Publishing",
+      "aliases": [
+        "IDW"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kodansha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shogakukan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "VIZ Media",
+      "aliases": [
+        "Viz"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Archie Comics",
+      "aliases": [
+        "Archie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Vertigo",
+      "aliases": [
+        "DC Vertigo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "BOOM! Studios",
+      "aliases": [
+        "Boom Studios"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Valiant Comics",
+      "aliases": [
+        "Valiant"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dynamite Entertainment",
+      "aliases": [
+        "Dynamite"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oni Press",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fantagraphics",
+      "aliases": [
+        "Fantagraphics Books"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Drawn & Quarterly",
+      "aliases": [
+        "Drawn and Quarterly"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Top Cow Productions",
+      "aliases": [
+        "Top Cow"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "WildStorm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Skybound Entertainment",
+      "aliases": [
+        "Skybound"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "DC Black Label",
+      "aliases": [
+        "Black Label"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Icon Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "MAX Comics",
+      "aliases": [
+        "Marvel MAX"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ultimate Marvel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yen Press",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seven Seas Entertainment",
+      "aliases": [
+        "Seven Seas"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Square Enix Manga",
+      "aliases": [
+        "Square Enix"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kadokawa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Akita Shoten",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hakusensha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Futabasha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tokyopop",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mad Cave Studios",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "AfterShock Comics",
+      "aliases": [
+        "AfterShock"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vault Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "AWA Studios",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Titan Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "schooler"
+    },
+    {
+      "text": "2000 AD",
+      "aliases": [
+        "Rebellion Developments"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Dargaud",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Dupuis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Casterman",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Glenat",
+      "aliases": [
+        "Glénat"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Delcourt",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Soleil Productions",
+      "aliases": [
+        "Soleil"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Lombard",
+      "aliases": [
+        "Le Lombard"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Sergio Bonelli Editore",
+      "aliases": [
+        "Bonelli"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "EC Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Charlton Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Fawcett Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Harvey Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Dell Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Gold Key Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Quality Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Timely Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Atlas Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Milestone Media",
+      "aliases": [
+        "Milestone Comics"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Malibu Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "CrossGen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Chaos! Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Avatar Press",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Zenescope Entertainment",
+      "aliases": [
+        "Zenescope"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Antarctic Press",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Slave Labor Graphics",
+      "aliases": [
+        "SLG Publishing"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "First Second Books",
+      "aliases": [
+        "First Second"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Scholastic Graphix",
+      "aliases": [
+        "Graphix"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Humanoids",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "rare"
+    },
+    {
+      "text": "Heavy Metal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "SelfMadeHero",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nobrow Press",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ablaze Publishing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scout Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Source Point Press",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Black Mask Studios",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "DSTLRY",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ghost Machine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bad Idea",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Red 5 Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Action Lab Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aspen Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bongo Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Papercutz",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Udon Entertainment",
+      "aliases": [
+        "Udon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vertical Comics",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Denpa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kaiten Books",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "krillion"
+    },
+    {
+      "text": "Star Fruit Books",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_comics_publishing_companies",
+      "tier": "krillion"
+    }
+  ],
+  "totalDistinct": 86
 }
