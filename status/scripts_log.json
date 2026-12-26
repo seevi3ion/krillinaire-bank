@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T06:53:30Z",
+  "updatedAt": "2026-12-26T01:03:05Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "schedule:daily_00_il",
+      "timestamp": "2026-12-26T01:03:05Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 3.45,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (163) & dev _index.json (68).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a spy movie.', 'Name a zombie movie.', 'Name a vampire movie.', 'Name a kaiju or giant monster movie.', 'Name a Studio Ghibli character.', 'Name a Pixar character.', 'Name a Looney Tunes character.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name an app with red in its icon (17706 ans)', 'Name a sea, gulf or bay (8816 ans)', 'Name a food or drink served at Christmas (as part of an established cultural tradition) (6169 ans)', 'Name a Christmas film (3934 ans)', 'Name something people get removed by a doctor or dentist (no external objects) (3674 ans)', 'Name something you wear on your head (2871 ans)', 'Name something round with a hole through the middle (2837 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a bay or gulf. (243 ans)', 'Name a boss character in a video game. (229 ans)', 'Name a canyon or gorge. (229 ans)', 'Name a puzzle video game. (224 ans)', 'Name a curry. (217 ans)', 'Name a sci-fi TV series. (197 ans)', 'Name an animal that lays eggs. (180 ans)']\nPROMOTED 7 Dev questions to Prod (Day 8 / 2026-12-26): ['v11-vetted-114-type-of-cookie', 'krillion-io-2026-12-16-03', 'v11-vetted-194-sport-or-event-scored-by-height-distance-or-accu', 'krillion-io-2026-12-23-02', 'krillion-io-2026-12-24-01', 'v11-vetted-179-stew', 'v11-vetted-180-professional-wrestler-who-has-competed-in-wwe']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "nightly_maintenance",
       "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
