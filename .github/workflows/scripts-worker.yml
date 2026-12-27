@@ -1,9 +1,9 @@
 name: Krillinaire Python Scripts Worker
 on:
   schedule:
-    - cron: '3 22 * * *'   # 00:03 Israel (Winter IST, UTC+2)
-    - cron: '3 21 * * *'   # 00:03 Israel (Summer IDT, UTC+3)
-    - cron: '37 */2 * * *' # Off-peak 2h catch-up for all other tasks (avoids :00/:05 GitHub queue stampede)
+    - cron: '3,23,43 22 * * *' # 00:03/00:23/00:43 Israel (Winter IST, UTC+2) — cloud_worker deduplicates to 1 run/day
+    - cron: '3,23,43 21 * * *' # 00:03/00:23/00:43 Israel (Summer IDT, UTC+3)
+    - cron: '37 */2 * * *'     # Off-peak 2h catch-up for all other tasks
   workflow_dispatch:
     inputs:
       task_key:
