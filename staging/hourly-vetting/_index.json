@@ -1,124 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-27-01.json",
-    "prompt": "Name something that is flat and round",
-    "pack": "general",
-    "totalDistinct": 8535,
-    "tierCounts": {
-      "plankton": 26,
-      "tooclever": 1190,
-      "schooler": 2551,
-      "rare": 2893,
-      "deepcut": 1871,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-27",
-    "updatedAt": "2026-12-27T06:24:42.186978+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-27-06.json",
-    "prompt": "Name an expense that comes with owning or driving a car",
-    "pack": "food-brands",
-    "totalDistinct": 4123,
-    "tierCounts": {
-      "plankton": 12,
-      "tooclever": 574,
-      "schooler": 1232,
-      "rare": 1398,
-      "deepcut": 903,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-27",
-    "updatedAt": "2026-12-27T06:24:42.186978+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-27-05.json",
-    "prompt": "Name a non-human character from a Disney animation or Pixar movie",
-    "pack": "cinema",
-    "totalDistinct": 3250,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 453,
-      "schooler": 970,
-      "rare": 1102,
-      "deepcut": 711,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-27",
-    "updatedAt": "2026-12-27T06:24:42.186978+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-27-03.json",
-    "prompt": "Name a word for a piece of something (like “slice”, single words only)",
-    "pack": "words",
-    "totalDistinct": 3163,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 440,
-      "schooler": 944,
-      "rare": 1073,
-      "deepcut": 692,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-27",
-    "updatedAt": "2026-12-27T06:24:42.186978+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-24-03.json",
-    "prompt": "Name a room or area in a hospital",
-    "pack": "general",
-    "totalDistinct": 2511,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 349,
-      "schooler": 749,
-      "rare": 850,
-      "deepcut": 549,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-24",
-    "updatedAt": "2026-12-24T08:23:19.908400+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-22-05.json",
-    "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
-    "pack": "cinema",
-    "totalDistinct": 2107,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 293,
-      "schooler": 627,
-      "rare": 713,
-      "deepcut": 460,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-22",
-    "updatedAt": "2026-12-22T05:46:53.355772+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-14-07.json",
-    "prompt": "Name a man-made object with legs",
-    "pack": "general",
-    "totalDistinct": 1887,
-    "tierCounts": {
-      "plankton": 18,
-      "tooclever": 261,
-      "schooler": 559,
-      "rare": 635,
-      "deepcut": 410,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-14",
-    "updatedAt": "2026-12-15T03:00:07.858130+00:00",
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-23-07.json",
     "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
     "pack": "general",
@@ -442,37 +323,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "approved-comic-book-publisher-or-imprint-2437.json",
-    "prompt": "Name a comic book publisher or imprint.",
-    "pack": "words",
-    "totalDistinct": 86,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 11,
-      "schooler": 24,
-      "rare": 29,
-      "deepcut": 18,
-      "krillion": 2
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-human-bone-4115.json",
-    "prompt": "Name a human bone.",
-    "pack": "science",
-    "totalDistinct": 68,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 8,
-      "schooler": 19,
-      "rare": 23,
-      "deepcut": 14,
-      "krillion": 2
-    },
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "krillion-io-2026-12-27-07.json",
     "prompt": "Name a country with no repeated letters in its name",
     "pack": "geography",
@@ -488,21 +338,6 @@
     "scope": "krillion.io 2026-12-27",
     "updatedAt": "2026-12-27T06:24:42.186978+00:00",
     "flare": "from krillion.io"
-  },
-  {
-    "file": "908-expand-8.json",
-    "prompt": "Name an album with a one-word title.",
-    "pack": "daily",
-    "totalDistinct": 52,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 6,
-      "schooler": 14,
-      "rare": 19,
-      "deepcut": 10,
-      "krillion": 1
-    },
-    "flare": "remake (0 ans)"
   },
   {
     "file": "krillion-io-2026-12-16-02.json",
@@ -932,6 +767,20 @@
     }
   },
   {
+    "file": "auto-staged-name-a-game-boy-game.json",
+    "prompt": "Name a Game Boy game.",
+    "pack": "gaming",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-heist-movie.json",
     "prompt": "Name a heist movie.",
     "pack": "cinema",
@@ -1060,9 +909,51 @@
     }
   },
   {
+    "file": "auto-staged-name-a-pc-indie-game.json",
+    "prompt": "Name a PC indie game.",
+    "pack": "gaming",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-pixar-character.json",
     "prompt": "Name a Pixar character.",
     "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-playstation-2-game.json",
+    "prompt": "Name a PlayStation 2 game.",
+    "pack": "gaming",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-playstation-4-game.json",
+    "prompt": "Name a PlayStation 4 game.",
+    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1105,6 +996,20 @@
     "file": "auto-staged-name-a-seaweed-or-algae.json",
     "prompt": "Name a seaweed or algae.",
     "pack": "science",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-sega-genesis-game.json",
+    "prompt": "Name a Sega Genesis game.",
+    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1203,6 +1108,20 @@
     "file": "auto-staged-name-a-studio-ghibli-character.json",
     "prompt": "Name a Studio Ghibli character.",
     "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-super-nintendo-snes-game.json",
+    "prompt": "Name a Super Nintendo (SNES) game.",
+    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1372,6 +1291,20 @@
     "file": "auto-staged-name-an-igneous-or-sedimentary-rock.json",
     "prompt": "Name an igneous or sedimentary rock.",
     "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-an-xbox-360-game.json",
+    "prompt": "Name an Xbox 360 game.",
+    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
