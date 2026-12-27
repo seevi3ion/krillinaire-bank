@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-26T22:31:16Z",
+  "updatedAt": "2026-12-27T06:24:46Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-27T06:24:46Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.57,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (68).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (68).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-27T06:24:44Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 2.85,
+      "output": "krillion-io-2026-12-27-01.json: 8,535 answers | [general] scope=krillion.io 2026-12-27 | Name something that is flat and round\n  krillion-io-2026-12-27-02.json: 715 answers | [general] scope=krillion.io 2026-12-27 | Name a sign or symptom of pregnancy\n  krillion-io-2026-12-27-03.json: 3,163 answers | [words] scope=krillion.io 2026-12-27 | Name a word for a piece of something (like “slice”, single words only)\n  krillion-io-2026-12-27-04.json: 947 answers | [food-brands] scope=krillion.io 2026-12-27 | Name something a social media app lets you do to someone else's post or account (like follow it)\n  krillion-io-2026-12-27-05.json: 3,250 answers | [cinema] scope=krillion.io 2026-12-27 | Name a non-human character from a Disney animation or Pixar movie\n  krillion-io-2026-12-27-06.json: 4,123 answers | [food-brands] scope=krillion.io 2026-12-27 | Name an expense that comes with owning or driving a car\n  krillion-io-2026-12-27-07.json: 57 answers | [geography] scope=krillion.io 2026-12-27 | Name a country with no repeated letters in its name\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-01.json\", \"answers\": 8535, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 26, \"tooclever\": 1190, \"schooler\": 2551, \"rare\": 2893, \"deepcut\": 1871, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-02.json\", \"answers\": 715, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 7, \"tooclever\": 98, \"schooler\": 211, \"rare\": 242, \"deepcut\": 155, \"krillion\": 2}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-03.json\", \"answers\": 3163, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 440, \"schooler\": 944, \"rare\": 1073, \"deepcut\": 692, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-04.json\", \"answers\": 947, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 9, \"tooclever\": 130, \"schooler\": 280, \"rare\": 320, \"deepcut\": 205, \"krillion\": 3}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-05.json\", \"answers\": 3250, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 453, \"schooler\": 970, \"rare\": 1102, \"deepcut\": 711, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-06.json\", \"answers\": 4123, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 12, \"tooclever\": 574, \"schooler\": 1232, \"rare\": 1398, \"deepcut\": 903, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-27-07.json\", \"answers\": 57, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 2, \"tooclever\": 7, \"schooler\": 16, \"rare\": 20, \"deepcut\": 11, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (170) & dev _index.json (68).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-27!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
