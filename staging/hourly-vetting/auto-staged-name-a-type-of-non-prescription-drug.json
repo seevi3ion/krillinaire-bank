@@ -1,8 +1,680 @@
 {
-  "prompt": "Name a type of non prescription drug",
+  "id": "user-sub-non-prescription-drug",
+  "prompt": "Name a type of non-prescription drug",
   "pack": "science",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": [],
-  "flare": "user submitted"
+  "scope": "Over-the-counter (OTC) non-prescription medications and active ingredients",
+  "submittedBy": "seevi3ion",
+  "flare": "submitted by seevi3ion",
+  "totalDistinct": 100,
+  "answers": [
+    {
+      "text": "Ibuprofen",
+      "tier": "plankton",
+      "aliases": [
+        "Advil",
+        "Motrin",
+        "Nurofen"
+      ]
+    },
+    {
+      "text": "Acetaminophen",
+      "tier": "plankton",
+      "aliases": [
+        "Paracetamol",
+        "Tylenol",
+        "Panadol",
+        "Acamol"
+      ]
+    },
+    {
+      "text": "Aspirin",
+      "tier": "tooclever",
+      "aliases": [
+        "Acetylsalicylic acid",
+        "Bayer"
+      ]
+    },
+    {
+      "text": "Naproxen",
+      "tier": "tooclever",
+      "aliases": [
+        "Aleve",
+        "Naprosyn"
+      ]
+    },
+    {
+      "text": "Diphenhydramine",
+      "tier": "tooclever",
+      "aliases": [
+        "Benadryl"
+      ]
+    },
+    {
+      "text": "Loratadine",
+      "tier": "tooclever",
+      "aliases": [
+        "Claritin"
+      ]
+    },
+    {
+      "text": "Cetirizine",
+      "tier": "tooclever",
+      "aliases": [
+        "Zyrtec"
+      ]
+    },
+    {
+      "text": "Fexofenadine",
+      "tier": "tooclever",
+      "aliases": [
+        "Allegra"
+      ]
+    },
+    {
+      "text": "Dextromethorphan",
+      "tier": "tooclever",
+      "aliases": [
+        "Robitussin",
+        "DXM",
+        "Delsym"
+      ]
+    },
+    {
+      "text": "Guaifenesin",
+      "tier": "tooclever",
+      "aliases": [
+        "Mucinex"
+      ]
+    },
+    {
+      "text": "Pseudoephedrine",
+      "tier": "tooclever",
+      "aliases": [
+        "Sudafed"
+      ]
+    },
+    {
+      "text": "Phenylephrine",
+      "tier": "tooclever",
+      "aliases": [
+        "Sudafed PE"
+      ]
+    },
+    {
+      "text": "Oxymetazoline",
+      "tier": "tooclever",
+      "aliases": [
+        "Afrin"
+      ]
+    },
+    {
+      "text": "Omeprazole",
+      "tier": "tooclever",
+      "aliases": [
+        "Prilosec"
+      ]
+    },
+    {
+      "text": "Famotidine",
+      "tier": "tooclever",
+      "aliases": [
+        "Pepcid"
+      ]
+    },
+    {
+      "text": "Calcium Carbonate",
+      "tier": "schooler",
+      "aliases": [
+        "Tums",
+        "Rolaids"
+      ]
+    },
+    {
+      "text": "Bismuth Subsalicylate",
+      "tier": "schooler",
+      "aliases": [
+        "Pepto-Bismol",
+        "Pepto Bismol"
+      ]
+    },
+    {
+      "text": "Loperamide",
+      "tier": "schooler",
+      "aliases": [
+        "Imodium"
+      ]
+    },
+    {
+      "text": "Melatonin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hydrocortisone",
+      "tier": "schooler",
+      "aliases": [
+        "Cortizone"
+      ]
+    },
+    {
+      "text": "Doxylamine",
+      "tier": "schooler",
+      "aliases": [
+        "Unisom"
+      ]
+    },
+    {
+      "text": "Chlorpheniramine",
+      "tier": "schooler",
+      "aliases": [
+        "Chlor-Trimeton"
+      ]
+    },
+    {
+      "text": "Esomeprazole",
+      "tier": "schooler",
+      "aliases": [
+        "Nexium"
+      ]
+    },
+    {
+      "text": "Lansoprazole",
+      "tier": "schooler",
+      "aliases": [
+        "Prevacid"
+      ]
+    },
+    {
+      "text": "Ranitidine",
+      "tier": "schooler",
+      "aliases": [
+        "Zantac"
+      ]
+    },
+    {
+      "text": "Magnesium Hydroxide",
+      "tier": "schooler",
+      "aliases": [
+        "Milk of Magnesia"
+      ]
+    },
+    {
+      "text": "Simethicone",
+      "tier": "schooler",
+      "aliases": [
+        "Gas-X"
+      ]
+    },
+    {
+      "text": "Polyethylene Glycol",
+      "tier": "schooler",
+      "aliases": [
+        "MiraLAX"
+      ]
+    },
+    {
+      "text": "Docusate Sodium",
+      "tier": "schooler",
+      "aliases": [
+        "Colace"
+      ]
+    },
+    {
+      "text": "Senna",
+      "tier": "schooler",
+      "aliases": [
+        "Senokot",
+        "Ex-Lax"
+      ]
+    },
+    {
+      "text": "Bisacodyl",
+      "tier": "schooler",
+      "aliases": [
+        "Dulcolax"
+      ]
+    },
+    {
+      "text": "Psyllium",
+      "tier": "schooler",
+      "aliases": [
+        "Metamucil"
+      ]
+    },
+    {
+      "text": "Meclizine",
+      "tier": "schooler",
+      "aliases": [
+        "Dramamine Less Drowsy",
+        "Bonine"
+      ]
+    },
+    {
+      "text": "Dimenhydrinate",
+      "tier": "schooler",
+      "aliases": [
+        "Dramamine"
+      ]
+    },
+    {
+      "text": "Benzocaine",
+      "tier": "schooler",
+      "aliases": [
+        "Orajel"
+      ]
+    },
+    {
+      "text": "Lidocaine",
+      "tier": "schooler",
+      "aliases": [
+        "Aspercreme"
+      ]
+    },
+    {
+      "text": "Menthol",
+      "tier": "schooler",
+      "aliases": [
+        "Icy Hot",
+        "Vicks"
+      ]
+    },
+    {
+      "text": "Capsaicin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Clotrimazole",
+      "tier": "schooler",
+      "aliases": [
+        "Lotrimin",
+        "Canesten"
+      ]
+    },
+    {
+      "text": "Miconazole",
+      "tier": "schooler",
+      "aliases": [
+        "Monistat"
+      ]
+    },
+    {
+      "text": "Terbinafine",
+      "tier": "schooler",
+      "aliases": [
+        "Lamisil"
+      ]
+    },
+    {
+      "text": "Tolnaftate",
+      "tier": "schooler",
+      "aliases": [
+        "Tinactin"
+      ]
+    },
+    {
+      "text": "Bacitracin",
+      "tier": "schooler",
+      "aliases": [
+        "Neosporin"
+      ]
+    },
+    {
+      "text": "Neomycin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Polymyxin B",
+      "tier": "rare"
+    },
+    {
+      "text": "Benzoyl Peroxide",
+      "tier": "rare"
+    },
+    {
+      "text": "Salicylic Acid",
+      "tier": "rare"
+    },
+    {
+      "text": "Adapalene",
+      "tier": "rare",
+      "aliases": [
+        "Differin"
+      ]
+    },
+    {
+      "text": "Minoxidil",
+      "tier": "rare",
+      "aliases": [
+        "Rogaine"
+      ]
+    },
+    {
+      "text": "Nicotine Gum",
+      "tier": "rare",
+      "aliases": [
+        "Nicorette",
+        "Nicotine Patch"
+      ]
+    },
+    {
+      "text": "Fluticasone",
+      "tier": "rare",
+      "aliases": [
+        "Flonase"
+      ]
+    },
+    {
+      "text": "Triamcinolone",
+      "tier": "rare",
+      "aliases": [
+        "Nasacort"
+      ]
+    },
+    {
+      "text": "Budesonide",
+      "tier": "rare",
+      "aliases": [
+        "Rhinocort"
+      ]
+    },
+    {
+      "text": "Azelastine",
+      "tier": "rare",
+      "aliases": [
+        "Astepro"
+      ]
+    },
+    {
+      "text": "Cromolyn Sodium",
+      "tier": "rare",
+      "aliases": [
+        "NasalCrom"
+      ]
+    },
+    {
+      "text": "Ketotifen",
+      "tier": "rare",
+      "aliases": [
+        "Zaditor"
+      ]
+    },
+    {
+      "text": "Naphazoline",
+      "tier": "rare",
+      "aliases": [
+        "Clear Eyes"
+      ]
+    },
+    {
+      "text": "Tetrahydrozoline",
+      "tier": "rare",
+      "aliases": [
+        "Visine"
+      ]
+    },
+    {
+      "text": "Diclofenac Gel",
+      "tier": "rare",
+      "aliases": [
+        "Voltaren"
+      ]
+    },
+    {
+      "text": "Levonorgestrel",
+      "tier": "rare",
+      "aliases": [
+        "Plan B"
+      ]
+    },
+    {
+      "text": "Naloxone",
+      "tier": "rare",
+      "aliases": [
+        "Narcan"
+      ]
+    },
+    {
+      "text": "Docosanol",
+      "tier": "rare",
+      "aliases": [
+        "Abreva"
+      ]
+    },
+    {
+      "text": "Permethrin",
+      "tier": "rare",
+      "aliases": [
+        "Nix"
+      ]
+    },
+    {
+      "text": "Pyrantel Pamoate",
+      "tier": "rare",
+      "aliases": [
+        "Reese's Pinworm"
+      ]
+    },
+    {
+      "text": "Cimetidine",
+      "tier": "rare",
+      "aliases": [
+        "Tagamet"
+      ]
+    },
+    {
+      "text": "Alginic Acid",
+      "tier": "rare",
+      "aliases": [
+        "Gaviscon"
+      ]
+    },
+    {
+      "text": "Zinc Oxide",
+      "tier": "rare",
+      "aliases": [
+        "Desitin"
+      ]
+    },
+    {
+      "text": "Calamine",
+      "tier": "rare",
+      "aliases": [
+        "Calamine Lotion"
+      ]
+    },
+    {
+      "text": "Povidone-Iodine",
+      "tier": "rare",
+      "aliases": [
+        "Betadine"
+      ]
+    },
+    {
+      "text": "Chlorhexidine",
+      "tier": "rare",
+      "aliases": [
+        "Hibiclens"
+      ]
+    },
+    {
+      "text": "Hydrogen Peroxide",
+      "tier": "rare"
+    },
+    {
+      "text": "Methyl Salicylate",
+      "tier": "rare",
+      "aliases": [
+        "Bengay"
+      ]
+    },
+    {
+      "text": "Camphor",
+      "tier": "rare"
+    },
+    {
+      "text": "Brompheniramine",
+      "tier": "rare",
+      "aliases": [
+        "Dimetapp"
+      ]
+    },
+    {
+      "text": "Triprolidine",
+      "tier": "rare",
+      "aliases": [
+        "Actifed"
+      ]
+    },
+    {
+      "text": "Levocetirizine",
+      "tier": "rare",
+      "aliases": [
+        "Xyzal"
+      ]
+    },
+    {
+      "text": "Ketoconazole Shampoo",
+      "tier": "rare",
+      "aliases": [
+        "Nizoral"
+      ]
+    },
+    {
+      "text": "Selenium Sulfide",
+      "tier": "rare",
+      "aliases": [
+        "Selsun Blue"
+      ]
+    },
+    {
+      "text": "Coal Tar",
+      "tier": "deepcut",
+      "aliases": [
+        "Neutrogena T/Gel"
+      ]
+    },
+    {
+      "text": "Pramoxine",
+      "tier": "deepcut",
+      "aliases": [
+        "Sarna"
+      ]
+    },
+    {
+      "text": "Phenazopyridine",
+      "tier": "deepcut",
+      "aliases": [
+        "AZO"
+      ]
+    },
+    {
+      "text": "Epinephrine Inhaler",
+      "tier": "deepcut",
+      "aliases": [
+        "Primatene Mist"
+      ]
+    },
+    {
+      "text": "Orlistat",
+      "tier": "deepcut",
+      "aliases": [
+        "Alli"
+      ]
+    },
+    {
+      "text": "Ferrous Sulfate",
+      "tier": "deepcut",
+      "aliases": [
+        "Iron Supplement"
+      ]
+    },
+    {
+      "text": "Activated Charcoal",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Witch Hazel",
+      "tier": "deepcut",
+      "aliases": [
+        "Tucks"
+      ]
+    },
+    {
+      "text": "Undecylenic Acid",
+      "tier": "deepcut",
+      "aliases": [
+        "Desenex"
+      ]
+    },
+    {
+      "text": "Butenafine",
+      "tier": "deepcut",
+      "aliases": [
+        "Lotrimin Ultra"
+      ]
+    },
+    {
+      "text": "Oxiconazole",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ciclopirox",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carbamide Peroxide",
+      "tier": "deepcut",
+      "aliases": [
+        "Debrox"
+      ]
+    },
+    {
+      "text": "Dexpanthenol",
+      "tier": "deepcut",
+      "aliases": [
+        "Bepanthen"
+      ]
+    },
+    {
+      "text": "Urea Cream",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pramocaine",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sodium Bicarbonate",
+      "tier": "deepcut",
+      "aliases": [
+        "Alka-Seltzer"
+      ]
+    },
+    {
+      "text": "Aluminum Hydroxide",
+      "tier": "deepcut",
+      "aliases": [
+        "Maalox",
+        "Mylanta"
+      ]
+    },
+    {
+      "text": "Sennosides",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Glycerin Suppository",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sodium Phosphate Enema",
+      "tier": "deepcut",
+      "aliases": [
+        "Fleet"
+      ]
+    },
+    {
+      "text": "Racepinephrine",
+      "tier": "krillion"
+    }
+  ]
 }

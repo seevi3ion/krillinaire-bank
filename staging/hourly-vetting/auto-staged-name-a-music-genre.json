@@ -1,8 +1,1102 @@
 {
+  "id": "user-sub-music-genre",
   "prompt": "Name a music genre",
-  "pack": "words",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": [],
-  "flare": "user submitted"
+  "pack": "music",
+  "scope": "Recognized music genres and subgenres across global and modern music",
+  "submittedBy": "elirobmce14",
+  "flare": "submitted by elirobmce14",
+  "totalDistinct": 236,
+  "answers": [
+    {
+      "text": "Pop",
+      "tier": "plankton",
+      "aliases": [
+        "Pop Music"
+      ]
+    },
+    {
+      "text": "Rock",
+      "tier": "plankton",
+      "aliases": [
+        "Rock and Roll",
+        "Rock n Roll"
+      ]
+    },
+    {
+      "text": "Hip Hop",
+      "tier": "plankton",
+      "aliases": [
+        "Hip-Hop",
+        "Rap"
+      ]
+    },
+    {
+      "text": "Jazz",
+      "tier": "plankton"
+    },
+    {
+      "text": "Classical",
+      "tier": "plankton",
+      "aliases": [
+        "Classical Music"
+      ]
+    },
+    {
+      "text": "Country",
+      "tier": "plankton"
+    },
+    {
+      "text": "Electronic",
+      "tier": "tooclever",
+      "aliases": [
+        "EDM",
+        "Electronic Dance Music"
+      ]
+    },
+    {
+      "text": "R&B",
+      "tier": "tooclever",
+      "aliases": [
+        "Rhythm and Blues",
+        "RnB"
+      ]
+    },
+    {
+      "text": "Heavy Metal",
+      "tier": "tooclever",
+      "aliases": [
+        "Metal"
+      ]
+    },
+    {
+      "text": "Blues",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Reggae",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Folk",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Punk",
+      "tier": "tooclever",
+      "aliases": [
+        "Punk Rock"
+      ]
+    },
+    {
+      "text": "Soul",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Funk",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Disco",
+      "tier": "tooclever"
+    },
+    {
+      "text": "House",
+      "tier": "tooclever",
+      "aliases": [
+        "House Music"
+      ]
+    },
+    {
+      "text": "Techno",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Trance",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dubstep",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Drum and Bass",
+      "tier": "tooclever",
+      "aliases": [
+        "DnB",
+        "D&B"
+      ]
+    },
+    {
+      "text": "Indie Rock",
+      "tier": "tooclever",
+      "aliases": [
+        "Indie"
+      ]
+    },
+    {
+      "text": "Alternative Rock",
+      "tier": "tooclever",
+      "aliases": [
+        "Alt Rock"
+      ]
+    },
+    {
+      "text": "Grunge",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gospel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Opera",
+      "tier": "tooclever"
+    },
+    {
+      "text": "K-Pop",
+      "tier": "tooclever",
+      "aliases": [
+        "Kpop"
+      ]
+    },
+    {
+      "text": "J-Pop",
+      "tier": "tooclever",
+      "aliases": [
+        "Jpop"
+      ]
+    },
+    {
+      "text": "Latin",
+      "tier": "tooclever",
+      "aliases": [
+        "Latin Music"
+      ]
+    },
+    {
+      "text": "Salsa",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Reggaeton",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bossa Nova",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Samba",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flamenco",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tango",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mariachi",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cumbia",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bachata",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Merengue",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ska",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dub",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dancehall",
+      "tier": "schooler"
+    },
+    {
+      "text": "Afrobeats",
+      "tier": "schooler",
+      "aliases": [
+        "Afrobeat"
+      ]
+    },
+    {
+      "text": "Amapiano",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ambient",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lo-Fi",
+      "tier": "schooler",
+      "aliases": [
+        "Lofi",
+        "Lo-Fi Hip Hop"
+      ]
+    },
+    {
+      "text": "Synthwave",
+      "tier": "schooler",
+      "aliases": [
+        "Retrowave"
+      ]
+    },
+    {
+      "text": "Vaporwave",
+      "tier": "schooler"
+    },
+    {
+      "text": "New Wave",
+      "tier": "schooler"
+    },
+    {
+      "text": "Post-Punk",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shoegaze",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dream Pop",
+      "tier": "schooler"
+    },
+    {
+      "text": "Britpop",
+      "tier": "schooler"
+    },
+    {
+      "text": "Emo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Screamo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pop Punk",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hardcore Punk",
+      "tier": "schooler",
+      "aliases": [
+        "Hardcore"
+      ]
+    },
+    {
+      "text": "Metalcore",
+      "tier": "schooler"
+    },
+    {
+      "text": "Death Metal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Black Metal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thrash Metal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Power Metal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Doom Metal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nu Metal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Progressive Rock",
+      "tier": "schooler",
+      "aliases": [
+        "Prog Rock"
+      ]
+    },
+    {
+      "text": "Psychedelic Rock",
+      "tier": "schooler",
+      "aliases": [
+        "Psych Rock"
+      ]
+    },
+    {
+      "text": "Garage Rock",
+      "tier": "schooler"
+    },
+    {
+      "text": "Surf Rock",
+      "tier": "schooler"
+    },
+    {
+      "text": "Glam Rock",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hard Rock",
+      "tier": "schooler"
+    },
+    {
+      "text": "Southern Rock",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bluegrass",
+      "tier": "schooler"
+    },
+    {
+      "text": "Americana",
+      "tier": "schooler"
+    },
+    {
+      "text": "Honky-Tonk",
+      "tier": "schooler"
+    },
+    {
+      "text": "Swing",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bebop",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cool Jazz",
+      "tier": "schooler"
+    },
+    {
+      "text": "Smooth Jazz",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jazz Fusion",
+      "tier": "schooler",
+      "aliases": [
+        "Fusion"
+      ]
+    },
+    {
+      "text": "Ragtime",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boogie-Woogie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Motown",
+      "tier": "schooler"
+    },
+    {
+      "text": "Neo-Soul",
+      "tier": "schooler",
+      "aliases": [
+        "Neo Soul"
+      ]
+    },
+    {
+      "text": "Trap",
+      "tier": "schooler"
+    },
+    {
+      "text": "Drill",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boom Bap",
+      "tier": "schooler"
+    },
+    {
+      "text": "Grime",
+      "tier": "schooler"
+    },
+    {
+      "text": "UK Garage",
+      "tier": "schooler",
+      "aliases": [
+        "2-Step"
+      ]
+    },
+    {
+      "text": "Jungle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Breakbeat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Big Beat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Electro",
+      "tier": "schooler"
+    },
+    {
+      "text": "Industrial",
+      "tier": "schooler"
+    },
+    {
+      "text": "EBM",
+      "tier": "schooler",
+      "aliases": [
+        "Electronic Body Music"
+      ]
+    },
+    {
+      "text": "Darkwave",
+      "tier": "schooler"
+    },
+    {
+      "text": "Coldwave",
+      "tier": "schooler"
+    },
+    {
+      "text": "Minimal Techno",
+      "tier": "schooler"
+    },
+    {
+      "text": "Deep House",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tech House",
+      "tier": "schooler"
+    },
+    {
+      "text": "Progressive House",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tropical House",
+      "tier": "schooler"
+    },
+    {
+      "text": "Acid House",
+      "tier": "schooler"
+    },
+    {
+      "text": "Psytrance",
+      "tier": "schooler",
+      "aliases": [
+        "Goa Trance"
+      ]
+    },
+    {
+      "text": "Hardstyle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gabber",
+      "tier": "schooler"
+    },
+    {
+      "text": "Happy Hardcore",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chiptune",
+      "tier": "rare",
+      "aliases": [
+        "8-Bit"
+      ]
+    },
+    {
+      "text": "IDM",
+      "tier": "rare",
+      "aliases": [
+        "Intelligent Dance Music"
+      ]
+    },
+    {
+      "text": "Glitch",
+      "tier": "rare"
+    },
+    {
+      "text": "Downtempo",
+      "tier": "rare"
+    },
+    {
+      "text": "Trip-Hop",
+      "tier": "rare",
+      "aliases": [
+        "Trip Hop"
+      ]
+    },
+    {
+      "text": "Chillwave",
+      "tier": "rare"
+    },
+    {
+      "text": "Hyperpop",
+      "tier": "rare"
+    },
+    {
+      "text": "Electropop",
+      "tier": "rare"
+    },
+    {
+      "text": "Synth-Pop",
+      "tier": "rare",
+      "aliases": [
+        "Synthpop"
+      ]
+    },
+    {
+      "text": "Baroque Pop",
+      "tier": "rare"
+    },
+    {
+      "text": "Chamber Pop",
+      "tier": "rare"
+    },
+    {
+      "text": "Math Rock",
+      "tier": "rare"
+    },
+    {
+      "text": "Post-Rock",
+      "tier": "rare"
+    },
+    {
+      "text": "Noise Rock",
+      "tier": "rare"
+    },
+    {
+      "text": "Stoner Rock",
+      "tier": "rare"
+    },
+    {
+      "text": "Sludge Metal",
+      "tier": "rare"
+    },
+    {
+      "text": "Grindcore",
+      "tier": "rare"
+    },
+    {
+      "text": "Djent",
+      "tier": "rare"
+    },
+    {
+      "text": "Folk Metal",
+      "tier": "rare"
+    },
+    {
+      "text": "Symphonic Metal",
+      "tier": "rare"
+    },
+    {
+      "text": "Gothic Rock",
+      "tier": "rare",
+      "aliases": [
+        "Goth Rock"
+      ]
+    },
+    {
+      "text": "Krautrock",
+      "tier": "rare"
+    },
+    {
+      "text": "Space Rock",
+      "tier": "rare"
+    },
+    {
+      "text": "Celtic",
+      "tier": "rare",
+      "aliases": [
+        "Celtic Music"
+      ]
+    },
+    {
+      "text": "Klezmer",
+      "tier": "rare"
+    },
+    {
+      "text": "Fado",
+      "tier": "rare"
+    },
+    {
+      "text": "Rembetiko",
+      "tier": "rare",
+      "aliases": [
+        "Rebetiko"
+      ]
+    },
+    {
+      "text": "Qawwali",
+      "tier": "rare"
+    },
+    {
+      "text": "Bhangra",
+      "tier": "rare"
+    },
+    {
+      "text": "Carnatic",
+      "tier": "rare"
+    },
+    {
+      "text": "Hindustani Classical",
+      "tier": "rare"
+    },
+    {
+      "text": "Gamelan",
+      "tier": "rare"
+    },
+    {
+      "text": "Enka",
+      "tier": "rare"
+    },
+    {
+      "text": "City Pop",
+      "tier": "rare"
+    },
+    {
+      "text": "Shibuya-kei",
+      "tier": "rare"
+    },
+    {
+      "text": "Cantopop",
+      "tier": "rare"
+    },
+    {
+      "text": "Mandopop",
+      "tier": "rare"
+    },
+    {
+      "text": "C-Pop",
+      "tier": "rare"
+    },
+    {
+      "text": "Trot",
+      "tier": "rare"
+    },
+    {
+      "text": "Highlife",
+      "tier": "rare"
+    },
+    {
+      "text": "Soukous",
+      "tier": "rare"
+    },
+    {
+      "text": "Gqom",
+      "tier": "rare"
+    },
+    {
+      "text": "Kwaito",
+      "tier": "rare"
+    },
+    {
+      "text": "Rai",
+      "tier": "rare",
+      "aliases": [
+        "Raï"
+      ]
+    },
+    {
+      "text": "Gnawa",
+      "tier": "rare"
+    },
+    {
+      "text": "Mizrahi",
+      "tier": "rare",
+      "aliases": [
+        "Mizrahi Music"
+      ]
+    },
+    {
+      "text": "Chanson",
+      "tier": "rare"
+    },
+    {
+      "text": "Schlager",
+      "tier": "rare"
+    },
+    {
+      "text": "Polka",
+      "tier": "rare"
+    },
+    {
+      "text": "Zydeco",
+      "tier": "rare"
+    },
+    {
+      "text": "Cajun",
+      "tier": "rare"
+    },
+    {
+      "text": "Tejano",
+      "tier": "rare"
+    },
+    {
+      "text": "Norteño",
+      "tier": "rare",
+      "aliases": [
+        "Norteno"
+      ]
+    },
+    {
+      "text": "Corrido",
+      "tier": "rare"
+    },
+    {
+      "text": "Ranchera",
+      "tier": "rare"
+    },
+    {
+      "text": "Vallenato",
+      "tier": "rare"
+    },
+    {
+      "text": "Choro",
+      "tier": "rare"
+    },
+    {
+      "text": "MPB",
+      "tier": "rare",
+      "aliases": [
+        "Música Popular Brasileira"
+      ]
+    },
+    {
+      "text": "Forró",
+      "tier": "rare",
+      "aliases": [
+        "Forro"
+      ]
+    },
+    {
+      "text": "Axé",
+      "tier": "rare",
+      "aliases": [
+        "Axe"
+      ]
+    },
+    {
+      "text": "Baile Funk",
+      "tier": "rare",
+      "aliases": [
+        "Funk Carioca"
+      ]
+    },
+    {
+      "text": "Calypso",
+      "tier": "rare"
+    },
+    {
+      "text": "Soca",
+      "tier": "rare"
+    },
+    {
+      "text": "Rocksteady",
+      "tier": "rare"
+    },
+    {
+      "text": "Mento",
+      "tier": "rare"
+    },
+    {
+      "text": "Zouk",
+      "tier": "rare"
+    },
+    {
+      "text": "Kompa",
+      "tier": "rare"
+    },
+    {
+      "text": "Phonk",
+      "tier": "rare"
+    },
+    {
+      "text": "Cloud Rap",
+      "tier": "rare"
+    },
+    {
+      "text": "Crunk",
+      "tier": "rare"
+    },
+    {
+      "text": "Hyphy",
+      "tier": "rare"
+    },
+    {
+      "text": "G-Funk",
+      "tier": "rare"
+    },
+    {
+      "text": "Bounce",
+      "tier": "rare"
+    },
+    {
+      "text": "Miami Bass",
+      "tier": "rare"
+    },
+    {
+      "text": "Footwork",
+      "tier": "rare",
+      "aliases": [
+        "Juke"
+      ]
+    },
+    {
+      "text": "Jersey Club",
+      "tier": "rare"
+    },
+    {
+      "text": "Baltimore Club",
+      "tier": "rare"
+    },
+    {
+      "text": "Witch House",
+      "tier": "rare"
+    },
+    {
+      "text": "Dungeon Synth",
+      "tier": "rare"
+    },
+    {
+      "text": "Lowercase",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Musique Concrète",
+      "tier": "deepcut",
+      "aliases": [
+        "Musique Concrete"
+      ]
+    },
+    {
+      "text": "Spectralism",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Microtonal",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zeuhl",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Canterbury Scene",
+      "tier": "deepcut"
+    },
+    {
+      "text": "No Wave",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Riot Grrrl",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queercore",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Skiffle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Merseybeat",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Freakbeat",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Twee Pop",
+      "tier": "deepcut"
+    },
+    {
+      "text": "C86",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Madchester",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baggy",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grebo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nintendocore",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Electroclash",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bloghouse",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moombahton",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kuduro",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Singeli",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gengetone",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bongo Flava",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mbalax",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chimurenga",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maskandi",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tishoumaren",
+      "tier": "deepcut",
+      "aliases": [
+        "Desert Blues"
+      ]
+    },
+    {
+      "text": "Morna",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Funaná",
+      "tier": "deepcut",
+      "aliases": [
+        "Funana"
+      ]
+    },
+    {
+      "text": "Sega",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maloya",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dangdut",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kroncong",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Luk Thung",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mor Lam",
+      "tier": "deepcut"
+    },
+    {
+      "text": "V-Pop",
+      "tier": "deepcut"
+    },
+    {
+      "text": "OPM",
+      "tier": "deepcut",
+      "aliases": [
+        "Original Pilipino Music"
+      ]
+    },
+    {
+      "text": "P-Pop",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Turbo-Folk",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chalga",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manele",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Laïko",
+      "tier": "deepcut",
+      "aliases": [
+        "Laiko"
+      ]
+    },
+    {
+      "text": "Sevdalinka",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Joik",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kulning",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Throat Singing",
+      "tier": "deepcut",
+      "aliases": [
+        "Khoomei"
+      ]
+    },
+    {
+      "text": "Gagaku",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pansori",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Guoyue",
+      "tier": "krillion"
+    }
+  ]
 }

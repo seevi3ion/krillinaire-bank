@@ -255,6 +255,86 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "user-sub-band-formed-before-2000.json",
+    "prompt": "Name a band that formed before 2000",
+    "pack": "music",
+    "totalDistinct": 326,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 44,
+      "schooler": 95,
+      "rare": 111,
+      "deepcut": 70,
+      "krillion": 1
+    },
+    "scope": "Musical bands and groups formed in 1999 or earlier",
+    "flare": "submitted by elirobmce14"
+  },
+  {
+    "file": "user-sub-famous-female-chef.json",
+    "prompt": "Name a famous female chef",
+    "pack": "food",
+    "totalDistinct": 257,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 35,
+      "schooler": 74,
+      "rare": 86,
+      "deepcut": 55,
+      "krillion": 1
+    },
+    "scope": "Well-known female chefs, restaurateurs, pastry chefs, and culinary authors",
+    "flare": "submitted by Paul Hale"
+  },
+  {
+    "file": "user-sub-festival-food.json",
+    "prompt": "Name a food that is usually eaten during a festival",
+    "pack": "food",
+    "totalDistinct": 242,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 32,
+      "schooler": 70,
+      "rare": 82,
+      "deepcut": 51,
+      "krillion": 1
+    },
+    "scope": "Traditional holiday, cultural, and street-festival foods around the world",
+    "flare": "submitted by hatsumi san"
+  },
+  {
+    "file": "auto-staged-name-a-music-genre.json",
+    "prompt": "Name a music genre",
+    "pack": "music",
+    "totalDistinct": 236,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 32,
+      "schooler": 68,
+      "rare": 79,
+      "deepcut": 50,
+      "krillion": 1
+    },
+    "scope": "Recognized music genres and subgenres across global and modern music",
+    "flare": "submitted by elirobmce14"
+  },
+  {
+    "file": "auto-staged-name-a-metal-band.json",
+    "prompt": "Name a metal band",
+    "pack": "music",
+    "totalDistinct": 229,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 31,
+      "schooler": 65,
+      "rare": 77,
+      "deepcut": 49,
+      "krillion": 1
+    },
+    "scope": "Heavy metal, thrash, death, black, power, progressive, and nu metal bands",
+    "flare": "submitted by elirobmce14"
+  },
+  {
     "file": "krillion-io-2026-12-16-04.json",
     "prompt": "Name an illness you can catch from another person",
     "pack": "general",
@@ -287,6 +367,22 @@
     "scope": "krillion.io 2026-12-23",
     "updatedAt": "2026-12-23T07:05:00.908935+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "auto-staged-name-a-type-of-non-prescription-drug.json",
+    "prompt": "Name a type of non-prescription drug",
+    "pack": "science",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 29,
+      "rare": 34,
+      "deepcut": 21,
+      "krillion": 1
+    },
+    "scope": "Over-the-counter (OTC) non-prescription medications and active ingredients",
+    "flare": "submitted by seevi3ion"
   },
   {
     "file": "krillion-io-2026-12-22-07.json",
@@ -837,21 +933,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-metal-band.json",
-    "prompt": "Name a metal band",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "user submitted"
-  },
-  {
     "file": "auto-staged-name-a-moon-in-the-solar-system.json",
     "prompt": "Name a moon in the Solar System.",
     "pack": "science",
@@ -864,21 +945,6 @@
       "deepcut": 0,
       "krillion": 0
     }
-  },
-  {
-    "file": "auto-staged-name-a-music-genre.json",
-    "prompt": "Name a music genre",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "user submitted"
   },
   {
     "file": "auto-staged-name-a-musical-film.json",
@@ -1215,21 +1281,6 @@
       "deepcut": 0,
       "krillion": 0
     }
-  },
-  {
-    "file": "auto-staged-name-a-type-of-non-prescription-drug.json",
-    "prompt": "Name a type of non prescription drug",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "user submitted"
   },
   {
     "file": "auto-staged-name-a-ufc-or-mma-fighter.json",
