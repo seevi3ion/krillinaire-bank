@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-28T10:44:57Z",
+    "type": "ownerQaFlagMetadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/118-v11-expansion-118.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name an animal that lays eggs.",
+        "reviewedBytesSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789"
+      },
+      {
+        "file": "source/questions/176-v11-expansion-176.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a type of rock.",
+        "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 110,
+      "HIGH": 66,
+      "CRITICAL": 3
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 521,
+        "rejected": 1727,
+        "unresolved": 6721
+      },
+      "aliases": {
+        "supported": 43,
+        "rejected": 0,
+        "unresolved": 1
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-28T10:35:08Z",
     "processed": 15,
     "autoPushedDev": 0,

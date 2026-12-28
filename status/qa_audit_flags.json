@@ -5065,13 +5065,17 @@
         "Invalid question pack 'daily' under the bank authoring rules.",
         "“Rock” could mean geology or music. The pool includes musical entities without an explicit music meaning in the prompt.",
         "The geology draft overlaps the geological reading of the published rock prompt.",
-        "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres."
+        "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres.",
+        "Under the geological reading, the audit found zero supported, 1,600 confirmed out of scope and 6,664 unresolved of 8,264 answers. All 25 Plankton and four Krillion are performers, a music heading or release titles, outside either the geology or music-genre reading. Both tier counts fit their bands."
       ],
       "sampleBadAnswers": [
         "Michael Jackson",
-        "Good Apollo, I'm Burning Star IV, Volume One: From Fear Through the Eyes of Madness"
+        "Good Apollo, I'm Burning Star IV, Volume One: From Fear Through the Eyes of Madness",
+        "Chris Jericho",
+        "Jeff Hardy",
+        "Bob Dylan"
       ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose a geology or music-genre prompt with a reference-backed pool. Choose the canonical question with the owner or document distinct eligible answer sets. Request owner review of the whole published pool before any authorized repair.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose a geology or music-genre prompt with a reference-backed pool. Choose the canonical question with the owner or document distinct eligible answer sets. Request owner review of the whole published pool before any authorized repair. Have the owner choose a single player-visible meaning and commission a source-verified, reranked answer pool before any authorized repair.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5113,6 +5117,24 @@
             "https://rockhall.com/inductees/michael-jackson/",
             "https://pubs.usgs.gov/gip/collect1/collectgip.html"
           ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Under the geological reading, the audit found zero supported, 1,600 confirmed out of scope and 6,664 unresolved of 8,264 answers. All 25 Plankton and four Krillion are performers, a music heading or release titles, outside either the geology or music-genre reading. Both tier counts fit their bands.",
+          "action": "Have the owner choose a single player-visible meaning and commission a source-verified, reranked answer pool before any authorized repair.",
+          "samples": [
+            "Michael Jackson",
+            "Chris Jericho",
+            "Jeff Hardy",
+            "Bob Dylan"
+          ],
+          "sources": [
+            "https://webapps.bgs.ac.uk/data/vocabularies/dictionary.cfm?name=DIC_ROCK_ALL",
+            "https://rockhall.com/inductees/",
+            "https://www.wwe.com/superstars/jeff-hardy",
+            "https://musicbrainz.org/genres"
+          ]
         }
       ],
       "relatedFiles": [
@@ -5120,8 +5142,26 @@
       ],
       "sources": [
         "https://pubs.usgs.gov/gip/collect1/collectgip.html",
-        "https://rockhall.com/inductees/michael-jackson/"
-      ]
+        "https://rockhall.com/inductees/michael-jackson/",
+        "https://webapps.bgs.ac.uk/data/vocabularies/dictionary.cfm?name=DIC_ROCK_ALL",
+        "https://rockhall.com/inductees/",
+        "https://www.wwe.com/superstars/jeff-hardy",
+        "https://musicbrainz.org/genres"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6",
+        "decisionLedgerSha256": "045ed58b52b4a7d90e086fef99c45cd0ab398a287ca9e5c088a7d51c19a1bfc8",
+        "canonical": {
+          "supported": 0,
+          "rejected": 1600,
+          "unresolved": 6664
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
     },
     {
       "stage": "prod",
@@ -8087,6 +8127,88 @@
           "samples": []
         }
       ]
+    },
+    {
+      "stage": "dev",
+      "file": "source/dev/questions/118-v11-expansion-118.json",
+      "prompt": "Name an animal that lays eggs.",
+      "severity": "CRITICAL",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "An independent source check found 127 of 180 names outside the prompt, zero supported and 53 unresolved. Confirmed failures include comic characters, comic titles and a human voice actor.",
+        "Three of the four Plankton answers and the sole Krillion are confirmed out of scope. The fourth Plankton title remains unresolved. The stored tier counts fit the count bands."
+      ],
+      "sampleBadAnswers": [
+        "Krazy Kat",
+        "Peanuts",
+        "Howard the Duck",
+        "Danny Webb"
+      ],
+      "recommendedAction": "Hold for owner review before promotion. Replace the pool with sourced oviparous animal kinds, recheck aliases, and assign practical tiers from eligible answers.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "CRITICAL",
+          "issue": "An independent source check found 127 of 180 names outside the prompt, zero supported and 53 unresolved. Confirmed failures include comic characters, comic titles and a human voice actor.",
+          "action": "Hold for owner review before promotion. Replace the pool with sourced oviparous animal kinds, recheck aliases, and assign practical tiers from eligible answers.",
+          "samples": [
+            "Krazy Kat",
+            "Peanuts",
+            "Howard the Duck",
+            "Danny Webb"
+          ],
+          "sources": [
+            "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
+            "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
+            "https://www.smallpressexpo.com/about-the-ignatz-awards/",
+            "https://libwww.freelibrary.org/blog/post/3554",
+            "https://www.warnercompanion.com/eowbcc-w.html"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Three of the four Plankton answers and the sole Krillion are confirmed out of scope. The fourth Plankton title remains unresolved. The stored tier counts fit the count bands.",
+          "action": "Reassess the household and ultra-rare answers after correcting eligibility.",
+          "samples": [
+            "Krazy Kat",
+            "Peanuts",
+            "Howard the Duck",
+            "Danny Webb"
+          ],
+          "sources": [
+            "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
+            "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
+            "https://www.smallpressexpo.com/about-the-ignatz-awards/",
+            "https://libwww.freelibrary.org/blog/post/3554",
+            "https://www.warnercompanion.com/eowbcc-w.html"
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
+        "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
+        "https://www.smallpressexpo.com/about-the-ignatz-awards/",
+        "https://libwww.freelibrary.org/blog/post/3554",
+        "https://www.warnercompanion.com/eowbcc-w.html"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789",
+        "decisionLedgerSha256": "2a3cce5fbfec450800ff9fc5beb4a5d153ae55c9e03058ad3d6bc6a6ae773f32",
+        "canonical": {
+          "supported": 0,
+          "rejected": 127,
+          "unresolved": 53
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      }
     }
   ],
   "questions": [
@@ -22657,6 +22779,104 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "aa26c3ece7c8559d94a295747dd6ff2bd2ea4fd7",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 521,
+          "rejected": 1727,
+          "unresolved": 6721
+        },
+        "aliases": {
+          "supported": 43,
+          "rejected": 0,
+          "unresolved": 1
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/118-v11-expansion-118.json",
+          "stage": "dev",
+          "prompt": "Name an animal that lays eggs.",
+          "reviewedBytesSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789",
+          "decisionLedgerSha256": "2a3cce5fbfec450800ff9fc5beb4a5d153ae55c9e03058ad3d6bc6a6ae773f32",
+          "note": "127 stored labels are demonstrably out of scope, including Krazy Kat, Peanuts, Howard the Duck and the sole Krillion, actor Danny Webb. The four Plankton and one Krillion fit the numerical bands. The fourth Plankton and other unverified labels remain unresolved. No real animal kind was independently verified from the checked answer evidence.",
+          "sources": [
+            "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
+            "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
+            "https://www.smallpressexpo.com/about-the-ignatz-awards/",
+            "https://libwww.freelibrary.org/blog/post/3554",
+            "https://www.warnercompanion.com/eowbcc-w.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 0,
+            "rejected": 127,
+            "unresolved": 53
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-figure-from-greek-mythology.json",
+          "stage": "dev",
+          "prompt": "Name a figure from Greek mythology.",
+          "reviewedBytesSha256": "f3f07c9ed6c4493e3e0b8fa21e0248e5b05323cbe84c4dbcefea26cdfdab0d26",
+          "decisionLedgerSha256": "f24e6de6acb3a3a80dd6557e9cf5110cc154b2fb286c1de1c5f7def32ebf2719",
+          "note": "Sources verify 521 named figures and 43 aliases; four canonical forms and the Melanion alias remain unresolved. Deliberate disambiguation is needed for uses of Argus, Aegle, Electra, Aeolus and Lynceus. Top-tier names are supported and their counts fit the bands. Their ordering has not been cleared.",
+          "sources": [
+            "https://www.theoi.com/Library.html",
+            "https://www.theoi.com/Text/Apollodorus3.html",
+            "https://www.theoi.com/Text/ApolloniusRhodius1.html",
+            "https://www.theoi.com/Titan/Hesperides.html",
+            "https://www.theoi.com/Heroine/Danae.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 521,
+            "rejected": 0,
+            "unresolved": 4
+          },
+          "aliases": {
+            "supported": 43,
+            "rejected": 0,
+            "unresolved": 1
+          }
+        },
+        {
+          "file": "source/questions/176-v11-expansion-176.json",
+          "stage": "prod",
+          "prompt": "Name a type of rock.",
+          "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6",
+          "decisionLedgerSha256": "045ed58b52b4a7d90e086fef99c45cd0ab398a287ca9e5c088a7d51c19a1bfc8",
+          "note": "1,600 named people, releases and list or timeline entries are confirmed outside the prompt, including all 25 Plankton and all four Krillion. The tier counts themselves fit the applicable bands. Music genre strings and unverified geological candidates remain unresolved pending scope. Legacy pack and overlap with the separate blank igneous/sedimentary question remain separate issues.",
+          "sources": [
+            "https://webapps.bgs.ac.uk/data/vocabularies/dictionary.cfm?name=DIC_ROCK_ALL",
+            "https://rockhall.com/inductees/",
+            "https://www.wwe.com/superstars/jeff-hardy",
+            "https://musicbrainz.org/genres"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 0,
+            "rejected": 1600,
+            "unresolved": 6664
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -23215,16 +23435,16 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 178,
+    "activeFlaggedQuestions": 179,
     "activeFlagsBySeverity": {
       "MEDIUM": 110,
       "HIGH": 66,
-      "CRITICAL": 2
+      "CRITICAL": 3
     },
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
-      "dev": 50,
+      "dev": 51,
       "prod": 62
     },
     "retiredRankingDocumentationReasons": 84,
@@ -23241,6 +23461,18 @@
         "severity": "HIGH",
         "previewPrompt": "Name a town or city in Australia.",
         "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd"
+      },
+      {
+        "file": "source/dev/questions/118-v11-expansion-118.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name an animal that lays eggs.",
+        "reviewedBytesSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789"
+      },
+      {
+        "file": "source/questions/176-v11-expansion-176.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a type of rock.",
+        "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

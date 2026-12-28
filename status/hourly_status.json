@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T10:35:08Z",
+  "updatedAt": "2026-12-28T10:44:57Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -513,14 +513,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 11944,
-        "rejected": 184,
-        "unresolved": 8239
+        "supported": 521,
+        "rejected": 1727,
+        "unresolved": 6721
       },
       "aliases": {
-        "supported": 24404,
-        "rejected": 29,
-        "unresolved": 1245
+        "supported": 43,
+        "rejected": 0,
+        "unresolved": 1
       },
       "fullyQaCleared": 0
     },
@@ -528,16 +528,16 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 178,
+      "activeFlaggedQuestions": 179,
       "activeFlagsBySeverity": {
         "MEDIUM": 110,
         "HIGH": 66,
-        "CRITICAL": 2
+        "CRITICAL": 3
       },
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
-        "dev": 50,
+        "dev": 51,
         "prod": 62
       },
       "retiredRankingDocumentationReasons": 84,
@@ -554,6 +554,18 @@
           "severity": "HIGH",
           "previewPrompt": "Name a town or city in Australia.",
           "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd"
+        },
+        {
+          "file": "source/dev/questions/118-v11-expansion-118.json",
+          "severity": "CRITICAL",
+          "previewPrompt": "Name an animal that lays eggs.",
+          "reviewedBytesSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789"
+        },
+        {
+          "file": "source/questions/176-v11-expansion-176.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a type of rock.",
+          "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -585,6 +597,8 @@
     "Gameplay holds for NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98 reflect real adjacent players, teams or places receiving credit or ordinary intended qualifications failing.",
     "Exoplanets 458b8fc6, AFI musical ballot 1b72a906, Simpsons dd234ff0, shrimp e2cd6fd6 and spy films 55f62a1f have outstanding exact scoring holds. Novel, Italy, Canada, mountain, south-of-equator, palace, dinosaur and sports-movie draft holds remain zero-answer.",
     "Additional exact holds include salad 16195166 (real condiment names receive salad credit), valley fceb4cd0 (one outside physical scope and real owner errors), hard candy 686f1e70 (Chakki receives Chikki credit), and pop album cf9b3a02, other targeted exact corrections pending independent review. Star Wars, jazz and mountain range preflights left their empty drafts intact.",
-    "Targeted Staging repairs and baseline factual audits are tracked separately from independently verified Checking and Dev questions."
+    "Targeted Staging repairs and baseline factual audits are tracked separately from independently verified Checking and Dev questions.",
+    "Protected Dev egg-laying animal roster needs owner review before promotion. 127 of 180 labels are confirmed outside scope, including three Plankton and the sole Krillion.",
+    "Protected Prod rock roster needs an owner scope decision. Geological review confirms 1,600 outside its scope, including every Plankton and Krillion. 6,664 labels remain unresolved."
   ]
 }
