@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-28T06:11:59Z",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+        "prompt": "Name a famous female chef",
+        "pack": "food",
+        "before": 257,
+        "after": 256,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Removed one out-of-scope chef entry, Coco Reinarhz, per the official chef biography and corroborating public profile. The remaining chef, restaurateur and author scope, membership, and familiarity tiers remain under review.",
+        "sources": [
+          "https://epicurerestaurant.co.za/index.php/about",
+          "https://mg.co.za/friday/2025-06-26-tasting-the-continent-a-pan-african-journey-at-epicure/"
+        ],
+        "beforeSha256": "13094ee4e63a50cafc6e9764d60e545868ea1cfc172289e3a8a92723763a1fc4",
+        "reviewedBytesSha256": "6b4265098f88a6b6d901da449efd1de0ca1c6ced7829cd4aef6f5120e99a65f9",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      }
+    ],
+    "publicationKind": "baseline scoped repair follow-on",
+    "independentlyVerified": 0,
+    "rawPopulatedChecking": 50,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T05:50:59Z",
     "processed": 15,
     "autoPushedDev": 0,

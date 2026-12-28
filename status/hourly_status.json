@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T05:50:59Z",
+  "updatedAt": "2026-12-28T06:11:59Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T06:11:59Z",
+      "batchSize": 1,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T05:50:59Z",
       "batchSize": 15,
@@ -380,6 +387,12 @@
         "unresolved": 18
       },
       "fullyQaCleared": 0
+    },
+    "latestScopedRepairFollowOn": {
+      "scopedRepairsVerified": 1,
+      "cumulativeFollowOnScopedRepairs": 19,
+      "fullyQaCleared": 0,
+      "baselineFlagTotal": 205
     }
   },
   "activeBlockers": [

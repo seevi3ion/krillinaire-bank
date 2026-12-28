@@ -2870,6 +2870,15 @@
           "action": "Keep an explicit chef predicate or revise the prompt before evaluating the broader pool.",
           "samples": []
         }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T06:11:59Z",
+          "severity": "HIGH",
+          "afterSha256": "6b4265098f88a6b6d901da449efd1de0ca1c6ced7829cd4aef6f5120e99a65f9",
+          "change": "Removed one out-of-scope chef entry, Coco Reinarhz, per the official chef biography and corroborating public profile. The remaining chef, restaurateur and author scope, membership, and familiarity tiers remain under review.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -23230,6 +23239,31 @@
           "writer": "krillionaire-14",
           "independentlyQaCleared": false,
           "previousPack": "general"
+        }
+      ],
+      "fullyQaCleared": 0
+    },
+    {
+      "timestamp": "2026-12-28T06:11:59Z",
+      "base": "5c8894aac20ab91b1e2ecd1e2276c485f2af349f",
+      "repairs": [
+        {
+          "file": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+          "prompt": "Name a famous female chef",
+          "pack": "food",
+          "before": 257,
+          "after": 256,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Removed one out-of-scope chef entry, Coco Reinarhz, per the official chef biography and corroborating public profile. The remaining chef, restaurateur and author scope, membership, and familiarity tiers remain under review.",
+          "sources": [
+            "https://epicurerestaurant.co.za/index.php/about",
+            "https://mg.co.za/friday/2025-06-26-tasting-the-continent-a-pan-african-journey-at-epicure/"
+          ],
+          "beforeSha256": "13094ee4e63a50cafc6e9764d60e545868ea1cfc172289e3a8a92723763a1fc4",
+          "reviewedBytesSha256": "6b4265098f88a6b6d901da449efd1de0ca1c6ced7829cd4aef6f5120e99a65f9",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
         }
       ],
       "fullyQaCleared": 0
