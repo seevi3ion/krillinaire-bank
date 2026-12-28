@@ -1,11 +1,362 @@
 {
   "id": "v11-vetted-026-olympic-sport",
-  "prompt": "Name an Olympic sport.",
+  "prompt": "Name a sport on the Summer or Winter Olympic medal programme through 2026, using the IOC's sport categories.",
   "pack": "sports",
   "themeId": "sports",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
-  "limitedScopeAtLimit": false,
-  "answers": []
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Football",
+      "aliases": [
+        "Soccer",
+        "Association football"
+      ],
+      "source": "https://digital.la84.org/digital/api/collection/p17103coll16/id/50/download#page=16",
+      "tier": "plankton"
+    },
+    {
+      "text": "Athletics",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/AT",
+      "tier": "plankton"
+    },
+    {
+      "text": "Basketball",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/BK",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aquatics",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/AQ",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gymnastics",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/GY",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Boxing",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/BX",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tennis",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/TE",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cycling",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/CY",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/VB",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Skiing",
+      "aliases": [
+        "Ski and Snowboard"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Olympic_sports#Current_and_discontinued_winter_program",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Golf",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/GO",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ice Hockey",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/IH",
+      "tier": "schooler"
+    },
+    {
+      "text": "Table Tennis",
+      "aliases": [
+        "Ping-pong"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Table_tennis",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wrestling",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/WR",
+      "tier": "schooler"
+    },
+    {
+      "text": "Badminton",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/BD",
+      "tier": "schooler"
+    },
+    {
+      "text": "Judo",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/JU",
+      "tier": "schooler"
+    },
+    {
+      "text": "Skating",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/SK",
+      "tier": "schooler"
+    },
+    {
+      "text": "Archery",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/AR",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baseball and Softball",
+      "aliases": [
+        "Baseball/Softball"
+      ],
+      "source": "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Games/Summer-Games/Games-Tokyo-2020-Olympic-Games/Programme-Tokyo-2020-EN.pdf#page=2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fencing",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/FE",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rugby",
+      "aliases": [
+        "Rugby union"
+      ],
+      "source": "https://www.olympics.com/ioc/news/new-sports-take-a-bow",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rowing",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/RO",
+      "tier": "schooler"
+    },
+    {
+      "text": "Weightlifting",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/WL",
+      "tier": "schooler"
+    },
+    {
+      "text": "Surfing",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/SF",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hockey",
+      "aliases": [
+        "Field hockey"
+      ],
+      "source": "https://digital.la84.org/digital/api/collection/p17103coll16/id/50/download#page=32",
+      "tier": "rare"
+    },
+    {
+      "text": "Shooting",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/SH",
+      "tier": "rare"
+    },
+    {
+      "text": "Skateboarding",
+      "aliases": [],
+      "source": "https://www.olympics.com/ioc/news/paris-2024-record-breaking-olympic-games-on-and-off-the-field?displayAsWebViewlight=true",
+      "tier": "rare"
+    },
+    {
+      "text": "Taekwondo",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/TK",
+      "tier": "rare"
+    },
+    {
+      "text": "Handball",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/HB",
+      "tier": "rare"
+    },
+    {
+      "text": "Equestrian",
+      "aliases": [
+        "Equestrian sports"
+      ],
+      "source": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-programme-of-the-Games-of-the-Olympiad.pdf#page=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Karate",
+      "aliases": [],
+      "source": "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Games/Summer-Games/Games-Tokyo-2020-Olympic-Games/Programme-Tokyo-2020-EN.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Sailing",
+      "aliases": [
+        "Yachting"
+      ],
+      "source": "https://www.olympics.com/ioc/news/new-sports-take-a-bow",
+      "tier": "rare"
+    },
+    {
+      "text": "Cricket",
+      "aliases": [],
+      "source": "https://www.olympics.com/ioc/news/new-sports-take-a-bow",
+      "tier": "rare"
+    },
+    {
+      "text": "Canoeing",
+      "aliases": [
+        "Canoe",
+        "Canoe-kayak"
+      ],
+      "source": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-programme-of-the-Games-of-the-Olympiad.pdf#page=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Triathlon",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/TR",
+      "tier": "rare"
+    },
+    {
+      "text": "Curling",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/CU",
+      "tier": "rare"
+    },
+    {
+      "text": "Bobsleigh",
+      "aliases": [
+        "Bobsled"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bobsleigh",
+      "tier": "rare"
+    },
+    {
+      "text": "Sport Climbing",
+      "aliases": [],
+      "source": "https://www.olympics.com/ioc/news/paris-2024-record-breaking-olympic-games-on-and-off-the-field?displayAsWebViewlight=true",
+      "tier": "rare"
+    },
+    {
+      "text": "Breaking",
+      "aliases": [
+        "Breakdancing"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Breaking_at_the_2024_Summer_Olympics",
+      "tier": "rare"
+    },
+    {
+      "text": "Modern Pentathlon",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/MP",
+      "tier": "rare"
+    },
+    {
+      "text": "Lacrosse",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sports/LAX",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Polo",
+      "aliases": [],
+      "source": "https://www.olympics.com/ioc/news/new-sports-take-a-bow",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Biathlon",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/BT",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Luge",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sport_groups/LG",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tug of War",
+      "aliases": [],
+      "source": "https://www.olympics.com/ioc/news/new-sports-take-a-bow",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ski Mountaineering",
+      "aliases": [
+        "Skimo"
+      ],
+      "source": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf#page=11",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Croquet",
+      "aliases": [],
+      "source": "https://www.olympics.com/ioc/news/new-sports-take-a-bow",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Basque Pelota",
+      "aliases": [
+        "Pelota vasca"
+      ],
+      "source": "https://apnews.com/article/9166fff5bbb008d9bc959a0e9efbaaf8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Motorboating",
+      "aliases": [
+        "Water motorsports",
+        "Powerboating"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Water_motorsports_at_the_1908_Summer_Olympics",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jeu de Paume",
+      "aliases": [
+        "Real tennis",
+        "Court tennis"
+      ],
+      "source": "https://www.olympedia.org/editions/5/sports/JDP",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rackets",
+      "aliases": [
+        "Racquets"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rackets_at_the_1908_Summer_Olympics",
+      "tier": "krillion"
+    },
+    {
+      "text": "Roque",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sports/ROQ",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Complete sport-level cohort for the official sporting medal programmes of the completed modern Summer and Winter Olympic Games through Milano Cortina 2026. Includes historical medal sports. Uses IOC sport groups through 2026, including the combined baseball and softball category and the umbrella groups for aquatics, skating, skiing and bobsleigh. Disciplines, demonstrations, honorary or arts awards and future programmes are outside this cohort.",
+  "totalDistinct": 52
 }

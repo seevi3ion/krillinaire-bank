@@ -1,7 +1,292 @@
 {
-  "prompt": "Name a cathedral or basilica.",
+  "prompt": "Name a Church of England cathedral in England.",
   "pack": "history",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All 42 current Church of England cathedrals in England, matched to the national Church of England roster and the Association of English Cathedrals’ full members.",
+  "totalDistinct": 42,
+  "answers": [
+    {
+      "text": "St Paul's Cathedral",
+      "aliases": [
+        "St Paul's",
+        "St Paul's Cathedral, London"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/st-pauls-cathedral/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Canterbury Cathedral",
+      "aliases": [
+        "Cathedral and Metropolitical Church of Christ, Canterbury"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/canterbury-cathedral/",
+      "tier": "plankton"
+    },
+    {
+      "text": "York Minster",
+      "aliases": [
+        "York Cathedral",
+        "Cathedral and Metropolitical Church of St Peter in York"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/york-minster/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Durham Cathedral",
+      "aliases": [
+        "Cathedral Church of Christ, Blessed Mary the Virgin and St Cuthbert of Durham"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/durham-cathedral/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Salisbury Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/salisbury-cathedral/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lincoln Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/lincoln-cathedral/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Winchester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/winchester-cathedral/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Liverpool Cathedral",
+      "aliases": [
+        "Liverpool Anglican Cathedral"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/liverpool-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ely Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/ely-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wells Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/wells-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gloucester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/gloucester-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Exeter Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/exeter-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Southwark Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/southwark-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Coventry Cathedral",
+      "aliases": [
+        "Cathedral of St Michael, Coventry"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/coventry-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "St Albans Cathedral",
+      "aliases": [
+        "St Albans Abbey",
+        "Cathedral and Abbey Church of St Alban"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/st-albans-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rochester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/rochester-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Peterborough Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/peterborough-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Worcester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/worcester-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lichfield Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/lichfield-cathedral/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chichester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/chichester-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Norwich Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/norwich-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Carlisle Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/carlisle-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Chester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/chester-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bristol Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/bristol-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Hereford Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/hereford-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Leicester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/leicester-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Christ Church Cathedral (Oxford)",
+      "aliases": [
+        "Oxford Cathedral"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/christ-church-cathedral-oxford/",
+      "tier": "rare"
+    },
+    {
+      "text": "Truro Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/truro-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Manchester Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/manchester-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Derby Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/derby-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Birmingham Cathedral",
+      "aliases": [
+        "St Philip's Cathedral",
+        "St Philip's Cathedral, Birmingham"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/birmingham-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Newcastle Cathedral",
+      "aliases": [
+        "Cathedral Church of St Nicholas Newcastle upon Tyne",
+        "Cathedral of St Nicholas, Newcastle upon Tyne"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/newcastle-cathedral/",
+      "tier": "rare"
+    },
+    {
+      "text": "Chelmsford Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/chelmsford-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ripon Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/ripon-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "St Edmundsbury Cathedral",
+      "aliases": [
+        "St Edmunds Cathedral"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/st-edmundsbury-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wakefield Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/wakefield-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bradford Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/bradford-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sheffield Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/sheffield-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Guildford Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/guildford-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Southwell Minster",
+      "aliases": [
+        "Southwell Cathedral"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/southwell-minster/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Portsmouth Cathedral",
+      "aliases": [
+        "Cathedral of the Sea"
+      ],
+      "source": "https://englishcathedrals.co.uk/cathedral/portsmouth-cathedral/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blackburn Cathedral",
+      "aliases": [],
+      "source": "https://englishcathedrals.co.uk/cathedral/blackburn-cathedral/",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

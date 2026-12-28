@@ -253,6 +253,23 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "remake-unesco-world-heritage-site.json",
+    "prompt": "Name a UNESCO World Heritage Site listed as of December 28, 2026.",
+    "pack": "geography",
+    "totalDistinct": 1273,
+    "tierCounts": {
+      "plankton": 13,
+      "tooclever": 177,
+      "schooler": 377,
+      "rare": 427,
+      "deepcut": 276,
+      "krillion": 3
+    },
+    "scope": "All 1,273 properties on the official UNESCO World Heritage List on December 28, 2026, through the 2026 inscription year. Each UNESCO property ID counts once, including transnational properties. The list includes properties in danger. Delisted properties are excluded.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-16-07.json",
     "prompt": "Name a sport whose main competitive format is one-on-one",
     "pack": "sports",
@@ -268,6 +285,23 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-volcano.json",
+    "prompt": "Name a volcano listed in the Smithsonian’s Holocene catalog.",
+    "pack": "geography",
+    "totalDistinct": 1206,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 167,
+      "schooler": 359,
+      "rare": 407,
+      "deepcut": 263,
+      "krillion": 3
+    },
+    "scope": "All 1,206 volcano identities in the Smithsonian Global Volcanism Program Holocene Volcano List, Volcanoes of the World v5.4.2. The Holocene catalog covers approximately the last 12,000 years and scores one answer per Smithsonian volcano number.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "krillion-io-2026-12-20-06.json",
@@ -367,6 +401,21 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "auto-staged-name-a-seaport-or-harbor.json",
+    "prompt": "Name a seaport or harbor.",
+    "pack": "geography",
+    "totalDistinct": 764,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 106,
+      "schooler": 225,
+      "rare": 257,
+      "deepcut": 166,
+      "krillion": 3
+    },
+    "scope": "Named seaports and harbors, with coverage focused on ocean-access ports and documented harbors."
   },
   {
     "file": "krillion-io-2026-12-27-02.json",
@@ -517,6 +566,21 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-pixar-character.json",
+    "prompt": "Name a Pixar character.",
+    "pack": "cinema",
+    "totalDistinct": 496,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 69,
+      "schooler": 146,
+      "rare": 166,
+      "deepcut": 107,
+      "krillion": 3
+    },
+    "scope": "Individually named fictional characters credited or identified in released Pixar films, shorts and scripted series. Includes human and non-human characters and distinct individuals across a franchise."
+  },
+  {
     "file": "approved-nhl-ice-hockey-player-3885.json",
     "prompt": "Name an NHL ice hockey player.",
     "pack": "sports",
@@ -546,6 +610,51 @@
       "krillion": 2
     },
     "scope": "Films from any country with a documented release year from 1980 through 1989, inclusive. Coverage is representative."
+  },
+  {
+    "file": "auto-staged-name-a-2000s-movie.json",
+    "prompt": "Name a 2000s movie.",
+    "pack": "cinema",
+    "totalDistinct": 420,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 58,
+      "schooler": 124,
+      "rare": 140,
+      "deepcut": 91,
+      "krillion": 2
+    },
+    "scope": "Films from any country with a documented release year from 2000 through 2009, inclusive. Coverage is representative."
+  },
+  {
+    "file": "auto-staged-name-a-2010s-movie.json",
+    "prompt": "Name a 2010s movie.",
+    "pack": "cinema",
+    "totalDistinct": 420,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 58,
+      "schooler": 124,
+      "rare": 140,
+      "deepcut": 91,
+      "krillion": 2
+    },
+    "scope": "Films from any country with a documented release year from 2010 through 2019, inclusive. Coverage is representative."
+  },
+  {
+    "file": "auto-staged-name-a-2020s-movie.json",
+    "prompt": "Name a 2020s movie.",
+    "pack": "cinema",
+    "totalDistinct": 420,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 58,
+      "schooler": 124,
+      "rare": 140,
+      "deepcut": 91,
+      "krillion": 2
+    },
+    "scope": "Films from any country with a documented first public release from January 1, 2020 through December 28, 2026, inclusive. Festival screenings, theatrical releases and streaming premieres count. Coverage is representative."
   },
   {
     "file": "user-sub-band-formed-before-2000.json",
@@ -628,6 +737,21 @@
     "flare": "submitted by Paul Hale"
   },
   {
+    "file": "auto-staged-name-a-studio-ghibli-character.json",
+    "prompt": "Name a Studio Ghibli character.",
+    "pack": "cinema",
+    "totalDistinct": 244,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 33,
+      "schooler": 71,
+      "rare": 80,
+      "deepcut": 52,
+      "krillion": 2
+    },
+    "scope": "Named on-screen characters in released Studio Ghibli films and shorts and in credited Studio Ghibli television collaborations, including Ronja, the Robber’s Daughter. Fictionalized screen portrayals of real people qualify. Includes Nausicaä of the Valley of the Wind as listed in Studio Ghibli’s official film catalog."
+  },
+  {
     "file": "user-sub-festival-food.json",
     "prompt": "Name a food that is usually eaten during a festival",
     "pack": "food",
@@ -675,6 +799,21 @@
     "flare": "submitted by elirobmce14"
   },
   {
+    "file": "auto-staged-name-a-spongebob-character.json",
+    "prompt": "Name a SpongeBob character.",
+    "pack": "cinema",
+    "totalDistinct": 233,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 32,
+      "schooler": 69,
+      "rare": 75,
+      "deepcut": 49,
+      "krillion": 2
+    },
+    "scope": "Individually named fictional characters of the SpongeBob SquarePants franchise, covering the original series, animated films, spin-offs and documented originals from licensed franchise stories and games."
+  },
+  {
     "file": "auto-staged-name-a-metal-band.json",
     "prompt": "Name a metal band",
     "pack": "music",
@@ -704,6 +843,39 @@
       "krillion": 2
     },
     "scope": "Open coverage of commonly eaten fruits around the world, including familiar culinary fruits and edible fruits also used as vegetables."
+  },
+  {
+    "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
+    "prompt": "Name a player who reached a men's or women's Grand Slam singles final in the Open Era through 2026.",
+    "pack": "sports",
+    "totalDistinct": 223,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 30,
+      "schooler": 65,
+      "rare": 73,
+      "deepcut": 48,
+      "krillion": 2
+    },
+    "scope": "All distinct finalists in the men's and women's singles main draws at the Australian Open, Roland-Garros, Wimbledon and the US Open through 2026. The Open Era starts with Roland-Garros, Wimbledon and the US Open in 1968 and the Australian Open in 1969. Both 1977 Australian Opens count. The 1986 Australian Open and 2020 Wimbledon were not held.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-type-of-pastry-or-cake-9474.json",
+    "prompt": "Name a type of pastry or cake.",
+    "pack": "food",
+    "totalDistinct": 219,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 31,
+      "schooler": 65,
+      "rare": 72,
+      "deepcut": 44,
+      "krillion": 2
+    },
+    "scope": "Named cakes and pastry types, including distinct filled, laminated, and savory pastries. Established named varieties may score separately from their parent type. Spekkoek and lapis legit share one answer for the fine-layer baked cake.",
+    "flare": "approved idea"
   },
   {
     "file": "krillion-io-2026-12-16-04.json",
@@ -820,6 +992,23 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "remake-disney-animated-movie.json",
+    "prompt": "Name a film released by December 28, 2026, from the official Walt Disney Animation Studios or Pixar feature catalog.",
+    "pack": "cinema",
+    "totalDistinct": 96,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 28,
+      "rare": 31,
+      "deepcut": 20,
+      "krillion": 2
+    },
+    "scope": "The 96 distinct released feature films in the official Walt Disney Animation Studios or Pixar Animation Studios catalogs through December 28, 2026. Cataloged package films each count as one feature. Individual segments, shorts, double-feature reissues and films outside these two catalogs are excluded.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-looney-tunes-character.json",
     "prompt": "Name a Looney Tunes character.",
     "pack": "cinema",
@@ -886,6 +1075,23 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "remake-mobile-phone-model.json",
+    "prompt": "Name an iPhone model listed in Apple's iPhone model identification guide as of December 28, 2026.",
+    "pack": "brands",
+    "totalDistinct": 55,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 16,
+      "rare": 18,
+      "deepcut": 11,
+      "krillion": 1
+    },
+    "scope": "One answer per distinct retail model in Apple's U.S. Identify your iPhone model guide, published December 3, 2026 and captured December 28, 2026. Storage, colors, carriers and regional device numbers are variants. Use the full model label and specify the generation or release year for iPhone SE. The original iPhone is the 2007 first-generation model.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-african-country.json",
     "prompt": "Name an African country that is a UN member state.",
     "pack": "geography",
@@ -903,6 +1109,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "v11-vetted-026-olympic-sport.json",
+    "prompt": "Name a sport on the Summer or Winter Olympic medal programme through 2026, using the IOC's sport categories.",
+    "pack": "sports",
+    "totalDistinct": 52,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 14,
+      "rare": 16,
+      "deepcut": 10,
+      "krillion": 2
+    },
+    "scope": "Complete sport-level cohort for the official sporting medal programmes of the completed modern Summer and Winter Olympic Games through Milano Cortina 2026. Includes historical medal sports. Uses IOC sport groups through 2026, including the combined baseball and softball category and the umbrella groups for aquatics, skating, skiing and bobsleigh. Disciplines, demonstrations, honorary or arts awards and future programmes are outside this cohort.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-003-european-country.json",
     "prompt": "Name a sovereign country in the UN’s Europe region.",
     "pack": "geography",
@@ -916,6 +1138,22 @@
       "krillion": 1
     },
     "scope": "The 43 United Nations member states and the Holy See (Vatican City) classified in Europe by UN M49.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-cathedral-or-basilica.json",
+    "prompt": "Name a Church of England cathedral in England.",
+    "pack": "history",
+    "totalDistinct": 42,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 12,
+      "rare": 13,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "All 42 current Church of England cathedrals in England, matched to the national Church of England roster and the Association of English Cathedrals’ full members.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1074,21 +1312,6 @@
     "flare": "approved idea"
   },
   {
-    "file": "approved-type-of-pastry-or-cake-9474.json",
-    "prompt": "Name a type of pastry or cake.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
     "file": "approved-webcomic-5864.json",
     "prompt": "Name a webcomic.",
     "pack": "words",
@@ -1107,62 +1330,6 @@
     "file": "auto-staged-name-a-1990s-movie.json",
     "prompt": "Name a 1990s movie.",
     "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-2000s-movie.json",
-    "prompt": "Name a 2000s movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-2010s-movie.json",
-    "prompt": "Name a 2010s movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-2020s-movie.json",
-    "prompt": "Name a 2020s movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-cathedral-or-basilica.json",
-    "prompt": "Name a cathedral or basilica.",
-    "pack": "history",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1314,20 +1481,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-pixar-character.json",
-    "prompt": "Name a Pixar character.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-playstation-2-game.json",
     "prompt": "Name a PlayStation 2 game.",
     "pack": "gaming",
@@ -1345,20 +1498,6 @@
     "file": "auto-staged-name-a-playstation-4-game.json",
     "prompt": "Name a PlayStation 4 game.",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-seaport-or-harbor.json",
-    "prompt": "Name a seaport or harbor.",
-    "pack": "geography",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1426,20 +1565,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-spongebob-character.json",
-    "prompt": "Name a SpongeBob character.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-sports-movie.json",
     "prompt": "Name a sports movie.",
     "pack": "cinema",
@@ -1456,20 +1581,6 @@
   {
     "file": "auto-staged-name-a-spy-movie.json",
     "prompt": "Name a spy movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-studio-ghibli-character.json",
-    "prompt": "Name a Studio Ghibli character.",
     "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
@@ -1890,21 +2001,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-disney-animated-movie.json",
-    "prompt": "Name a Disney animated movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-game-released-for-the-original-playstation.json",
     "prompt": "Name a game released for the original PlayStation.",
     "pack": "gaming",
@@ -1953,21 +2049,6 @@
     "file": "remake-jazz-musician.json",
     "prompt": "Name a jazz musician.",
     "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-mobile-phone-model.json",
-    "prompt": "Name a mobile phone model.",
-    "pack": "brands",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2405,21 +2486,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
-    "prompt": "Name a tennis player who competed in a Grand Slam singles tournament.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-tree.json",
     "prompt": "Name a tree.",
     "pack": "science",
@@ -2480,21 +2546,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-unesco-world-heritage-site.json",
-    "prompt": "Name a UNESCO World Heritage Site.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-valley.json",
     "prompt": "Name a valley.",
     "pack": "geography",
@@ -2514,21 +2565,6 @@
     "file": "remake-video-game-franchise.json",
     "prompt": "Name a video game franchise.",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-volcano.json",
-    "prompt": "Name a volcano.",
-    "pack": "geography",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2614,20 +2650,6 @@
     "file": "v11-vetted-025-batman-villain.json",
     "prompt": "Name a Batman villain.",
     "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-026-olympic-sport.json",
-    "prompt": "Name an Olympic sport.",
-    "pack": "sports",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

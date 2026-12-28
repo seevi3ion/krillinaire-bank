@@ -1,1 +1,1424 @@
-{"pack":"food-brands","prompt":"Name a type of pastry or cake.","proposedAt":"2026-12-06T22:47:28+02:00","flare":"approved idea","answers":[]}
+{
+  "pack": "food",
+  "prompt": "Name a type of pastry or cake.",
+  "proposedAt": "2026-12-06T22:47:28+02:00",
+  "flare": "approved idea",
+  "answers": [
+    {
+      "text": "Chocolate cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chocolate_cake",
+      "tier": "plankton"
+    },
+    {
+      "text": "Croissant",
+      "aliases": [
+        "Croissants"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Croissant",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cupcake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cupcake",
+      "tier": "plankton"
+    },
+    {
+      "text": "Apple pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Apple_pie",
+      "tier": "plankton"
+    },
+    {
+      "text": "Birthday cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Birthday_cake",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cheesecake",
+      "aliases": [],
+      "source": "https://www.kingarthurbaking.com/recipes/easy-cheesecake-recipe",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Carrot cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carrot_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sponge cake",
+      "aliases": [
+        "Sponge"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sponge_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Red velvet cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Red_velvet_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wedding cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wedding_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Black Forest cake",
+      "aliases": [
+        "Black Forest gateau",
+        "Schwarzwälder Kirschtorte"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Black_Forest_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fruitcake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fruitcake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pound cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pound_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Éclair",
+      "aliases": [
+        "Eclair"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Éclair_(pastry)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Puff pastry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Puff_pastry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Baklava",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baklava",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ice cream cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ice_cream_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Banana cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Banana_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mooncake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mooncake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Empanada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Empanada",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Churros",
+      "aliases": [
+        "Churro"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Churro",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cannoli",
+      "aliases": [
+        "Cannolo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cannoli",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pain au chocolat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pain_au_chocolat",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Apple strudel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Apple_strudel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Swiss roll",
+      "aliases": [
+        "Jelly roll"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Swiss_roll",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Samosa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Samosa",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Coffee cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coffee_cake_(American)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Angel food cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Angel_food_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shortcrust pastry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Shortcrust_pastry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chocolate brownie",
+      "aliases": [
+        "Brownie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chocolate_brownie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Danish pastry",
+      "aliases": [
+        "Danish",
+        "Wienerbrød"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Danish_pastry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mille-feuille",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mille-feuille",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Layer cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Layer_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Devil's food cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Devil's_food_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Boston cream pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Boston_cream_pie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chiffon cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chiffon_cake",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chocolate éclair",
+      "aliases": [],
+      "source": "https://www.cordonbleu.edu/news/eclair-au-chocolat-recipe-australia/en",
+      "tier": "schooler"
+    },
+    {
+      "text": "Molten chocolate cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Molten_chocolate_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Coconut cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coconut_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Marble cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Marble_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Upside-down cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Upside-down_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pineapple upside-down cake",
+      "aliases": [],
+      "source": "https://archive.jamesbeard.org/recipes/pineapple-upside-down-cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tres leches cake",
+      "aliases": [
+        "Pastel de tres leches",
+        "Three milks cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tres_leches_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Christmas cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Christmas_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bundt cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bundt_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Victoria sponge cake",
+      "aliases": [
+        "Victoria sandwich",
+        "Victoria sponge"
+      ],
+      "source": "https://www.nationaltrust.org.uk/discover/food/recipes/cakes-bakes-desserts/victoria-sandwich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strawberry cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Strawberry_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sachertorte",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sachertorte",
+      "tier": "schooler"
+    },
+    {
+      "text": "Japanese cheesecake",
+      "aliases": [
+        "Soufflé cheesecake",
+        "Japanese cotton cheesecake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Japanese_cheesecake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Castella",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castella",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lamington",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lamington",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lemon cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lemon_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pumpkin pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pumpkin_pie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tart Tatin",
+      "aliases": [
+        "Tarte Tatin"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tarte_Tatin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lemon meringue pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lemon_meringue_pie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pecan pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pecan_pie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pastel de nata",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pastel_de_nata",
+      "tier": "schooler"
+    },
+    {
+      "text": "Galette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Galette",
+      "tier": "schooler"
+    },
+    {
+      "text": "Choux pastry",
+      "aliases": [
+        "Pâte à choux"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Choux_pastry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Phyllo",
+      "aliases": [
+        "Filo",
+        "Filo pastry",
+        "Phyllo pastry"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Phyllo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cornish pasty",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cornish_pasty",
+      "tier": "schooler"
+    },
+    {
+      "text": "Key lime pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Key_lime_pie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bakewell tart",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bakewell_tart",
+      "tier": "schooler"
+    },
+    {
+      "text": "Spanakopita",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spanakopita",
+      "tier": "schooler"
+    },
+    {
+      "text": "Briouat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Briouat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Börek",
+      "aliases": [
+        "Borek"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Börek",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kanafeh",
+      "aliases": [
+        "Knafeh",
+        "Kunafa",
+        "Künefe",
+        "Kunefe"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kanafeh",
+      "tier": "schooler"
+    },
+    {
+      "text": "Croquembouche",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Croquembouche",
+      "tier": "schooler"
+    },
+    {
+      "text": "Profiterole",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Profiterole",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pain aux raisins",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pain_aux_raisins",
+      "tier": "schooler"
+    },
+    {
+      "text": "Palmier",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Palmier",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rugelach",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rugelach",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crostata",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crostata",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strudel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Strudel",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pot pie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pot_pie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sufganiyah",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sufganiyah",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kouign-amann",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kouign-amann",
+      "tier": "schooler"
+    },
+    {
+      "text": "Taiyaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Taiyaki",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pineapple cake",
+      "aliases": [
+        "Fengli su",
+        "Taiwanese pineapple cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pineapple_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pandan cake",
+      "aliases": [
+        "Pandan chiffon cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pandan_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Butter cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Butter_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "German chocolate cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/German_Chocolate_Cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ube cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ube_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pão de Ló",
+      "aliases": [
+        "Pao de Lo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pão_de_Ló",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bûche de Noël",
+      "aliases": [
+        "Yule log cake",
+        "Christmas log cake",
+        "Buche de Noel"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Yule_log_(cake)",
+      "tier": "schooler"
+    },
+    {
+      "text": "King cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/King_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Genoise",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Genoise",
+      "tier": "schooler"
+    },
+    {
+      "text": "Torta caprese",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_caprese",
+      "tier": "schooler"
+    },
+    {
+      "text": "Battenberg cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Battenberg_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hummingbird cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hummingbird_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Princess cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Butterkuchen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Butterkuchen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Basbousa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Basbousa",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bienenstich",
+      "aliases": [
+        "Bee sting cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bienenstich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baumkuchen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baumkuchen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Coffee and walnut cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coffee_and_walnut_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Red bean cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Red_bean_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mango cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mango_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rum cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rum_cake",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cassata",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cassata",
+      "tier": "schooler"
+    },
+    {
+      "text": "Suncake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Suncake_(Taiwan)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chhena poda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chhena_poda",
+      "tier": "rare"
+    },
+    {
+      "text": "Banitsa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Banitsa",
+      "tier": "rare"
+    },
+    {
+      "text": "Bougatsa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bougatsa",
+      "tier": "rare"
+    },
+    {
+      "text": "Torta della nonna",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_della_nonna",
+      "tier": "rare"
+    },
+    {
+      "text": "Quesito",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Quesito",
+      "tier": "rare"
+    },
+    {
+      "text": "Paris–Brest",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Paris–Brest",
+      "tier": "rare"
+    },
+    {
+      "text": "Bird's milk cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bird's_milk",
+      "tier": "rare"
+    },
+    {
+      "text": "Sfogliatelle",
+      "aliases": [
+        "Sfogliatella"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sfogliatelle",
+      "tier": "rare"
+    },
+    {
+      "text": "Joulutorttu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Joulutorttu_(pastry)",
+      "tier": "rare"
+    },
+    {
+      "text": "Eccles cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Eccles_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Bear claw",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bear_claw",
+      "tier": "rare"
+    },
+    {
+      "text": "Pithivier",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pithivier",
+      "tier": "rare"
+    },
+    {
+      "text": "Turnover",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Turnover_(food)",
+      "tier": "rare"
+    },
+    {
+      "text": "Vol-au-vent",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vol-au-vent",
+      "tier": "rare"
+    },
+    {
+      "text": "Financier",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Financier_(cake)",
+      "tier": "rare"
+    },
+    {
+      "text": "Mantecada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mantecada",
+      "tier": "rare"
+    },
+    {
+      "text": "Madeleine",
+      "aliases": [
+        "Madeleines"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Madeleine_(cake)",
+      "tier": "rare"
+    },
+    {
+      "text": "Basque cheesecake",
+      "aliases": [
+        "Burnt Basque cheesecake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Basque_cheesecake",
+      "tier": "rare"
+    },
+    {
+      "text": "Snow skin mooncake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Snow_skin_mooncake",
+      "tier": "rare"
+    },
+    {
+      "text": "Egg yolk pastry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Egg_yolk_pastry",
+      "tier": "rare"
+    },
+    {
+      "text": "Sou",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sou_(pastry)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kolompeh",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kolompeh",
+      "tier": "rare"
+    },
+    {
+      "text": "Schaumrolle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Schaumrolle",
+      "tier": "rare"
+    },
+    {
+      "text": "Kremówka",
+      "aliases": [
+        "Kremowka"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kremówka",
+      "tier": "rare"
+    },
+    {
+      "text": "Ruske kape",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ruske_kape",
+      "tier": "rare"
+    },
+    {
+      "text": "Carac",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carac_(pastry)",
+      "tier": "rare"
+    },
+    {
+      "text": "Dacquoise",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dacquoise",
+      "tier": "rare"
+    },
+    {
+      "text": "Doberge cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Doberge_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Dobos cake",
+      "aliases": [
+        "Dobos torte"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dobos_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Medovik",
+      "aliases": [
+        "Russian honey cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Medovik",
+      "tier": "rare"
+    },
+    {
+      "text": "Opera cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Opera_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Torta Barozzi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_Barozzi",
+      "tier": "rare"
+    },
+    {
+      "text": "Spettekaka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spettekaka",
+      "tier": "rare"
+    },
+    {
+      "text": "Šakotis",
+      "aliases": [
+        "Sakotis"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Šakotis",
+      "tier": "rare"
+    },
+    {
+      "text": "Spekkoek",
+      "aliases": [
+        "Lapis legit",
+        "Spiku",
+        "Spekuk"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lapis_legit",
+      "tier": "rare",
+      "aliasSources": {
+        "Lapis legit": "https://www.indonesia.travel/gb/en/news-update/cnn-names-lapis-legit-again-as-one-of-top-5-most-delicious-cakes-in-the-world",
+        "Spiku": "https://honestcooking.com/dutch-indonesian-spekkoek-recipe/",
+        "Spekuk": "https://en.wikipedia.org/wiki/Lapis_legit"
+      }
+    },
+    {
+      "text": "Esterházy torte",
+      "aliases": [
+        "Esterhazy torte"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Esterházy_torte",
+      "tier": "rare"
+    },
+    {
+      "text": "Mazurek",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mazurek_(cake)",
+      "tier": "rare"
+    },
+    {
+      "text": "Gâteau Basque",
+      "aliases": [
+        "Gateau Basque"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gâteau_Basque",
+      "tier": "rare"
+    },
+    {
+      "text": "Karpatka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Karpatka",
+      "tier": "rare"
+    },
+    {
+      "text": "Linzer Torte",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Linzer_torte",
+      "tier": "rare"
+    },
+    {
+      "text": "Lekach",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lekach",
+      "tier": "rare"
+    },
+    {
+      "text": "Fig cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fig_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Clementine cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Clementine_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Sans rival",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sans_rival",
+      "tier": "rare"
+    },
+    {
+      "text": "Kladdkaka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kladdkaka",
+      "tier": "rare"
+    },
+    {
+      "text": "Kransekake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kransekake",
+      "tier": "rare"
+    },
+    {
+      "text": "Kyiv cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kyiv_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Madeira cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Madeira_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Simnel cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Simnel_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Dundee cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dundee_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Parkin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Parkin_(cake)",
+      "tier": "rare"
+    },
+    {
+      "text": "Welsh cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Welsh_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Rock cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rock_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Tunis cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tunis_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Sheet cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sheet_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Watergate cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Watergate_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Smith Island Cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Smith_Island_Cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Lane cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lane_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Lady Baltimore cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lady_Baltimore_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Kvæfjord cake",
+      "aliases": [
+        "Verdens beste"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kvæfjord_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "White cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/White_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Berlingozzo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Berlingozzo",
+      "tier": "rare"
+    },
+    {
+      "text": "Bolo de mel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bolo_de_mel",
+      "tier": "rare"
+    },
+    {
+      "text": "Buko pandan cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Buko_pandan_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Mamón",
+      "aliases": [
+        "Mamon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mamón",
+      "tier": "rare"
+    },
+    {
+      "text": "Mané pelado",
+      "aliases": [
+        "Mane pelado"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mané_pelado",
+      "tier": "rare"
+    },
+    {
+      "text": "Merveilleux",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Merveilleux_(cake)",
+      "tier": "rare"
+    },
+    {
+      "text": "Yema cake",
+      "aliases": [
+        "Yema chiffon cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Yema_cake",
+      "tier": "rare"
+    },
+    {
+      "text": "Brazo de Mercedes",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Brazo_de_Mercedes",
+      "tier": "rare"
+    },
+    {
+      "text": "Rogel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_Rogel",
+      "tier": "rare"
+    },
+    {
+      "text": "Torta Tre Monti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_Tre_Monti",
+      "tier": "rare"
+    },
+    {
+      "text": "Torta setteveli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_setteveli",
+      "tier": "rare"
+    },
+    {
+      "text": "Cassava cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cassava_cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bibingka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bibingka",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bibikkan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bibikkan",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bánh bò",
+      "aliases": [
+        "Banh bo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bánh_bò",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kue lapis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kue_lapis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kue mangkok",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kue_mangkok",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kue cubit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kue_cubit",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Garash cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Garash_cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Poppy seed roll",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Poppy_seed_roll",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Torta alla Monferrina",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_alla_Monferrina",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bizcocho Dominicano",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bizcocho_Dominicano",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bløtkake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bløtkake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cardinal slice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cardinal_slice",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Marjolaine",
+      "aliases": [],
+      "source": "https://www.bbcgoodfood.com/howto/guide/guide-marjolaine-cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Falculelle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Falculelle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Misérable cake",
+      "aliases": [
+        "Miserable cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Misérable_cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mikado cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mikado_cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gâteau nantais",
+      "aliases": [
+        "Gateau nantais"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gâteau_nantais",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Prinzregententorte",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prinzregententorte",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Joffre cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Joffre_cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Punschkrapfen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Punschkrapfen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Amygdalopita",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Amygdalopita",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bakewell pudding",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bakewell_pudding",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bundevara",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bundevara",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Plăcintă",
+      "aliases": [
+        "Placinta"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Plăcintă",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jambon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jambon",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Miguelitos",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Miguelitos",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pasticciotto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pasticciotto",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bocconotto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bocconotto",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cream horn",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cream_horn",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Taro pastry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Taro_pastry",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bichon au citron",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bichon_au_citron",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Krempita",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Krempita",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tortell",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Roscón",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vlaai",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vlaai",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fazuelos",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fazuelos",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boyoz",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Boyoz",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Belokranjska povitica",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Belokranjska_povitica",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Qottab",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Qottab",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lek-tau-phong",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lek-tau-phong",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Komaj sehen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Komaj_sehen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Conversation",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Conversation_(pastry)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puits d'amour",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Puits_d'amour",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Torta delle rose",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_delle_rose",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nonnette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nonnette_(dessert)",
+      "tier": "krillion"
+    },
+    {
+      "text": "Mandryky",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mandryky",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Named cakes and pastry types, including distinct filled, laminated, and savory pastries. Established named varieties may score separately from their parent type. Spekkoek and lapis legit share one answer for the fine-layer baked cake.",
+  "totalDistinct": 219
+}

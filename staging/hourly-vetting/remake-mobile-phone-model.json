@@ -1,1 +1,362 @@
-{"prompt":"Name a mobile phone model.","pack":"brands","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name an iPhone model listed in Apple's iPhone model identification guide as of December 28, 2026.",
+  "pack": "brands",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "iPhone 16",
+      "aliases": [],
+      "source": "https://support.apple.com/121029",
+      "tier": "plankton"
+    },
+    {
+      "text": "iPhone 17",
+      "aliases": [],
+      "source": "https://support.apple.com/125089",
+      "tier": "plankton"
+    },
+    {
+      "text": "iPhone 15",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP901",
+      "tier": "tooclever"
+    },
+    {
+      "text": "iPhone 13",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP851",
+      "tier": "tooclever"
+    },
+    {
+      "text": "iPhone 14",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP873",
+      "tier": "tooclever"
+    },
+    {
+      "text": "iPhone X",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP770",
+      "tier": "tooclever"
+    },
+    {
+      "text": "iPhone 12",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP830",
+      "tier": "tooclever"
+    },
+    {
+      "text": "iPhone 11",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP804",
+      "tier": "tooclever"
+    },
+    {
+      "text": "iPhone (1st generation)",
+      "aliases": [
+        "Original iPhone",
+        "iPhone (2007)"
+      ],
+      "source": "https://support.apple.com/kb/SP2",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Original iPhone": "https://www.apple.com/newsroom/2017/01/iphone-at-ten-the-revolution-continues/",
+        "iPhone (2007)": "https://support.apple.com/en-us/108044#:~:text=Year%20introduced%3A%202007"
+      }
+    },
+    {
+      "text": "iPhone 17 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/125091",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 17 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/125090",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 16 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/121032",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 15 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP904",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 16 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/121031",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 18 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/en-us/148591",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 15 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP903",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 6",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP705",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone XR",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP781",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 7",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP743",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 8",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP767",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 14 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP876",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 13 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP848",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 18 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/en-us/148590",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone Air",
+      "aliases": [],
+      "source": "https://support.apple.com/125092",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone Duo",
+      "aliases": [],
+      "source": "https://support.apple.com/148588",
+      "tier": "schooler"
+    },
+    {
+      "text": "iPhone 14 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP875",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 13 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP852",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 12 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP832",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 12 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP831",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 11 Pro Max",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP806",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 11 Pro",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP805",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone XS",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP779",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 6s",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP726",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 4",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP587",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 5",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP655",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone SE (3rd generation)",
+      "aliases": [
+        "iPhone SE (2022)"
+      ],
+      "source": "https://support.apple.com/kb/SP867",
+      "tier": "rare",
+      "aliasSources": {
+        "iPhone SE (2022)": "https://support.apple.com/en-us/108044#:~:text=iPhone%20SE%20%283rd%20generation%29"
+      }
+    },
+    {
+      "text": "iPhone SE (2nd generation)",
+      "aliases": [
+        "iPhone SE (2020)"
+      ],
+      "source": "https://support.apple.com/kb/SP820",
+      "tier": "rare",
+      "aliasSources": {
+        "iPhone SE (2020)": "https://support.apple.com/en-us/108044#:~:text=iPhone%20SE%20%282nd%20generation%29"
+      }
+    },
+    {
+      "text": "iPhone 16e",
+      "aliases": [],
+      "source": "https://support.apple.com/122208",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 17e",
+      "aliases": [],
+      "source": "https://support.apple.com/126470",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 16 Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/121030",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 15 Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP902",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 13 mini",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP847",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone 8 Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP768",
+      "tier": "rare"
+    },
+    {
+      "text": "iPhone XS Max",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP780",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 7 Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP744",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 6 Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP706",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 12 mini",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP829",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone SE (1st generation)",
+      "aliases": [
+        "iPhone SE (2016)"
+      ],
+      "source": "https://support.apple.com/kb/SP738",
+      "tier": "deepcut",
+      "aliasSources": {
+        "iPhone SE (2016)": "https://support.apple.com/en-us/108044#:~:text=iPhone%20SE%20%281st%20generation%29"
+      }
+    },
+    {
+      "text": "iPhone 14 Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP874",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 5s",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP685",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 5c",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP684",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 4s",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP643",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 3G",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP495",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 3GS",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP565",
+      "tier": "deepcut"
+    },
+    {
+      "text": "iPhone 6s Plus",
+      "aliases": [],
+      "source": "https://support.apple.com/kb/SP727",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "One answer per distinct retail model in Apple's U.S. Identify your iPhone model guide, published December 3, 2026 and captured December 28, 2026. Storage, colors, carriers and regional device numbers are variants. Use the full model label and specify the generation or release year for iPhone SE. The original iPhone is the 2007 first-generation model.",
+  "totalDistinct": 55,
+  "limitedScopeAtLimit": true
+}

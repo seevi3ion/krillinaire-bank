@@ -1,6 +1,7448 @@
 {
-  "prompt": "Name a volcano.",
+  "prompt": "Name a volcano listed in the Smithsonian’s Holocene catalog.",
   "pack": "geography",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Mount Fuji",
+      "aliases": [
+        "Fujisan",
+        "Fuji"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283030",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mount St. Helens",
+      "aliases": [
+        "St. Helens"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321050",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mount Vesuvius",
+      "aliases": [
+        "Vesuvius"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211020",
+      "tier": "plankton"
+    },
+    {
+      "text": "Krakatau",
+      "aliases": [
+        "Krakatoa"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=262000",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mount Etna",
+      "aliases": [
+        "Etna"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211060",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mauna Loa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=332020",
+      "tier": "plankton"
+    },
+    {
+      "text": "Kīlauea",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=332010",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mount Rainier",
+      "aliases": [
+        "Rainier"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mauna Kea",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=332030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Erebus",
+      "aliases": [
+        "Erebus"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Tambora",
+      "aliases": [
+        "Tambora"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Pinatubo",
+      "aliases": [
+        "Pinatubo"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273083",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pico de Orizaba",
+      "aliases": [
+        "Orizaba, Pico de"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Popocatépetl",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cotopaxi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Eyjafjallajökull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=372020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Ruapehu",
+      "aliases": [
+        "Ruapehu"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Taal",
+      "aliases": [
+        "Taal Volcano"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Campi Flegrei",
+      "aliases": [
+        "Phlegraean Fields"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Pelée",
+      "aliases": [
+        "Pelee"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Whakaari / White Island",
+      "aliases": [
+        "Whakaari",
+        "White Island"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Nyiragongo",
+      "aliases": [
+        "Nyiragongo"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=223030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Arenal",
+      "aliases": [
+        "Arenal Volcano"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345033",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Santorini",
+      "aliases": [
+        "Santorini caldera"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=212040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nevado del Ruiz",
+      "aliases": [
+        "Ruiz, Nevado del"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Taupō",
+      "aliases": [
+        "Taupō Volcano"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hekla",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=372070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Soufrière Hills",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Merapi",
+      "aliases": [
+        "Merapi"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263250",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Semeru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263300",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Agung",
+      "aliases": [
+        "Agung"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nevado de Toluca",
+      "aliases": [
+        "Toluca, Nevado de"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Augustine",
+      "aliases": [
+        "Augustine Volcano"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=313010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fagradalsfjall",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371032",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Piton de la Fournaise",
+      "aliases": [
+        "Fournaise, Piton de la"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=233020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "El Misti",
+      "aliases": [
+        "Misti, El"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Soufriere St. Vincent",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360150",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Redoubt",
+      "aliases": [
+        "Mount Redoubt"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=313030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Katla",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=372030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mount Tongariro",
+      "aliases": [
+        "Tongariro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Grímsvötn",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Galeras",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cerro Negro",
+      "aliases": [
+        "Negro, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chaitén",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358041",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Krafla",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sierra Negra",
+      "aliases": [
+        "Negra, Sierra"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sabancaya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354006",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Klyuchevskoy",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300260",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fuego",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Santa Maria",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sheveluch",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300270",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ol Doinyo Lengai",
+      "aliases": [
+        "Lengai, Ol Doinyo"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bezymianny",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300250",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aira",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Stromboli",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Masaya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Erta Ale",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ubinas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Concepcion",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fernandina",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "San Miguel",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pavlof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pacaya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342110",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Asosan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282110",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Avachinsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Michoacan-Guanajuato",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lassen Volcanic Center",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tenerife",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=383030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Vulcano",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nisyros",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=212050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ischia",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Auckland Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lascar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sangay",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Purace",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Reventador",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nevados de Chillan",
+      "aliases": [
+        "Chillan, Nevados de"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dempo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261230",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nyamulagira",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=223020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Marapi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261140",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Villarrica",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Heard",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Poas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mayon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sinabung",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kanlaon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=272020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ulawun",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mutnovsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tokachidake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bagana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Manam",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Karangetang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=267020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chikurachki",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290360",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Great Sitkin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rincon de la Vieja",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lewotobi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264180",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gareloi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Atka Volcanic Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311160",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Akan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ambae",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lewotolok",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264230",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ibu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ambrym",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Langila",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dukono",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Telica",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Saunders",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Suwanosejima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kikai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tofua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Yasur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Barren Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=260010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ioto",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Home Reef",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kavachi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pelorus Reef",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243018",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Planchon-Peteroa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Raung",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263340",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dieng Volcanic Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263200",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kirishimayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bulusan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Karymsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300130",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hayli Gubbi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221091",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Reykjanes",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Northern EPR at 9.8°N",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kerinci",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261170",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Copahue",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "San Cristóbal (Nicaragua)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ebeko",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290380",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Suoh",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261270",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tinakula",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=256010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ruang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=267010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shishaldin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311360",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tengger Caldera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263310",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kanaga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311110",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Semisopochnoi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "East Epi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nishinoshima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284096",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kaitoku Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284100",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ruby",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284202",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Turrialba",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Alaid",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290390",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sangeang Api",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wolf",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gaua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257020",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chirinkotan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290260",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hunga Tonga-Hunga Ha'apai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Funka Asane",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284110",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Veniaminof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "La Palma",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=383010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sarychev Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290240",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sirung",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264270",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Iliwerung",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264250",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pagan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284170",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fukutoku-Oka-no-Ba",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284130",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Soputan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cleveland",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311240",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kuchinoerabujima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282050",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Colima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Asamayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283110",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tangkuban Parahu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Raikoke",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290250",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lateiki",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tofua Arc at 18.3°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243091",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fani Maore",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=233040",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kusatsu-Shiranesan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gamalama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268060",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bogoslof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311300",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kick 'em Jenny",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360160",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tofua Arc at 20.9°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tungurahua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352080",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rinjani",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264030",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zhupanovsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Momotombo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344090",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bristol Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chirpoi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290150",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zavodovski",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fogo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=384010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bardarbunga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Calbuco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lokon-Empung",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Batu Tara",
+      "aliases": [
+        "Tara, Batu"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264260",
+      "tier": "schooler"
+    },
+    {
+      "text": "Axial Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331021",
+      "tier": "schooler"
+    },
+    {
+      "text": "Slamet",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263180",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ontakesan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kelud",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263280",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rabaul",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Monowai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tolbachik",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300240",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kizimen",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300230",
+      "tier": "schooler"
+    },
+    {
+      "text": "Etorofu-Yakeyama [Grozny Group]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Paluweh",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264150",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zubair Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nevado del Huila",
+      "aliases": [
+        "Huila, Nevado del"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Puyehue-Cordon Caulle",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357150",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nabro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221101",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hierro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=383020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Witori",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Havre Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242005",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cerro Hudson",
+      "aliases": [
+        "Hudson, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358057",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dallol",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221041",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gorely",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ekarma",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290270",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miyakejima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284040",
+      "tier": "schooler"
+    },
+    {
+      "text": "South Sarigan Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284193",
+      "tier": "schooler"
+    },
+    {
+      "text": "NW Rota-1",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284211",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koryaksky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Llaima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manda Hararo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221115",
+      "tier": "schooler"
+    },
+    {
+      "text": "West Mata",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Egon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cerro Azul (Galápagos, Ecuador)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Okmok",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311290",
+      "tier": "schooler"
+    },
+    {
+      "text": "Anatahan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284200",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alu-Dalafilla",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Krummel-Garbuna-Welcker",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kasatochi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jebel at Tair",
+      "aliases": [
+        "Tair, Jebel at"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rumble III",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tafu-Maka",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Talang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Karthala",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=233010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gamkonora",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lopevi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Montagu Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390081",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ritter Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fourpeaked",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312260",
+      "tier": "schooler"
+    },
+    {
+      "text": "Raoul Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Santa Ana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ambang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dabbahu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221113",
+      "tier": "schooler"
+    },
+    {
+      "text": "McDonald Islands",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234011",
+      "tier": "schooler"
+    },
+    {
+      "text": "Awu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=267040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Marion Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nightingale Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=386011",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vailuluu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244000",
+      "tier": "schooler"
+    },
+    {
+      "text": "Northern EPR at 10.7°N",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Guagua Pichincha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Papandayan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Izu-Torishima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Walvis Ridge at 33°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=385052",
+      "tier": "schooler"
+    },
+    {
+      "text": "Inielika",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cameroon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=224010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Peuet Sague",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kaba",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261220",
+      "tier": "schooler"
+    },
+    {
+      "text": "Batur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hokkaido-Komagatake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Terceira",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ijen",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263350",
+      "tier": "schooler"
+    },
+    {
+      "text": "Moyorodake [Medvezhia]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Niigata-Yakeyama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chiginagak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Akita-Yakeyama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283260",
+      "tier": "schooler"
+    },
+    {
+      "text": "Morne Watt",
+      "aliases": [
+        "Watt, Morne"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360101",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kujusan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Adatarayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283170",
+      "tier": "schooler"
+    },
+    {
+      "text": "Unzendake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Akademia Nauk",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300125",
+      "tier": "schooler"
+    },
+    {
+      "text": "Amukta",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gemini-Oscostar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=258001",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kamaehuakanaloa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=332000",
+      "tier": "schooler"
+    },
+    {
+      "text": "Galapagos Rift at 86°W",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334070",
+      "tier": "schooler"
+    },
+    {
+      "text": "North Gorda Ridge Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331031",
+      "tier": "schooler"
+    },
+    {
+      "text": "Irruputuncu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yakedake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Makushin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311310",
+      "tier": "schooler"
+    },
+    {
+      "text": "Socorro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341021",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iliboleng",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264220",
+      "tier": "schooler"
+    },
+    {
+      "text": "Long Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alcedo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seguam",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311180",
+      "tier": "schooler"
+    },
+    {
+      "text": "CoAxial Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Spurr",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=313040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Westdahl",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311340",
+      "tier": "schooler"
+    },
+    {
+      "text": "Akutan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311320",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ranakah",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264071",
+      "tier": "schooler"
+    },
+    {
+      "text": "Marchena",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lonquimay",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kiska",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Izu-Oshima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Southern EPR at 17.5°S (Segment K)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Izu-Tobu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Macdonald",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=333060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kie Besi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Banda Api",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=265090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tupungatito",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tacana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sorikmarapi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cleft Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jan Mayen",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=376010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Galunggung",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Colo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266010",
+      "tier": "schooler"
+    },
+    {
+      "text": "El Chichon",
+      "aliases": [
+        "Chichon, El"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chachadake [Tiatia]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shikotsu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Okataina",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Callaqui",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357091",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lautaro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Karkar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carran-Los Venados",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Curacoa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243102",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ardoukoba",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221126",
+      "tier": "schooler"
+    },
+    {
+      "text": "Didicas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=274020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Irazu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Azumayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283180",
+      "tier": "schooler"
+    },
+    {
+      "text": "Soufriere Guadeloupe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mahawu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ukinrek Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312131",
+      "tier": "schooler"
+    },
+    {
+      "text": "Southern Thule",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Minami-Hiyoshi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284131",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chokaisan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283220",
+      "tier": "schooler"
+    },
+    {
+      "text": "Trident",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kuwae",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fukujin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284133",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kolokol Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vestmannaeyjar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=372010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Acatenango",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sundoro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263210",
+      "tier": "schooler"
+    },
+    {
+      "text": "Akita-Komagatake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283230",
+      "tier": "schooler"
+    },
+    {
+      "text": "Deception Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Myojinsho",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ebulobo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Southern EPR at 8°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kverkfjoll",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kelimutu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nila",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=265060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Io-Torishima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cerro Azul (Chile)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Izalco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Suretamatai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nasudake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283150",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tristan da Cunha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=386010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Protector Seamounts",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Askja",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Guallatiri",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355020",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Jose",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ketoi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290200",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bam",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kasuga 1",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284134",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fayal",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gede-Pangrango",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mugogo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=223045",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rasshua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290220",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zavaritzki Caldera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290180",
+      "tier": "schooler"
+    },
+    {
+      "text": "St. Andrew Strait",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=250010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fonualei",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lamington",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Matthew Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=258010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Las Pilas-El Hoyo Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kita-Fukutokutai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284121",
+      "tier": "schooler"
+    },
+    {
+      "text": "Camiguin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Farallon de Pajaros",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barcena",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arjuno-Welirang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263290",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nikko-Shiranesan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maly Semyachik",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tao-Rusyr Caldera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290310",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ashikule Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=304030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ciremai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263170",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sashiusudake [Baransky]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kurikomayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283210",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miravalles",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Niuafo'ou",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sessagara Hills",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nevado del Tolima",
+      "aliases": [
+        "Tolima, Nevado del"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zaozan [Zaosan]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Perbakti-Gagak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Biliran",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=272080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Salak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nemo Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290320",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bur ni Telong",
+      "aliases": [
+        "Telong, Bur ni"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mocho-Choshuenco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357130",
+      "tier": "schooler"
+    },
+    {
+      "text": "East Yunaska",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311210",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shiretoko-Iozan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fonuafo'ou",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Victory",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Descabezado Grande",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kharimkotan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290300",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hainan Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=275001",
+      "tier": "schooler"
+    },
+    {
+      "text": "Etorofu-Atosanupuri [Atosanupuri]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tofua Arc at 21.3°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Aniakchak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kagamil",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311260",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manda-Inakir",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221122",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cumbal",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Eldey",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371022",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tandikat-Singgalang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261150",
+      "tier": "schooler"
+    },
+    {
+      "text": "Babuyan Claro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=274030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Submarine Volcano NNE of Iriomotejima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pico Basile",
+      "aliases": [
+        "Basile, Pico"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=224004",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zheltovsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ile des Cendres",
+      "aliases": [
+        "Cendres, Ile des"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=275060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sumbing (Sumatra)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261180",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Barrier",
+      "aliases": [
+        "Barrier, The"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Serua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=265070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Huequi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iwatesan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283240",
+      "tier": "schooler"
+    },
+    {
+      "text": "Banua Wuhu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=267030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tinguiririca",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357030",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Salvador",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Agrigan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ragang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sumisujima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alayta",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221112",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tanaga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Milna",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290161",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nakanoshima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Isluga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maipo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357021",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wrangell",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Katmai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312170",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lolobau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Savaii",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Candlemas Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Monaco Bank",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Meru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Monte Burney",
+      "aliases": [
+        "Burney, Monte"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Reclus",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358063",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ksudach",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dona Juana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Santiago",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Asuncion",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284150",
+      "tier": "schooler"
+    },
+    {
+      "text": "Penguin Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390031",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thordarhyrna",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373012",
+      "tier": "schooler"
+    },
+    {
+      "text": "Teon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=265050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Changbaishan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hunter Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=258020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sao Jorge",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iliinsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bora-Bericha-Tullu Moye",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221250",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buckle Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maruyama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285061",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lamongan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263320",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wurlali",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=265040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pantelleria",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211071",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ushkovsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300261",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bandaisan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lake Turkana South Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bamus",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ushishur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290210",
+      "tier": "schooler"
+    },
+    {
+      "text": "Guguan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Makaturing",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Singkut",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Traitor's Head",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baker",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tangkoko-Duasudara",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Raususan [Mendeleev]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sete Cidades",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ilopango",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vsevidof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311270",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sinarka",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290290",
+      "tier": "schooler"
+    },
+    {
+      "text": "Llullaillaco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iliamna",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=313020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ceboruco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Esan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285011",
+      "tier": "schooler"
+    },
+    {
+      "text": "Antuco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Osorno",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tjornes Fracture Zone",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Campi Flegrei del Mar di Sicilia",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hood",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ofu-Olosega",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pico Fracture Zone",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=381040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iwakisan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283270",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dubbi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cagua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cosiguina",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Camiguin de Babuyanes",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=274010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tenduruk Dagi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fuss Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290340",
+      "tier": "schooler"
+    },
+    {
+      "text": "Late",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atitlan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kueishantao",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=281031",
+      "tier": "schooler"
+    },
+    {
+      "text": "Puntiagudo-Cordon Cenizos",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tomariyama [Golovnin]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Guntur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kao",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243061",
+      "tier": "schooler"
+    },
+    {
+      "text": "Savo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ararat",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Midagahara",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Michinmahuida",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yokoatejima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282021",
+      "tier": "schooler"
+    },
+    {
+      "text": "Little Sitkin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fisher",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311350",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carlisle",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311230",
+      "tier": "schooler"
+    },
+    {
+      "text": "Prevo Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lanzarote",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=383060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tromen Volcanic Plateau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357072",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kone",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221200",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fueguino",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Almolonga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ugashik-Peulik",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312130",
+      "tier": "schooler"
+    },
+    {
+      "text": "Putana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jabal Yar",
+      "aliases": [
+        "Yar, Jabal"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tutupaca",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Antisana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hualalai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=332040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Taranaki",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kyejo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222170",
+      "tier": "schooler"
+    },
+    {
+      "text": "Merbabu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263240",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Martin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341110",
+      "tier": "schooler"
+    },
+    {
+      "text": "Amak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311390",
+      "tier": "schooler"
+    },
+    {
+      "text": "St. Paul",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234002",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oshima-Oshima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fentale",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Osorezan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283290",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cayambe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352006",
+      "tier": "schooler"
+    },
+    {
+      "text": "Aogashima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284060",
+      "tier": "schooler"
+    },
+    {
+      "text": "Opala",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wudalianchi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chacana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352022",
+      "tier": "schooler"
+    },
+    {
+      "text": "Qualibou",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360140",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kolbeinsey Ridge",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=375010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ichinsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300280",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sumbing (Java)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263220",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oraefajokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=374010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pico",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Don Joao de Castro Bank",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382070",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mentolat",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358054",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koshelev",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hakusan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Picos Fissural Volcanic System",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382081",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nemrut Dagi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213020",
+      "tier": "schooler"
+    },
+    {
+      "text": "Melebingoy",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271011",
+      "tier": "schooler"
+    },
+    {
+      "text": "Saba",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dama Ali",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221141",
+      "tier": "schooler"
+    },
+    {
+      "text": "Furnas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382100",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hachijojima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284050",
+      "tier": "schooler"
+    },
+    {
+      "text": "Huaynaputina",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354030",
+      "tier": "schooler"
+    },
+    {
+      "text": "Agua de Pau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382090",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=346010",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hiuchigatake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283131",
+      "tier": "schooler"
+    },
+    {
+      "text": "Torfajokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=372050",
+      "tier": "rare"
+    },
+    {
+      "text": "Iraya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=274060",
+      "tier": "rare"
+    },
+    {
+      "text": "Brennisteinsfjoll",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371040",
+      "tier": "rare"
+    },
+    {
+      "text": "Krysuvik-Trolladyngja",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371030",
+      "tier": "rare"
+    },
+    {
+      "text": "Harrat Rahat",
+      "aliases": [
+        "Rahat, Harrat"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231070",
+      "tier": "rare"
+    },
+    {
+      "text": "Harra Es-Sawad",
+      "aliases": [
+        "Sawad, Harra Es-"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231160",
+      "tier": "rare"
+    },
+    {
+      "text": "Shasta",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323010",
+      "tier": "rare"
+    },
+    {
+      "text": "Halla",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=306040",
+      "tier": "rare"
+    },
+    {
+      "text": "Harrat Lunayyir",
+      "aliases": [
+        "Lunayyir, Harrat"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231040",
+      "tier": "rare"
+    },
+    {
+      "text": "Towada",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283271",
+      "tier": "rare"
+    },
+    {
+      "text": "Niijima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284020",
+      "tier": "rare"
+    },
+    {
+      "text": "Ata",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282070",
+      "tier": "rare"
+    },
+    {
+      "text": "Yufu-Tsurumi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282130",
+      "tier": "rare"
+    },
+    {
+      "text": "Kozushima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284030",
+      "tier": "rare"
+    },
+    {
+      "text": "Naruko",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283200",
+      "tier": "rare"
+    },
+    {
+      "text": "Harrat Khaybar",
+      "aliases": [
+        "Khaybar, Harrat"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231060",
+      "tier": "rare"
+    },
+    {
+      "text": "Harra of Arhab",
+      "aliases": [
+        "Arhab, Harra of"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231090",
+      "tier": "rare"
+    },
+    {
+      "text": "Methana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=212020",
+      "tier": "rare"
+    },
+    {
+      "text": "Yucamane",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354050",
+      "tier": "rare"
+    },
+    {
+      "text": "Harrat Ash Shaam",
+      "aliases": [
+        "Ash Shaam, Harrat"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231001",
+      "tier": "rare"
+    },
+    {
+      "text": "Olca-Paruma",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355050",
+      "tier": "rare"
+    },
+    {
+      "text": "Harras of Dhamar",
+      "aliases": [
+        "Dhamar, Harras of"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231120",
+      "tier": "rare"
+    },
+    {
+      "text": "Pinta",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353070",
+      "tier": "rare"
+    },
+    {
+      "text": "Krasheninnikov",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300190",
+      "tier": "rare"
+    },
+    {
+      "text": "Ahyi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284141",
+      "tier": "rare"
+    },
+    {
+      "text": "Titan Ridge",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=250030",
+      "tier": "rare"
+    },
+    {
+      "text": "Kadovar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251002",
+      "tier": "rare"
+    },
+    {
+      "text": "Kambalny",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300010",
+      "tier": "rare"
+    },
+    {
+      "text": "Hakoneyama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283020",
+      "tier": "rare"
+    },
+    {
+      "text": "Mariana Back-Arc Segment at 15.5°N",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284305",
+      "tier": "rare"
+    },
+    {
+      "text": "East Gakkel Ridge at 85°E",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=377020",
+      "tier": "rare"
+    },
+    {
+      "text": "Boomerang Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234000",
+      "tier": "rare"
+    },
+    {
+      "text": "Teahitia",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=333010",
+      "tier": "rare"
+    },
+    {
+      "text": "Rocard",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=333020",
+      "tier": "rare"
+    },
+    {
+      "text": "Moua Pihaa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=333030",
+      "tier": "rare"
+    },
+    {
+      "text": "Martin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312140",
+      "tier": "rare"
+    },
+    {
+      "text": "Chiles-Cerro Negro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351110",
+      "tier": "rare"
+    },
+    {
+      "text": "Southern EPR at 18.5°S (Segment I)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334140",
+      "tier": "rare"
+    },
+    {
+      "text": "Emuruangogolak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222051",
+      "tier": "rare"
+    },
+    {
+      "text": "Simbo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255050",
+      "tier": "rare"
+    },
+    {
+      "text": "Sumaco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352040",
+      "tier": "rare"
+    },
+    {
+      "text": "Dakataua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252040",
+      "tier": "rare"
+    },
+    {
+      "text": "Melbourne",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390015",
+      "tier": "rare"
+    },
+    {
+      "text": "Southern EPR at 18.2°S (Segment J)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334130",
+      "tier": "rare"
+    },
+    {
+      "text": "Longonot",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222100",
+      "tier": "rare"
+    },
+    {
+      "text": "Chyulu Hills",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222130",
+      "tier": "rare"
+    },
+    {
+      "text": "Cabalían",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=272050",
+      "tier": "rare"
+    },
+    {
+      "text": "Kuttara",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285034",
+      "tier": "rare"
+    },
+    {
+      "text": "Darwin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353030",
+      "tier": "rare"
+    },
+    {
+      "text": "Ticsani",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354031",
+      "tier": "rare"
+    },
+    {
+      "text": "Iskut-Unuk Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320090",
+      "tier": "rare"
+    },
+    {
+      "text": "Rausudake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285082",
+      "tier": "rare"
+    },
+    {
+      "text": "Mono Lake Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323110",
+      "tier": "rare"
+    },
+    {
+      "text": "Olkaria",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222090",
+      "tier": "rare"
+    },
+    {
+      "text": "Haleakala",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=332060",
+      "tier": "rare"
+    },
+    {
+      "text": "Huanquihue Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357123",
+      "tier": "rare"
+    },
+    {
+      "text": "Taisetsuzan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285060",
+      "tier": "rare"
+    },
+    {
+      "text": "Todoko-Ranu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268050",
+      "tier": "rare"
+    },
+    {
+      "text": "Cerro Bravo",
+      "aliases": [
+        "Bravo, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351012",
+      "tier": "rare"
+    },
+    {
+      "text": "Snowy Mountain",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312200",
+      "tier": "rare"
+    },
+    {
+      "text": "Glacier Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321020",
+      "tier": "rare"
+    },
+    {
+      "text": "Tseax River Cone",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320100",
+      "tier": "rare"
+    },
+    {
+      "text": "Nabukelevu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=245030",
+      "tier": "rare"
+    },
+    {
+      "text": "Kolumbo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=212042",
+      "tier": "rare"
+    },
+    {
+      "text": "Alney-Chashakondzha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300450",
+      "tier": "rare"
+    },
+    {
+      "text": "Billy Mitchell",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255011",
+      "tier": "rare"
+    },
+    {
+      "text": "Maca",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358056",
+      "tier": "rare"
+    },
+    {
+      "text": "Aluto",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221270",
+      "tier": "rare"
+    },
+    {
+      "text": "Hakkodasan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283280",
+      "tier": "rare"
+    },
+    {
+      "text": "Kikhpinych",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300180",
+      "tier": "rare"
+    },
+    {
+      "text": "Takawangha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311090",
+      "tier": "rare"
+    },
+    {
+      "text": "Taveuni",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=245010",
+      "tier": "rare"
+    },
+    {
+      "text": "Wells Gray-Clearwater",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320150",
+      "tier": "rare"
+    },
+    {
+      "text": "Ascension",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=385050",
+      "tier": "rare"
+    },
+    {
+      "text": "Khangar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300272",
+      "tier": "rare"
+    },
+    {
+      "text": "Andahua-Orcopampa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354004",
+      "tier": "rare"
+    },
+    {
+      "text": "Ngozi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222164",
+      "tier": "rare"
+    },
+    {
+      "text": "Mono-Inyo Craters",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323120",
+      "tier": "rare"
+    },
+    {
+      "text": "Healy",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241140",
+      "tier": "rare"
+    },
+    {
+      "text": "Kostakan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300122",
+      "tier": "rare"
+    },
+    {
+      "text": "San Pablo Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273060",
+      "tier": "rare"
+    },
+    {
+      "text": "Dawson Strait Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253060",
+      "tier": "rare"
+    },
+    {
+      "text": "Kussharo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285080",
+      "tier": "rare"
+    },
+    {
+      "text": "Matutum",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271020",
+      "tier": "rare"
+    },
+    {
+      "text": "Black Rock Desert",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=327050",
+      "tier": "rare"
+    },
+    {
+      "text": "Quilotoa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352060",
+      "tier": "rare"
+    },
+    {
+      "text": "Jocotitlan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341062",
+      "tier": "rare"
+    },
+    {
+      "text": "Morne Plat Pays",
+      "aliases": [
+        "Plat Pays, Morne"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360110",
+      "tier": "rare"
+    },
+    {
+      "text": "Mammoth Mountain",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323150",
+      "tier": "rare"
+    },
+    {
+      "text": "Rungwe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222166",
+      "tier": "rare"
+    },
+    {
+      "text": "Gorny Institute",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300550",
+      "tier": "rare"
+    },
+    {
+      "text": "Sollipulli",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357111",
+      "tier": "rare"
+    },
+    {
+      "text": "Lipari",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211042",
+      "tier": "rare"
+    },
+    {
+      "text": "Kie Matubu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268061",
+      "tier": "rare"
+    },
+    {
+      "text": "Hayes",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=313050",
+      "tier": "rare"
+    },
+    {
+      "text": "Yokodake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283031",
+      "tier": "rare"
+    },
+    {
+      "text": "Kuchinoshima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282043",
+      "tier": "rare"
+    },
+    {
+      "text": "Machin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351040",
+      "tier": "rare"
+    },
+    {
+      "text": "Ecuador",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353011",
+      "tier": "rare"
+    },
+    {
+      "text": "Naolinco Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341095",
+      "tier": "rare"
+    },
+    {
+      "text": "Uinkaret Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=329010",
+      "tier": "rare"
+    },
+    {
+      "text": "Yate",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358022",
+      "tier": "rare"
+    },
+    {
+      "text": "Mashu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285081",
+      "tier": "rare"
+    },
+    {
+      "text": "San Francisco Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=329020",
+      "tier": "rare"
+    },
+    {
+      "text": "Medicine Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323020",
+      "tier": "rare"
+    },
+    {
+      "text": "Nejapa-Miraflores",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344092",
+      "tier": "rare"
+    },
+    {
+      "text": "Markagunt Plateau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=327040",
+      "tier": "rare"
+    },
+    {
+      "text": "Ljosufjoll",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=370030",
+      "tier": "rare"
+    },
+    {
+      "text": "Adams",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321040",
+      "tier": "rare"
+    },
+    {
+      "text": "Jefferson",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322020",
+      "tier": "rare"
+    },
+    {
+      "text": "Edziza",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320060",
+      "tier": "rare"
+    },
+    {
+      "text": "Komarov",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300220",
+      "tier": "rare"
+    },
+    {
+      "text": "Hargy",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252100",
+      "tier": "rare"
+    },
+    {
+      "text": "Oddnyjarhnjukur-Langjokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371080",
+      "tier": "rare"
+    },
+    {
+      "text": "Morne Trois Pitons",
+      "aliases": [
+        "Trois Pitons, Morne"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360100",
+      "tier": "rare"
+    },
+    {
+      "text": "Alamagan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284180",
+      "tier": "rare"
+    },
+    {
+      "text": "Bayuda Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225060",
+      "tier": "rare"
+    },
+    {
+      "text": "Kinenin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300551",
+      "tier": "rare"
+    },
+    {
+      "text": "Churchill",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315030",
+      "tier": "rare"
+    },
+    {
+      "text": "Nevados Ojos del Salado",
+      "aliases": [
+        "Ojos del Salado, Nevados"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355130",
+      "tier": "rare"
+    },
+    {
+      "text": "Jombolok",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=302060",
+      "tier": "rare"
+    },
+    {
+      "text": "Newberry",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322110",
+      "tier": "rare"
+    },
+    {
+      "text": "Blue Lake Crater",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322030",
+      "tier": "rare"
+    },
+    {
+      "text": "Cuicocha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352003",
+      "tier": "rare"
+    },
+    {
+      "text": "Sanbesan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283002",
+      "tier": "rare"
+    },
+    {
+      "text": "Tatun Volcanic Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=281032",
+      "tier": "rare"
+    },
+    {
+      "text": "Lanin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357122",
+      "tier": "rare"
+    },
+    {
+      "text": "Chimborazo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352071",
+      "tier": "rare"
+    },
+    {
+      "text": "Harunasan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283122",
+      "tier": "rare"
+    },
+    {
+      "text": "Belknap",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322060",
+      "tier": "rare"
+    },
+    {
+      "text": "Tutuila",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244020",
+      "tier": "rare"
+    },
+    {
+      "text": "Three Sisters",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322070",
+      "tier": "rare"
+    },
+    {
+      "text": "Chichinautzin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341080",
+      "tier": "rare"
+    },
+    {
+      "text": "Veer",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300121",
+      "tier": "rare"
+    },
+    {
+      "text": "Diky Greben",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300022",
+      "tier": "rare"
+    },
+    {
+      "text": "Longgang Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305050",
+      "tier": "rare"
+    },
+    {
+      "text": "Hornopiren",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358023",
+      "tier": "rare"
+    },
+    {
+      "text": "Tolmachev Dol",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300082",
+      "tier": "rare"
+    },
+    {
+      "text": "Imuruk Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=314060",
+      "tier": "rare"
+    },
+    {
+      "text": "Parinacota",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355012",
+      "tier": "rare"
+    },
+    {
+      "text": "Pululahua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352011",
+      "tier": "rare"
+    },
+    {
+      "text": "Quetrupillan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357121",
+      "tier": "rare"
+    },
+    {
+      "text": "The Quill",
+      "aliases": [
+        "Quill, The"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360020",
+      "tier": "rare"
+    },
+    {
+      "text": "Salton Buttes",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323200",
+      "tier": "rare"
+    },
+    {
+      "text": "Melimoyu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358052",
+      "tier": "rare"
+    },
+    {
+      "text": "Uzon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300170",
+      "tier": "rare"
+    },
+    {
+      "text": "Snaefellsjokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=370010",
+      "tier": "rare"
+    },
+    {
+      "text": "Liamuiga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360030",
+      "tier": "rare"
+    },
+    {
+      "text": "Hengill",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371050",
+      "tier": "rare"
+    },
+    {
+      "text": "Milos",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=212030",
+      "tier": "rare"
+    },
+    {
+      "text": "Leonard Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271031",
+      "tier": "rare"
+    },
+    {
+      "text": "Elbrus",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214010",
+      "tier": "rare"
+    },
+    {
+      "text": "Gran Canaria",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=383040",
+      "tier": "rare"
+    },
+    {
+      "text": "Arxan-Chaihe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305011",
+      "tier": "rare"
+    },
+    {
+      "text": "Norikuradake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283060",
+      "tier": "rare"
+    },
+    {
+      "text": "Laguna del Maule",
+      "aliases": [
+        "Maule, Laguna del"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357061",
+      "tier": "rare"
+    },
+    {
+      "text": "Bouvet",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=386020",
+      "tier": "rare"
+    },
+    {
+      "text": "Apoyeque",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344091",
+      "tier": "rare"
+    },
+    {
+      "text": "Adams Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=333050",
+      "tier": "rare"
+    },
+    {
+      "text": "Northern EPR at 16°N",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334021",
+      "tier": "rare"
+    },
+    {
+      "text": "Northern EPR at 17°N",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=334020",
+      "tier": "rare"
+    },
+    {
+      "text": "Craters of the Moon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=324020",
+      "tier": "rare"
+    },
+    {
+      "text": "Ubehebe Craters",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323160",
+      "tier": "rare"
+    },
+    {
+      "text": "Gamchen",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300210",
+      "tier": "rare"
+    },
+    {
+      "text": "Cayutue-La Vigueria",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358012",
+      "tier": "rare"
+    },
+    {
+      "text": "Hudson Mountains",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390028",
+      "tier": "rare"
+    },
+    {
+      "text": "Udokan Plateau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=302030",
+      "tier": "rare"
+    },
+    {
+      "text": "Antillanca Volcanic Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357153",
+      "tier": "rare"
+    },
+    {
+      "text": "Khodutka",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300053",
+      "tier": "rare"
+    },
+    {
+      "text": "Wapi Lava Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=324030",
+      "tier": "rare"
+    },
+    {
+      "text": "Heidarspordar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373082",
+      "tier": "rare"
+    },
+    {
+      "text": "Taapaca",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355011",
+      "tier": "rare"
+    },
+    {
+      "text": "Atacazo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352021",
+      "tier": "rare"
+    },
+    {
+      "text": "Corbetti",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221290",
+      "tier": "rare"
+    },
+    {
+      "text": "Fukue",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282091",
+      "tier": "rare"
+    },
+    {
+      "text": "Meager",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320180",
+      "tier": "rare"
+    },
+    {
+      "text": "Mageik",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312150",
+      "tier": "rare"
+    },
+    {
+      "text": "Jingpohu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305040",
+      "tier": "rare"
+    },
+    {
+      "text": "Taunshits",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300160",
+      "tier": "rare"
+    },
+    {
+      "text": "Bakening",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300123",
+      "tier": "rare"
+    },
+    {
+      "text": "Vysoky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300221",
+      "tier": "rare"
+    },
+    {
+      "text": "Titila",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300560",
+      "tier": "rare"
+    },
+    {
+      "text": "Apagado",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358024",
+      "tier": "rare"
+    },
+    {
+      "text": "Huambo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354005",
+      "tier": "rare"
+    },
+    {
+      "text": "Kazbek",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214020",
+      "tier": "rare"
+    },
+    {
+      "text": "Myokosan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283100",
+      "tier": "rare"
+    },
+    {
+      "text": "Porak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214090",
+      "tier": "rare"
+    },
+    {
+      "text": "Zavaritsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300124",
+      "tier": "rare"
+    },
+    {
+      "text": "Yantarni",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312100",
+      "tier": "rare"
+    },
+    {
+      "text": "Terpuk",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300512",
+      "tier": "rare"
+    },
+    {
+      "text": "Santa Isabel",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351021",
+      "tier": "rare"
+    },
+    {
+      "text": "Theistareykir",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373090",
+      "tier": "rare"
+    },
+    {
+      "text": "Azufral",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351090",
+      "tier": "rare"
+    },
+    {
+      "text": "Sand Mountain Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322040",
+      "tier": "rare"
+    },
+    {
+      "text": "Flores",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382001",
+      "tier": "rare"
+    },
+    {
+      "text": "Tecuamburro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342120",
+      "tier": "rare"
+    },
+    {
+      "text": "The Pleiades",
+      "aliases": [
+        "Pleiades, The"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390013",
+      "tier": "rare"
+    },
+    {
+      "text": "Yoteizan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285032",
+      "tier": "rare"
+    },
+    {
+      "text": "Loloru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255030",
+      "tier": "rare"
+    },
+    {
+      "text": "Buzzard Creek",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315001",
+      "tier": "rare"
+    },
+    {
+      "text": "Marsili",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211080",
+      "tier": "rare"
+    },
+    {
+      "text": "Bliznetsy",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300552",
+      "tier": "rare"
+    },
+    {
+      "text": "Isla San Luis",
+      "aliases": [
+        "San Luis, Isla"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341003",
+      "tier": "rare"
+    },
+    {
+      "text": "Koniuji",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311140",
+      "tier": "rare"
+    },
+    {
+      "text": "La Malinche",
+      "aliases": [
+        "Malinche, La"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341091",
+      "tier": "rare"
+    },
+    {
+      "text": "Zuni-Bandera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=327120",
+      "tier": "rare"
+    },
+    {
+      "text": "Cobb Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331011",
+      "tier": "rare"
+    },
+    {
+      "text": "Jabal Haylan",
+      "aliases": [
+        "Haylan, Jabal"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231110",
+      "tier": "rare"
+    },
+    {
+      "text": "Fremrinamar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373070",
+      "tier": "rare"
+    },
+    {
+      "text": "Jordan Craters",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322190",
+      "tier": "rare"
+    },
+    {
+      "text": "Aguilera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358062",
+      "tier": "rare"
+    },
+    {
+      "text": "St. Paul Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=314010",
+      "tier": "rare"
+    },
+    {
+      "text": "Severny",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300700",
+      "tier": "rare"
+    },
+    {
+      "text": "Adagdak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311800",
+      "tier": "rare"
+    },
+    {
+      "text": "Griggs",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312190",
+      "tier": "rare"
+    },
+    {
+      "text": "Dana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312050",
+      "tier": "rare"
+    },
+    {
+      "text": "Ghegham Volcanic Ridge",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214070",
+      "tier": "rare"
+    },
+    {
+      "text": "Black Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312080",
+      "tier": "rare"
+    },
+    {
+      "text": "Graciosa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382040",
+      "tier": "rare"
+    },
+    {
+      "text": "Jebel Marra Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225030",
+      "tier": "rare"
+    },
+    {
+      "text": "Vaiyots-Sar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214080",
+      "tier": "rare"
+    },
+    {
+      "text": "Ostry",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300680",
+      "tier": "rare"
+    },
+    {
+      "text": "Mayotte",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=233005",
+      "tier": "rare"
+    },
+    {
+      "text": "Megata",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283262",
+      "tier": "rare"
+    },
+    {
+      "text": "Edgecumbe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315040",
+      "tier": "rare"
+    },
+    {
+      "text": "Fort Portal Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=223001",
+      "tier": "rare"
+    },
+    {
+      "text": "Dotsero",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=328010",
+      "tier": "rare"
+    },
+    {
+      "text": "Shisheika",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300511",
+      "tier": "rare"
+    },
+    {
+      "text": "Escanaba Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331040",
+      "tier": "rare"
+    },
+    {
+      "text": "Cerro Blanco",
+      "aliases": [
+        "Blanco, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355210",
+      "tier": "rare"
+    },
+    {
+      "text": "Aliso",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352031",
+      "tier": "rare"
+    },
+    {
+      "text": "Davis Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322100",
+      "tier": "rare"
+    },
+    {
+      "text": "Crater Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322160",
+      "tier": "rare"
+    },
+    {
+      "text": "Newer Volcanics Province",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=259010",
+      "tier": "rare"
+    },
+    {
+      "text": "Meidob Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225050",
+      "tier": "rare"
+    },
+    {
+      "text": "Taryatu-Chulutu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=303010",
+      "tier": "rare"
+    },
+    {
+      "text": "Ulleungdo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=306030",
+      "tier": "rare"
+    },
+    {
+      "text": "Tskhouk-Karckar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214100",
+      "tier": "rare"
+    },
+    {
+      "text": "Zitacuaro-Valle de Bravo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341061",
+      "tier": "rare"
+    },
+    {
+      "text": "Omanago Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283142",
+      "tier": "rare"
+    },
+    {
+      "text": "Carrizozo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=327110",
+      "tier": "rare"
+    },
+    {
+      "text": "Hell's Half Acre",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=324040",
+      "tier": "rare"
+    },
+    {
+      "text": "Kronotsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300200",
+      "tier": "rare"
+    },
+    {
+      "text": "Prestahnukur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371070",
+      "tier": "rare"
+    },
+    {
+      "text": "Numazawa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283151",
+      "tier": "rare"
+    },
+    {
+      "text": "Spokoiny",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300671",
+      "tier": "rare"
+    },
+    {
+      "text": "Endeavour Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331010",
+      "tier": "rare"
+    },
+    {
+      "text": "Isarog",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273042",
+      "tier": "rare"
+    },
+    {
+      "text": "Grimsnes",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371060",
+      "tier": "rare"
+    },
+    {
+      "text": "Nylgimelkin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300650",
+      "tier": "rare"
+    },
+    {
+      "text": "Barkhatnaya Sopka",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300084",
+      "tier": "rare"
+    },
+    {
+      "text": "Calatrava Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=210040",
+      "tier": "rare"
+    },
+    {
+      "text": "Chachimbiro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352002",
+      "tier": "rare"
+    },
+    {
+      "text": "Kaguyak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312250",
+      "tier": "rare"
+    },
+    {
+      "text": "Serdan-Oriental Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341092",
+      "tier": "rare"
+    },
+    {
+      "text": "Tolhuaca",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357093",
+      "tier": "rare"
+    },
+    {
+      "text": "Chaine des Puys",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=210020",
+      "tier": "rare"
+    },
+    {
+      "text": "Yavinsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300021",
+      "tier": "rare"
+    },
+    {
+      "text": "Mikurajima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284041",
+      "tier": "rare"
+    },
+    {
+      "text": "Macauley",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242021",
+      "tier": "rare"
+    },
+    {
+      "text": "Quimsachata-Oroscocha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354000",
+      "tier": "rare"
+    },
+    {
+      "text": "Bolshoi Semiachik",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300150",
+      "tier": "rare"
+    },
+    {
+      "text": "Los Humeros",
+      "aliases": [
+        "Humeros, Los"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341093",
+      "tier": "rare"
+    },
+    {
+      "text": "Madeira",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=382120",
+      "tier": "rare"
+    },
+    {
+      "text": "Cherpuk Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300273",
+      "tier": "rare"
+    },
+    {
+      "text": "Toshima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284011",
+      "tier": "rare"
+    },
+    {
+      "text": "Takaharayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283143",
+      "tier": "rare"
+    },
+    {
+      "text": "Nevado de Longavi",
+      "aliases": [
+        "Longavi, Nevado de"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357063",
+      "tier": "rare"
+    },
+    {
+      "text": "Niseko",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285031",
+      "tier": "rare"
+    },
+    {
+      "text": "Corcovado",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358050",
+      "tier": "rare"
+    },
+    {
+      "text": "Tavui",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252150",
+      "tier": "rare"
+    },
+    {
+      "text": "Payun Matru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357066",
+      "tier": "rare"
+    },
+    {
+      "text": "Caburgua-Huelemolle",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357112",
+      "tier": "rare"
+    },
+    {
+      "text": "Silali",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222052",
+      "tier": "rare"
+    },
+    {
+      "text": "McBride Volcanic Province",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=259804",
+      "tier": "rare"
+    },
+    {
+      "text": "Piip",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300271",
+      "tier": "rare"
+    },
+    {
+      "text": "Tuhua/Mayor Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241021",
+      "tier": "rare"
+    },
+    {
+      "text": "Nazko",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320140",
+      "tier": "rare"
+    },
+    {
+      "text": "Socompa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355109",
+      "tier": "rare"
+    },
+    {
+      "text": "Bolshoi-Kekuknaysky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300360",
+      "tier": "rare"
+    },
+    {
+      "text": "Damavand",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=232010",
+      "tier": "rare"
+    },
+    {
+      "text": "Hachimantai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283250",
+      "tier": "rare"
+    },
+    {
+      "text": "Romeral",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351011",
+      "tier": "rare"
+    },
+    {
+      "text": "Imbabura",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352004",
+      "tier": "rare"
+    },
+    {
+      "text": "Takahe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390027",
+      "tier": "rare"
+    },
+    {
+      "text": "Pali-Aike Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358080",
+      "tier": "rare"
+    },
+    {
+      "text": "Diamond Craters",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322170",
+      "tier": "rare"
+    },
+    {
+      "text": "Tengchong",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=275110",
+      "tier": "rare"
+    },
+    {
+      "text": "West Crater",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321060",
+      "tier": "rare"
+    },
+    {
+      "text": "Bachelor",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322090",
+      "tier": "rare"
+    },
+    {
+      "text": "Rishirizan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285041",
+      "tier": "rare"
+    },
+    {
+      "text": "Barva",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345050",
+      "tier": "rare"
+    },
+    {
+      "text": "Menengai",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222060",
+      "tier": "rare"
+    },
+    {
+      "text": "Popa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=275080",
+      "tier": "rare"
+    },
+    {
+      "text": "Yonemaru-Sumiyoshiike",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282081",
+      "tier": "rare"
+    },
+    {
+      "text": "Indian Heaven",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=321070",
+      "tier": "rare"
+    },
+    {
+      "text": "Kurile Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300023",
+      "tier": "rare"
+    },
+    {
+      "text": "Namarunu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222040",
+      "tier": "rare"
+    },
+    {
+      "text": "Soche",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352001",
+      "tier": "rare"
+    },
+    {
+      "text": "Yanteles",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358049",
+      "tier": "rare"
+    },
+    {
+      "text": "Abu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283001",
+      "tier": "rare"
+    },
+    {
+      "text": "Erciyes Volcanic Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213010",
+      "tier": "rare"
+    },
+    {
+      "text": "Infiernillo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357041",
+      "tier": "rare"
+    },
+    {
+      "text": "Hoodoo Mountain",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320080",
+      "tier": "rare"
+    },
+    {
+      "text": "Sedanka Lava Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300520",
+      "tier": "rare"
+    },
+    {
+      "text": "Paka",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222053",
+      "tier": "rare"
+    },
+    {
+      "text": "Elovsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300590",
+      "tier": "rare"
+    },
+    {
+      "text": "Roundtop",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311380",
+      "tier": "rare"
+    },
+    {
+      "text": "Lago Yojoa",
+      "aliases": [
+        "Yojoa, Lago"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343150",
+      "tier": "rare"
+    },
+    {
+      "text": "Palinuro",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211031",
+      "tier": "rare"
+    },
+    {
+      "text": "Karisimbi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=223040",
+      "tier": "rare"
+    },
+    {
+      "text": "Inierie",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264080",
+      "tier": "rare"
+    },
+    {
+      "text": "Vilyuchinsky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300083",
+      "tier": "rare"
+    },
+    {
+      "text": "Garibaldi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320200",
+      "tier": "rare"
+    },
+    {
+      "text": "Black Butte Crater Lava Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=324010",
+      "tier": "rare"
+    },
+    {
+      "text": "West Eifel Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=210010",
+      "tier": "rare"
+    },
+    {
+      "text": "Berlin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390022",
+      "tier": "rare"
+    },
+    {
+      "text": "Red Hill-Quemado",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=327812",
+      "tier": "rare"
+    },
+    {
+      "text": "Nantaisan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283141",
+      "tier": "rare"
+    },
+    {
+      "text": "Tipas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355220",
+      "tier": "rare"
+    },
+    {
+      "text": "Nevado de Incahuasi",
+      "aliases": [
+        "Incahuasi, Nevado de"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355125",
+      "tier": "rare"
+    },
+    {
+      "text": "Coropuna",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354003",
+      "tier": "rare"
+    },
+    {
+      "text": "El Condor",
+      "aliases": [
+        "Condor, El"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355190",
+      "tier": "rare"
+    },
+    {
+      "text": "Pular",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355107",
+      "tier": "rare"
+    },
+    {
+      "text": "El Solo",
+      "aliases": [
+        "Solo, El"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355131",
+      "tier": "rare"
+    },
+    {
+      "text": "Sierra Nevada",
+      "aliases": [
+        "Nevada, Sierra"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355123",
+      "tier": "rare"
+    },
+    {
+      "text": "Aracar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355160",
+      "tier": "rare"
+    },
+    {
+      "text": "Acamarachi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355096",
+      "tier": "rare"
+    },
+    {
+      "text": "Sairecabur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355091",
+      "tier": "rare"
+    },
+    {
+      "text": "Licancabur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355092",
+      "tier": "rare"
+    },
+    {
+      "text": "Miniques",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355102",
+      "tier": "rare"
+    },
+    {
+      "text": "Falso Azufre",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355124",
+      "tier": "rare"
+    },
+    {
+      "text": "Cordon de Puntas Negras",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355101",
+      "tier": "rare"
+    },
+    {
+      "text": "Chiliques",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355098",
+      "tier": "rare"
+    },
+    {
+      "text": "Peinado",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355200",
+      "tier": "rare"
+    },
+    {
+      "text": "Lastarria",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355120",
+      "tier": "rare"
+    },
+    {
+      "text": "Purico Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355094",
+      "tier": "rare"
+    },
+    {
+      "text": "Colachi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355095",
+      "tier": "rare"
+    },
+    {
+      "text": "Nevados Casiri",
+      "aliases": [
+        "Casiri, Nevados"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354060",
+      "tier": "rare"
+    },
+    {
+      "text": "Guayaques",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355093",
+      "tier": "rare"
+    },
+    {
+      "text": "Cordon del Azufre",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355121",
+      "tier": "rare"
+    },
+    {
+      "text": "Corrida de Cori Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355112",
+      "tier": "rare"
+    },
+    {
+      "text": "Tata Sabaya",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355032",
+      "tier": "rare"
+    },
+    {
+      "text": "Cerro Bayo Gorbea",
+      "aliases": [
+        "Bayo Gorbea, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355122",
+      "tier": "rare"
+    },
+    {
+      "text": "Iztaccihuatl",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341082",
+      "tier": "rare"
+    },
+    {
+      "text": "Caldera del Atuel",
+      "aliases": [
+        "Atuel, Caldera del"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357023",
+      "tier": "rare"
+    },
+    {
+      "text": "Iliniza",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352041",
+      "tier": "rare"
+    },
+    {
+      "text": "Cerro Auquihuato",
+      "aliases": [
+        "Auquihuato, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=354001",
+      "tier": "rare"
+    },
+    {
+      "text": "Risco Plateado",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357024",
+      "tier": "rare"
+    },
+    {
+      "text": "Palomo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357022",
+      "tier": "rare"
+    },
+    {
+      "text": "Central Andean Arc at 25.1°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355161",
+      "tier": "rare"
+    },
+    {
+      "text": "Kamen",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300251",
+      "tier": "rare"
+    },
+    {
+      "text": "Caichinque",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355104",
+      "tier": "rare"
+    },
+    {
+      "text": "Sotara",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=351061",
+      "tier": "rare"
+    },
+    {
+      "text": "Mojanda",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352005",
+      "tier": "rare"
+    },
+    {
+      "text": "La Negrillar",
+      "aliases": [
+        "Negrillar, La"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355108",
+      "tier": "rare"
+    },
+    {
+      "text": "Tajumulco",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342020",
+      "tier": "rare"
+    },
+    {
+      "text": "Aragats",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214060",
+      "tier": "rare"
+    },
+    {
+      "text": "Agua",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342100",
+      "tier": "rare"
+    },
+    {
+      "text": "San Pedro-Pellado",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357062",
+      "tier": "rare"
+    },
+    {
+      "text": "Cerro Tujle",
+      "aliases": [
+        "Tujle, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355103",
+      "tier": "rare"
+    },
+    {
+      "text": "Calabozos",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357042",
+      "tier": "rare"
+    },
+    {
+      "text": "Tronador",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358011",
+      "tier": "rare"
+    },
+    {
+      "text": "Emi Koussi",
+      "aliases": [
+        "Koussi, Emi"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225021",
+      "tier": "rare"
+    },
+    {
+      "text": "Licto",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=352081",
+      "tier": "rare"
+    },
+    {
+      "text": "Tarso Tousside",
+      "aliases": [
+        "Tousside, Tarso"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225010",
+      "tier": "rare"
+    },
+    {
+      "text": "Samsari Volcanic Center",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=214050",
+      "tier": "rare"
+    },
+    {
+      "text": "Lawu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263260",
+      "tier": "rare"
+    },
+    {
+      "text": "Hasandag-Keciboyduran Volcanic Complex",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213002",
+      "tier": "rare"
+    },
+    {
+      "text": "Toliman",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342070",
+      "tier": "rare"
+    },
+    {
+      "text": "Tilocalar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=355105",
+      "tier": "rare"
+    },
+    {
+      "text": "Tarso Voon",
+      "aliases": [
+        "Voon, Tarso"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225020",
+      "tier": "rare"
+    },
+    {
+      "text": "Iyang-Argapura",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263330",
+      "tier": "rare"
+    },
+    {
+      "text": "Zimina",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300242",
+      "tier": "rare"
+    },
+    {
+      "text": "Oku Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=224030",
+      "tier": "rare"
+    },
+    {
+      "text": "Royal Society Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390021",
+      "tier": "rare"
+    },
+    {
+      "text": "Andrus",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390023",
+      "tier": "rare"
+    },
+    {
+      "text": "Atakor Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225005",
+      "tier": "rare"
+    },
+    {
+      "text": "Talakmau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261130",
+      "tier": "rare"
+    },
+    {
+      "text": "Udina",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300241",
+      "tier": "rare"
+    },
+    {
+      "text": "Silverthrone",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320160",
+      "tier": "rare"
+    },
+    {
+      "text": "Ol Doinyo Eburru",
+      "aliases": [
+        "Eburru, Ol Doinyo"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222080",
+      "tier": "rare"
+    },
+    {
+      "text": "Patah",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261231",
+      "tier": "rare"
+    },
+    {
+      "text": "Morning",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390017",
+      "tier": "rare"
+    },
+    {
+      "text": "Balbi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255010",
+      "tier": "rare"
+    },
+    {
+      "text": "Kawi-Butak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263281",
+      "tier": "rare"
+    },
+    {
+      "text": "Khoid Naiman Nuur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=303015",
+      "tier": "rare"
+    },
+    {
+      "text": "Mascota Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341031",
+      "tier": "rare"
+    },
+    {
+      "text": "Bridge River Cones",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320170",
+      "tier": "rare"
+    },
+    {
+      "text": "Boset",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221210",
+      "tier": "rare"
+    },
+    {
+      "text": "Spectrum Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320070",
+      "tier": "rare"
+    },
+    {
+      "text": "Patuha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263070",
+      "tier": "rare"
+    },
+    {
+      "text": "Cayley Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320811",
+      "tier": "rare"
+    },
+    {
+      "text": "Suswa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222110",
+      "tier": "rare"
+    },
+    {
+      "text": "Sanganguey",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341024",
+      "tier": "rare"
+    },
+    {
+      "text": "Garibaldi Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320190",
+      "tier": "rare"
+    },
+    {
+      "text": "Denison",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312210",
+      "tier": "rare"
+    },
+    {
+      "text": "Dzenzursky",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300110",
+      "tier": "rare"
+    },
+    {
+      "text": "Butajiri-Silti Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221260",
+      "tier": "rare"
+    },
+    {
+      "text": "Steller",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312220",
+      "tier": "rare"
+    },
+    {
+      "text": "Lomas Blancas",
+      "aliases": [
+        "Blancas, Lomas"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357064",
+      "tier": "rare"
+    },
+    {
+      "text": "Platanar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345034",
+      "tier": "rare"
+    },
+    {
+      "text": "Buyan-Bratan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264001",
+      "tier": "rare"
+    },
+    {
+      "text": "Alligator Lake",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320020",
+      "tier": "rare"
+    },
+    {
+      "text": "Takuan Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255021",
+      "tier": "rare"
+    },
+    {
+      "text": "Talagabodas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263150",
+      "tier": "rare"
+    },
+    {
+      "text": "Level Mountain",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320050",
+      "tier": "rare"
+    },
+    {
+      "text": "Banahaw",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "San Vicente",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343070",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ayelu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221160",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pavlof Sister",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Douglas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312270",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elmenteita Badlands",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222071",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tuya Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320031",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Akandanayama",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283069",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cay",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358055",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shala",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221280",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Durango Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341022",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kukak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312230",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shiga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283121",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Apaneca Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Heart Peaks",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tarso Toh",
+      "aliases": [
+        "Toh, Tarso"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225009",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mousa Alli",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Malintang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261121",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Recheschnoi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311280",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Klabat",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=266120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cinnamon Butte",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322150",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karaca Dag",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tenorio",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345031",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hydrographers Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Asacha",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300058",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gedemsa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221230",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kupreanof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Volcan Resago",
+      "aliases": [
+        "Resago, Volcan"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357065",
+      "tier": "deepcut"
+    },
+    {
+      "text": "East Ziway",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221252",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Atlin Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mallahle",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221102",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ranau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=261251",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bishoftu Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221220",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kerguelen Islands",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Snaefell",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=374801",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Akagisan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283130",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jumaytepeque",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342121",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Todra Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chingo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342170",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karang",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Melkassa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221222",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hofsjokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371090",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Homa Mountain",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222070",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ma Alalta",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221111",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Frosty",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Marsabit",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222021",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bilate River Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221291",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Laguna Blanca",
+      "aliases": [
+        "Blanca, Laguna"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=357102",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Devils Garden",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=322120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tampomas",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263131",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kialagvik",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manzaz Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225006",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Adwa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221170",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moyuta",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342130",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Orosi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=345010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "El Tigre",
+      "aliases": [
+        "Tigre, El"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343082",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Stepovak Bay Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312055",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Penanggungan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263291",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Harrat Ithnayn",
+      "aliases": [
+        "Ithnayn, Harrat"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Esjufjoll",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=374020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sork Ale",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221103",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hitokappu Volcano Group [Bogatyr Ridge]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Honggeertu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Northern Lake Abaya Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221294",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tecapa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343080",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mount Haddington Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390829",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Emmons Lake Volcanic Center",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tungnafellsjokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=373040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mega Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221330",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ruruidake [Smirnov]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290021",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Harrat Kishb",
+      "aliases": [
+        "Kishb, Harrat"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231071",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tahalra Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=225004",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dutton",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=312011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tindfjallajokull",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=372040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gabillema",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221150",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cuilapa-Barbarena",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=342111",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Usulutan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343081",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Korosi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222054",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Clear Lake Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=323100",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Morne Diablotins",
+      "aliases": [
+        "Diablotins, Morne"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360090",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ivao Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290111",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yangudi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221151",
+      "tier": "deepcut"
+    },
+    {
+      "text": "San Borja Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341007",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mombacho",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344110",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Crater Basalt Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Managlase Plateau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253021",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Young Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Asavyo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221104",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Umboi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karpinsky Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290350",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pulosari",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wai Sano",
+      "aliases": [
+        "Sano, Wai"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dabbayra",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221114",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ndali-Kasenda Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=223002",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chinameca",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343090",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Herbert",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311220",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Soda Lakes",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=326010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Afdera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221110",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baluran",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=263351",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fort Selkirk",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Visokiy",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300059",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Berutarubesan [Berutarube]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Odamoisan [Tebenkov]",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290072",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moffett",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311111",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vernadsky Ridge",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290370",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pinacate",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Taburete",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343072",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tana",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311241",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sturge Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390012",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Segula",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dofen",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221180",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Iriga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=273041",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ol Kokwe",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222055",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bola",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Beru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221191",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Upolu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ile de l'Est",
+      "aliases": [
+        "Est, Ile de l'"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Meullin",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358064",
+      "tier": "deepcut"
+    },
+    {
+      "text": "La Grille",
+      "aliases": [
+        "Grille, La"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=233001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tenchozan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=285083",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tobaru",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chagulak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311200",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ililabalekan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=264240",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jailolo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268051",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ale Bagu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221090",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Assab Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221125",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Helgrindur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=370020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nevis Peak",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jaraguay Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341004",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Brava",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=384020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sakar",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251080",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ile de la Possession",
+      "aliases": [
+        "Possession, Ile de la"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moti",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268063",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cerro Singuil",
+      "aliases": [
+        "Singuil, Cerro"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343002",
+      "tier": "deepcut"
+    },
+    {
+      "text": "West Yunaska",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311205",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Korath Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221320",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Alid",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hertali",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221171",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Olot Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=210030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Uliaga",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311250",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Amsterdam Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Liado Hayk",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221172",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Santa Cruz",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353091",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Morne aux Diables",
+      "aliases": [
+        "Diables, Morne aux"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360080",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Groppo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221116",
+      "tier": "deepcut"
+    },
+    {
+      "text": "St. Catherine",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=360170",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hodson",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390110",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lolo",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252071",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Borawli",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221107",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Comondu-La Purisima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341012",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ile aux Cochons",
+      "aliases": [
+        "Cochons, Ile aux"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Isla del Tigre",
+      "aliases": [
+        "Tigre, Isla del"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343130",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kula",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=213000",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nyambeni Hills",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222056",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coatepeque Caldera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343041",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bobrof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311100",
+      "tier": "deepcut"
+    },
+    {
+      "text": "St. Michael",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=314040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "San Cristóbal (Ecuador)",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manda Gargori",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221127",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Segererua Plateau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shirinki",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290331",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hiri",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268052",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Olkoviy-Ozernoy Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=300052",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Uratman",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290191",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Prince Edward Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=234060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Keluo Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=305020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bora Ale",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221071",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Buldir",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tat Ali",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221106",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Isla Zacate Grande",
+      "aliases": [
+        "Zacate Grande, Isla"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343140",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zapatera",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344111",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kurub",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zukur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221021",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sulu Range",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252090",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Musuan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=271070",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Balhaf-Bir Ali Volcanic Field",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231170",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gufa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221124",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nguna-Emau",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257081",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Harrat al Birk",
+      "aliases": [
+        "Birk, Harrat al"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231072",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Garua Harbour",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=252060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Akusekijima",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=282022",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hijiori",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=283191",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hromundartindur",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=371051",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Melville",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390847",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tafahi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243101",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fuerteventura",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=383050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puyuhuapi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=358053",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lake Turkana Central Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rapa Nui",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=356011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tombel Graben",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=224011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Behm Canal-Rudyerd Bay",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315070",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sarigan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284192",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mat Ala",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221105",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lake Turkana North Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=222001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bir Borhut",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=231180",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hanish",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221022",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Motlav",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=257001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blup Blup",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Panarea",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=211041",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mehetia",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=333040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paulet",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390041",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Crow Lagoon",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320110",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Davidof",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=311040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tarakan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mare",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=268062",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gada Ale",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=221050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manuk",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=265080",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Granada",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=344101",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bridgeman Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390040",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Milbanke Sound Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=320120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maug Islands",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284143",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Isla Tortuga",
+      "aliases": [
+        "Tortuga, Isla"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=341011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Goodenough",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253041",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Iamalele",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=253050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Leskov Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Laguna Aramuaca",
+      "aliases": [
+        "Aramuaca, Laguna"
+      ],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=343101",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ly Son Group",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=275020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sofugan",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284091",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Genovesa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=353081",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tlevak Strait-Suemez Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315060",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Curtis Island",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242010",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Srednii",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290211",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Duncan Canal",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=315050",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zealandia Bank",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284191",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hankow Reef",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=251041",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Supply Reef",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284142",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Giggenbach",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242022",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tofua Arc at 21.1°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Esmeralda Bank",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284210",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kuril Arc at 46.3°N",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=290130",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kurose Hole",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284042",
+      "tier": "deepcut"
+    },
+    {
+      "text": "East Diamante",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284201",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Malumalu",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=244021",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kaikata Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284097",
+      "tier": "deepcut"
+    },
+    {
+      "text": "New Georgia at 8.9°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255061",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kasuga 2",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284135",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Daikoku",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284137",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kita-Bayonnaise",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284061",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kermadec Arc at 24.8°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nikko",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284132",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rumble V",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241110",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rumble IV",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241120",
+      "tier": "deepcut"
+    },
+    {
+      "text": "McMurdo Province at 76.8°S",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=390016",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Doyo Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284095",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tangaroa",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241102",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kana Keoki",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255052",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coleman Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=255053",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Clark",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241101",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wright",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=242001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mokuyo Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284094",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Suiyo Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284093",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hollister Ridge",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=335020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dugong",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243111",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rumble II West",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241131",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Seamount X",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284230",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Niuatahi",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243140",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Brothers",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=241150",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Forecast Seamount",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284220",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lobster",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=243112",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Romanche Fracture Zone",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=385030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "NW Eifuku",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=284136",
+      "tier": "deepcut"
+    },
+    {
+      "text": "West Valley Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331005",
+      "tier": "deepcut"
+    },
+    {
+      "text": "East Blanco Depression",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331060",
+      "tier": "krillion"
+    },
+    {
+      "text": "Jackson Segment",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=331032",
+      "tier": "krillion"
+    },
+    {
+      "text": "Udintsev Transform",
+      "aliases": [],
+      "source": "https://volcano.si.edu/volcano.cfm?vn=335030",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "All 1,206 volcano identities in the Smithsonian Global Volcanism Program Holocene Volcano List, Volcanoes of the World v5.4.2. The Holocene catalog covers approximately the last 12,000 years and scores one answer per Smithsonian volcano number.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 1206
 }

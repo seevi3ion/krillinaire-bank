@@ -1,7 +1,1592 @@
 {
   "prompt": "Name a Studio Ghibli character.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Named on-screen characters in released Studio Ghibli films and shorts and in credited Studio Ghibli television collaborations, including Ronja, the Robber’s Daughter. Fictionalized screen portrayals of real people qualify. Includes Nausicaä of the Valley of the Wind as listed in Studio Ghibli’s official film catalog.",
+  "totalDistinct": 244,
+  "answers": [
+    {
+      "text": "Totoro",
+      "aliases": [
+        "Ō-Totoro",
+        "Big Totoro"
+      ],
+      "source": "https://essential-japan.com/news/studio-ghibli-reunites-all-3-totoros-for-6-new-official-releases/",
+      "tier": "plankton"
+    },
+    {
+      "text": "No-Face",
+      "aliases": [
+        "Kaonashi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "plankton"
+    },
+    {
+      "text": "Chihiro Ogino",
+      "aliases": [
+        "Chihiro",
+        "Sen"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "plankton"
+    },
+    {
+      "text": "Ponyo",
+      "aliases": [
+        "Brunhilde"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "plankton"
+    },
+    {
+      "text": "Kiki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "plankton"
+    },
+    {
+      "text": "Howl",
+      "aliases": [],
+      "source": "https://gkids.com/films/howls-moving-castle/",
+      "tier": "plankton"
+    },
+    {
+      "text": "San",
+      "aliases": [
+        "Princess Mononoke"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Haku",
+      "aliases": [
+        "Nigihayami Kohakunushi",
+        "Spirit of the Kohaku River"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Calcifer",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sophie Hatter",
+      "aliases": [
+        "Sophie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Catbus",
+      "aliases": [
+        "Nekobasu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mei Kusakabe",
+      "aliases": [
+        "Mei"
+      ],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Satsuki Kusakabe",
+      "aliases": [
+        "Satsuki"
+      ],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ashitaka",
+      "aliases": [
+        "Prince Ashitaka"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nausicaä",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jiji",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Yubaba",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Princess Kaguya",
+      "aliases": [
+        "Kaguya-hime",
+        "Little Bamboo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Seita",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Setsuko",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Porco Rosso",
+      "aliases": [
+        "Marco Pagot"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Porco_Rosso",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Arrietty",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pazu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sheeta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mahito Maki",
+      "aliases": [
+        "Mahito"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Baron Humbert von Gikkingen",
+      "aliases": [
+        "Baron",
+        "The Baron"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Yakul",
+      "aliases": [],
+      "source": "https://bfidatadigipres.github.io/pdf/2022-05-02-princess-mononoke.pdf#page%3D2",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kamaji",
+      "aliases": [
+        "Kamajī"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zeniba",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shizuku Tsukishima",
+      "aliases": [
+        "Shizuku"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Seiji Amasawa",
+      "aliases": [
+        "Seiji"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Marnie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Anna Sasaki",
+      "aliases": [
+        "Anna"
+      ],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Witch of the Waste",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Haru Yoshioka",
+      "aliases": [
+        "Haru (The Cat Returns)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shō",
+      "aliases": [
+        "Shawn"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lin (Spirited Away)",
+      "aliases": [
+        "Rin"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Markl",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cat King",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lady Eboshi",
+      "aliases": [
+        "Eboshi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dola",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lord Yupa",
+      "aliases": [
+        "Yupa"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Moro",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "schooler"
+    },
+    {
+      "text": "Turnip Head",
+      "aliases": [
+        "Turnip-Head"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sōsuke",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Muska",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gran Mamare",
+      "aliases": [
+        "Granmamare",
+        "Granmammere"
+      ],
+      "source": "https://d23.com/a-to-z/ponyo-film/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Taeko Okajima",
+      "aliases": [
+        "Taeko"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jirō Horikoshi",
+      "aliases": [
+        "Jiro"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "schooler"
+    },
+    {
+      "text": "Prince Arren",
+      "aliases": [
+        "Arren"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Umi Matsuzaki",
+      "aliases": [
+        "Umi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "schooler"
+    },
+    {
+      "text": "Grey Heron",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "schooler"
+    },
+    {
+      "text": "Donald Curtis",
+      "aliases": [
+        "Curtis"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Porco_Rosso",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fio Piccolo",
+      "aliases": [
+        "Fio"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Porco_Rosso",
+      "tier": "schooler"
+    },
+    {
+      "text": "Madame Gina",
+      "aliases": [
+        "Gina"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Porco_Rosso",
+      "tier": "schooler"
+    },
+    {
+      "text": "Taku Morisaki",
+      "aliases": [
+        "Taku"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rikako Muto",
+      "aliases": [
+        "Rikako"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "schooler"
+    },
+    {
+      "text": "Earwig",
+      "aliases": [
+        "Erica Wigg"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Earwig_and_the_Witch",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ronja",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gonta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "schooler"
+    },
+    {
+      "text": "Therru",
+      "aliases": [
+        "Tehanu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Osono",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "schooler"
+    },
+    {
+      "text": "Teto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chibi Totoro",
+      "aliases": [
+        "Chibi-Totoro",
+        "Small Totoro"
+      ],
+      "source": "https://essential-japan.com/news/studio-ghibli-reunites-all-3-totoros-for-6-new-official-releases/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chu Totoro",
+      "aliases": [
+        "Chū-Totoro",
+        "Medium Totoro"
+      ],
+      "source": "https://essential-japan.com/news/studio-ghibli-reunites-all-3-totoros-for-6-new-official-releases/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Takashi Yamada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sutemaru",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nahoko Satomi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shun Kazama",
+      "aliases": [
+        "Shun"
+      ],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toshio (Only Yesterday)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Okiyo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "schooler"
+    },
+    {
+      "text": "Matsuko Yamada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ged",
+      "aliases": [
+        "Sparrowhawk"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tombo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fujimoto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kushana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lady Himi",
+      "aliases": [
+        "Himi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Bamboo Cutter (Princess Kaguya)",
+      "aliases": [
+        "Bamboo Cutter"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pod (Arrietty)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "schooler"
+    },
+    {
+      "text": "Muta",
+      "aliases": [
+        "Renaldo Moon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shirō Nishi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yoriko Sasaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kiro Honjō",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shirō Mizunuma",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nanako (Only Yesterday)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yutaka Matsuno",
+      "aliases": [
+        "Yutaka"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "schooler"
+    },
+    {
+      "text": "Noboru Yamada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ursula (Kiki's Delivery Service)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "schooler"
+    },
+    {
+      "text": "Asbel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Natsuko",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Bamboo Cutter’s Wife (Princess Kaguya)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Homily (Arrietty)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toto (The Cat Returns)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yūko Harada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sayaka (When Marnie Was There)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Giovanni Battista Caproni",
+      "aliases": [
+        "Caproni"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sora Matsuzaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yaeko Okajima",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oroku",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yumi Kohama",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nonoko Yamada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lord Cob",
+      "aliases": [
+        "Cob"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lisa (Ponyo)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Okkoto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kurotowa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Piccolo (Porco Rosso)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Porco_Rosso",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shōichi Maki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lady Sagami",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Spiller",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "schooler"
+    },
+    {
+      "text": "Prince Lune",
+      "aliases": [
+        "Lune"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "schooler"
+    },
+    {
+      "text": "Setsu Oiwa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Castorp",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "rare"
+    },
+    {
+      "text": "Riku Matsuzaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "rare"
+    },
+    {
+      "text": "Naoko (Only Yesterday)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Tsurukame Oshō",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "rare"
+    },
+    {
+      "text": "Akiko Shimizu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "rare"
+    },
+    {
+      "text": "Shige Yamano",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+      "tier": "rare"
+    },
+    {
+      "text": "Tenar",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Madame Suliman",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Fukuo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "rare"
+    },
+    {
+      "text": "Kōichi (Ponyo)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "rare"
+    },
+    {
+      "text": "Mito",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Uncle Pom",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "rare"
+    },
+    {
+      "text": "Kiriko",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "rare"
+    },
+    {
+      "text": "Inbe no Akita",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Haru (Arrietty)",
+      "aliases": [
+        "Hara"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "rare"
+    },
+    {
+      "text": "Yuki (The Cat Returns)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "rare"
+    },
+    {
+      "text": "Shiho Tsukishima",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "rare"
+    },
+    {
+      "text": "Kiyomasa Oiwa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kayo Horikoshi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "rare"
+    },
+    {
+      "text": "Hana Matsuzaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "rare"
+    },
+    {
+      "text": "Hirota (Only Yesterday)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Seizaemon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "rare"
+    },
+    {
+      "text": "Tadashi Yamao",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "rare"
+    },
+    {
+      "text": "Pochi (My Neighbors the Yamadas)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbors_the_Yamadas",
+      "tier": "rare"
+    },
+    {
+      "text": "Hare (Tales from Earthsea)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tales_from_Earthsea_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Bella Yaga",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Earwig_and_the_Witch",
+      "tier": "rare"
+    },
+    {
+      "text": "Birk Borkason",
+      "aliases": [
+        "Birk"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "rare"
+    },
+    {
+      "text": "Tatsuo Kusakabe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "rare"
+    },
+    {
+      "text": "Kokiri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "rare"
+    },
+    {
+      "text": "Toki (Ponyo)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "rare"
+    },
+    {
+      "text": "Jigo",
+      "aliases": [
+        "Jiko-bō"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "rare"
+    },
+    {
+      "text": "Charles (Castle in the Sky)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "rare"
+    },
+    {
+      "text": "Ferrari (Porco Rosso)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Porco_Rosso",
+      "tier": "rare"
+    },
+    {
+      "text": "Granduncle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "rare"
+    },
+    {
+      "text": "Prince Ishitsukuri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Sadako",
+      "aliases": [
+        "Jessica (Arrietty)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "rare"
+    },
+    {
+      "text": "Asako Tsukishima",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "rare"
+    },
+    {
+      "text": "Hisako",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kurokawa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "rare"
+    },
+    {
+      "text": "Ryōko Matsuzaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "rare"
+    },
+    {
+      "text": "Tsuneko Tani",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Yesterday_(1991_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Ponkichi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "rare"
+    },
+    {
+      "text": "Okada (Ocean Waves)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ocean_Waves",
+      "tier": "rare"
+    },
+    {
+      "text": "The Mandrake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Earwig_and_the_Witch",
+      "tier": "rare"
+    },
+    {
+      "text": "Mattis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "rare"
+    },
+    {
+      "text": "Yasuko Kusakabe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "rare"
+    },
+    {
+      "text": "Bō",
+      "aliases": [
+        "Boh"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "rare"
+    },
+    {
+      "text": "Heen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Okino",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "rare"
+    },
+    {
+      "text": "Yoshie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "rare"
+    },
+    {
+      "text": "Gonza",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "rare"
+    },
+    {
+      "text": "Obaba",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Louis (Castle in the Sky)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "rare"
+    },
+    {
+      "text": "Parakeet King",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron",
+      "tier": "rare"
+    },
+    {
+      "text": "Prince Kuramochi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Niya",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arrietty",
+      "tier": "rare"
+    },
+    {
+      "text": "Natoru",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "rare"
+    },
+    {
+      "text": "Seiya Tsukishima",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+      "tier": "rare"
+    },
+    {
+      "text": "Kazuhiko",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Hattori",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "rare"
+    },
+    {
+      "text": "Miki Hokuto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "rare"
+    },
+    {
+      "text": "Bunta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "rare"
+    },
+    {
+      "text": "Thomas (Earwig and the Witch)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Earwig_and_the_Witch",
+      "tier": "rare"
+    },
+    {
+      "text": "Lovis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kanta Ōgaki",
+      "aliases": [
+        "Kanta"
+      ],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "rare"
+    },
+    {
+      "text": "Akio Ogino",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "rare"
+    },
+    {
+      "text": "Madame (Kiki's Delivery Service)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "rare"
+    },
+    {
+      "text": "Noriko (Ponyo)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "rare"
+    },
+    {
+      "text": "Toki (Princess Mononoke)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "rare"
+    },
+    {
+      "text": "Henri (Castle in the Sky)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "rare"
+    },
+    {
+      "text": "Lord Minister of the Right Abe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Natori",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "rare"
+    },
+    {
+      "text": "Emily (When Marnie Was There)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Hugo Junkers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wind_Rises",
+      "tier": "rare"
+    },
+    {
+      "text": "Sachiko Hirokōji",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "rare"
+    },
+    {
+      "text": "Tamasaburō",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "rare"
+    },
+    {
+      "text": "Custard (Earwig and the Witch)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Earwig_and_the_Witch",
+      "tier": "rare"
+    },
+    {
+      "text": "Borka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "rare"
+    },
+    {
+      "text": "Koro",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nono (The Day I Bought a Star)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Day_I_Bought_a_Star",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Granny (My Neighbor Totoro)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yūko Ogino",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kumiko (Ponyo)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kohroku",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lastelle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Duffi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Great Counselor Otomo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hiromi (The Cat Returns)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nobuko",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yoshio Onodera",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Inugami Gyōbu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Undis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sawako",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aogaeru",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karen (Ponyo)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ponyo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gol",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Okami",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Middle Counselor Isonokami",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Naoko Yoshioka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cat_Returns",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Toichi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Marnie_Was_There_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Akio Kazama",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yashimano Hage",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baby Cat Bus",
+      "aliases": [
+        "Kittenbus"
+      ],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chichiyaku",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ket",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gikkuri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Madge (Castle in the Sky)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mikado (Princess Kaguya)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tale_of_the_Princess_Kaguya_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yūichirō Sawamura",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kinchō",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pom_Poko",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fjosok",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fuki",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aniyaku",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nago",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Niga",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tokumaru",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_Up_on_Poppy_Hill",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Labbas",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nurari-Hyotan",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Forest Spirit (Princess Mononoke)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tjegge",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ushi-Oni",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "River Spirit (Spirited Away)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tjorm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mon Mon",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Knotas",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mr. Dough",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pelje",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Egg Princess",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sturkas",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronja,_the_Robber's_Daughter_(2014_TV_series)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baba Yaga (Ghibli)",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yuji (Treasure Hunting)",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gick",
+      "aliases": [],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "krillion"
+    },
+    {
+      "text": "Boro the Caterpillar",
+      "aliases": [
+        "Boro"
+      ],
+      "source": "https://www.ghibli-museum.jp/en/films/works/",
+      "tier": "krillion"
+    }
+  ]
 }

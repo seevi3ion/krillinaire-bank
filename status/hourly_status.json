@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T07:45:12Z",
+  "updatedAt": "2026-12-28T08:05:01Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T08:05:01Z",
+      "batchSize": 15,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T07:45:12Z",
       "batchSize": 2,
@@ -238,17 +245,17 @@
   "stagedForVettingCount": 177,
   "packCounts": {
     "brands": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 1,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 0,
+      "independentlyVerifiedTotal": 1,
+      "rawPopulatedChecking": 1,
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 4,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 11,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -259,10 +266,10 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 4,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 5,
+      "independentlyVerifiedTotal": 4,
+      "rawPopulatedChecking": 6,
       "rawPopulatedDev": 0
     },
     "food-brands": {
@@ -287,17 +294,17 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 7,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 7,
-      "rawPopulatedChecking": 14,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 17,
       "rawPopulatedDev": 9
     },
     "history": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 1,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 0,
+      "independentlyVerifiedTotal": 1,
+      "rawPopulatedChecking": 1,
       "rawPopulatedDev": 3
     },
     "music": {
@@ -315,10 +322,10 @@
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 5,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 5,
+      "independentlyVerifiedTotal": 5,
+      "rawPopulatedChecking": 7,
       "rawPopulatedDev": 3
     },
     "words": {
@@ -330,21 +337,21 @@
     }
   },
   "waveTotals": {
-    "wavesPublished": 1,
-    "latestWave": 1,
-    "latestBatch": 5,
+    "wavesPublished": 2,
+    "latestWave": 2,
+    "latestBatch": 6,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 25,
+    "independentlyVerifiedChecking": 40,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 25,
+    "independentlyVerifiedTotal": 40,
     "target": 1000,
-    "rawPopulatedChecking": 59,
+    "rawPopulatedChecking": 74,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 130,
-    "zeroAnswerStaging": 118,
-    "regularWavesPublished": 1,
+    "rawPopulatedTotal": 145,
+    "zeroAnswerStaging": 103,
+    "regularWavesPublished": 2,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -352,7 +359,7 @@
     ],
     "standardWaveTargetMin": 15,
     "standardWaveTargetMax": 25,
-    "latestBatchVerified": 1
+    "latestBatchVerified": 15
   },
   "qaSummary": {
     "baselineStatus": "completed",
@@ -372,15 +379,15 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 1,
-      "batch": 3,
-      "rawCanonicalVerified": 7016,
-      "rawAliasesVerified": 3938,
+      "wave": 2,
+      "batch": 6,
+      "rawCanonicalVerified": 6163,
+      "rawAliasesVerified": 3188,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 3,
-      "redundantIdeasReconciled": 2,
+      "scopeNotesUpdated": 7,
+      "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0
     },
     "followupSourceAudit": {
@@ -484,7 +491,8 @@
     }
   },
   "activeBlockers": [
-    "The next wave is in independent factual, alias, scope and familiarity review. Active findings include India’s current settlement identities, pastry eligibility and aliases, and exact film and taxonomy revisions.",
-    "Prior baseline flags remain recorded, including the protected Critical Day 10 Prod answer eligibility finding. Remaining song eligibility and familiarity tiers are still under review."
+    "Exact India, Game Boy and webcomic gameplay deltas stay on their independent-review paths for the following wave. The exact India alias correction has been independently cleared since this group froze.",
+    "Programming-language and European Car of the Year input-scoring defects remain held for exact candidate corrections. Other catalog and open-world candidate checks continue.",
+    "Original baseline flags remain archived, including the protected Critical Day 10 Prod answer eligibility finding. Scoped repairs are tracked separately from fully verified questions."
   ]
 }

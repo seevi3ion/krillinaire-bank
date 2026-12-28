@@ -1,6 +1,653 @@
 {
-  "prompt": "Name a Disney animated movie.",
+  "prompt": "Name a film released by December 28, 2026, from the official Walt Disney Animation Studios or Pixar feature catalog.",
   "pack": "cinema",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Frozen",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/frozen/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Toy Story",
+      "aliases": [],
+      "source": "https://www.pixar.com/toy-story",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Lion King",
+      "aliases": [
+        "The Lion King (1994)"
+      ],
+      "source": "https://disneyanimation.com/films/the-lion-king/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Finding Nemo",
+      "aliases": [],
+      "source": "https://www.pixar.com/finding-nemo",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aladdin",
+      "aliases": [
+        "Aladdin (1992)"
+      ],
+      "source": "https://disneyanimation.com/films/aladdin/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Moana",
+      "aliases": [
+        "Vaiana",
+        "Oceania",
+        "Vaiana, la légende du bout du monde",
+        "Moana (2016)"
+      ],
+      "source": "https://disneyanimation.com/films/moana/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Snow White and the Seven Dwarfs",
+      "aliases": [
+        "Snow White",
+        "Snow White and 7 Dwarfs"
+      ],
+      "source": "https://disneyanimation.com/films/snow-white-and-the-seven-dwarfs/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cinderella",
+      "aliases": [
+        "Cinderella (1950)"
+      ],
+      "source": "https://disneyanimation.com/films/cinderella/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Beauty and the Beast",
+      "aliases": [
+        "Beauty and the Beast (1991)"
+      ],
+      "source": "https://disneyanimation.com/films/beauty-and-the-beast/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Little Mermaid",
+      "aliases": [
+        "The Little Mermaid (1989)"
+      ],
+      "source": "https://disneyanimation.com/films/the-little-mermaid/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Incredibles",
+      "aliases": [],
+      "source": "https://www.pixar.com/the-incredibles",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cars",
+      "aliases": [],
+      "source": "https://www.pixar.com/cars",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Inside Out",
+      "aliases": [],
+      "source": "https://www.pixar.com/inside-out",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zootopia",
+      "aliases": [
+        "Zootropolis",
+        "Zoomania"
+      ],
+      "source": "https://disneyanimation.com/films/zootopia/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lilo & Stitch",
+      "aliases": [
+        "Lilo & Stitch (2002)"
+      ],
+      "source": "https://disneyanimation.com/films/lilo--stitch/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Up",
+      "aliases": [],
+      "source": "https://www.pixar.com/upfilm",
+      "tier": "schooler"
+    },
+    {
+      "text": "WALL-E",
+      "aliases": [],
+      "source": "https://www.pixar.com/wall-e",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ratatouille",
+      "aliases": [],
+      "source": "https://www.pixar.com/ratatouille",
+      "tier": "schooler"
+    },
+    {
+      "text": "Coco",
+      "aliases": [],
+      "source": "https://www.pixar.com/coco",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tangled",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/tangled/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mulan",
+      "aliases": [
+        "Mulan (1998)"
+      ],
+      "source": "https://disneyanimation.com/films/mulan/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Encanto",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/encanto/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bambi",
+      "aliases": [
+        "Bambi (1942)"
+      ],
+      "source": "https://disneyanimation.com/films/bambi/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pinocchio",
+      "aliases": [
+        "Pinocchio (1940)"
+      ],
+      "source": "https://disneyanimation.com/films/pinocchio/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Jungle Book",
+      "aliases": [
+        "The Jungle Book (1967)"
+      ],
+      "source": "https://disneyanimation.com/films/the-jungle-book/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dumbo",
+      "aliases": [
+        "Dumbo (1941)"
+      ],
+      "source": "https://disneyanimation.com/films/dumbo/",
+      "tier": "schooler"
+    },
+    {
+      "text": "One Hundred and One Dalmatians",
+      "aliases": [
+        "101 Dalmatians",
+        "101 Dalmatians (1961)"
+      ],
+      "source": "https://disneyanimation.com/films/one-hundred-and-one-dalmatians/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Peter Pan",
+      "aliases": [
+        "Peter Pan (1953)"
+      ],
+      "source": "https://disneyanimation.com/films/peter-pan/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alice in Wonderland",
+      "aliases": [
+        "Alice in Wonderland (1951)"
+      ],
+      "source": "https://disneyanimation.com/films/alice-in-wonderland/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sleeping Beauty",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/sleeping-beauty/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Frozen 2",
+      "aliases": [
+        "Frozen II",
+        "La Reine des Neiges 2"
+      ],
+      "source": "https://disneyanimation.com/films/frozen-2/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Inside Out 2",
+      "aliases": [
+        "Vice-versa 2"
+      ],
+      "source": "https://www.pixar.com/inside-out-2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toy Story 2",
+      "aliases": [],
+      "source": "https://www.pixar.com/toy-story-2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toy Story 3",
+      "aliases": [],
+      "source": "https://www.pixar.com/toy-story-3",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toy Story 4",
+      "aliases": [],
+      "source": "https://www.pixar.com/toy-story-4",
+      "tier": "schooler"
+    },
+    {
+      "text": "Monsters, Inc.",
+      "aliases": [],
+      "source": "https://movies.disney.com/monsters-inc",
+      "tier": "schooler"
+    },
+    {
+      "text": "Finding Dory",
+      "aliases": [],
+      "source": "https://www.pixar.com/finding-dory",
+      "tier": "schooler"
+    },
+    {
+      "text": "Incredibles 2",
+      "aliases": [],
+      "source": "https://www.pixar.com/incredibles-2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Big Hero 6",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/big-hero-6/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zootopia 2",
+      "aliases": [
+        "Zootropolis 2",
+        "Zoomania 2"
+      ],
+      "source": "https://disneyanimation.com/films/zootopia-2/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wreck-It Ralph",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/wreck-it-ralph/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Moana 2",
+      "aliases": [
+        "Vaiana 2",
+        "Oceania 2"
+      ],
+      "source": "https://disneyanimation.com/films/moana-2/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Princess and the Frog",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-princess-and-the-frog/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fantasia",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/fantasia/",
+      "tier": "rare"
+    },
+    {
+      "text": "Lady and the Tramp",
+      "aliases": [
+        "Lady and the Tramp (1955)"
+      ],
+      "source": "https://disneyanimation.com/films/lady-and-the-tramp/",
+      "tier": "rare"
+    },
+    {
+      "text": "Brave",
+      "aliases": [],
+      "source": "https://www.pixar.com/brave",
+      "tier": "rare"
+    },
+    {
+      "text": "Monsters University",
+      "aliases": [],
+      "source": "https://movies.disney.com/monsters-university",
+      "tier": "rare"
+    },
+    {
+      "text": "A Bug's Life",
+      "aliases": [],
+      "source": "https://www.pixar.com/a-bugs-life",
+      "tier": "rare"
+    },
+    {
+      "text": "Cars 2",
+      "aliases": [],
+      "source": "https://www.pixar.com/cars-2",
+      "tier": "rare"
+    },
+    {
+      "text": "Cars 3",
+      "aliases": [],
+      "source": "https://www.pixar.com/cars-3",
+      "tier": "rare"
+    },
+    {
+      "text": "Toy Story 5",
+      "aliases": [],
+      "source": "https://www.pixar.com/toy-story-5",
+      "tier": "rare"
+    },
+    {
+      "text": "Tarzan",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/tarzan/",
+      "tier": "rare"
+    },
+    {
+      "text": "Hercules",
+      "aliases": [
+        "Hercules (1997)"
+      ],
+      "source": "https://disneyanimation.com/films/hercules/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pocahontas",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/pocahontas/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Aristocats",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-aristocats/",
+      "tier": "rare"
+    },
+    {
+      "text": "Robin Hood",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/robin-hood/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Emperor's New Groove",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-emperors-new-groove/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hunchback of Notre Dame",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-hunchback-of-notre-dame/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ralph Breaks the Internet",
+      "aliases": [
+        "Ralph Breaks the Internet: Wreck-It Ralph 2",
+        "Wreck-It Ralph 2"
+      ],
+      "source": "https://disneyanimation.com/films/ralph-breaks-the-internet/",
+      "tier": "rare"
+    },
+    {
+      "text": "Raya and the Last Dragon",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/raya-and-the-last-dragon/",
+      "tier": "rare"
+    },
+    {
+      "text": "Soul",
+      "aliases": [],
+      "source": "https://www.pixar.com/soul",
+      "tier": "rare"
+    },
+    {
+      "text": "Luca",
+      "aliases": [],
+      "source": "https://www.pixar.com/luca",
+      "tier": "rare"
+    },
+    {
+      "text": "Turning Red",
+      "aliases": [],
+      "source": "https://www.pixar.com/turning-red",
+      "tier": "rare"
+    },
+    {
+      "text": "Elemental",
+      "aliases": [],
+      "source": "https://www.pixar.com/elemental",
+      "tier": "rare"
+    },
+    {
+      "text": "Onward",
+      "aliases": [],
+      "source": "https://www.pixar.com/onward",
+      "tier": "rare"
+    },
+    {
+      "text": "Lightyear",
+      "aliases": [],
+      "source": "https://www.pixar.com/lightyear",
+      "tier": "rare"
+    },
+    {
+      "text": "Bolt",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/bolt/",
+      "tier": "rare"
+    },
+    {
+      "text": "Chicken Little",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/chicken-little/",
+      "tier": "rare"
+    },
+    {
+      "text": "Meet the Robinsons",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/meet-the-robinsons/",
+      "tier": "rare"
+    },
+    {
+      "text": "Brother Bear",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/brother-bear/",
+      "tier": "rare"
+    },
+    {
+      "text": "Atlantis: The Lost Empire",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/atlantis-the-lost-empire/",
+      "tier": "rare"
+    },
+    {
+      "text": "Treasure Planet",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/treasure-planet/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Fox and the Hound",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-fox-and-the-hound/",
+      "tier": "rare"
+    },
+    {
+      "text": "Hoppers",
+      "aliases": [],
+      "source": "https://www.pixar.com/hoppers",
+      "tier": "rare"
+    },
+    {
+      "text": "The Good Dinosaur",
+      "aliases": [],
+      "source": "https://www.pixar.com/the-good-dinosaur",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wish",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/wish/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elio",
+      "aliases": [],
+      "source": "https://www.pixar.com/elio",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hexed",
+      "aliases": [],
+      "source": "https://movies.disney.com/hexed",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Strange World",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/strange-world/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Sword in the Stone",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-sword-in-the-stone/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Rescuers",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-rescuers/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Rescuers Down Under",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-rescuers-down-under/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Black Cauldron",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-black-cauldron/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Great Mouse Detective",
+      "aliases": [
+        "Basil, the Great Mouse Detective",
+        "The Adventures of the Great Mouse Detective"
+      ],
+      "source": "https://disneyanimation.com/films/the-great-mouse-detective/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Oliver & Company",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/oliver--company/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Many Adventures of Winnie the Pooh",
+      "aliases": [
+        "The Many Adventures of Winnie the Pooh (1977)"
+      ],
+      "source": "https://disneyanimation.com/films/the-many-adventures-of-winnie-the-pooh/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Winnie the Pooh",
+      "aliases": [
+        "Winnie the Pooh (2011)"
+      ],
+      "source": "https://disneyanimation.com/films/winnie-the-pooh/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dinosaur",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/dinosaur/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Home on the Range",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/home-on-the-range/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fantasia 2000",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/fantasia-2000/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Three Caballeros",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-three-caballeros/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saludos Amigos",
+      "aliases": [
+        "Saludos"
+      ],
+      "source": "https://disneyanimation.com/films/saludos-amigos/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Adventures of Ichabod and Mr. Toad",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/the-adventures-of-ichabod-and-mr--toad/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fun and Fancy Free",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/fun-and-fancy-free/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Melody Time",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/melody-time/",
+      "tier": "krillion"
+    },
+    {
+      "text": "Make Mine Music",
+      "aliases": [],
+      "source": "https://disneyanimation.com/films/make-mine-music/",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "The 96 distinct released feature films in the official Walt Disney Animation Studios or Pixar Animation Studios catalogs through December 28, 2026. Cataloged package films each count as one feature. Individual segments, shorts, double-feature reissues and films outside these two catalogs are excluded.",
+  "totalDistinct": 96,
+  "limitedScopeAtLimit": true
 }

@@ -1,7 +1,5090 @@
 {
   "prompt": "Name a seaport or harbor.",
   "pack": "geography",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Named seaports and harbors, with coverage focused on ocean-access ports and documented harbors.",
+  "totalDistinct": 764,
+  "answers": [
+    {
+      "text": "Port of Shanghai",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Shanghai",
+      "aliases": [
+        "Shanghai",
+        "Shanghai Port"
+      ],
+      "tier": "plankton"
+    },
+    {
+      "text": "Port of Singapore",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Singapore",
+      "aliases": [],
+      "tier": "plankton"
+    },
+    {
+      "text": "Port of Rotterdam",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+      "aliases": [
+        "Rotterdam"
+      ],
+      "tier": "plankton"
+    },
+    {
+      "text": "Port Jackson",
+      "source": "https://www.dpird.nsw.gov.au/fishing/closures/location-closures/sydney-harbour-port-jackson",
+      "aliases": [
+        "Sydney Harbour"
+      ],
+      "tier": "plankton"
+    },
+    {
+      "text": "Pearl Harbor",
+      "source": "https://en.wikipedia.org/wiki/Pearl_Harbor",
+      "aliases": [],
+      "tier": "plankton"
+    },
+    {
+      "text": "Victoria Harbour (Hong Kong)",
+      "source": "https://en.wikipedia.org/wiki/Victoria_Harbour",
+      "aliases": [],
+      "tier": "plankton"
+    },
+    {
+      "text": "Port of Los Angeles",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Los_Angeles",
+      "aliases": [
+        "Los Angeles",
+        "Los Angeles Harbor"
+      ],
+      "tier": "plankton"
+    },
+    {
+      "text": "Port of Hamburg",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Hamburg",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of New York and New Jersey",
+      "source": "https://www.panynj.gov/port/en/our-port.html",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "PortMiami",
+      "source": "https://en.wikipedia.org/wiki/PortMiami",
+      "aliases": [
+        "Port of Miami"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jawaharlal Nehru Port",
+      "source": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Port",
+      "aliases": [
+        "Nhava Sheva",
+        "JNPT"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mundra Port",
+      "source": "https://en.wikipedia.org/wiki/Mundra_Port",
+      "aliases": [
+        "Mundra"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Antwerp",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Antwerp",
+      "aliases": [
+        "Antwerpen",
+        "Antwerp"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Felixstowe",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Felixstowe",
+      "aliases": [
+        "Felixstowe"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of London",
+      "source": "https://en.wikipedia.org/wiki/Port_of_London",
+      "aliases": [
+        "London"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Long Beach",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Long_Beach",
+      "aliases": [
+        "Long Beach"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Jebel Ali",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Jebel_Ali",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Houston",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Houston",
+      "aliases": [
+        "Houston"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Piraeus",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Piraeus",
+      "aliases": [
+        "Piraeus"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Ningbo-Zhoushan",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Ningbo-Zhoushan",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Calcutta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1135?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Seattle",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Seattle",
+      "aliases": [
+        "Seattle"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Southampton",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Southampton",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Liverpool",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Liverpool",
+      "aliases": [
+        "Liverpool"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Savannah",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Savannah",
+      "aliases": [
+        "Savannah"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Tianjin",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Tianjin",
+      "aliases": [
+        "Tianjin Xin Gang"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Baltimore",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Baltimore",
+      "aliases": [
+        "Baltimore"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Chittagong",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Chittagong",
+      "aliases": [
+        "Chittagong"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Novorossiysk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1421?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bayrut",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1228?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Halifax Harbour",
+      "source": "https://en.wikipedia.org/wiki/Halifax_Harbour",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of New Orleans",
+      "source": "https://en.wikipedia.org/wiki/Port_of_New_Orleans",
+      "aliases": [
+        "New Orleans"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chennai Port",
+      "source": "https://en.wikipedia.org/wiki/Chennai_Port",
+      "aliases": [
+        "Chennai (Madras)"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Tanjung Pelepas",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Tanjung_Pelepas",
+      "aliases": [
+        "Tanjung Pelepas"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mumbai Port",
+      "source": "https://en.wikipedia.org/wiki/Mumbai_Port",
+      "aliases": [
+        "Mumbai (Bombay)",
+        "Bombay Port"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kingston Upon Hull",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1465?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Dover",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Dover",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tanger Med",
+      "source": "https://en.wikipedia.org/wiki/Tanger_Med",
+      "aliases": [
+        "Tangier-Mediterranean"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Vancouver",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Vancouver",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Shenzhen",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Shenzhen",
+      "aliases": [
+        "Shenzhen Port"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Alexandria Port",
+      "source": "https://en.wikipedia.org/wiki/Alexandria_Port",
+      "aliases": [
+        "Al Iskandariyh (Alexandria)"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Karachi",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Karachi",
+      "aliases": [
+        "Karachi"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tacoma",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2097?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zeebrugge",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2417?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Busan",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Busan",
+      "aliases": [
+        "Busan",
+        "Busan Port"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Hong Kong",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Hong_Kong",
+      "aliases": [
+        "Hong Kong"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Manila",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Manila",
+      "aliases": [
+        "Manila"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Santos",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Santos",
+      "aliases": [
+        "Santos"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Philadelphia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/162?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Guangzhou",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Guangzhou",
+      "aliases": [
+        "Guangzhou",
+        "Guangzhou Port"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Banghazi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/557?f=pjson",
+      "aliases": [
+        "Bengasi"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Colombo",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Colombo",
+      "aliases": [
+        "Colombo"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jeddah Islamic Port",
+      "source": "https://en.wikipedia.org/wiki/Jeddah_Islamic_Port",
+      "aliases": [
+        "Jiddah",
+        "Jidda"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Charleston",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Charleston",
+      "aliases": [
+        "Charleston"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Algeciras",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Algeciras",
+      "aliases": [
+        "Algeciras"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bangkok",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3533?f=pjson",
+      "aliases": [
+        "Krung Thep"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of San Francisco",
+      "source": "https://en.wikipedia.org/wiki/Port_of_San_Francisco",
+      "aliases": [
+        "San Francisco"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Malaga",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/391?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Durban",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Durban",
+      "aliases": [
+        "Durban",
+        "Port Natal"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Melbourne",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Melbourne",
+      "aliases": [
+        "Melbourne"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fremantle Harbour",
+      "source": "https://en.wikipedia.org/wiki/Fremantle_Harbour",
+      "aliases": [
+        "Fremantle"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Apra Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3372?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Tanjung Priok",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Tanjung_Priok",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Oakland",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Oakland",
+      "aliases": [
+        "Oakland"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wellington Harbour",
+      "source": "https://en.wikipedia.org/wiki/Wellington_Harbour",
+      "aliases": [
+        "Port Nicholson"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Genoa",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Genoa",
+      "aliases": [
+        "Genova"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Boston",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Boston",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Constanta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1441?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Haifa",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Haifa",
+      "aliases": [
+        "Haifa"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "San Diego",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/772?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Montreal",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Montreal",
+      "aliases": [
+        "Montreal"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Yokohama",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Yokohama",
+      "aliases": [
+        "Yokohama Ko",
+        "Yokohama"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Trieste",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Trieste",
+      "aliases": [
+        "Trieste"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Honolulu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1384?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Salalah",
+      "source": "https://salalahport.com.om/port-story",
+      "aliases": [
+        "Mina Raysut",
+        "Salalah"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Civitavecchia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/48?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mobile",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/753?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Qingdao Port",
+      "source": "https://en.wikipedia.org/wiki/Qingdao_Port",
+      "aliases": [
+        "Qingdao Gang",
+        "Tsingtao"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Koper",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/701?f=pjson",
+      "aliases": [
+        "Capodistria"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Waitematā Harbour",
+      "source": "https://en.wikipedia.org/wiki/Waitemat%C4%81_Harbour",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mongla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1958?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Tokyo",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Tokyo",
+      "aliases": [
+        "Tokyo Ko"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Berbera",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3101?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Kaohsiung",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Kaohsiung",
+      "aliases": [
+        "Kao-Hsiung"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Gioia Tauro",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Gioia_Tauro",
+      "aliases": [
+        "Gioia Tauro"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Le Havre",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Le_Havre",
+      "aliases": [
+        "Le Havre"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Cape Town",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Cape_Town",
+      "aliases": [
+        "Cape Town"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Saigon Port",
+      "source": "https://en.wikipedia.org/wiki/Saigon_Port",
+      "aliases": [
+        "Thanh Ho Chi Minh",
+        "Saigon"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jacksonville",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1282?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Barry",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1036?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Barcelona",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Barcelona",
+      "aliases": [
+        "Barcelona"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Djibouti",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1536?f=pjson",
+      "aliases": [
+        "Jibuti"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aden",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1523?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "New Mangalore",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1986?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Portland (Oregon)",
+      "source": "https://www.portofportland.com/Marine",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gdynia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3498?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Murmansk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2675?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Duqm",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1535?f=pjson",
+      "aliases": [
+        "Al Duqm"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ashdod",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/114?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Buenos Aires",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Buenos_Aires",
+      "aliases": [
+        "Buenos Aires"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dublin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3552?f=pjson",
+      "aliases": [
+        "Baile Atha Cliath"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Trincomalee Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1120?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Leith",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1460?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Manzanillo",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Manzanillo",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Umm Qasr",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/81?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Galveston",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Galveston",
+      "aliases": [
+        "Galveston"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Corpus Christi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/360?f=pjson",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Dalian",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Dalian",
+      "aliases": [
+        "Dalian"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kilindini Harbour",
+      "source": "https://en.wikipedia.org/wiki/Kilindini_Harbour",
+      "aliases": [
+        "Mombasa",
+        "Mvita"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Casablanca",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Casablanca",
+      "aliases": [
+        "Casablanca",
+        "Dar El Beida"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Nagoya",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Nagoya",
+      "aliases": [
+        "Nagoya Ko"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Valencia",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Valencia",
+      "aliases": [
+        "Valencia"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Port of Xiamen",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Xiamen",
+      "aliases": [
+        "Xiamen",
+        "Amoy",
+        "Xiamen Port"
+      ],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Helsinki",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2524?f=pjson",
+      "aliases": [
+        "Helsingfors"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Klaipeda",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3576?f=pjson",
+      "aliases": [
+        "Memel"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Aberdeen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1456?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Marseille",
+      "source": "https://www.marseille-port.fr/index.php/les-bassins",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Manukau Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/585?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Hamad Port",
+      "source": "https://en.wikipedia.org/wiki/Hamad_Port",
+      "aliases": [
+        "Hamad"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Tauranga",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Tauranga",
+      "aliases": [
+        "Tauranga"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Kingston",
+      "source": "https://greenvoyage2050.imo.org/wp-content/uploads/2026/11/Jamaica-Study-Final-digital-version_compressed.pdf#page=14",
+      "aliases": [
+        "Kingston"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Kobe",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Kobe",
+      "aliases": [
+        "Kobe"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Prince Rupert",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Prince_Rupert",
+      "aliases": [
+        "Prince Rupert",
+        "Prince Rupert Port"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cardiff",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1035?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Prince Olav Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/969?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Brisbane",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Brisbane",
+      "aliases": [
+        "Brisbane"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Damietta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/536?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Naples",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Naples",
+      "aliases": [
+        "Napoli",
+        "Naples"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bristol",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1033?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Khalifa Port",
+      "source": "https://en.wikipedia.org/wiki/Khalifa_Port",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Goteborg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1009?f=pjson",
+      "aliases": [
+        "Gothenburg"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Dar es Salaam",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Dar_es_Salaam",
+      "aliases": [
+        "Dar Es Salaam"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mersin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/481?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Las Palmas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1179?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cebu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/320?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "St John",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2810?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Sevastopol",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2450?f=pjson",
+      "aliases": [
+        "Syevastopol"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Arkhangels'k",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2681?f=pjson",
+      "aliases": [
+        "Archangel"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Belawan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/336?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Odesa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1436?f=pjson",
+      "aliases": [
+        "Odyessa"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Thessaloniki",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/814?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Durres",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/337?f=pjson",
+      "aliases": [
+        "Durazzo"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Keelung",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Keelung",
+      "aliases": [
+        "Chi-Lung",
+        "Keelung"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Lázaro Cárdenas",
+      "source": "https://en.wikipedia.org/wiki/Port_of_L%C3%A1zaro_C%C3%A1rdenas",
+      "aliases": [
+        "Lazaro Cardenas"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Grimsby",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1467?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Callao",
+      "source": "https://www.dpworld.com/en/ports-terminals/peru/callao",
+      "aliases": [
+        "Puerto del Callao",
+        "Callao Port"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bridgetown",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3253?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Belfast",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3541?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cleveland",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3513?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Tema",
+      "source": "https://ghanaports.gov.gh/page/index/4/ZE4GGQFA/Welcome-to-Port-Of-Tema",
+      "aliases": [
+        "Tema Harbour",
+        "Tema"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cork",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3484?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Beibu Gulf",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Beibu_Gulf",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Hai Phong",
+      "source": "https://haiphongport.com.vn/en/home",
+      "aliases": [
+        "Hai Phong Port",
+        "Hai Phong"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Cartagena",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Cartagena",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Doraleh",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1591?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Pago Pago Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3140?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Tanjung Perak",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Tanjung_Perak",
+      "aliases": [
+        "Surabaya",
+        "Tanjung Perak"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Livorno",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/993?f=pjson",
+      "aliases": [
+        "Leghorn"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Santa Cruz De Tenerife",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1601?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Al Mukha",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/494?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vostochnyy",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3542?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Ensenada",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/238?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Lianyungang",
+      "source": "https://pnp.chart.msa.gov.cn/CorrectionPdf/Download/f36960b1-b55b-4b03-857f-a8f3964c048e?y=2025#page=9",
+      "aliases": [
+        "Lianyungang Port"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Auckland",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Auckland",
+      "aliases": [
+        "Auckland"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vladivostok",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3520?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Porto Di Lido-Venezia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/223?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Messina",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/524?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Limassol",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/628?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Londonderry",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1045?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Yantai",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Yantai",
+      "aliases": [
+        "Yantai"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Santander",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/36?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Lisbon",
+      "source": "https://www.portodelisboa.pt/en/",
+      "aliases": [
+        "Porto de Lisboa",
+        "Lisboa",
+        "Lisbon"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kobenhavn",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3507?f=pjson",
+      "aliases": [
+        "Copenhagen"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Rio de Janeiro",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Rio_de_Janeiro",
+      "aliases": [
+        "Rio De Janeiro",
+        "Rio de Janeiro Port"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Johor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3746?f=pjson",
+      "aliases": [
+        "Pasir Gudang"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Geelong",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3364?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Charlotte Amalie",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/747?f=pjson",
+      "aliases": [
+        "St Thomas Harbor"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Muara Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3344?f=pjson",
+      "aliases": [
+        "Brooketon"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vũng Tàu Port",
+      "source": "https://en.wikipedia.org/wiki/V%C5%A9ng_T%C3%A0u_Port",
+      "aliases": [
+        "Vung Tau"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Osaka",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Osaka",
+      "aliases": [
+        "Osaka"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Split",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/812?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Beira",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/328?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Richards Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/521?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Bilbao",
+      "source": "https://www.bilbaoport.eus/en/the-port/",
+      "aliases": [
+        "Puerto de Bilbao"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Subic Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3618?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Albany",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/297?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rizhao Port",
+      "source": "https://en.xa.gov.cn/MediaCenter/News/1691691321825808385.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Oostende",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1475?f=pjson",
+      "aliases": [
+        "Ostend"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Douglas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1047?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Autonomous Port of Dakar",
+      "source": "https://en.wikipedia.org/wiki/Autonomous_Port_of_Dakar",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Nauru",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3368?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vigo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/829?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Szczecin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2878?f=pjson",
+      "aliases": [
+        "Stettin"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Luanda",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Luanda",
+      "aliases": [
+        "Luanda",
+        "Luanda Port"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Newport",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2560?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Muuga Harbour",
+      "source": "https://www.ts.ee/en/muuga-harbour/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Montevideo",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Montevideo",
+      "aliases": [
+        "Montevideo"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Beaumont",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/707?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Lobito",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1276?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kiel",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1076?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Batumi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1836?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Varna",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2754?f=pjson",
+      "aliases": [
+        "Stalin"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Arhus",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1492?f=pjson",
+      "aliases": [
+        "Aarhus"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Hobart",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3408?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Gwangyang Hang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3260?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Da Nang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3191?f=pjson",
+      "aliases": [
+        "Tourane"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Sittwe",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1186?f=pjson",
+      "aliases": [
+        "Akyab"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Boulogne-Sur-Mer",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1737?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tai-Chung Kang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3224?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Haydarpasa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1415?f=pjson",
+      "aliases": [
+        "Haidar Pasha"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Izmir",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/334?f=pjson",
+      "aliases": [
+        "Smyrna"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cagayan De Oro",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/690?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Nantes",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/18?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Takoradi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1530?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tubarao",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3494?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Nuuk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1627?f=pjson",
+      "aliases": [
+        "Godthab"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Oran",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/332?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Dili",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3197?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Khalifa Bin Salman",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/601?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Liepaja",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2637?f=pjson",
+      "aliases": [
+        "Libau"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rostock",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2889?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mokpo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3546?f=pjson",
+      "aliases": [
+        "Moppo"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Augusta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/560?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tanga",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/841?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mina Tarabulus (Tripoli)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/569?f=pjson",
+      "aliases": [
+        "Tripoli"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Nouakchott",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3104?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Maputo",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Maputo",
+      "aliases": [
+        "Maputo",
+        "Lourenco Marques",
+        "Maputo Port"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bari",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/88?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cagliari",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1263?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tarragona",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/826?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Santo Domingo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3510?f=pjson",
+      "aliases": [
+        "Ciudad Trujillo"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Funchal",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1177?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Huelva",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/14?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rio Grande",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3440?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "La Spezia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/345?f=pjson",
+      "aliases": [
+        "Spezia"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Turku",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3095?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Porto Da Praia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/799?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Yingkou",
+      "source": "https://en.wikipedia.org/wiki/Port_of_Yingkou",
+      "aliases": [
+        "Yingkou"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Alicante",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/125?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "St Nazaire",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/541?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Ceuta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/10?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Itajai",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3103?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rosario",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3134?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Weihai",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/8?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port Kembla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3710?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Yokosuka Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1920?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Brindisi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/341?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Hiroshima",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/668?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Galle Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1150?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Macau",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2512?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Road Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1317?f=pjson",
+      "aliases": [
+        "Road Town"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Ventspils",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3548?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Limón",
+      "source": "https://tourist-guide.japdeva.go.cr/",
+      "aliases": [
+        "Puerto Limón"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bergen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1794?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Palma De Mallorca",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/817?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Taranto",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/145?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Samsun",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2664?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Hakodate Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3698?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Namibe",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1234?f=pjson",
+      "aliases": [
+        "Mocamedes"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tampico",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3280?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Acapulco",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/471?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bridgeport",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/295?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Ulsan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3578?f=pjson",
+      "aliases": [
+        "Urusan"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Emden",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1485?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bissau",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1605?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mazatlan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/470?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Saint Helier Harbour",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/842?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Nagasaki",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/307?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Belem",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1775?f=pjson",
+      "aliases": [
+        "Para"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Willemstad",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3352?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Qinhuangdao",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/887?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Pyeongtaek Hang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3534?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Oulu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2536?f=pjson",
+      "aliases": [
+        "Uleaborg"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Wenzhou",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3656?f=pjson",
+      "aliases": [
+        "Yung Chia"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Pori",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3075?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Peterhead",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2692?f=pjson",
+      "aliases": [
+        "Peterhead Bay Harbor"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Sillamae",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3323?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rauma",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2493?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Helsingborg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3532?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tuxpan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3221?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vaasa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2752?f=pjson",
+      "aliases": [
+        "Vasa"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Recife",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1341?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Paljassaare",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3314?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kokkola",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2924?f=pjson",
+      "aliases": [
+        "Ykspihlaja"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bordeaux",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1017?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port Klang",
+      "source": "https://en.wikipedia.org/wiki/Port_Klang",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Laem Chabang Port",
+      "source": "https://www.lcit.com/home",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Taicang Port",
+      "source": "https://www.chinadaily.com.cn/specials/TaicangInvestmentGuide.pdf#page=6",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port of Balboa",
+      "source": "https://www.amp.gob.pa/noticias/notas-de-prensa/gobierno-empieza-a-recuperar-las-operaciones-en-los-puertos-de-balboa-y-cristobal-con-el-servicio-al-primer-buque/",
+      "aliases": [
+        "Puerto de Balboa"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tan-Shui",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3787?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port Autonome d’Abidjan",
+      "source": "https://portabidjan.ci/",
+      "aliases": [
+        "Port of Abidjan"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mina Jabal Ali",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1583?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Oslo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2761?f=pjson",
+      "aliases": [
+        "Christiana"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vanasadam - Port of Tallinn",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2747?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Canaport (St. John)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2808?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Stockholm",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2280?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Sankt-Peterburg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3088?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Wakayama-Shimotsu Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/475?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kawasaki Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3324?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Riga",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3648?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Lagos Port Complex",
+      "source": "https://nigerianports.gov.ng/lagos-port/",
+      "aliases": [
+        "Apapa Port",
+        "Lagos"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Newcastle",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3696?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Puerto La Cruz",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1194?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bahai De La Habana",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3384?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Dundee",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1458?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Malmo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1006?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kotka",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2609?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Nuevitas Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1261?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cienfuegos",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1336?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Incheon Port",
+      "source": "https://incheon.mof.go.kr/en/page.do?menuIdx=1812",
+      "aliases": [
+        "Inchon"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Antilla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3155?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bahia De Sagua De Tanamo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3153?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Siracusa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/221?f=pjson",
+      "aliases": [
+        "Syracuse"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Jamestown",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1198?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Alger",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/177?f=pjson",
+      "aliases": [
+        "Algiers"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "As Suways",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/325?f=pjson",
+      "aliases": [
+        "Port Suez"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rijeka Luka",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/73?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Teesport",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2455?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Jurong Island",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3789?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Brooklyn",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/305?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Puerto Guantanamo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1255?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Illichivsk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1439?f=pjson",
+      "aliases": [
+        "Sukhoy"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Keppel - (East Singapore)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/300?f=pjson",
+      "aliases": [
+        "Keppel Harbor"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Chester",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/290?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Jakarta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/335?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mikawa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/662?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Muqdisho",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/580?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bremerhaven",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1488?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cilacap",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1974?f=pjson",
+      "aliases": [
+        "Tjilatjap"
+      ],
+      "tier": "schooler"
+    },
+    {
+      "text": "Toulon",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/134?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Onomichi-Itozaki",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/695?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Wakamatsu Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/894?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rade De Cherbourg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2342?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Port Of Rouen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2491?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Agadir",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/252?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Bremen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1486?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Buffalo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1987?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Detroit",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1964?f=pjson",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Foynes",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2111?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Manchester",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1038?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tri-City Port",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2628?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Baniyas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1232?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Khawr Fakkan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/452?f=pjson",
+      "aliases": [
+        "Khor Fakkan"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Shekou",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3073?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Greenock",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2819?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Vishakhapatnam",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3627?f=pjson",
+      "aliases": [
+        "Vizagapatam"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Mongstad",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1646?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Puerto Colon",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3454?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Buenaventura",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3603?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kochi (Cochin)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1988?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port of Cristóbal",
+      "source": "https://www.amp.gob.pa/noticias/notas-de-prensa/gobierno-empieza-a-recuperar-las-operaciones-en-los-puertos-de-balboa-y-cristobal-con-el-servicio-al-primer-buque/",
+      "aliases": [
+        "Puerto Cristóbal"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Bandar Abbas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1544?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Jabal Az Zannah/ruways",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1142?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Nassau",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1351?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Adelaide",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3611?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Darwin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3653?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ras Laffan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1152?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sept Iles",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2895?f=pjson",
+      "aliases": [
+        "Seven Islands"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Saldanha Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1301?f=pjson",
+      "aliases": [
+        "Saldanhabaai"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Hedland",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3341?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Dampier",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3318?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port of Veracruz",
+      "source": "https://www.puertodeveracruz.com.mx/wp-content/uploads/2026/11/Handbook_Veracruz_2026_web.pdf#page=16",
+      "aliases": [
+        "Veracruz"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Marmagao",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3619?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Of Spain",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3297?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Muroran Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3285?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Lincoln",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3350?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Fang-Cheng",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3506?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Elizabeth",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/810?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Dumai",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1966?f=pjson",
+      "aliases": [
+        "Doemai"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Otaru Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3741?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Puerto Marítimo de Guayaquil",
+      "source": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/07/SPTMF_Boletin-Estadistico-2025_compressed.pdf#page=51",
+      "aliases": [
+        "Libertador Simón Bolívar"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Hammerfest",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2362?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Batangas City",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3677?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bonny",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3145?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ishikari Bay New Port",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3714?f=pjson",
+      "aliases": [
+        "Ishikariwan Ko"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Lulea",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1497?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Sudan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1512?f=pjson",
+      "aliases": [
+        "Bur Sudan"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Al Ladhiqiyah",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1209?f=pjson",
+      "aliases": [
+        "Latakia"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Kota Kinabalu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3292?f=pjson",
+      "aliases": [
+        "Jesselton"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Hua-Lien Kang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3255?f=pjson",
+      "aliases": [
+        "Karenko"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Kushiro Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3370?f=pjson",
+      "aliases": [
+        "Kusiro"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Puerto Cabello",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3625?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Douala",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1593?f=pjson",
+      "aliases": [
+        "Duala"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Norrkoping",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2195?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pond Inlet",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2862?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port of Lomé",
+      "source": "https://refonte2022.togo-port.net/presentation-pal/",
+      "aliases": [
+        "Port Autonome de Lomé",
+        "Lomé"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Al Arish",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3453?f=pjson",
+      "aliases": [
+        "El Arish"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Drammen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2190?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sundsvall",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2224?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Masan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3594?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sattahip",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3543?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Studstrup",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2841?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pietarsaari",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3756?f=pjson",
+      "aliases": [
+        "Jakobstad"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Abu Zaby",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1154?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Karlshamn",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3568?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Si Racha",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3470?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Porto Alegre",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2731?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Chaozhou",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2541?f=pjson",
+      "aliases": [
+        "Sanbaimen"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Thunder Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3584?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Su-Ao",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3266?f=pjson",
+      "aliases": [
+        "Su Ao Kang"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "St John's (Canada)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2236?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Glasgow",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1050?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Varberg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2641?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Santiago De Cuba",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1250?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Gentil",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1201?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kristinestad",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3752?f=pjson",
+      "aliases": [
+        "Kristiinankaupunki"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Moji Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1595?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Lerwick",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1452?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kaliningrad",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1080?f=pjson",
+      "aliases": [
+        "Konigsberg"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Barranquilla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3389?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Reykjavik",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2550?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tarabulus",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1223?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Argentia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2128?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Maracaibo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3151?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Trondheim",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2770?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Au Prince",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3478?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Georgetown (Guyana)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3424?f=pjson",
+      "aliases": [
+        "Demerara"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Gwadar",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1547?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Porto Romano",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3274?f=pjson",
+      "aliases": [
+        "Romano"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Casilda",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1343?f=pjson",
+      "aliases": [
+        "Trinidad"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "San Fernando Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3623?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kaskinen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2926?f=pjson",
+      "aliases": [
+        "Kasko"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Kure",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1596?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "De Kastri",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1370?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Vyborg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2071?f=pjson",
+      "aliases": [
+        "Viipuri"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Karlsborg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3240?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Mossel Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/504?f=pjson",
+      "aliases": [
+        "Aliwal"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Libreville",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1256?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Flying Fish Cove",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1419?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Harstad",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1104?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Karsto",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1648?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Stavanger",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2021?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Iwakuni Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/45?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bullen Baai",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3335?f=pjson",
+      "aliases": [
+        "Curacao Oil Terminal"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Zirkuh",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1137?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Dunkerque Port Ouest",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1021?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Polnochny",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2683?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Valletta Harbors",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/268?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ras  Tannurah",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/286?f=pjson",
+      "aliases": [
+        "Ras Tanura"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Nemrut Limani Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/727?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Himeji",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/317?f=pjson",
+      "aliases": [
+        "Himezi"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Fukuyama",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/694?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Mina Al Ahmadi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/564?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sakai-Senboku",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1505?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Mina Salman",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/791?f=pjson",
+      "aliases": [
+        "Khor Kaliya"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Marsaxlokk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/376?f=pjson",
+      "aliases": [
+        "Marsa Scirocco"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Soudha",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/71?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Mina Ash Shuaybah",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/243?f=pjson",
+      "aliases": [
+        "Shuaiba"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Mizushima Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/667?f=pjson",
+      "aliases": [
+        "Mizusima"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Hakata",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/676?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Higashi-Harima",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/692?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sitrah",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/895?f=pjson",
+      "aliases": [
+        "Jazirat Sitrah"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Cuxhaven",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1489?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Falmouth Harbour",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1030?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Everglades",
+      "source": "https://en.wikipedia.org/wiki/Port_Everglades",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tampa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/511?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Annaba",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/178?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cadiz",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/13?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Montoir",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/30?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Hoboken",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/293?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Jersey City",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/739?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Newport News",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/743?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bremerton",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1085?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Lyness",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2334?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Grundartangi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2213?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Vlissingen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2707?f=pjson",
+      "aliases": [
+        "Flushing"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Europa Point",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/907?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tompkinsville SI",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1899?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "La Pallice",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/359?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Dakar",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/988?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ras Shukhier",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/200?f=pjson",
+      "aliases": [
+        "Aras Shukhayr"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Ferrol",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/15?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ormos Aliveriou",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/217?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Camden",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/289?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "La Goulette",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/724?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Providence",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/786?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port De Salvador",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/800?f=pjson",
+      "aliases": [
+        "Bahia Salvador"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Kagoshima Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/309?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Gallipoli",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/342?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "La Rochelle",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/358?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Catania",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/399?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ube Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/874?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sasebo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/896?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tokuyama",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1623?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Yokkaichi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1631?f=pjson",
+      "aliases": [
+        "Yokkaiti"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Wilmington (United States)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1433?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Dickson",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1164?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Portland Harbour",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2046?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Trois Rivieres",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2874?f=pjson",
+      "aliases": [
+        "Three Rivers"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Quebec",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2533?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sydney (Canada)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3527?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cobh",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3596?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pointe A Pitre",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3452?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cotonou",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1532?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Conakry",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1604?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Volos",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/806?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ujung Pandang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/161?f=pjson",
+      "aliases": [
+        "Makassar"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Alexandroupoli",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/205?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Miyazu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/214?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bayonne (United States)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/292?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Puerto De Pasajes",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/302?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Milazzo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/343?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Abadan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/635?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pulau Pinang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/866?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Rada Di Vado",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1873?f=pjson",
+      "aliases": [
+        "Vado Liguri"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Hilo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1342?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Dordrecht",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1480?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Milford Haven",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1037?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Barrow In Furness",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1041?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Horten",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1059?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "New Westminster",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1071?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Monfalcone",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2377?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Plymouth",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2428?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Portsmouth Harbour",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2565?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Terneuzen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2818?f=pjson",
+      "aliases": [
+        "Neuzen"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Fort De France",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3302?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pulau Bukom",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3359?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Niigata Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3631?f=pjson",
+      "aliases": [
+        "Niigata-nishi (West Port)"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Playa De Ponce",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3187?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Playa De Guayanilla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3188?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "St Johns (Antigua and Barbuda)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3251?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Vitoria",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3488?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Antofagasta",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1097?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Dalrymple",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2643?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Iraklion",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/126?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ireland Island",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/170?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Khorramshahr",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/58?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kerkira",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/92?f=pjson",
+      "aliases": [
+        "Corfu"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Nouadhibou",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/235?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kampong Saom",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/259?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kochi Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/674?f=pjson",
+      "aliases": [
+        "Koti"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Lorient",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/472?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tagonoura Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/882?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Blyth",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1462?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Immingham",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1466?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "La Plata",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1100?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Chicago",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1667?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Calumet Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1671?f=pjson",
+      "aliases": [
+        "South Chicago"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Indiana Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1674?f=pjson",
+      "aliases": [
+        "East Chicago"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Gary",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1677?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Hamilton",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1992?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Brake",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2258?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Fukui Ko",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2119?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Toronto",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2619?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tynemouth",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2492?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Toledo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3518?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Stanley",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3071?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ensenada Honda",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/648?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Buffington",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2371?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Empire",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2554?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Aveiro",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/353?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Les Sables D' Olonne",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/680?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Falkenberg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1008?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Mantyluoto",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1082?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Duluth",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1620?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Milwaukee",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1658?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bushehr",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1822?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Dudinka",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2736?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sunderland",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2451?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Windsor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2743?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Superior",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2426?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tromso",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2412?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cabanas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3390?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bayonne (France)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/17?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Manitowoc",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1655?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Uddevalla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2346?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Hankow",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2577?f=pjson",
+      "aliases": [
+        "Wu Han"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Palembang",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2590?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Rochefort",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2373?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tanger",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/147?f=pjson",
+      "aliases": [
+        "Tangier"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Sines",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/271?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Al Basrah",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/633?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Puerto Cortes",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3416?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Oranjestad",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3705?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Freeport",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1305?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pointe Noire",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1346?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Port Louis",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3235?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Picton",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1172?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Muhamamad Bin Qasim",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3661?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Papeete",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2737?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Umm Said",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1151?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Walvis Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1308?f=pjson",
+      "aliases": [
+        "Walvisbaai"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Philipsburg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1307?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "St George's",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3085?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Montego Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3367?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Castries",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1333?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Santo Tomas De Castilla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3403?f=pjson",
+      "aliases": [
+        "Puerto Matias De Galves"
+      ],
+      "tier": "rare"
+    },
+    {
+      "text": "Corinto",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3516?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Suva Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3131?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Toamasina",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3227?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Monrovia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3223?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Noumea",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3122?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Kingstown",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3283?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Burgas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2394?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Golfito",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/181?f=pjson",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Point Lisas Port",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3254?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Talara",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3180?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jizan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1515?f=pjson",
+      "aliases": [
+        "Gizan"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sint Nicolaas Baai",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3355?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto Barrios",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3407?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paramaribo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1253?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto Plata",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1294?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rangoon",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1545?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mitsiwa Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1501?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vinh Cam Ranh",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3517?f=pjson",
+      "aliases": [
+        "Cam Rahn"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Matadi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1407?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boma",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1410?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Malabo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1319?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Levuka",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3135?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Galati",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1447?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wewak Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3387?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Luderitz Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1219?f=pjson",
+      "aliases": [
+        "Angra Pequena"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port De St Pierre",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2431?f=pjson",
+      "aliases": [
+        "St Pierre"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bassein",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1542?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Belize City",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1552?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aasiaat",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2232?f=pjson",
+      "aliases": [
+        "Egedesminde"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paamuit (Frederikshab)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2714?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Assab",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1503?f=pjson",
+      "aliases": [
+        "Aseb"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bluefields",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1570?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vanimo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3337?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elat",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/983?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grand Cul De Sac Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/239?f=pjson",
+      "aliases": [
+        "Cul De Sac"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Senbong",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2846?f=pjson",
+      "aliases": [
+        "Uki"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Noro",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2784?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ringgi Cove",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2843?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rabaul",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3195?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nampo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/489?f=pjson",
+      "aliases": [
+        "Chinnampo"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Najin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2453?f=pjson",
+      "aliases": [
+        "Rashin"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bar",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/338?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Antsiranana",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/985?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chake Chake",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/903?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Est",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/959?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Larnaca",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/180?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Luganville",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1863?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zanzibar",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1420?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sousse",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/735?f=pjson",
+      "aliases": [
+        "Susah"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Frederiksted",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/492?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Ouest",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/967?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pohnpei Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2566?f=pjson",
+      "aliases": [
+        "Langar Road"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saipan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2768?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Freetown",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1603?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pebane",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/148?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "St George",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/476?f=pjson",
+      "aliases": [
+        "Saint George's Harbor"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ramsey",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2456?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mcmurdo Station",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3290?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lamu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/261?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bandar Seri Begawan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/659?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cruz Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/483?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paysandu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2033?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saint Peter Port",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2041?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "St Louis",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/844?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cabinda",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1290?f=pjson",
+      "aliases": [
+        "Kabinda"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Malindi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/245?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sawakin Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1381?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Georgetown (Saint Helena, Ascension, and Tristan da Cunha)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1210?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kwajalein",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2242?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Al Aqabah",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1509?f=pjson",
+      "aliases": [
+        "Aqaba"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Bouet",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1524?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paarden Baai - (Oranjestad)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1190?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto Quetzal",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3556?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Longyearbyen",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2331?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kralendijk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3339?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lautoka Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3130?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coxen Hole",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1569?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nuku Alofa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3141?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Portsmouth (Dominica)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3419?f=pjson",
+      "aliases": [
+        "Prince Ruppert Bay"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "San Pedro",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1520?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lumut",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3299?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Basseterre",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3671?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Acajutla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3528?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto Castilla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1556?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paranam",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1328?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Male",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3709?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cap Haitien",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1300?f=pjson",
+      "aliases": [
+        "Cape Haitien"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kpeme",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1528?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sokhumi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2401?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Degrad Des Cannes",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1664?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baie Ugue",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3126?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Toliara",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3776?f=pjson",
+      "aliases": [
+        "Tulear"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moengo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2255?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baie De Kouaoua",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3125?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Linden",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1229?f=pjson",
+      "aliases": [
+        "Mackenzie"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Georgetown (Cayman Islands)",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1313?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Luba",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1170?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gustavia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1289?f=pjson",
+      "aliases": [
+        "Port De Gustavia"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Banana",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1252?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fuglafjordur",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1900?f=pjson",
+      "aliases": [
+        "Fuglefjord"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grytviken",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2607?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Neiafu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3136?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Avatiu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3133?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cayman Brac",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1271?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ny Alesund",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2338?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sao Tome",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1318?f=pjson",
+      "aliases": [
+        "Ana Chavez"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Foster",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/174?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Admiralty Bay",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/931?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saint-Denis",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/587?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moroni",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/609?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fomboni",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/532?f=pjson",
+      "aliases": [
+        "Fumboni"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cape Palmas",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1382?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yandina",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2720?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Colonia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1399?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sorvagur",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2330?f=pjson",
+      "aliases": [
+        "Sorvaag"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "English Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2178?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rota",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3395?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Salina",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3629?f=pjson",
+      "aliases": [
+        "Brasil"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Roseau",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3426?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Alofi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3139?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kotor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/339?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jose Ignacio",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2446?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lele Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1403?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Runavik",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2320?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Majuro Atoll",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2548?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ad Dakhla",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/593?f=pjson",
+      "aliases": [
+        "Villa Cisneros"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Buchanan",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1599?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grand Turk",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1264?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Malakal Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1396?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Atuona",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2997?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Enitwetak Island",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2161?f=pjson",
+      "aliases": [
+        "Enewotok"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Charlestown",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3687?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Diego Garcia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3250?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vieux Fort",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3309?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto Moin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1566?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Vila",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3268?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Uturoa",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2833?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Apia",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3275?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Midway Island",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3138?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "La Union",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3427?f=pjson",
+      "aliases": [
+        "Cutuco"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pepel",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/801?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moutsamoudu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/537?f=pjson",
+      "aliases": [
+        "Matsamudu"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nueva Palmira",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1102?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Monaco",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/994?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Mathurin",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/283?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tivat",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/831?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Johnston Atoll",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1405?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Canton Island",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2177?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tarawa Atoll",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2702?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tinian",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2665?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Banjul",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3144?f=pjson",
+      "aliases": [
+        "Bathurst"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kamsar",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/562?f=pjson",
+      "aliases": [
+        "Kakande"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mata-Utu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3137?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cogo",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1231?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Phsar Ream",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/950?f=pjson",
+      "aliases": [
+        "Ream"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Funafuti Atoll",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2996?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pangai",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3127?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Santo Antonio",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/154?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kilifi",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/232?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bonthe",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/702?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rio Cacheu",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3172?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cockburn Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1315?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Alderney Harbour",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2188?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Piran",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/732?f=pjson",
+      "aliases": [
+        "Pirano"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto Sandino",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/3549?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puerto De Asuncion",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2775?f=pjson",
+      "aliases": [
+        "Puerto Asuncion"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Stromness Harbor",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/973?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hadera",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/382?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Porto Grande",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/199?f=pjson",
+      "aliases": [
+        "Mindelo"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Laayoune",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1180?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barentsburg",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/1727?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saint Sampson",
+      "source": "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0/2306?f=pjson",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "West Port Said Port",
+      "source": "https://www.mts.gov.eg/en/port/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF/",
+      "aliases": [
+        "Port Said Port"
+      ],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port Qasim",
+      "source": "https://en.wikipedia.org/wiki/Port_Qasim",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Port of Virginia",
+      "source": "https://www.virginia.gov/agencies/virginia-port-authority-/",
+      "aliases": [],
+      "tier": "krillion"
+    },
+    {
+      "text": "East Port Said Port",
+      "source": "https://www.mts.gov.eg/en/port/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B4%D8%B1%D9%82-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF-2/",
+      "aliases": [],
+      "tier": "krillion"
+    },
+    {
+      "text": "Port of Valparaíso",
+      "source": "https://www.puertovalparaiso.cl/quienes-somos",
+      "aliases": [
+        "Puerto Valparaíso"
+      ],
+      "tier": "krillion"
+    }
+  ]
 }

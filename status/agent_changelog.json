@@ -1,5 +1,509 @@
 [
   {
+    "timestamp": "2026-12-28T08:05:01Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a 2000s movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 420,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-2000s-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "90def7df28eaefee95d6f54908a5ea88426c010575ed17493f5f71897741f748",
+          "payloadFingerprint": "16b951580c53645c9bab6a7042a7fc84e8fdb3167bca28f3719745e1dd37170f",
+          "canonicalVerified": 420,
+          "aliasesVerified": 15,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 58,
+            "schooler": 124,
+            "rare": 140,
+            "deepcut": 91,
+            "krillion": 2
+          },
+          "verification": "Independent review corroborated 420 unique films and 15 aliases in the inclusive 2000–2009 release period. Two dates were verified using the Japanese Film Database and contemporary HBO reporting. Coverage spans every year with 30 to 50 selected films per year and contains familiar titles across multiple cinema markets. The selection is representative and leaves smaller and less documented releases outside the pool. Household anchors and six rarity tiers passed.",
+          "sources": [
+            "https://jfdb.jp/en/title/651",
+            "https://www.latimes.com/archives/la-xpm-2000-mar-04-ca-5145-story.html",
+            "https://folkency.nfm.go.kr/en/topic/detail/12083"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name a 2010s movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 420,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-2010s-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "cc6d1101977abe9638db3cd993059ef00d964a357e6d6cf4ccfa18479c8365db",
+          "payloadFingerprint": "0d573c31e310b37c46ee441e38d39fcdc9c886ae25fb5957b03837fa6113084a",
+          "canonicalVerified": 420,
+          "aliasesVerified": 22,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 58,
+            "schooler": 124,
+            "rare": 140,
+            "deepcut": 91,
+            "krillion": 2
+          },
+          "verification": "Independent review corroborated 420 unique films and 22 aliases across 2010–2019, with independent release corroboration for three authority fallbacks. Queen screened at Busan in 2013 before its 2014 commercial release. Both dates fall in the decade and the saved answer contains no year. Coverage spans all ten years with 34 to 50 selected titles per year, multiple cinema markets and defensible household anchors. Smaller releases remain outside this representative pool.",
+          "sources": [
+            "https://www.hbomax.com/vg/en/movie/adbb0284-341e-4d03-b7f3-7f8b90067521",
+            "https://www.nexttv.com/news/scooby-doo-movie-nets-5-million-viewers-cartoon-network-362777",
+            "https://jfdb.jp/en/title/4007",
+            "https://biff.kr/eng/html/archive/arc_history_view.asp?kind=history&m_idx=10202&pyear=2013"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name a Studio Ghibli character.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 244,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-studio-ghibli-character.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "6c2c367b4defe95d72e93ec708ca2ba986a640f08b104d9eac91cf2702cd3160",
+          "payloadFingerprint": "9c27ab9b8eeeebe81b1c56b5b63b15767554d0c9c990113f40cd14db691e4e7b",
+          "canonicalVerified": 244,
+          "aliasesVerified": 64,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 33,
+            "schooler": 71,
+            "rare": 80,
+            "deepcut": 52,
+            "krillion": 2
+          },
+          "verification": "Independent comparison supported all 244 names and 64 aliases including the named Totoro family, Baron, Kittenbus and Yakul. The exact author replacement changes only the scope text. Studio Ghibli's credited production cooperation on Ronja supports the television collaboration wording. The scope includes officially cataloged Nausicaä and named fictionalized screen portrayals. Six household anchors passed. Minor credits, museum shorts and ancillary franchise releases remain unevenly covered.",
+          "sources": [
+            "https://www.ghibli.jp/works/",
+            "https://www.ghibli.jp/works/nausicaa/",
+            "https://www.ppi.co.jp/wp-content/uploads/2014/01/ppiPR20140131Ronja_en.pdf#page=1",
+            "https://www.astridlindgren.com/hr/ronja-the-robbers-daughter-tv-series-910053",
+            "https://www.ghibli-museum.jp/en/films/works/"
+          ],
+          "reviewer": "krillionaire-10"
+        }
+      },
+      {
+        "prompt": "Name a volcano listed in the Smithsonian’s Holocene catalog.",
+        "pack": "geography",
+        "before": 0,
+        "after": 1206,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-volcano.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "78f7b28f06aa9361a32b5b0d368d8f10afdece176713f2c257d1c3a70cf9367e",
+          "payloadFingerprint": "c8f20487308482fe088b2aa71efdfdf5fd0746e7c08ac2507f87321748802bfc",
+          "canonicalVerified": 1206,
+          "aliasesVerified": 102,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 167,
+            "schooler": 359,
+            "rare": 407,
+            "deepcut": 263,
+            "krillion": 3
+          },
+          "verification": "Independent equality against all 1,206 six-digit volcano IDs in the Smithsonian Global Volcanism Program Holocene catalog v5.4.2 dated December 23, 2026. Every saved name maps to the individual official record, and the 102 aliases match authoritative catalog forms or supported common names. The three pairs of shared catalog names use distinct regional qualifiers and withhold ambiguous bare aliases. All six tiers and seven editorial household anchors pass.",
+          "sources": [
+            "https://volcano.si.edu/volcanolist_holocene.cfm",
+            "https://volcano.si.edu/database/webservices.cfm",
+            "https://volcano.si.edu/volcano.cfm?vn=261180",
+            "https://volcano.si.edu/volcano.cfm?vn=263220",
+            "https://volcano.si.edu/volcano.cfm?vn=241040",
+            "https://volcano.si.edu/volcano.cfm?vn=262000"
+          ],
+          "reviewer": "krillionaire-10"
+        },
+        "previousPrompt": "Name a volcano."
+      },
+      {
+        "prompt": "Name a seaport or harbor.",
+        "pack": "geography",
+        "before": 0,
+        "after": 764,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-seaport-or-harbor.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "884e83ab53936917476379292c8c00f5529a68755d163c0205c3899891ffe643",
+          "payloadFingerprint": "0a5d083f041127b1ac2cfeeac6ee63d5630bf65c9f663485c55dbc81cbc8fecd",
+          "canonicalVerified": 764,
+          "aliasesVerified": 265,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 106,
+            "schooler": 225,
+            "rare": 257,
+            "deepcut": 166,
+            "krillion": 3
+          },
+          "verification": "Verified open record coverage of 764 named seaports and harbors, including 741 exact World Port Index identities and 23 separately sourced identities. Independently checked every canonical and saved alias against the identity and name evidence, including the Oregon Portland and Muuga port corrections and consolidation of Sydney with Port Jackson. Retained Coast/Great Lakes ocean-connected names, qualified shared names, and distinguished Limón from Moín and East from West Port Said. Seven household anchors; all saved rarity tiers and the deployed household cap passed. Small, fishing and inland-only harbors remain selective.",
+          "sources": [
+            "https://msi.nga.mil/Publications/WPI",
+            "https://services7.arcgis.com/xuAg12SDp2ow0Fb8/arcgis/rest/services/UpdatedPub150/FeatureServer/0",
+            "https://www.portofportland.com/Marine",
+            "https://www.dpird.nsw.gov.au/fishing/closures/location-closures/sydney-harbour-port-jackson",
+            "https://www.ts.ee/en/our-ports/",
+            "https://www.mts.gov.eg/en/port/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF/",
+            "https://www.japdeva.go.cr/transparencia/presupuesto/2025/Presupuesto%20Ordinario/P.ORDINARIO%202025.pdf#page=7"
+          ],
+          "reviewer": "krillionaire-10"
+        }
+      },
+      {
+        "prompt": "Name a 2020s movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 420,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-2020s-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "d9d1345365608fb08f1253e2a8e3b1cd48ee952d4a7bf19beaf721389976dcd9",
+          "payloadFingerprint": "01de23413cc26ef020b8fb8ef2d5d51a274c57cefdc9b7d160efb6a9f9fb51a3",
+          "canonicalVerified": 420,
+          "aliasesVerified": 42,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 58,
+            "schooler": 124,
+            "rare": 140,
+            "deepcut": 91,
+            "krillion": 2
+          },
+          "verification": "Independent exact audit matched all 420 films and 42 aliases with released titles by Dec 28 2026. All 31 dated 2026 films qualify, including Jumanji: Open World through documented Dec 23 paid French attendance and Dec 25 public North American opening. All seven released calendar years represented, with coverage checked across markets and major charts. The five editorial household titles are within both rarity caps. Representative open set with ongoing decade and smaller-release gaps.",
+          "sources": [
+            "https://www.boxofficepro.fr/box-office-1er-jour-jumanji-bienvenue-dans-notre-monde/",
+            "https://www.allocine.fr/article/fichearticle_gen_carticle%3D1000238819.html",
+            "https://apnews.com/article/7b9788518b04a9642e8fc959bfa364e9",
+            "https://www.sonypictures.fr/index.php/film/jumanji-bienvenue-dans-notre-monde"
+          ],
+          "reviewer": "krillionaire-2"
+        }
+      },
+      {
+        "prompt": "Name a SpongeBob character.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 233,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-spongebob-character.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "a73c751622b60e7091b9416c9b53a3ac8046f87db377025595e6450da7261513",
+          "payloadFingerprint": "1861052843c38c523515982ab0c2788ae64cd74090b84198bddb90e4e4234625",
+          "canonicalVerified": 233,
+          "aliasesVerified": 74,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 32,
+            "schooler": 69,
+            "rare": 75,
+            "deepcut": 49,
+            "krillion": 2
+          },
+          "verification": "Independent review supported the named character identities and all stored aliases. The revision retains the verified original canonicals and tiers, accepts Fred and other identifiable credited unqualified names, and incorporates two familiar source-supported characters from the original series. Names shared by different documented characters remain qualified in the reviewed set. Seven Nickelodeon household characters anchor the ranking. The open set covers the main series, franchise films, spin-offs and game roles, with incidental and minor licensed appearances unevenly represented. The exact nightly-cap successor changed only Gary the Snail from plankton to tooclever. SpongeBob, Patrick, Squidward, Mr. Krabs, Sandy and Plankton remain the six household anchors. Valid tiers 6/32/69/75/49/2 and deployed cap 6.",
+          "sources": [
+            "https://www.nick.com/fan-hub/spongebob-squarepants",
+            "https://www.paramountplus.com/shows/video/KkYEqUxqqEb80SSwERvQ3TOMDI_Vibsh/",
+            "https://www.paramountplus.com/shows/video/ykbzCdCDawWcQv421tdks3SjgrSKpggH/",
+            "https://www.youtube.com/watch?v=FnqziZnkgYI",
+            "https://www.youtube.com/watch?v=t1sZ9gNlZD0",
+            "https://thqnordic.com/news/bikini-bottomites-come-together-in-the-new-gameplay-trailer-for-spongebob-squarepants-the-cosmic-shake"
+          ],
+          "reviewer": "krillionaire-10"
+        }
+      },
+      {
+        "prompt": "Name a Pixar character.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 496,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-pixar-character.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "14f745111fb8594b15eefdcb7a9daf0c4d7ac641622886dd3662fdf2a2fc54de",
+          "payloadFingerprint": "2c97b88365bfbe2db37b2d7387a1e7520aae938177da04f4550d5fe20cc43e29",
+          "canonicalVerified": 496,
+          "aliasesVerified": 89,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 69,
+            "schooler": 146,
+            "rare": 166,
+            "deepcut": 107,
+            "krillion": 3
+          },
+          "verification": "Independent full coverage of 496 named Pixar character identities and 89 aliases across the official features, selected shorts and scripted series. The exact reviewed revision corrected Earl's literal quote characters, verified Mr. Mittens through Pixar, removed the ambiguous Screenslaver alias and moved WALL-E to the head of tooclever to meet the nightly household cap of five. Five defensible household anchors, no normalized scoring collisions. The distinct Pixar studio scope includes human and scripted series characters, and coverage remains representative.",
+          "sources": [
+            "https://www.pixar.com/feature-films",
+            "https://www.pixar.com/short-films",
+            "https://www.pixar.com/soul",
+            "https://d23.com/quiz-put-your-pixar-trivia-skills-to-the-test/",
+            "https://en.wikipedia.org/wiki/List_of_Monsters,_Inc._characters"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a UNESCO World Heritage Site listed as of December 28, 2026.",
+        "pack": "geography",
+        "before": 0,
+        "after": 1273,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "59aa816214d4d01b8673f3908702a7dbfbaff636f97ef361de0b118024276579",
+          "payloadFingerprint": "51d6ce27d7d0e997c3e8a328386ffa9214d4232ecba147092fbdf0c40ed6c229",
+          "canonicalVerified": 1273,
+          "aliasesVerified": 2351,
+          "tierCounts": {
+            "plankton": 13,
+            "tooclever": 177,
+            "schooler": 377,
+            "rare": 427,
+            "deepcut": 276,
+            "krillion": 3
+          },
+          "verification": "Independent exact reconciliation of all 1,273 active UNESCO World Heritage List properties through Dec 28 2026 and 2,351 aliases by catalog property ID. Coverage includes cultural, natural and mixed properties, 51 unique transnational properties and 54 in-danger properties. Three delisted sites excluded. French and Spanish aliases pinned to exact localized properties with ambiguous and blank labels excluded. Nine English variants individually checked. Targeted independent rank-only review confirmed the single Vatican City demotion, maintaining the published nightly cap of 13 and all prior factual evidence.",
+          "sources": [
+            "https://whc.unesco.org/en/list/",
+            "https://whc.unesco.org/en/list/xml/",
+            "https://whc.unesco.org/fr/list/",
+            "https://whc.unesco.org/es/list/",
+            "https://whc.unesco.org/en/danger/"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPrompt": "Name a UNESCO World Heritage Site."
+      },
+      {
+        "prompt": "Name a sport on the Summer or Winter Olympic medal programme through 2026, using the IOC's sport categories.",
+        "pack": "sports",
+        "before": 0,
+        "after": 52,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-026-olympic-sport.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "7f1d65882e1d71bcb8c6a2c473f6a8129ae6047cb51af91f57b91c7ec6fb6293",
+          "payloadFingerprint": "56c69824c048780c704374cb33d4097384f4de796ea87edd4f1ed49fff665d96",
+          "canonicalVerified": 52,
+          "aliasesVerified": 20,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 14,
+            "rare": 16,
+            "deepcut": 10,
+            "krillion": 2
+          },
+          "verification": "Independent complete 52-group reconciliation across 56 completed Summer, Winter and separately located equestrian edition records, excluding honorary awards, arts and demonstration-only groups. Verified 44 Summer and eight Winter sport categories with the historical sport and discipline joins, all 20 aliases and absence of alternate active prompts. Football and Athletics anchor the household tier and Basketball heads tooclever. 2/8/14/16/10/2, nightly cap two.",
+          "sources": [
+            "https://www.olympedia.org/editions",
+            "https://www.olympedia.org/sports",
+            "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-programme-of-the-Games-of-the-Olympiad.pdf",
+            "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf",
+            "https://www.olympics.com/ioc/international-ski-and-snowboard-federation"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name an Olympic sport."
+      },
+      {
+        "prompt": "Name a film released by December 28, 2026, from the official Walt Disney Animation Studios or Pixar feature catalog.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 96,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-disney-animated-movie.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "9af923c29541ab28c178e23045c3d956eead3eb2e306ce02a2a0c85164f57f91",
+          "payloadFingerprint": "f71dff29e63308a4d4c54eca3e38eae1f090c19288fec544699fa9d12b6d846c",
+          "canonicalVerified": 96,
+          "aliasesVerified": 39,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 13,
+            "schooler": 28,
+            "rare": 31,
+            "deepcut": 20,
+            "krillion": 2
+          },
+          "verification": "Independent equality with all 65 released Walt Disney Animation Studios feature catalog records and all 31 released Pixar features by Dec 28 2026. Verified the Hexed release, six full package films, 19 dated forms and 20 alternate same-film title aliases. Frozen and Toy Story are the two household anchors, tiers 2/13/28/31/20/2, nightly cap two. The scoped remake stays in its historical Disney lineage; the Pixar-only idea is a narrower separate predicate.",
+          "sources": [
+            "https://disneyanimation.com/films/",
+            "https://www.disneyplus.com/explore/articles/hexed-disney-movie",
+            "https://www.pixar.com/feature-films"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a Disney animated movie."
+      },
+      {
+        "prompt": "Name a player who reached a men's or women's Grand Slam singles final in the Open Era through 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 223,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "d9e2d06bd3090abf3ae0d024ba1efc36d3eac9fce6c27ba9195aafbc2a6feebd",
+          "payloadFingerprint": "882b00f2caccde6684dfc8dafaf8557e4c48d19c1038450aa81a89900fbb5b51",
+          "canonicalVerified": 223,
+          "aliasesVerified": 27,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 30,
+            "schooler": 65,
+            "rare": 73,
+            "deepcut": 48,
+            "krillion": 2
+          },
+          "verification": "Independent exact reconciliation of all 468 Open Era men's and women's Grand Slam singles finals through 2026, 936 finalist slots and 223 distinct people. Both 1977 Australian Open editions count. No held edition missing, all 27 aliases verified. Five household anchors spanning both draws (Serena Williams, Federer, Nadal, Djokovic and Graf), tiers 5/30/65/73/48/2, nightly cap six. Distinct from the archived broad participation lineage.",
+          "sources": [
+            "https://ausopen.com/history/honour-roll/mens-singles",
+            "https://ausopen.com/history/honour-roll/womens-singles",
+            "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-full.pdf",
+            "https://wtafiles.wtatennis.com/pdf/publications/2026MG/WTAMG26_WTAGrandSlamRecords_RG.pdf",
+            "https://www.usopen.org/amp/en_US/news/articles/2026-09-12/who_won_the_2026_us_open.html"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a tennis player who competed in a Grand Slam singles tournament."
+      },
+      {
+        "prompt": "Name a type of pastry or cake.",
+        "pack": "food",
+        "before": 0,
+        "after": 219,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-type-of-pastry-or-cake-9474.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "6fd169d0ca4fb9f366b7f8daef6b9cb10ae9c5bd73d06403f616cf91a96de268",
+          "payloadFingerprint": "7ebb5a0e649a5dbc93690786f834d973385bb72483b81a06f208c40439d06ec9",
+          "canonicalVerified": 219,
+          "aliasesVerified": 55,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 31,
+            "schooler": 65,
+            "rare": 72,
+            "deepcut": 44,
+            "krillion": 2
+          },
+          "verification": "Exact independent reconciliation of 219 named pastries and cakes and 55 aliases after removing two unsupported scope entries. Verified separately named chocolate éclair and pineapple upside-down cake, plus the documented shared Spekkoek/Lapis legit scoring identity. Cheesecake follows the five leading household answers to comply with the nightly cap, with no other changes from fully reviewed content. Valid tiers 5/31/65/72/44/2. Related cookie and one-word dessert scopes remain distinct.",
+          "sources": [
+            "https://www.cordonbleu.edu/news/eclair-au-chocolat-recipe-australia/en",
+            "https://archive.jamesbeard.org/recipes/pineapple-upside-down-cake",
+            "https://www.kingarthurbaking.com/recipes/easy-cheesecake-recipe",
+            "https://www.indonesia.travel/gb/en/news-update/cnn-names-lapis-legit-again-as-one-of-top-5-most-delicious-cakes-in-the-world"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands"
+      },
+      {
+        "prompt": "Name an iPhone model listed in Apple's iPhone model identification guide as of December 28, 2026.",
+        "pack": "brands",
+        "before": 0,
+        "after": 55,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-mobile-phone-model.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "5db6663d4df0e5913368f7acbb02b81b549f806e4ea084850f630ee73daa0978",
+          "payloadFingerprint": "23c38ef4cd338cf4ecf3d97de1a5024bf3dff7539bb13240d8a257ec371ccdc3",
+          "canonicalVerified": 55,
+          "aliasesVerified": 5,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 16,
+            "rare": 18,
+            "deepcut": 11,
+            "krillion": 1
+          },
+          "verification": "Independent exact 55/55 reconciliation to Apple's dated iPhone Identification Guide and distinct linked technical specifications. Independently verified five generation-specific alternatives and 60 distinct actual player score keys, with ambiguous bare iPhone and SE excluded. iPhone 16 and iPhone 17 have documented global sales support, tiers 2/7/16/18/11/1, nightly cap two. Complete for the dated official catalog.",
+          "sources": [
+            "https://support.apple.com/en-us/108044",
+            "https://support.apple.com/kb/SP2",
+            "https://support.apple.com/kb/SP738",
+            "https://support.apple.com/kb/SP820",
+            "https://support.apple.com/kb/SP867",
+            "https://counterpointresearch.com/en/insights/iphone-16-worlds-best-selling-smartphone-in-2025-apple-takes-7-spots-in-top-10-models",
+            "https://counterpointresearch.com/en/insights/global-smartphone-sales-top-10-best-sellers"
+          ],
+          "reviewer": "krillionaire-10"
+        },
+        "previousPrompt": "Name a mobile phone model."
+      },
+      {
+        "prompt": "Name a Church of England cathedral in England.",
+        "pack": "history",
+        "before": 0,
+        "after": 42,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-cathedral-or-basilica.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "82705f14fb70c8f6f5051061760d4c2f1a41694d3c318690f45697997ba843b7",
+          "payloadFingerprint": "12587acc0d6338e761b3ab7af404f50e27f995a56edde7baa333524aac5bb01f",
+          "canonicalVerified": 42,
+          "aliasesVerified": 18,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 12,
+            "rare": 13,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independent equality across all 42 Church of England cathedral map entries and eligible Association of English Cathedrals members, with all 42 individual profiles and 18 source-backed aliases. Excluded associate listings outside the exact national cathedral scope. Removed the unqualified Christ Church Cathedral alias after finding UNESCO uses it for Canterbury as well as Oxford. Official Oxford Cathedral alias remains. St Paul's and Canterbury are defensible household anchors with attendance and heritage evidence. Passes nightly cap two and actual gameplay keys.",
+          "sources": [
+            "https://www.churchofengland.org/about/local/cathedrals",
+            "https://www.churchofengland.org/sites/default/files/2026-08/cathedralstatistics2025.pdf#page=39",
+            "https://englishcathedrals.co.uk/cathedrals/",
+            "https://englishcathedrals.co.uk/about-us/",
+            "https://whc.unesco.org/en/list/496/",
+            "https://www.chch.ox.ac.uk/cathedral/about",
+            "https://www.alva.org.uk/details.cfm?p=423"
+          ],
+          "reviewer": "krillionaire-10"
+        },
+        "previousPrompt": "Name a cathedral or basilica."
+      }
+    ],
+    "wave": 2,
+    "batch": 6,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 74,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": []
+  },
+  {
     "timestamp": "2026-12-28T07:45:12Z",
     "processed": 2,
     "autoPushedDev": 0,
