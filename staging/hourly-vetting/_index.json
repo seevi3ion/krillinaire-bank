@@ -542,6 +542,21 @@
     "flare": "submitted by hatsumi san"
   },
   {
+    "file": "auto-staged-name-a-kaiju-or-giant-monster-movie.json",
+    "prompt": "Name a kaiju or giant monster movie.",
+    "pack": "cinema",
+    "totalDistinct": 238,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 36,
+      "schooler": 69,
+      "rare": 76,
+      "deepcut": 49,
+      "krillion": 2
+    },
+    "scope": "Released narrative films in which a kaiju or a giant creature is central to the story or a major threat. Includes giant-monster animation and distinct remakes. Alternate release cuts of the same film share an answer."
+  },
+  {
     "file": "auto-staged-name-a-music-genre.json",
     "prompt": "Name a music genre",
     "pack": "music",
@@ -1113,20 +1128,6 @@
     "file": "auto-staged-name-a-jellyfish-species.json",
     "prompt": "Name a jellyfish species.",
     "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-kaiju-or-giant-monster-movie.json",
-    "prompt": "Name a kaiju or giant monster movie.",
-    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

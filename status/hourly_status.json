@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T07:03:01Z",
+  "updatedAt": "2026-12-28T07:14:29Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T07:14:29Z",
+      "batchSize": 1,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T07:03:01Z",
       "batchSize": 1,
@@ -189,10 +196,10 @@
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 2,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 2,
-      "rawPopulatedChecking": 2,
+      "independentlyVerifiedTotal": 3,
+      "rawPopulatedChecking": 3,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -276,18 +283,18 @@
   "waveTotals": {
     "wavesPublished": 1,
     "latestWave": 1,
-    "latestBatch": 4,
+    "latestBatch": 5,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 24,
+    "independentlyVerifiedChecking": 25,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 24,
+    "independentlyVerifiedTotal": 25,
     "target": 1000,
-    "rawPopulatedChecking": 51,
+    "rawPopulatedChecking": 52,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 122,
-    "zeroAnswerStaging": 119,
+    "rawPopulatedTotal": 123,
+    "zeroAnswerStaging": 118,
     "regularWavesPublished": 1,
     "starterVerified": 8,
     "starterBatches": [
@@ -404,9 +411,9 @@
     },
     "latestImmediateFollowOn": {
       "wave": 1,
-      "batch": 4,
-      "rawCanonicalVerified": 95,
-      "rawAliasesVerified": 58,
+      "batch": 5,
+      "rawCanonicalVerified": 238,
+      "rawAliasesVerified": 83,
       "questionsVerified": 1,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,

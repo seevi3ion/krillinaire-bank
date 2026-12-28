@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2026-12-28T07:14:29Z",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a kaiju or giant monster movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 238,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-kaiju-or-giant-monster-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "2bb961f28a8219ecbf8954397bdec4ea90890f634bcfc2056f35bfc255eb4402",
+          "payloadFingerprint": "4cae4e643a6ee1686e237fbb756c52b09edf14c3cb3f5011cd477d023cfd5cf4",
+          "canonicalVerified": 238,
+          "aliasesVerified": 83,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 36,
+            "schooler": 69,
+            "rare": 76,
+            "deepcut": 49,
+            "krillion": 2
+          },
+          "verification": "Independent review confirmed 238 individual releases and 83 aliases on the exact accepted hash, carrying forward all supported unchanged labels across the audited earlier snapshot. Official and industry sources corroborate the major-threat Kraken and Basilisk in the two new films and the catalog title Big Monster Wangmagwi. The six editorial household anchors and rarity caps pass. The open set represents major giant-creature film franchises and selected regional films; additional lesser-known or regional releases remain outside the selection.",
+          "sources": [
+            "https://d23.com/a-to-z/pirates-of-the-caribbean-dead-mans-chest-film/",
+            "https://www.framestore.com/work/harry-potter-and-chamber-secrets",
+            "https://www.harrypotter.com/fact-file/locations/the-chamber-of-secrets",
+            "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20081073",
+            "https://catalog.afi.com/Film/10384-THE-LOST-WORLD"
+          ],
+          "reviewer": "krillionaire-13",
+          "repairs": [
+            "Verified Dead Man's Chest and Chamber of Secrets as major giant-creature-threat films.",
+            "Replaced the unsupported alternate Wangmagwi romanization with the Korean Film Council's English release title."
+          ]
+        }
+      }
+    ],
+    "afterRegularWave": 1,
+    "batch": 5,
+    "publicationKind": "immediate verified follow-on",
+    "independentlyVerified": 1,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 52,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": []
+  },
+  {
     "timestamp": "2026-12-28T07:03:01Z",
     "processed": 1,
     "autoPushedDev": 0,
