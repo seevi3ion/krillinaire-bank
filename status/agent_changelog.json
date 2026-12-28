@@ -1,5 +1,73 @@
 [
   {
+    "timestamp": "2026-12-28T08:40:07Z",
+    "processed": 3,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-01.json",
+        "prompt": "Name a vehicle you steer without a steering wheel",
+        "pack": "general",
+        "before": 1306,
+        "after": 1306,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Moved the documented Samoan double canoe Va'a-tele one tier to deepcut among four tied legacy counts. The traditional steering-paddle sources support the row and its recognition tie-break. Full eligibility, ranking and pack review remain open.",
+        "sources": [
+          "https://teara.govt.nz/en/canoe-navigation/print",
+          "https://webinar.unesco-ichcap.org/wp-content/uploads/2021/06/2-4_Galumalemana-Steve-Percival.pdf#page=2"
+        ],
+        "beforeSha256": "9dd8eddab1e5251baf32c9b6711649331a04001b03b5aed4bcb17fbc1afea727",
+        "reviewedBytesSha256": "ff68202091c5ce129857df6c827a4eb03b6b89b53c0a7f5baf812498c4e49e1d",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-03.json",
+        "prompt": "Name a way to move on foot",
+        "pack": "general",
+        "before": 915,
+        "after": 915,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Moved Take the air one tier to deepcut among four tied legacy counts. Its dictionary-attested walking sense and documentation support the familiarity tie-break. Other senses and broader answer scope remain open.",
+        "sources": [
+          "https://www.collinsdictionary.com/dictionary/english/take-the-air",
+          "https://www.vocabulary.com/dictionary/take%20the%20air",
+          "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic_en/entry.php?entryid=1302"
+        ],
+        "beforeSha256": "0db8562370fcf58bf57086e524b58bbdb9a4db1a7ae42f8b403c9280ae885a7d",
+        "reviewedBytesSha256": "0503638d2f6ef9237a0b66585090b115dfacb264e319ca02bde3cb37e55d9a75",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-25-05.json",
+        "prompt": "Name a type of place you pay to temporarily stay overnight",
+        "pack": "general",
+        "before": 1595,
+        "after": 1595,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Moved Zidanica one tier to deepcut among four tied legacy counts. The Slovenian tourism board documents the local accommodation term and public lodging exposure. Its relationship to the existing Vineyard cottage row remains an open scoring-identity issue.",
+        "sources": [
+          "https://www.slovenia.info/en/stories/unique-accommodation-in-slovenia",
+          "https://www.slovenia.info/en/stories/tourism-in-vineyard-cottages-the-perfect-vineyard-escape"
+        ],
+        "beforeSha256": "10fa829fa76f16a9a7faa9315ece80db23dcdb4cb7f129aec3309519467a0ecc",
+        "reviewedBytesSha256": "b32839f47c50b7d9e0d88fd3a561ad0bb84e2a6eb76f5aa8d07d4bf69dc92749",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      }
+    ],
+    "publicationKind": "baseline scoped repair follow-on",
+    "independentlyVerified": 0,
+    "rawPopulatedChecking": 74,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T08:13:21Z",
     "processed": 3,
     "autoPushedDev": 0,

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T08:13:21Z",
+  "updatedAt": "2026-12-28T08:40:07Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -461,7 +461,7 @@
     },
     "latestScopedRepairFollowOn": {
       "scopedRepairsVerified": 3,
-      "cumulativeFollowOnScopedRepairs": 25,
+      "cumulativeFollowOnScopedRepairs": 28,
       "fullyQaCleared": 0,
       "baselineFlagTotal": 205
     },
@@ -488,6 +488,20 @@
       "externalUnverifiedImports": 7,
       "fullyVerifiedRankRestorations": 10,
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
+    },
+    "latestProtectedFactualFollowup": {
+      "questionsCompared": 4,
+      "canonical": {
+        "supported": 1106,
+        "rejected": 93,
+        "unresolved": 16
+      },
+      "aliases": {
+        "supported": 30,
+        "rejected": 17,
+        "unresolved": 4
+      },
+      "fullyQaCleared": 0
     }
   },
   "activeBlockers": [

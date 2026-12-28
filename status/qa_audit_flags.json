@@ -22939,6 +22939,123 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "634e4d91234bb4104f7f9dc9fa46215d3c42ffdf",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 4,
+        "canonical": {
+          "supported": 1106,
+          "rejected": 93,
+          "unresolved": 16
+        },
+        "aliases": {
+          "supported": 30,
+          "rejected": 17,
+          "unresolved": 4
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/approved-human-muscle-2521.json",
+          "stage": "dev",
+          "prompt": "Name a human muscle.",
+          "reviewedBytesSha256": "b553ec202cb6a264c8e737090dc0b2e549a54eb74128e5db396ba3dee3d7278b",
+          "decisionLedgerSha256": "602e23e0642eed86af5ff103a8f59d44298d416028370933b1f9c93ce3dc42ee",
+          "note": "Group, region, organ and part relationships produce 10 rejected canonicals and 17 rejected aliases. Abs and Psoas identity ambiguity remains. The scoped FIPAT TA2 comparison also identifies semantic quadriceps ownership overlap.",
+          "sources": [
+            "https://ta2viewer.openanatomy.org/",
+            "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 83,
+            "rejected": 10,
+            "unresolved": 1
+          },
+          "aliases": {
+            "supported": 15,
+            "rejected": 17,
+            "unresolved": 2
+          }
+        },
+        {
+          "file": "source/dev/questions/156-v11-expansion-156.json",
+          "stage": "dev",
+          "prompt": "Name a game released for the Nintendo Switch.",
+          "reviewedBytesSha256": "810c57465e143e6e79c1e4bfaf32a3e64bcb11410c94b3a862ac3f4228a256bd",
+          "decisionLedgerSha256": "bb412abe4876ec9ab06f9161fe886c9771f5928a16f409cdc37913ba05da6de7",
+          "note": "Original Switch edition comparison rejects 83 entries on the checked catalog and platform evidence. Shadow of the Colossus (2018) is a PS4 release. Bundle or component scoring leaves three rows unresolved. The current Dev pack remains flagged.",
+          "sources": [
+            "https://www.nintendo.co.jp/data/software/xml/switch.xml",
+            "https://www.playstation.com/en-us/games/shadow-of-the-colossus/",
+            "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-3D-World-Bowser-s-Fury-1832228.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 24,
+            "rejected": 83,
+            "unresolved": 3
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-formula-1-grand-prix-driver.json",
+          "stage": "dev",
+          "prompt": "Name a Formula 1 Grand Prix driver.",
+          "reviewedBytesSha256": "7e7c6afe80fabcfaa76e744b67ef572b858b24a549e7aefc353144dcfbbe0012",
+          "decisionLedgerSha256": "cd926d5dcca7ffbf4e7dcd13e1ad9e89fb4d04834b2c9b40f2b9d9623d4c2442",
+          "note": "All saved canonicals match eligible start identities. Nikita Mazepin is a missing eligible starter under the documented scope. Two stored alternate names need direct usage evidence. Ranking and closed-scope status remain open.",
+          "sources": [
+            "https://github.com/f1db/f1db/releases/tag/v2026.23.0",
+            "https://www.formula1.com/en/results/2021/drivers",
+            "https://www.motorsportmagazine.com/database/drivers/esteban-ocon/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 690,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "aliases": {
+            "supported": 15,
+            "rejected": 0,
+            "unresolved": 2
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-170-name-two-countries-that-share-a-land-border-like.json",
+          "stage": "prod",
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "reviewedBytesSha256": "6964fa989681c18fcf64d38d8a500f634dbe1d9e81569bd998c6e93c3b0744af",
+          "decisionLedgerSha256": "8dce21b47470b02e7fea5b9b8c76830691b7550f5f34295e3786cc32bc6fea99",
+          "note": "Twelve cases depend on country recognition or territorial boundary policy, including water-only and armistice cases. Unordered identities have no duplicate keys. One krillion entry is below the saved rarity band. Reversed-input scoring remains open.",
+          "sources": [
+            "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+            "https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b",
+            "https://www.un.org/en/about-us/member-states",
+            "https://unifil.org/unifil-blue-line-map"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 309,
+            "rejected": 0,
+            "unresolved": 12
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -23424,6 +23541,68 @@
           ],
           "beforeSha256": "f24a0081d422998d7b1fd4cdf72430c4652c568db209bfb72bba25f9a5b69564",
           "reviewedBytesSha256": "9bdf8ec7a92814d3f376da5d0aae0de9dc22ce2bfcad81e1bcb24ac4d5467ad2",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        }
+      ],
+      "fullyQaCleared": 0
+    },
+    {
+      "timestamp": "2026-12-28T08:40:07Z",
+      "base": "634e4d91234bb4104f7f9dc9fa46215d3c42ffdf",
+      "repairs": [
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-14-01.json",
+          "prompt": "Name a vehicle you steer without a steering wheel",
+          "pack": "general",
+          "before": 1306,
+          "after": 1306,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Moved the documented Samoan double canoe Va'a-tele one tier to deepcut among four tied legacy counts. The traditional steering-paddle sources support the row and its recognition tie-break. Full eligibility, ranking and pack review remain open.",
+          "sources": [
+            "https://teara.govt.nz/en/canoe-navigation/print",
+            "https://webinar.unesco-ichcap.org/wp-content/uploads/2021/06/2-4_Galumalemana-Steve-Percival.pdf#page=2"
+          ],
+          "beforeSha256": "9dd8eddab1e5251baf32c9b6711649331a04001b03b5aed4bcb17fbc1afea727",
+          "reviewedBytesSha256": "ff68202091c5ce129857df6c827a4eb03b6b89b53c0a7f5baf812498c4e49e1d",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-15-03.json",
+          "prompt": "Name a way to move on foot",
+          "pack": "general",
+          "before": 915,
+          "after": 915,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Moved Take the air one tier to deepcut among four tied legacy counts. Its dictionary-attested walking sense and documentation support the familiarity tie-break. Other senses and broader answer scope remain open.",
+          "sources": [
+            "https://www.collinsdictionary.com/dictionary/english/take-the-air",
+            "https://www.vocabulary.com/dictionary/take%20the%20air",
+            "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic_en/entry.php?entryid=1302"
+          ],
+          "beforeSha256": "0db8562370fcf58bf57086e524b58bbdb9a4db1a7ae42f8b403c9280ae885a7d",
+          "reviewedBytesSha256": "0503638d2f6ef9237a0b66585090b115dfacb264e319ca02bde3cb37e55d9a75",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-25-05.json",
+          "prompt": "Name a type of place you pay to temporarily stay overnight",
+          "pack": "general",
+          "before": 1595,
+          "after": 1595,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Moved Zidanica one tier to deepcut among four tied legacy counts. The Slovenian tourism board documents the local accommodation term and public lodging exposure. Its relationship to the existing Vineyard cottage row remains an open scoring-identity issue.",
+          "sources": [
+            "https://www.slovenia.info/en/stories/unique-accommodation-in-slovenia",
+            "https://www.slovenia.info/en/stories/tourism-in-vineyard-cottages-the-perfect-vineyard-escape"
+          ],
+          "beforeSha256": "10fa829fa76f16a9a7faa9315ece80db23dcdb4cb7f129aec3309519467a0ecc",
+          "reviewedBytesSha256": "b32839f47c50b7d9e0d88fd3a561ad0bb84e2a6eb76f5aa8d07d4bf69dc92749",
           "writer": "krillionaire-14",
           "independentlyQaCleared": false
         }
