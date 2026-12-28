@@ -1,7 +1,107 @@
 {
-  "prompt": "Name a famous street or avenue.",
+  "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
   "pack": "geography",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "The twelve named avenues that join Place Charles de Gaulle (Place de l’Étoile) at street level. Use the official avenue name or its unambiguous short form.",
+  "totalDistinct": 12,
+  "answers": [
+    {
+      "text": "Avenue des Champs Élysées",
+      "aliases": [
+        "Champs-Élysées",
+        "Les Champs-Élysées"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750004969",
+      "tier": "plankton"
+    },
+    {
+      "text": "Avenue Foch",
+      "aliases": [
+        "Foch",
+        "Av. Foch"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750001497",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Avenue Victor Hugo",
+      "aliases": [],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750006133",
+      "tier": "schooler"
+    },
+    {
+      "text": "Avenue Kléber",
+      "aliases": [
+        "Kléber",
+        "Av. Kléber"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750001269",
+      "tier": "schooler"
+    },
+    {
+      "text": "Avenue de la Grande Armée",
+      "aliases": [
+        "Av. de la Grande Armée"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750001383",
+      "tier": "schooler"
+    },
+    {
+      "text": "Avenue de Wagram",
+      "aliases": [],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750004204",
+      "tier": "rare"
+    },
+    {
+      "text": "Avenue d'Iéna",
+      "aliases": [
+        "Av. d'Iéna"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750006213",
+      "tier": "rare"
+    },
+    {
+      "text": "Avenue Marceau",
+      "aliases": [
+        "Av. Marceau"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750004604",
+      "tier": "rare"
+    },
+    {
+      "text": "Avenue de Friedland",
+      "aliases": [
+        "Friedland",
+        "Av. de Friedland"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750004736",
+      "tier": "rare"
+    },
+    {
+      "text": "Avenue Hoche",
+      "aliases": [
+        "Hoche",
+        "Av. Hoche"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750004727",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Avenue Mac-Mahon",
+      "aliases": [
+        "Mac-Mahon",
+        "Av. Mac-Mahon"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750001138",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Avenue Carnot",
+      "aliases": [
+        "Av. Carnot"
+      ],
+      "source": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/voie/records?where=n_sq_vo%3D750001832",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

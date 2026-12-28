@@ -1,7 +1,872 @@
 {
-  "prompt": "Name a zombie movie.",
+  "prompt": "Name a zombie movie. If a title is shared or doesn’t score, try its full subtitle, year, or director.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Representative coverage of released fictional features through December 28, 2026 in which zombies drive events in the film’s main story world. This includes reanimated dead, folklore zombies and zombie-like infected in established zombie films. Animation, comedy and feature-length television or streaming films count. For shared film titles use an identifying year, subtitle, actor or director. For example, enter [REC] (2007), REC 3, Diary of the Dead (2007), Day of the Dead (Steve Miner), or #Alive (2020 Korean film). For numbered sequels, try ordinary digits or a documented subtitle. For regional titles, try a credited director, as in Zombi 3 (Lucio Fulci).",
+  "totalDistinct": 130,
+  "answers": [
+    {
+      "text": "World War Z",
+      "aliases": [],
+      "source": "https://www.paramount.com/movies/world-war-z",
+      "tier": "plankton"
+    },
+    {
+      "text": "Train to Busan",
+      "aliases": [
+        "Busanhaeng"
+      ],
+      "source": "https://folkency.nfm.go.kr/en/topic/detail/11993",
+      "tier": "plankton"
+    },
+    {
+      "text": "Night of the Living Dead (1968)",
+      "aliases": [],
+      "source": "https://www.criterionchannel.com/films/PMsijDTl/night-of-the-living-dead",
+      "tier": "plankton"
+    },
+    {
+      "text": "Shaun of the Dead",
+      "aliases": [],
+      "source": "https://www.universalpicturesathome.com/movies/shaun-of-the-dead",
+      "tier": "tooclever"
+    },
+    {
+      "text": "28 Days Later",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/28dayslater",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zombieland",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/zombieland",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dawn of the Dead (2004)",
+      "aliases": [],
+      "source": "https://www.universalpicturesathome.com/movies/dawn-of-the-dead",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dawn of the Dead (1978)",
+      "aliases": [
+        "Zombi (1978)",
+        "Zombi: Dawn of the Dead"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dawn_of_the_Dead_(1978_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Resident Evil (Paul W. S. Anderson)",
+      "aliases": [
+        "Resident Evil (2002 film)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil_(2002_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zombieland: Double Tap",
+      "aliases": [
+        "Zombieland 2"
+      ],
+      "source": "https://www.sonypictures.com/movies/zombielanddoubletap",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Warm Bodies",
+      "aliases": [],
+      "source": "https://mandfilms.com/projects/warm-bodies/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Army of the Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Army_of_the_Dead",
+      "tier": "tooclever"
+    },
+    {
+      "text": "ParaNorman",
+      "aliases": [],
+      "source": "https://www.focusfeatures.com/article/focus15_paranorman_fifth-anniversary",
+      "tier": "tooclever"
+    },
+    {
+      "text": "[REC] (2007)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rec_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "28 Weeks Later",
+      "aliases": [],
+      "source": "https://www.20thcenturystudios.com/movies/28-weeks-later",
+      "tier": "tooclever"
+    },
+    {
+      "text": "28 Years Later",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/28yearslater",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Day of the Dead (1985)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead_(1985_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Return of the Living Dead",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/lists/10-great-zombie-films",
+      "tier": "tooclever"
+    },
+    {
+      "text": "#Alive (Cho Il-hyung)",
+      "aliases": [
+        "#Alive (2020 Korean film)"
+      ],
+      "source": "https://www.netflix.com/title/81240831?cmp=rt_leaderboard&fromWatch=true",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Dead Don’t Die (Jim Jarmusch)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Dead_Don't_Die_(2019_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "28 Years Later: The Bone Temple",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/28yearslaterthebonetemple",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil (Zach Cregger)",
+      "aliases": [
+        "Resident Evil (2026 film)"
+      ],
+      "source": "https://residentevil.movie/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Peninsula",
+      "aliases": [
+        "Train to Busan Presents: Peninsula",
+        "Train to Busan 2",
+        "Train to Busan 2 Peninsula"
+      ],
+      "source": "https://wellgousa.com/films/train-busan-presents-peninsula",
+      "tier": "schooler"
+    },
+    {
+      "text": "Land of the Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Land_of_the_Dead",
+      "tier": "schooler"
+    },
+    {
+      "text": "Night of the Living Dead (1990)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Night_of_the_Living_Dead_(1990_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil: Apocalypse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Apocalypse",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil: Extinction",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Extinction",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil: Afterlife",
+      "aliases": [],
+      "source": "https://www.sonypictures.ca/index.php/movies/resident-evil-afterlife",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil: Retribution",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Retribution",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil: The Final Chapter",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_The_Final_Chapter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil: Welcome to Raccoon City",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Welcome_to_Raccoon_City",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pride and Prejudice and Zombies",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_and_Zombies_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Anna and the Apocalypse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Anna_and_the_Apocalypse",
+      "tier": "schooler"
+    },
+    {
+      "text": "House of the Dead (Uwe Boll)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/House_of_the_Dead_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Re-Animator",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Re-Animator",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maggie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maggie_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Contracted",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Contracted_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cooties",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cooties_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Braindead (Peter Jackson)",
+      "aliases": [
+        "Dead Alive"
+      ],
+      "source": "https://www.bfi.org.uk/lists/10-great-zombie-films",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Girl with All the Gifts",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Girl_with_All_the_Gifts_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Little Monsters (Abe Forsythe)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Little_Monsters_(2019_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Z-O-M-B-I-E-S",
+      "aliases": [
+        "Zombies (Disney)"
+      ],
+      "source": "https://www.disneyplus.com/browse/entity-abc5ab6f-f893-4083-ba1c-20f75b1dfb2d",
+      "tier": "schooler"
+    },
+    {
+      "text": "Scouts Guide to the Zombie Apocalypse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Scouts_Guide_to_the_Zombie_Apocalypse",
+      "tier": "schooler"
+    },
+    {
+      "text": "White Zombie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/White_Zombie_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "I Walked with a Zombie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/I_Walked_with_a_Zombie",
+      "tier": "schooler"
+    },
+    {
+      "text": "I Am a Hero",
+      "aliases": [],
+      "source": "https://jfdb.jp/en/title/6309",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dead Snow",
+      "aliases": [
+        "Død snø",
+        "Dod sno"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dead_Snow",
+      "tier": "schooler"
+    },
+    {
+      "text": "Overlord",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Overlord_(2018_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Planet Terror",
+      "aliases": [
+        "Grindhouse: Planet Terror"
+      ],
+      "source": "https://auth-web.moviesanywhere.com/movie/grindhouse-planet-terror-2007",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rampant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rampant_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Quarantine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Quarantine_(2008_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Diary of the Dead (2007)",
+      "aliases": [
+        "George A. Romero's Diary of the Dead"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Diary_of_the_Dead",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seoul Station",
+      "aliases": [],
+      "source": "https://www.festival-cannes.com/en/2016/yeon-sang-ho-and-the-train-of-horror/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cargo (Martin Freeman)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cargo_(2017_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kingdom: Ashin of the North",
+      "aliases": [],
+      "source": "https://www.netflix.com/title/81312457",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Serpent and the Rainbow",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Serpent_and_the_Rainbow_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cockneys vs Zombies",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cockneys_vs_Zombies",
+      "tier": "rare"
+    },
+    {
+      "text": "Fido",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fido_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Dead Snow 2: Red vs. Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dead_Snow_2:_Red_vs._Dead",
+      "tier": "rare"
+    },
+    {
+      "text": "[REC] 2",
+      "aliases": [
+        "REC (2009)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rec_2",
+      "tier": "rare"
+    },
+    {
+      "text": "[REC] 3: Genesis",
+      "aliases": [
+        "REC 3",
+        "REC3",
+        "[REC]³: Genesis"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rec_3:_Genesis",
+      "tier": "rare"
+    },
+    {
+      "text": "[REC] 4: Apocalypse",
+      "aliases": [
+        "REC 4",
+        "REC4",
+        "[REC]⁴: Apocalypse"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rec_4:_Apocalypse",
+      "tier": "rare"
+    },
+    {
+      "text": "Resident Evil: Damnation",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Damnation",
+      "tier": "rare"
+    },
+    {
+      "text": "Resident Evil: Degeneration",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Degeneration",
+      "tier": "rare"
+    },
+    {
+      "text": "Resident Evil: Vendetta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Vendetta",
+      "tier": "rare"
+    },
+    {
+      "text": "Resident Evil: Death Island",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/residentevildeathisland",
+      "tier": "rare"
+    },
+    {
+      "text": "Return of the Living Dead Part II",
+      "aliases": [
+        "Return of the Living Dead 2",
+        "Return of the Living Dead Part 2"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Living_Dead_Part_II",
+      "tier": "rare"
+    },
+    {
+      "text": "Return of the Living Dead 3",
+      "aliases": [
+        "Return of the Living Dead III",
+        "Return of the Living Dead Part III"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Living_Dead_3",
+      "tier": "rare"
+    },
+    {
+      "text": "Dance of the Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dance_of_the_Dead_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Junk",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Junk_(2000_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Night of the Comet",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Night_of_the_Comet",
+      "tier": "rare"
+    },
+    {
+      "text": "Night of the Creeps",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Night_of_the_Creeps",
+      "tier": "rare"
+    },
+    {
+      "text": "Pontypool",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pontypool_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Survival of the Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Survival_of_the_Dead",
+      "tier": "rare"
+    },
+    {
+      "text": "The Night Eats the World",
+      "aliases": [
+        "La nuit a dévoré le monde"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Night_Eats_the_World",
+      "tier": "rare"
+    },
+    {
+      "text": "Wyrmwood: Road of the Dead",
+      "aliases": [
+        "Wyrmwood"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Wyrmwood",
+      "tier": "rare"
+    },
+    {
+      "text": "Handling the Undead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Handling_the_Undead_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "We Bury the Dead",
+      "aliases": [],
+      "source": "https://schedule.sxsw.com/2025/events/FS18419",
+      "tier": "rare"
+    },
+    {
+      "text": "The Dead (Ford brothers)",
+      "aliases": [
+        "The Dead (2010)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Dead_(2010_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Dead 2: India",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Dead_2:_India",
+      "tier": "rare"
+    },
+    {
+      "text": "Juan of the Dead",
+      "aliases": [
+        "Juan de los Muertos"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Juan_of_the_Dead",
+      "tier": "rare"
+    },
+    {
+      "text": "The Plague of the Zombies",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Plague_of_the_Zombies",
+      "tier": "rare"
+    },
+    {
+      "text": "The Horde",
+      "aliases": [
+        "La Horde"
+      ],
+      "source": "https://en.wikipedia.org/wiki/La_Horde",
+      "tier": "rare"
+    },
+    {
+      "text": "Ravenous (Robin Aubert)",
+      "aliases": [
+        "Les Affamés"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ravenous_(2017_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Cured",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cured",
+      "tier": "rare"
+    },
+    {
+      "text": "Cemetery Man",
+      "aliases": [
+        "Dellamorte Dellamore"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cemetery_Man",
+      "tier": "rare"
+    },
+    {
+      "text": "City of the Living Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/City_of_the_Living_Dead",
+      "tier": "rare"
+    },
+    {
+      "text": "Bio Zombie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bio_Zombie",
+      "tier": "rare"
+    },
+    {
+      "text": "Tokyo Zombie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tokyo_Zombie",
+      "tier": "rare"
+    },
+    {
+      "text": "Go Goa Gone",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Go_Goa_Gone",
+      "tier": "rare"
+    },
+    {
+      "text": "Apocalypse Z: The Beginning of the End",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Apocalypse_Z:_The_Beginning_of_the_End",
+      "tier": "rare"
+    },
+    {
+      "text": "Zom 100: Bucket List of the Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zom_100:_Bucket_List_of_the_Dead#Live-action_film",
+      "tier": "rare"
+    },
+    {
+      "text": "Zombi 2",
+      "aliases": [
+        "Zombie Flesh Eaters",
+        "Zombie (1979)"
+      ],
+      "source": "https://www.bfi.org.uk/lists/10-great-zombie-films",
+      "tier": "rare"
+    },
+    {
+      "text": "Bride of Re-Animator",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bride_of_Re-Animator",
+      "tier": "rare"
+    },
+    {
+      "text": "House of the Dead 2",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/House_of_the_Dead_2_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Zombies 2",
+      "aliases": [
+        "Z-O-M-B-I-E-S 2"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zombies_(2018_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Zombies 3",
+      "aliases": [
+        "Z-O-M-B-I-E-S 3"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zombies_(2018_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Beyond Re-Animator",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beyond_Re-Animator",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Dead Don’t Die (Curtis Harrington)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Dead_Don't_Die_(1975_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Savageland",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Savageland",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Battery",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Battery_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blood Quantum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_Quantum_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Children Shouldn't Play with Dead Things",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Children_Shouldn't_Play_with_Dead_Things",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Colin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Colin_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dead & Buried",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dead_%26_Buried",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Dead Next Door",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Dead_Next_Door",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Frankenstein's Army",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Frankenstein's_Army",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hell of the Living Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hell_of_the_Living_Dead",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombie 4: After Death",
+      "aliases": [
+        "After Death (Claudio Fragasso)",
+        "Zombie Flesh Eaters 3"
+      ],
+      "source": "https://en.wikipedia.org/wiki/After_Death_(1989_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombi 3",
+      "aliases": [
+        "Zombie Flesh Eaters 2",
+        "Zombi 3 (1988 Fulci film)",
+        "Zombi 3 (Lucio Fulci)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zombi_3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "It Stains the Sands Red",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/It_Stains_the_Sands_Red",
+      "tier": "deepcut"
+    },
+    {
+      "text": "King of the Zombies",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/King_of_the_Zombies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Odd Family: Zombie on Sale",
+      "aliases": [
+        "Zombie for Sale"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Odd_Family:_Zombie_on_Sale",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Quarantine 2: Terminal",
+      "aliases": [
+        "Quarantine 2"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Quarantine_2:_Terminal",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Return of the Living Dead: Rave to the Grave",
+      "aliases": [
+        "Return of the Living Dead 5",
+        "Return of the Living Dead Part V"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Living_Dead:_Rave_to_the_Grave",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Return of the Living Dead: Necropolis",
+      "aliases": [
+        "Return of the Living Dead 4",
+        "Return of the Living Dead Part IV"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Living_Dead:_Necropolis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rammbock",
+      "aliases": [
+        "Rammbock: Berlin Undead"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rammbock",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Undead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Undead_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Versus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Versus_(2000_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yummy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yummy_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombi Child",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zombi_Child",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombie Reddy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zombie_Reddy",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombies on Broadway",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zombies_on_Broadway",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombivli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zombivli",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Plaga Zombie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Plaga_Zombie",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombi Kampung Pisang",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zombi_Kampung_Pisang",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Day of the Dead (Steve Miner)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead_(2008_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Day of the Dead 2: Contagium",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead_2:_Contagium",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Day of the Dead: Bloodline",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Day_of_the_Dead:_Bloodline",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zombies of Mora Tau",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zombies_of_Mora_Tau",
+      "tier": "krillion"
+    }
+  ]
 }

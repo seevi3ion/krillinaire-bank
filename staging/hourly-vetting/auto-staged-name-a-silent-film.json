@@ -1,7 +1,905 @@
 {
   "prompt": "Name a silent film.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Released silent shorts and features, including animation and documentaries. Mostly silent films with brief spoken sequences count, including transition-era releases such as The Iron Mask and later films made in silent-film style. Each film counts once. If a short title does not score, try its director or star, as in Speedy (Harold Lloyd) or Strike (Sergei Eisenstein).",
+  "totalDistinct": 127,
+  "answers": [
+    {
+      "text": "Nosferatu",
+      "aliases": [
+        "Nosferatu (F. W. Murnau)",
+        "Nosferatu, eine Symphonie des Grauens"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/N/Nosferatu1922.html",
+      "tier": "plankton"
+    },
+    {
+      "text": "Modern Times",
+      "aliases": [],
+      "source": "https://www.criterion.com/current/posts/5226-chaplin-s-final-silent-film-in-iowa-city",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Artist",
+      "aliases": [],
+      "source": "https://www.dcmfilm.com/en/movie/the-artist",
+      "tier": "tooclever"
+    },
+    {
+      "text": "A Trip to the Moon",
+      "aliases": [
+        "Le Voyage dans la Lune"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/V/VoyageDansLaLune1902.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Metropolis",
+      "aliases": [
+        "Metropolis (Fritz Lang)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/M/Metropolis1927.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Kid",
+      "aliases": [
+        "The Kid (Charlie Chaplin)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/K/Kid1921.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "City Lights",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/CityLights1931.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Gold Rush",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/G/GoldRush1925.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wings",
+      "aliases": [
+        "Wings (William A. Wellman)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/W/Wings1927.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Battleship Potemkin",
+      "aliases": [
+        "Bronenosets Potyomkin"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/B/BronenosetsPotyomkin1925.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Cabinet of Dr. Caligari",
+      "aliases": [
+        "Das Cabinet des Dr. Caligari",
+        "The Cabinet of Dr. Caligari (Robert Wiene)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/C/CabinetDesDoctorCaliga1920.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Passion of Joan of Arc",
+      "aliases": [
+        "La Passion de Jeanne d’Arc",
+        "La Passion et la mort de Jeanne d’Arc"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/P/PassionEtLaMortDeJeann1928.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The General",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/G/General1926.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Phantom of the Opera",
+      "aliases": [
+        "The Phantom of the Opera (Rupert Julian)",
+        "The Phantom of the Opera (Lon Chaney)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/P/PhantomOfTheOpera1925.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Safety Last!",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/SafetyLast1923.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Man with a Movie Camera",
+      "aliases": [
+        "Chelovek s kinoapparatom"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/C/ChelovekSKinoapparatom1929.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sunrise: A Song of Two Humans",
+      "aliases": [
+        "Sunrise",
+        "Sunrise (F. W. Murnau)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/S/Sunrise1927.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Hunchback of Notre Dame",
+      "aliases": [
+        "The Hunchback of Notre Dame (Wallace Worsley)",
+        "The Hunchback of Notre Dame (Lon Chaney)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/H/HunchbackOfNotreDame1923.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ben-Hur: A Tale of the Christ",
+      "aliases": [
+        "Ben-Hur (Fred Niblo)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/B/BenHur1925.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Ten Commandments",
+      "aliases": [
+        "The Ten Commandments (silent DeMille film)"
+      ],
+      "source": "https://catalog.afi.com/Film/12569-THE-TEN-COMMANDMENTS",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Silent Movie",
+      "aliases": [],
+      "source": "https://www.acmi.net.au/works/85648/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Great Train Robbery (Edwin S. Porter)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/G/GreatTrainRobbery1903.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Un Chien Andalou",
+      "aliases": [
+        "The Andalusian Dog"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/C/ChienAndalou1928.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Circus",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/Circus1928.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sherlock Jr.",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/SherlockJunior1924.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Big Parade",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/B/BigParade1925.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Steamboat Bill, Jr.",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/SteamboatBillJunior1928.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Napoléon (Abel Gance)",
+      "aliases": [
+        "Napoléon vu par Abel Gance"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/N/Napoleon1927.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nanook of the North",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/N/NanookOfTheNorth1922.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Häxan",
+      "aliases": [
+        "Häxan (Benjamin Christensen)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/H/Haxan1922.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Faust (F. W. Murnau)",
+      "aliases": [
+        "Faust: Eine deutsche Volkssage"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/F/Faust1926.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Lodger: A Story of the London Fog",
+      "aliases": [
+        "The Lodger",
+        "The Lodger (Alfred Hitchcock)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/L/Lodger1926.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Thief of Bagdad",
+      "aliases": [
+        "The Thief of Bagdad (Raoul Walsh)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/T/ThiefOfBagdad1924.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Mark of Zorro",
+      "aliases": [
+        "The Mark of Zorro (Douglas Fairbanks)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/M/MarkOfZorro1920.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Golem: How He Came into the World",
+      "aliases": [
+        "Der Golem, wie er in die Welt kam"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/G/GolemWieErInDieWeltKam1920.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Lost World",
+      "aliases": [
+        "The Lost World (Harry O. Hoyt)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/L/LostWorld1925.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pandora’s Box",
+      "aliases": [
+        "Die Büchse der Pandora",
+        "Pandora’s Box (G. W. Pabst)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/B/BuchseDerPandora1929.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Man Who Laughs",
+      "aliases": [
+        "The Man Who Laughs (Paul Leni)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/M/ManWhoLaughs1928.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Intolerance",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/I/Intolerance1916.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Greed (Erich von Stroheim)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/G/Greed1924.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Adventures of Prince Achmed",
+      "aliases": [
+        "Die Abenteuer des Prinzen Achmed"
+      ],
+      "source": "https://kinolorber.com/film/the-adventures-of-prince-achmed",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arrival of a Train at La Ciotat",
+      "aliases": [
+        "L’Arrivée d’un train en gare de La Ciotat",
+        "Arrivée d’un train à La Ciotat"
+      ],
+      "source": "https://www.moma.org/collection/works/307080",
+      "tier": "schooler"
+    },
+    {
+      "text": "Workers Leaving the Lumière Factory",
+      "aliases": [
+        "La Sortie de l’usine Lumière à Lyon",
+        "Sortie d’usine"
+      ],
+      "source": "https://medias.unifrance.org/medias/32/158/171552/presse/lumiere-presskit-english.pdf#page=3",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gertie the Dinosaur",
+      "aliases": [
+        "Gertie"
+      ],
+      "source": "https://catalog.afi.com/Film/83852-GERTIE?cxt=filmography",
+      "tier": "schooler"
+    },
+    {
+      "text": "Frankenstein (J. Searle Dawley)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/38876-FRANKENSTEIN?cxt=filmography",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Birth of a Nation",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/B/BirthOfANation1915.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blancanieves",
+      "aliases": [
+        "Blancanieves (Pablo Berger)"
+      ],
+      "source": "https://cohenmedia.net/product/blancanieves",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Last Laugh",
+      "aliases": [
+        "Der letzte Mann",
+        "The Last Laugh (F. W. Murnau)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/L/LetzteMann1924.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Black Pirate",
+      "aliases": [],
+      "source": "https://www.moma.org/calendar/events/9273",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Sheik",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/Sheik1921.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "It (Clara Bow)",
+      "aliases": [
+        "It (Clarence Badger)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/I/It1927.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Robin Hood (Douglas Fairbanks)",
+      "aliases": [
+        "Robin Hood (Allan Dwan)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/R/RobinHood1922.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seven Chances",
+      "aliases": [
+        "Seven Chances (Buster Keaton)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/S/SevenChances1925.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Last Command",
+      "aliases": [
+        "The Last Command (Josef von Sternberg)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/L/LastCommand1928.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Cameraman",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/Cameraman1928.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Four Horsemen of the Apocalypse",
+      "aliases": [
+        "The Four Horsemen of the Apocalypse (Rex Ingram)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/F/FourHorsemenOfTheApoca1921.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Orphans of the Storm",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/O/OrphansOfTheStorm1921.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flesh and the Devil",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/F/FleshAndTheDevil1927.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Crowd",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/Crowd1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Wind (Victor Sjöström)",
+      "aliases": [
+        "The Wind (Lillian Gish)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/W/Wind1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Broken Blossoms",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/B/BrokenBlossoms1919.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Our Hospitality",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/O/OurHospitality1923.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Way Down East",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/W/WayDownEast1920.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Diary of a Lost Girl",
+      "aliases": [
+        "Das Tagebuch einer Verlorenen"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/T/TagebuchEinerVerlorene1929.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Unknown (Tod Browning)",
+      "aliases": [
+        "The Unknown (Lon Chaney)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/U/Unknown1927.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Show People",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/ShowPeople1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Dr. Mabuse the Gambler",
+      "aliases": [
+        "Dr. Mabuse, der Spieler"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/D/DoktorMabuseDerSpieler1922.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Freshman",
+      "aliases": [
+        "The Freshman (Harold Lloyd)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/F/Freshman1925.html",
+      "tier": "rare"
+    },
+    {
+      "text": "He Who Gets Slapped",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/H/HeWhoGetsSlapped1924.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Girl Shy",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/G/GirlShy1924.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Foolish Wives",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/F/FoolishWives1922.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Sparrows",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/Sparrows1926.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Navigator",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/N/Navigator1924.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Earth (Aleksandr Dovzhenko)",
+      "aliases": [
+        "Zemlya"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/Z/Zemlya1930.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Tabu: A Story of the South Seas",
+      "aliases": [
+        "Tabu (F. W. Murnau)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/T/Tabu1931.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Student Prince in Old Heidelberg",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/StudentPrinceInOldHeid1927.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Beggars of Life",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/B/BeggarsOfLife1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Cops (Buster Keaton)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/Cops1922.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Son of the Sheik",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/SonOfTheSheik1926.html",
+      "tier": "rare"
+    },
+    {
+      "text": "7th Heaven",
+      "aliases": [
+        "Seventh Heaven (Frank Borzage)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/S/SeventhHeaven1927.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Immigrant",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/I/Immigrant1917.html",
+      "tier": "rare"
+    },
+    {
+      "text": "October: Ten Days That Shook the World",
+      "aliases": [
+        "Oktiabr",
+        "October (Sergei Eisenstein)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/O/Oktiabr1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Cabiria",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/Cabiria1914.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Docks of New York",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/D/DocksOfNewYork1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Strike (Sergei Eisenstein)",
+      "aliases": [
+        "Stachka"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/S/Stachka1924.html",
+      "tier": "rare"
+    },
+    {
+      "text": "A Page of Madness",
+      "aliases": [
+        "Kurutta Ichipēji"
+      ],
+      "source": "https://www.bfi.org.uk/lists/great-japanese-film-every-year-from-1925-now",
+      "tier": "rare"
+    },
+    {
+      "text": "I Was Born, But...",
+      "aliases": [],
+      "source": "https://www.criterion.com/films/922",
+      "tier": "rare"
+    },
+    {
+      "text": "Berlin: Symphony of a Great City",
+      "aliases": [
+        "Berlin: Die Sinfonie der Großstadt"
+      ],
+      "source": "https://www.idfa.nl/en/film/9968f56e-318f-4b60-884b-d6d1a33dc915/berlin-symphony-of-a-great-city/",
+      "tier": "rare"
+    },
+    {
+      "text": "Raja Harishchandra",
+      "aliases": [],
+      "source": "https://dff.nic.in/images/Documents/113_1stNfacatalogue.pdf#page=3",
+      "tier": "rare"
+    },
+    {
+      "text": "The Story of the Kelly Gang",
+      "aliases": [],
+      "source": "https://www.unesco.org/en/memory-world/story-kelly-gang-1906",
+      "tier": "rare"
+    },
+    {
+      "text": "The Goddess (Wu Yonggang)",
+      "aliases": [
+        "Shen nü"
+      ],
+      "source": "https://www.filmarchive.gov.hk/en/web/hkfa/2026/film-marathon/pe-event-2026-film-marathon-fs-film01.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Die Nibelungen: Siegfried",
+      "aliases": [],
+      "source": "https://www.filmportal.de/en/movie/die-nibelungen-1-teil-siegfried_ea43d4a6a6c75006e03053d50b37753d",
+      "tier": "rare"
+    },
+    {
+      "text": "Die Nibelungen: Kriemhild’s Revenge",
+      "aliases": [
+        "Die Nibelungen: Kriemhilds Rache"
+      ],
+      "source": "https://kinolorber.com/film/die-nibelungen-part-2-kriemhilds-revenge",
+      "tier": "rare"
+    },
+    {
+      "text": "Piccadilly",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/lists/10-great-british-silent-films",
+      "tier": "rare"
+    },
+    {
+      "text": "A Dog’s Life",
+      "aliases": [],
+      "source": "https://charliechaplin.com/en/films/nationals",
+      "tier": "rare"
+    },
+    {
+      "text": "Easy Street",
+      "aliases": [],
+      "source": "https://www.charliechaplin.com/en/films/16-A-Day-s-Pleasure/articles/153-Filmography",
+      "tier": "rare"
+    },
+    {
+      "text": "The Kid Brother",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/K/KidBrother1927.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Destiny (Fritz Lang)",
+      "aliases": [
+        "Der müde Tod"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/M/MudeTod1921.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Sadie Thompson",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/SadieThompson1928.html",
+      "tier": "rare"
+    },
+    {
+      "text": "A Woman of Paris",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/W/WomanOfParis1923.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Dr. Jekyll and Mr. Hyde (John Barrymore)",
+      "aliases": [
+        "Dr. Jekyll and Mr. Hyde (John S. Robertson)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/D/DoctorJekyllAndMiste1920-1.html",
+      "tier": "rare"
+    },
+    {
+      "text": "The Last of the Mohicans (Maurice Tourneur and Clarence Brown)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/L/LastOfTheMohicans1920.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The King of Kings (Cecil B. DeMille)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/K/KingOfKings1927.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Iron Mask",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/I/IronMask1929.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Iron Horse",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/I/IronHorse1924.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Underworld (Josef von Sternberg)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/U/Underworld1927.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Unholy Three",
+      "aliases": [
+        "The Unholy Three (silent Tod Browning film)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/U/UnholyThree1925.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mother (Vsevolod Pudovkin)",
+      "aliases": [
+        "Mat (Vsevolod Pudovkin)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/M/Mat1926.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Variety (E. A. Dupont)",
+      "aliases": [
+        "Variété (E. A. Dupont)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/V/Variete1925.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Joyless Street",
+      "aliases": [
+        "Die Freudlose Gasse"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/F/FreudloseGasse1925.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Limite",
+      "aliases": [],
+      "source": "https://www.criterion.com/films/28407-limite",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tokyo Chorus",
+      "aliases": [],
+      "source": "https://www.criterion.com/films/923",
+      "tier": "deepcut"
+    },
+    {
+      "text": "La Antena",
+      "aliases": [
+        "The Aerial"
+      ],
+      "source": "https://iffr.com/nl/iffr/2007/films/la-antena",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Seashell and the Clergyman",
+      "aliases": [
+        "La Coquille et le Clergyman"
+      ],
+      "source": "https://www.bfi.org.uk/lists/10-great-french-avant-garde-films-1920s",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The May Irwin Kiss",
+      "aliases": [
+        "The Kiss (May Irwin)"
+      ],
+      "source": "https://www.loc.gov/item/00694131/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tol’able David",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/T/TolableDavid1921.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Wedding March",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/W/WeddingMarch1928.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "My Best Girl",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/M/MyBestGirl1927.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Speedy (Harold Lloyd)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/Speedy1928.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tess of the Storm Country (John S. Robertson)",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/T/TessOfTheStormCountry1922.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Cheat",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/C/Cheat1915.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Big Business",
+      "aliases": [
+        "Big Business (Laurel and Hardy)"
+      ],
+      "source": "https://www.silentera.com/PSFL/data/B/BigBusiness1929.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Penalty",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/P/Penalty1920.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Stella Maris",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/S/StellaMaris1918.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "A Throw of Dice",
+      "aliases": [
+        "Prapancha Pash",
+        "Schicksalswürfel"
+      ],
+      "source": "https://www.bfi.org.uk/film/9331d899-b4d1-5f45-9aa0-4a5736b697b4/schicksalswurfel",
+      "tier": "deepcut"
+    },
+    {
+      "text": "New Women",
+      "aliases": [],
+      "source": "https://cinema.ucla.edu/events/the-goddess-china-1934-new-women-china-1935-10-26-13/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Gay Shoe Clerk",
+      "aliases": [],
+      "source": "https://www.silentera.com/PSFL/data/G/GayShoeClerk1903.html",
+      "tier": "krillion"
+    }
+  ]
 }

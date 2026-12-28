@@ -1,11 +1,388 @@
 {
   "id": "v11-vetted-029-flower",
-  "prompt": "Name a flower.",
+  "prompt": "Name an official U.S. state flower or state floral emblem as of December 28, 2026. Use the designated name for a group.",
   "pack": "science",
   "themeId": "science",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
-  "limitedScopeAtLimit": false,
-  "answers": []
+  "limitedScopeAtLimit": true,
+  "scope": "Use a current official title of state flower or state floral emblem in one of the 50 states. When the designation names a group, give the group's designated name. A separately designated species or cultivar has its own answer. Identical designations shared by states count once. Separate state wildflower, cultivated flower, rose, tree and territorial titles are outside this roster.",
+  "totalDistinct": 44,
+  "answers": [
+    {
+      "text": "Rose",
+      "aliases": [
+        "Rosa",
+        "Roses"
+      ],
+      "source": "https://www.nysenate.gov/legislation/laws/STL/75",
+      "tier": "plankton"
+    },
+    {
+      "text": "Sunflower",
+      "aliases": [
+        "Helianthus",
+        "Wild native sunflower"
+      ],
+      "source": "https://www.kslegislature.gov/b2025_26/laws/073_000_0000_chapter/073_018_0000_article/073_018_0001_section/073_018_0001_k/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Violet",
+      "aliases": [
+        "Viola"
+      ],
+      "source": "https://law.justia.com/codes/new-jersey/2024/title-52/section-52-9a-2/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peony",
+      "aliases": [
+        "Paeonia"
+      ],
+      "source": "https://openindianalaw.org/code/1-2-7-1",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Apple blossom",
+      "aliases": [],
+      "source": "https://legislature.mi.gov/Home/RenderDoc?objectName=mcl-J-R-10-of-1897",
+      "tier": "tooclever"
+    },
+    {
+      "text": "California poppy",
+      "aliases": [
+        "Eschscholzia californica",
+        "Golden poppy"
+      ],
+      "source": "https://wildlife.ca.gov/Conservation/Plants/California-Poppy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Orange blossom",
+      "aliases": [],
+      "source": "https://dos.fl.gov/florida-facts/florida-state-symbols/state-flower",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peach blossom (Prunus persica)",
+      "aliases": [
+        "Prunus persica"
+      ],
+      "source": "https://delcode.delaware.gov/title29/c003/index.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Camellia",
+      "aliases": [
+        "Camellia japonica",
+        "Japanese camellia"
+      ],
+      "source": "https://alison.legislature.state.al.us/code-of-alabama?section=1-2-11",
+      "tier": "schooler"
+    },
+    {
+      "text": "Forget-me-not",
+      "aliases": [
+        "Myosotis asiatica",
+        "Myosotis alpestris subsp. asiatica"
+      ],
+      "source": "https://alaska.gov/Kids/student_printer.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Goldenrod",
+      "aliases": [
+        "Solidago"
+      ],
+      "source": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=26&lang=en#page=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Magnolia blossom",
+      "aliases": [
+        "Magnolia"
+      ],
+      "source": "https://www.ms.gov/state-symbols",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mistletoe",
+      "aliases": [],
+      "source": "https://law.justia.com/codes/oklahoma/title-25/section-25-92/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Saguaro blossom",
+      "aliases": [
+        "Saguaro",
+        "Carnegiea gigantea",
+        "Cereus giganteus",
+        "Saguaro cactus blossom"
+      ],
+      "source": "https://www.azleg.gov/ars/41/00855.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Black-eyed Susan",
+      "aliases": [
+        "Rudbeckia hirta"
+      ],
+      "source": "https://2024mdmanual.msa.maryland.gov/msa/mdmanual/01glance/html/symbols/flower.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mountain laurel",
+      "aliases": [
+        "Kalmia latifolia"
+      ],
+      "source": "https://cga.ct.gov/2025/pub/chap_033.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flowering dogwood",
+      "aliases": [
+        "Cornus florida",
+        "American dogwood",
+        "Dogwood"
+      ],
+      "source": "https://law.lis.virginia.gov/vacode/title1/chapter5/section1-510/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Purple lilac",
+      "aliases": [
+        "Syringa vulgaris",
+        "Common lilac"
+      ],
+      "source": "https://www.gc.nh.gov/rsa/html/I/3/3-5.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yucca blossom",
+      "aliases": [
+        "Yucca",
+        "Yucca flower"
+      ],
+      "source": "https://law.justia.com/codes/new-mexico/chapter-12/article-3/section-12-3-4/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bluebonnet",
+      "aliases": [],
+      "source": "https://www.tsl.texas.gov/ref/abouttx/symbols",
+      "tier": "schooler"
+    },
+    {
+      "text": "Scarlet carnation",
+      "aliases": [],
+      "source": "https://codes.ohio.gov/ohio-revised-code/section-5.02",
+      "tier": "rare"
+    },
+    {
+      "text": "Sagebrush",
+      "aliases": [],
+      "source": "https://www.leg.state.nv.us/division/legal/lawlibrary/nrs/NRS-235.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Wild rose",
+      "aliases": [],
+      "source": "https://yardandgarden.extension.iastate.edu/faq/what-species-rose-state-flower-iowa",
+      "tier": "rare"
+    },
+    {
+      "text": "Mayflower",
+      "aliases": [
+        "Epigaea repens",
+        "Trailing arbutus"
+      ],
+      "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter2/Section7",
+      "tier": "rare"
+    },
+    {
+      "text": "Rocky Mountain columbine",
+      "aliases": [
+        "Aquilegia coerulea",
+        "Colorado blue columbine",
+        "White and lavender columbine"
+      ],
+      "source": "https://content.leg.colorado.gov/sites/default/files/images/coloradosymbolsandemblems.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Yellow jessamine",
+      "aliases": [
+        "Gelsemium sempervirens",
+        "Carolina jessamine"
+      ],
+      "source": "https://www.scstatehouse.gov/studentpage/coolstuff/plants.shtml",
+      "tier": "rare"
+    },
+    {
+      "text": "Wild prairie rose",
+      "aliases": [
+        "Prairie rose"
+      ],
+      "source": "https://ndlegis.gov/cencode/t54c02.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "White pine cone and tassel",
+      "aliases": [
+        "Pinus strobus"
+      ],
+      "source": "https://www.legislature.maine.gov/statutes/1/title1sec211.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Common blue violet",
+      "aliases": [
+        "Viola sororia",
+        "Viola papilionacea",
+        "Wood violet"
+      ],
+      "source": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-4/42-4-9.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Red clover",
+      "aliases": [
+        "Trifolium pratense"
+      ],
+      "source": "https://legislature.vermont.gov/statutes/section/01/011/00498",
+      "tier": "rare"
+    },
+    {
+      "text": "Giant goldenrod",
+      "aliases": [
+        "Solidago gigantea",
+        "Solidago serotina"
+      ],
+      "source": "https://www.nebraskalegislature.gov/laws/appendix.php?section=1-101",
+      "tier": "rare"
+    },
+    {
+      "text": "Cherokee rose",
+      "aliases": [
+        "Rosa laevigata"
+      ],
+      "source": "https://law.justia.com/codes/georgia/title-50/chapter-3/article-3/section-50-3-53/",
+      "tier": "rare"
+    },
+    {
+      "text": "Oklahoma rose",
+      "aliases": [
+        "Rosa 'Oklahoma'"
+      ],
+      "source": "https://law.justia.com/codes/oklahoma/title-25/section-25-92/",
+      "tier": "rare"
+    },
+    {
+      "text": "Oregon grape",
+      "aliases": [
+        "Berberis aquifolium",
+        "Mahonia aquifolium"
+      ],
+      "source": "https://sos.oregon.gov/blue-book/explore/pages/almanac-d-h.aspx",
+      "tier": "rare"
+    },
+    {
+      "text": "Showy lady's slipper",
+      "aliases": [
+        "Cypripedium reginae",
+        "Pink and white lady's slipper",
+        "Pink and white lady slipper"
+      ],
+      "source": "https://www.revisor.mn.gov/statutes/2026/cite/1.142",
+      "tier": "rare"
+    },
+    {
+      "text": "Hawaiian yellow hibiscus",
+      "aliases": [
+        "Hibiscus brackenridgei",
+        "Maʻo hau hele",
+        "Native yellow hibiscus",
+        "Pua Aloalo"
+      ],
+      "source": "https://dlnr.hawaii.gov/ecosystems/rare-plants/species/ma%CA%BBo-hau-hele/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hawthorn blossom",
+      "aliases": [
+        "Hawthorn",
+        "Crataegus",
+        "Red haw",
+        "Wild haw",
+        "White hawthorn blossom"
+      ],
+      "source": "https://www.revisor.mo.gov/main/OneSection.aspx?section=10.030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Great laurel",
+      "aliases": [
+        "Rhododendron maximum",
+        "Rosebay rhododendron"
+      ],
+      "source": "https://www.wvlegislature.gov/educational/kids_page/symbols.cfm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coast rhododendron",
+      "aliases": [
+        "Rhododendron macrophyllum",
+        "Pacific rhododendron"
+      ],
+      "source": "https://app.leg.wa.gov/rcw/default.aspx?cite=1.20.030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Indian paintbrush",
+      "aliases": [
+        "Castilleja linariifolia",
+        "Wyoming paintbrush",
+        "Indian paint brush"
+      ],
+      "source": "https://www.wyoleg.gov/statutes/compress/title08.pdf#page=12",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bitterroot",
+      "aliases": [
+        "Lewisia rediviva"
+      ],
+      "source": "https://mhs.mt.gov/Research/Compass/Facts",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sego lily",
+      "aliases": [
+        "Calochortus nuttallii"
+      ],
+      "source": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S601_2025050720250507.pdf#page=1",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lewis's mock orange",
+      "aliases": [
+        "Philadelphus lewisii",
+        "Syringa"
+      ],
+      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH45/SECT67-4502/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "American pasque flower",
+      "aliases": [
+        "Pulsatilla nuttalliana",
+        "Pulsatilla hirsutissima",
+        "Prairie crocus"
+      ],
+      "source": "https://sdlegislature.gov/api/Statutes/1-6-10.html",
+      "tier": "krillion"
+    }
+  ]
 }

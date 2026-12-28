@@ -1,5 +1,513 @@
 [
   {
+    "timestamp": "2026-12-28T10:35:08Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a villain from the original Batman: The Animated Series (1992–1995).",
+        "pack": "cinema",
+        "before": 0,
+        "after": 80,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-025-batman-villain.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "0aaee8ab4b4650a47d76130b9c5384c4e60d0dd322db1ec4bf98c577c29c3130",
+          "reviewedGitBytesSha256": "0aaee8ab4b4650a47d76130b9c5384c4e60d0dd322db1ec4bf98c577c29c3130",
+          "payloadFingerprint": "dc650caa83a8c1294f6f518df74c38cb159565c88ed5f52f980e6292e39f715e",
+          "canonicalVerified": 80,
+          "aliasesVerified": 34,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 11,
+            "schooler": 23,
+            "rare": 26,
+            "deepcut": 16,
+            "krillion": 2
+          },
+          "verification": "Independent exact alias delta adds TAS-established Jack Napier and H.A.R.D.A.C. only, preserving the 80 supported identities in the original 85 episodes. 114/114 exact owners and tiers, 31 intended variants and 65 rejected regressions pass. Batman-HARDAC remains a distinct character, and film-qualified Jack Napier misses. Both caps 2. Evidence SHA-256 280498b8079063ebd754524f2396c210bbc86f5f542ccfbe21ad3669f1cc9d78.",
+          "sources": [
+            "https://www.avclub.com/batman-the-animated-series-mad-as-a-hatter-dreams-1798167892",
+            "https://dcanimated.com/WF/batman/btas/episodes/jokerswild/",
+            "https://www.b98.tv/video/heart-of-steel-part-2/",
+            "https://dcanimated.com/btas/bios/batman-the-animated-series-hardac-bat-duplicate/"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a Batman villain."
+      },
+      {
+        "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
+        "pack": "geography",
+        "before": 0,
+        "after": 12,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "972b12c579f167292c1d5832b68be56965e2a9343956d3a4065f9a9200db1cff",
+          "reviewedGitBytesSha256": "972b12c579f167292c1d5832b68be56965e2a9343956d3a4065f9a9200db1cff",
+          "payloadFingerprint": "9b4188c88af057f7febec1f1868bcb58d45861330451f52c4b731c73891644e5",
+          "canonicalVerified": 12,
+          "aliasesVerified": 16,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 1,
+            "schooler": 3,
+            "rare": 4,
+            "deepcut": 2,
+            "krillion": 1
+          },
+          "verification": "The independently verified 12-way surface grade junction matches municipal centerline and naming data and the separate official tourism list. All 28 stored labels, 15 ordinary variants, and targeted underground and adjacent street controls scored correctly. Three potentially ambiguous administrative abbreviations are omitted, with their full avenue names accepted. Both caps 1. Crosswalk SHA-256 7f836384141845391e6e09d6f441c65fdf965b4b9696ee4cdb955e942e4192c3.",
+          "sources": [
+            "https://parisjetaime.com/transport/place-charles-de-gaulle-p1968",
+            "https://opendata.paris.fr/explore/dataset/voie/",
+            "https://opendata.paris.fr/explore/assets/troncon_voie/",
+            "https://opendata.paris.fr/explore/dataset/denominations-emprises-voies-actuelles/"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a famous street or avenue."
+      },
+      {
+        "prompt": "Name a sandwich.",
+        "pack": "food",
+        "before": 0,
+        "after": 142,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-sandwich.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "6f3f665b71821a8c45fb887bfaa6acedc2f6a28dadc3bb5dc6bc77b20321239c",
+          "reviewedGitBytesSha256": "6f3f665b71821a8c45fb887bfaa6acedc2f6a28dadc3bb5dc6bc77b20321239c",
+          "payloadFingerprint": "b74c14a17fc122ed2899a3b9fd7aedb9ea0acd334e1cdef394b6bd9e4e72e768",
+          "canonicalVerified": 142,
+          "aliasesVerified": 77,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 22,
+            "schooler": 40,
+            "rare": 47,
+            "deepcut": 28,
+            "krillion": 2
+          },
+          "verification": "Independent factual and scoring clearance. Removed only the optional Ham sandwich from the preceding targeted freeze; four real adjacent guesses now miss. All 219 saved forms have correct score owners. Ham and cheese, the distinct crab, doner and Mexican variants and other verified inputs retain their owners. Both caps 4. Final proof SHA-256 b6284bd88f3e6c938533c6f360f3f5d1e66a20e2adacd309e1a31a2e41b2a834.",
+          "sources": [
+            "https://www.saveur.com/article/recipes/tunisian-tuna-sandwich/",
+            "https://www.jewishfoodsociety.org/recipes/fricasse-tunisian-tuna-sandwich",
+            "https://hidalgo.travel/inicio/tulancingo-pueblo-con-sabor/"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "general"
+      },
+      {
+        "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
+        "pack": "science",
+        "before": 0,
+        "after": 27,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-024-bird.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "1c349329458f930f6b86d4a2184dd9ea75ff714f0f3023b9e1cbe561c055f9d8",
+          "reviewedGitBytesSha256": "1c349329458f930f6b86d4a2184dd9ea75ff714f0f3023b9e1cbe561c055f9d8",
+          "payloadFingerprint": "c5bc150912be5029aa2ba1d2377db8471ab30b98a283b6451caa2d608bfd514f",
+          "canonicalVerified": 27,
+          "aliasesVerified": 48,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 8,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Dated 50-state review gives 45 qualifying legal designations and 27 scored taxa. Exact scoped delta adds the Kentucky cardinal, Chaparral bird and Penthestes atricapillus names to their verified owner rows. All 75 stored labels, 30 focused positives, and 202 negatives passed. The Indiana nominate subspecies remains a separate score. Both caps 1. Evidence SHA-256 bc67ca54c5839aefe1091c8c11e748516ed3680155e64af37a2edb2789d9794e.",
+          "sources": [
+            "https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=18",
+            "https://www.sos.nm.gov/about-new-mexico/state-bird/",
+            "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter2/Section9"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a bird."
+      },
+      {
+        "prompt": "Name a rice dish.",
+        "pack": "food",
+        "before": 0,
+        "after": 122,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-rice-dish.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "87871f114fadca7cfb8ab0cf69b7a15844e693e929f53519831c86b92281aec0",
+          "reviewedGitBytesSha256": "87871f114fadca7cfb8ab0cf69b7a15844e693e929f53519831c86b92281aec0",
+          "payloadFingerprint": "cdaeaf161ce8efb967fb9a0fe829dc6761a5f2175c61419467e7956d551e39cd",
+          "canonicalVerified": 122,
+          "aliasesVerified": 49,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 18,
+            "schooler": 32,
+            "rare": 38,
+            "deepcut": 29,
+            "krillion": 2
+          },
+          "verification": "Independent exact content and scoring clearance. The targeted delta adds three distinct named rice dishes and the official Nasi dagang spelling. 171/171 saved labels score their own rows and tiers; all five prior controls, ten ordinary variants, 181 preserved outcomes and 248 negative probes pass. Both caps 3. Saved proof SHA-256 6afe1de20153b26536b7f6e448afb835ee3d405f7cf9c0d1a1402c550e69df81.",
+          "sources": [
+            "https://visitingjogja.jogjaprov.go.id/38154/nasi-kucing-nasi-favorit-penikmat-angkringan/",
+            "https://budaya-indonesia.org/Nasi-Udang-Malinau",
+            "https://www.malaysia.travel/explore/eat-like-a-local-your-insider-s-guide-to-terengganu-s-delicacies"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands"
+      },
+      {
+        "prompt": "Name a zombie movie. If a title is shared or doesn’t score, try its full subtitle, year, or director.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 130,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-zombie-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "7c384cf47844bcf533723807f6488a1ff0947ae39a3042c4c654e7aa49bfb46d",
+          "reviewedGitBytesSha256": "7c384cf47844bcf533723807f6488a1ff0947ae39a3042c4c654e7aa49bfb46d",
+          "payloadFingerprint": "5b46d90d0e17dc561d6fa249074b112e4ccf6fc3b151024ee279985489d73ac1",
+          "canonicalVerified": 130,
+          "aliasesVerified": 50,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 15,
+            "schooler": 38,
+            "rare": 41,
+            "deepcut": 32,
+            "krillion": 1
+          },
+          "verification": "Exact independent clearance of the original film scope and scoped release-title repair. All 180 saved labels score their intended owner and tier, 117 carried controls and 18 added controls pass. Named director forms distinguish the 1988 Zombi 3 from older regional counterparts; Roman numerals score separate Return of the Living Dead entries. Both caps 3. Evidence SHA-256 96e767854f7249596558e007cf6eb7cdd537f8cc1822170b15a9195a803e1e50.",
+          "sources": [
+            "https://catalog.afi.com/Film/59640-RETURN-OFTHELIVINGDEAD3",
+            "https://www.luciofulci.fr/filmographie/zombi-3",
+            "https://www.lab111.nl/movie/straight-to-video-presents-burial-ground-1981/",
+            "https://www.troma.com/films/hanging-woman/"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a zombie movie."
+      },
+      {
+        "prompt": "Name a soup.",
+        "pack": "food",
+        "before": 0,
+        "after": 160,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-soup.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "07cd5060d240bc13ceed10c1f609dc06ea8c342aeb60c7e38eaf578d79ccd723",
+          "reviewedGitBytesSha256": "07cd5060d240bc13ceed10c1f609dc06ea8c342aeb60c7e38eaf578d79ccd723",
+          "payloadFingerprint": "7bb5c17aac317dec344ae69f86070b768d1559b447b90e1c2e55100831ba77d5",
+          "canonicalVerified": 160,
+          "aliasesVerified": 56,
+          "tierCounts": {
+            "plankton": 4,
+            "tooclever": 25,
+            "schooler": 45,
+            "rare": 51,
+            "deepcut": 33,
+            "krillion": 2
+          },
+          "verification": "Independent exact scope and scoring clearance. Seven documented soups restore strong household breadth and give distinct Mee Soto and Chickpea soup their proper owners. All 216 stored labels score their own rows and tiers; the scoped replay verified changed owners and real adjacent-food controls. Five source-supported preparations also qualify under the separate stew prompt. Both caps 4. Proof SHA-256 ba0abdbc5ea6502e79140f6a87684d037ddeac56491f5431b5ca7d0a1865732f.",
+          "sources": [
+            "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/",
+            "https://www.spain.info/en/recipe/gazpacho/",
+            "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/",
+            "https://repositori.kemendikdasmen.go.id/25500/1/Buku%20Pedoman%20Resep%20Pangan%20Lokal%20Progas%202019.pdf#page=35"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "general"
+      },
+      {
+        "prompt": "Name a vampire movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 145,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-vampire-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "62a6c3f6f0b9969d213754190f618de0edce0d4a756276e83dc04cc80ba09214",
+          "reviewedGitBytesSha256": "62a6c3f6f0b9969d213754190f618de0edce0d4a756276e83dc04cc80ba09214",
+          "payloadFingerprint": "16223011760b718af4b682edbaa9bf424f7640ed733f42a2a82064f21db07d28",
+          "canonicalVerified": 145,
+          "aliasesVerified": 48,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 19,
+            "schooler": 44,
+            "rare": 50,
+            "deepcut": 28,
+            "krillion": 1
+          },
+          "verification": "Independently cleared 145 sourced vampire films and 48 aliases. All 193 saved labels score their intended owners and tiers; 17 edition routes and 102 negative replays pass. Director qualifiers distinguish the two Little Vampire films and Fright Night from other releases. Households 3 under caps 4. Evidence SHA-256 4d439df83e3cdfe49d7e430fc9fead06735aa79252d8eb5879915482d2ce29ec.",
+          "sources": [
+            "https://www.sonypictures.com/movies/underworld",
+            "https://www.thefilmcatalogue.com/films/the-little-vampire-3d",
+            "https://www.20thcenturystudios.com/movies/frightnight2",
+            "https://www.classification.gov.au/titles/petit-vampire"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name an official U.S. state flower or state floral emblem as of December 28, 2026. Use the designated name for a group.",
+        "pack": "science",
+        "before": 0,
+        "after": 44,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-029-flower.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "44fc05dbb892a08f48c77b228d25f835f4c99b716f75e975319c277cedd4a63f",
+          "reviewedGitBytesSha256": "44fc05dbb892a08f48c77b228d25f835f4c99b716f75e975319c277cedd4a63f",
+          "payloadFingerprint": "ef5e1a4072dd885623ea014056e5770b619f5f0501e6c7e554776fe2147fde84",
+          "canonicalVerified": 44,
+          "aliasesVerified": 73,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 15,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent complete legal census of 50 qualifying designation links across 49 states. Scoped delta distinguishes Nebraska Giant goldenrod from unqualified Kentucky Goldenrod, follows Kansas's group designation, and preserves correct nearby blossom behavior. All 117 stored labels, 56 practical variants and 461 negatives passed; both caps 2. Evidence SHA-256 4afd971d781c43d609993a1a06a427289b3e3d5c1b911529a19e0efa6fe4dda0.",
+          "sources": [
+            "https://www.nebraskalegislature.gov/laws/appendix.php?section=1-101",
+            "https://plants.sc.egov.usda.gov/plant-profile/SOGI/synonyms",
+            "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=26",
+            "https://www.azleg.gov/ars/41/00855.htm"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a flower."
+      },
+      {
+        "prompt": "Name a site listed as a castle or castle motte in Cadw’s guardianship register on December 28, 2026. Add the location when names are similar.",
+        "pack": "geography",
+        "before": 0,
+        "after": 44,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-castle.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "b1042bd96516e39d82cfee86b9bc1e53ccf77e957e205945001cda0583ba9435",
+          "reviewedGitBytesSha256": "b1042bd96516e39d82cfee86b9bc1e53ccf77e957e205945001cda0583ba9435",
+          "payloadFingerprint": "1f49488ef7b408bc3f34c47ee54681d5922d599e3fcd8e7a60a39e50e6292279",
+          "canonicalVerified": 44,
+          "aliasesVerified": 61,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 14,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Complete dated Cadw guardianship roster, 42 castles and two mottes. Exact targeted name delta avoids credit for distinct Colwyn sites while ordinary Conwy Castle and Coity Castle score. Both Welsh forms offer their respective correct selectable suggestions, and the qualified forms score directly. All 105 saved labels reach their own owner and tier. Nightly cap 2. Independent replay SHA-256 8317a0be054bf008b6f0d3b7d230c3166ea12717ffce3976c346916f093a9d89.",
+          "sources": [
+            "https://datamap.gov.wales/layers/geonode%3Acadw_guardianshipmonuments",
+            "https://cadwpublic-api.azurewebsites.net/reports/worldheritagesite/FullReport?id=3&lang=en",
+            "https://cadw.gov.wales/about-us/news/another-new-era-coity-castle-conservation-starts-spring",
+            "https://cadw.gov.wales/visit/places-to-visit/castell-coety"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a castle."
+      },
+      {
+        "prompt": "Name an organized sport that uses a ball as its main object of play. Use the specific sport name if several sports share it.",
+        "pack": "sports",
+        "before": 0,
+        "after": 112,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-006-ball-sport.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "a29c69199fad3fe1fa581581099ea0212172cf6ac835448c12280a59309fb456",
+          "reviewedGitBytesSha256": "a29c69199fad3fe1fa581581099ea0212172cf6ac835448c12280a59309fb456",
+          "payloadFingerprint": "823db89190ed122d35357c0aa876623ac91380d88b36e1ad2870bfdc4a132b4b",
+          "canonicalVerified": 112,
+          "aliasesVerified": 75,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 11,
+            "schooler": 33,
+            "rare": 39,
+            "deepcut": 25,
+            "krillion": 2
+          },
+          "verification": "Independent exact scope and score clearance for 112 organized sport identities. The targeted change adds six documented pin-bowling variants to Bowling and keeps discipline owners distinct. All 187 stored inputs score their own rows and tiers; 203 real or practical controls preserve exclusions except the intended variants. Both caps 3. Evidence SHA-256 2cc5ebaf70dfee38b9cdc3f2a18b79279815285f8311e9c777e945f84306208c.",
+          "sources": [
+            "https://www.theifab.com/laws/latest/the-ball/",
+            "https://www.candlepin.org/icba-rules-regulations",
+            "https://www.ndbc.org/about.htm",
+            "https://c5pba.ca/files/978.pdf#page=5",
+            "https://www.world-ninepins.org/en/about-us"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a sport played with a ball."
+      },
+      {
+        "prompt": "Name a musical duo.",
+        "pack": "music",
+        "before": 0,
+        "after": 224,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-musical-duo.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "5638d5be8b0c4562cbdd0a865f03dbd9eb03314a58c9872f686157ac57dc92aa",
+          "reviewedGitBytesSha256": "5638d5be8b0c4562cbdd0a865f03dbd9eb03314a58c9872f686157ac57dc92aa",
+          "payloadFingerprint": "7f92d0574ae395f115560a640576c0c1027f277eb8cf93423f10edffdca3df72",
+          "canonicalVerified": 224,
+          "aliasesVerified": 110,
+          "tierCounts": {
+            "plankton": 4,
+            "tooclever": 31,
+            "schooler": 65,
+            "rare": 74,
+            "deepcut": 48,
+            "krillion": 2
+          },
+          "verification": "Independent clearance of 224 documented duo acts and 110 same-owner labels. Two isolated scoring changes use sourced duo-member credits and keep all rankings. All 334 stored inputs score the intended owners and tiers. The Statler Brothers and The Black Stars now miss; ordinary eligible act names give correct selectable suggestions. Four Plankton under both caps 6. Evidence SHA-256 806b939cbef649deda7c0f504050fe20fba07fb2ec9c2545cad3a98f1e1d518b.",
+          "sources": [
+            "https://www.bluegrasshall.org/inductees/the-stanley-brothers/",
+            "https://rhymesayers.com/collections/black-star/products/black-star-mos-def-talib-kweli-are-black-star-vinyl",
+            "https://www.countrymusichalloffame.org/hall-of-fame/the-statler-brothers",
+            "https://www.paulvanloo.nl/Black_Stars.htm"
+          ],
+          "reviewer": "krillionaire-11"
+        }
+      },
+      {
+        "prompt": "Name a classical composer in the Opus Journal catalog as of December 28, 2026. Use a distinguishing name or era for similar names.",
+        "pack": "music",
+        "before": 0,
+        "after": 227,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-classical-music-composer.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "a50a120cfa92aa6638d5ee95e4f9dbf10a74704bbfa85d7800af636170f9e025",
+          "reviewedGitBytesSha256": "a50a120cfa92aa6638d5ee95e4f9dbf10a74704bbfa85d7800af636170f9e025",
+          "payloadFingerprint": "d8e0c4779b80706e390ee8a56b2e0987a33a7365e38498f6eacb1ca3ac7410fa",
+          "canonicalVerified": 227,
+          "aliasesVerified": 67,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 34,
+            "schooler": 74,
+            "rare": 92,
+            "deepcut": 20,
+            "krillion": 2
+          },
+          "verification": "Independent complete dated catalog clearance of 227 composers, including the seven identities added to Opus Journal beyond its Open Opus source. Exact delta adds five documented distinguishing names. All 294 saved labels score their own owner and tier; 29 independently replayed real namesake negatives miss. Both caps 6. Evidence SHA-256 135fa8203b8b069e4f7cd7ce22f512585cd66a19e792fb735580c3f2e578a32e.",
+          "sources": [
+            "https://www.opusjournal.app/composers",
+            "https://chordbarn.com/catalog",
+            "https://guides.loc.gov/clara-schumann",
+            "https://cpebach.org/"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a classical music composer."
+      },
+      {
+        "prompt": "Name a silent film.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 127,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-silent-film.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "728dff6d43f93eafd0989c1634102cdb30ca2af6def3a9414a2c3d1dd18a8652",
+          "reviewedGitBytesSha256": "728dff6d43f93eafd0989c1634102cdb30ca2af6def3a9414a2c3d1dd18a8652",
+          "payloadFingerprint": "ac98e001e0faf5f060615a0387855d476f071c4a94eca87c283c4bf229379130",
+          "canonicalVerified": 127,
+          "aliasesVerified": 74,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 18,
+            "schooler": 38,
+            "rare": 43,
+            "deepcut": 25,
+            "krillion": 1
+          },
+          "verification": "Exact independent clearance of 127 silent and predominantly silent features or shorts and 74 documented aliases. All 201 saved names score the intended owner and tier. The newly qualified genuine silent titles score correctly and the distinct Speed, Cop, Green and Striker miss. The 1903 Porter title accepts its documented qualifier and distinct Lubin footage is excluded. Both caps 3. Evidence SHA-256 b3aacc2cb9a3aafe7307b3eaa2ed82f382dad5e84efd83ce2b5f4b5d879fea88.",
+          "sources": [
+            "https://catalog.afi.com/Catalog/moviedetails/31841",
+            "https://catalog.afi.com/Film/32656-THE-GREATTRAINROBBERY",
+            "https://www.moma.org/collection/works/307080",
+            "https://www.loc.gov/item/00694131/",
+            "https://catalog.afi.com/Film/9952-THE-IRONMASK"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name an official U.S. state tree as of December 28, 2026. Use the designated name for a group.",
+        "pack": "science",
+        "before": 0,
+        "after": 39,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-tree.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "84a294d14130552dc5094e0418b7db7d634e6d4871b4371d94e929f6e6a56688",
+          "reviewedGitBytesSha256": "84a294d14130552dc5094e0418b7db7d634e6d4871b4371d94e929f6e6a56688",
+          "payloadFingerprint": "6ed922985fbf2ecdddcfaa7f765ace79cd513cc54fe81a5c6c564a56eda65d5c",
+          "canonicalVerified": 39,
+          "aliasesVerified": 77,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 10,
+            "rare": 13,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Independent complete dated state-tree census of 50 states and 52 operative selections for 39 answer identities. Exact seven statutory and taxonomic aliases score their documented owners. All 116 saved labels, 73 ordinary positives, and 447 independent exclusions pass. Both caps 2. Evidence SHA-256 4096bfc03bbdbb3ab56ee5b215d82a889f0cac5c842564e9c967963cc0f1a836.",
+          "sources": [
+            "https://libguides.njstatelib.org/nj/oak",
+            "https://biocollections.ars.usda.gov/taxa/index.php?taxon=70341",
+            "https://www.scstatehouse.gov/code/t01c001",
+            "https://www.flsenate.gov/Laws/Statutes/2026/15.031",
+            "https://www.nmlegis.gov/sessions/25%20Regular/final/SB0315.PDF#page=1",
+            "https://research.fs.usda.gov/silvics/pinyon"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a tree."
+      }
+    ],
+    "wave": 4,
+    "batch": 8,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 104,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": []
+  },
+  {
     "timestamp": "2026-12-28T10:10:59Z",
     "type": "ownerQaTierBandCorrection",
     "processed": 0,

@@ -1,1 +1,1498 @@
-{"prompt":"Name a classical music composer.","pack":"music","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a classical composer in the Opus Journal catalog as of December 28, 2026. Use a distinguishing name or era for similar names.",
+  "pack": "music",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "Antonio Vivaldi",
+      "aliases": [
+        "Vivaldi"
+      ],
+      "source": "https://www.opusjournal.app/composers/antonio-vivaldi",
+      "tier": "plankton"
+    },
+    {
+      "text": "Frédéric Chopin",
+      "aliases": [
+        "Chopin",
+        "Fryderyk Chopin"
+      ],
+      "source": "https://www.opusjournal.app/composers/frederic-chopin",
+      "tier": "plankton"
+    },
+    {
+      "text": "Johann Sebastian Bach",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/johann-sebastian-bach",
+      "tier": "plankton"
+    },
+    {
+      "text": "Ludwig van Beethoven",
+      "aliases": [
+        "Beethoven"
+      ],
+      "source": "https://www.opusjournal.app/composers/ludwig-van-beethoven",
+      "tier": "plankton"
+    },
+    {
+      "text": "Wolfgang Amadeus Mozart",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/wolfgang-amadeus-mozart",
+      "tier": "plankton"
+    },
+    {
+      "text": "Antonín Dvořák",
+      "aliases": [
+        "Dvořák"
+      ],
+      "source": "https://www.opusjournal.app/composers/antonin-dvorak",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Antonio Salieri",
+      "aliases": [
+        "Salieri"
+      ],
+      "source": "https://www.opusjournal.app/composers/antonio-salieri",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Claude Debussy",
+      "aliases": [
+        "Debussy"
+      ],
+      "source": "https://www.opusjournal.app/composers/claude-debussy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dmitri Shostakovich",
+      "aliases": [
+        "Shostakovich"
+      ],
+      "source": "https://www.opusjournal.app/composers/dmitri-shostakovich",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Edvard Grieg",
+      "aliases": [
+        "Grieg"
+      ],
+      "source": "https://www.opusjournal.app/composers/edvard-grieg",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Edward Elgar",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/edward-elgar",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Erik Satie",
+      "aliases": [
+        "Satie"
+      ],
+      "source": "https://www.opusjournal.app/composers/erik-satie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Felix Mendelssohn",
+      "aliases": [
+        "Felix Mendelssohn Bartholdy"
+      ],
+      "source": "https://www.opusjournal.app/composers/felix-mendelssohn",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Franz Joseph Haydn",
+      "aliases": [
+        "Joseph Haydn"
+      ],
+      "source": "https://www.opusjournal.app/composers/franz-joseph-haydn",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Franz Liszt",
+      "aliases": [
+        "Liszt"
+      ],
+      "source": "https://www.opusjournal.app/composers/franz-liszt",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Franz Peter Schubert",
+      "aliases": [],
+      "source": "https://www.allmusic.com/artist/franz-schubert-mn0000691239",
+      "tier": "tooclever"
+    },
+    {
+      "text": "George Frideric Handel",
+      "aliases": [
+        "Handel"
+      ],
+      "source": "https://www.opusjournal.app/composers/george-frideric-handel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "George Gershwin",
+      "aliases": [
+        "Gershwin"
+      ],
+      "source": "https://www.opusjournal.app/composers/george-gershwin",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Georges Bizet",
+      "aliases": [
+        "Bizet"
+      ],
+      "source": "https://www.opusjournal.app/composers/georges-bizet",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Giacomo Puccini",
+      "aliases": [
+        "Puccini"
+      ],
+      "source": "https://www.opusjournal.app/composers/giacomo-puccini",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gioachino Rossini",
+      "aliases": [
+        "Rossini"
+      ],
+      "source": "https://www.opusjournal.app/composers/gioachino-rossini",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Giuseppe Verdi",
+      "aliases": [
+        "Verdi"
+      ],
+      "source": "https://www.opusjournal.app/composers/giuseppe-verdi",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gustav Holst",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/gustav-holst",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gustav Mahler",
+      "aliases": [
+        "Mahler"
+      ],
+      "source": "https://www.opusjournal.app/composers/gustav-mahler",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Igor Stravinsky",
+      "aliases": [
+        "Stravinsky"
+      ],
+      "source": "https://www.opusjournal.app/composers/igor-stravinsky",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jean Sibelius",
+      "aliases": [
+        "Sibelius"
+      ],
+      "source": "https://www.opusjournal.app/composers/jean-sibelius",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Johann Pachelbel",
+      "aliases": [
+        "Pachelbel"
+      ],
+      "source": "https://www.opusjournal.app/composers/johann-pachelbel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Johann Strauss the Younger",
+      "aliases": [
+        "Johann Strauss Sohn"
+      ],
+      "source": "https://www.johann-strauss.org.uk/composers-a-m.php?id=123",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Johannes Brahms",
+      "aliases": [
+        "Brahms"
+      ],
+      "source": "https://www.opusjournal.app/composers/johannes-brahms",
+      "tier": "tooclever"
+    },
+    {
+      "text": "John Cage",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/john-cage",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Leonard Bernstein",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/leonard-bernstein",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Maurice Ravel",
+      "aliases": [
+        "Ravel"
+      ],
+      "source": "https://www.opusjournal.app/composers/maurice-ravel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Niccolò Paganini",
+      "aliases": [
+        "Paganini"
+      ],
+      "source": "https://www.opusjournal.app/composers/niccolo-paganini",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pyotr Ilyich Tchaikovsky",
+      "aliases": [
+        "Tchaikovsky"
+      ],
+      "source": "https://www.opusjournal.app/composers/pyotr-ilyich-tchaikovsky",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Richard Wagner",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/richard-wagner",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Robert Schumann",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/robert-schumann",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Scott Joplin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/scott-joplin",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sergei Prokofiev",
+      "aliases": [
+        "Prokofiev"
+      ],
+      "source": "https://www.opusjournal.app/composers/sergei-prokofiev",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sergei Rachmaninoff",
+      "aliases": [
+        "Rachmaninoff",
+        "Sergei Rachmaninov",
+        "Sergey Rachmaninov",
+        "Rachmaninov"
+      ],
+      "source": "https://www.opusjournal.app/composers/sergei-rachmaninoff",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aaron Copland",
+      "aliases": [
+        "Copland"
+      ],
+      "source": "https://www.opusjournal.app/composers/aaron-copland",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alban Berg",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alban-berg",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alessandro Scarlatti",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alessandro-scarlatti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alexander Borodin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alexander-borodin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alexander Scriabin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alexander-scriabin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Amy Beach",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/amy-beach",
+      "tier": "schooler"
+    },
+    {
+      "text": "Anton Bruckner",
+      "aliases": [
+        "Bruckner"
+      ],
+      "source": "https://www.opusjournal.app/composers/anton-bruckner",
+      "tier": "schooler"
+    },
+    {
+      "text": "Anton Webern",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/anton-webern",
+      "tier": "schooler"
+    },
+    {
+      "text": "Aram Khachaturian",
+      "aliases": [
+        "Khachaturian"
+      ],
+      "source": "https://www.opusjournal.app/composers/aram-khachaturian",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arcangelo Corelli",
+      "aliases": [
+        "Corelli"
+      ],
+      "source": "https://www.opusjournal.app/composers/arcangelo-corelli",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arnold Schoenberg",
+      "aliases": [
+        "Schoenberg"
+      ],
+      "source": "https://www.opusjournal.app/composers/arnold-schoenberg",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arvo Pärt",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/arvo-part",
+      "tier": "schooler"
+    },
+    {
+      "text": "Astor Piazzolla",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/astor-piazzolla",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bedrich Smetana",
+      "aliases": [
+        "Smetana"
+      ],
+      "source": "https://www.opusjournal.app/composers/bedrich-smetana",
+      "tier": "schooler"
+    },
+    {
+      "text": "Béla Bartók",
+      "aliases": [
+        "Bartók"
+      ],
+      "source": "https://www.opusjournal.app/composers/bela-bartok",
+      "tier": "schooler"
+    },
+    {
+      "text": "Benjamin Britten",
+      "aliases": [
+        "Britten"
+      ],
+      "source": "https://www.opusjournal.app/composers/benjamin-britten",
+      "tier": "schooler"
+    },
+    {
+      "text": "Camille Saint-Saëns",
+      "aliases": [
+        "Saint-Saëns"
+      ],
+      "source": "https://www.opusjournal.app/composers/camille-saint-saens",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carl Nielsen",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/carl-nielsen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carl Orff",
+      "aliases": [
+        "Orff"
+      ],
+      "source": "https://www.opusjournal.app/composers/carl-orff",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carl Philipp Emanuel Bach",
+      "aliases": [
+        "C.P.E. Bach",
+        "CPE Bach"
+      ],
+      "source": "https://www.opusjournal.app/composers/carl-philipp-emanuel-bach",
+      "tier": "schooler"
+    },
+    {
+      "text": "Caroline Shaw",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/caroline-shaw",
+      "tier": "schooler"
+    },
+    {
+      "text": "César Franck",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/cesar-franck",
+      "tier": "schooler"
+    },
+    {
+      "text": "Charles Gounod",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/charles-gounod",
+      "tier": "schooler"
+    },
+    {
+      "text": "Charles Ives",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/charles-ives",
+      "tier": "schooler"
+    },
+    {
+      "text": "Christoph Willibald von Gluck",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/christoph-willibald-von-gluck",
+      "tier": "schooler"
+    },
+    {
+      "text": "Clara Schumann",
+      "aliases": [
+        "Clara Wieck",
+        "Clara Josephine Wieck"
+      ],
+      "source": "https://www.opusjournal.app/composers/clara-schumann",
+      "tier": "schooler"
+    },
+    {
+      "text": "Claudio Monteverdi",
+      "aliases": [
+        "Monteverdi"
+      ],
+      "source": "https://www.opusjournal.app/composers/claudio-monteverdi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Domenico Scarlatti",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/domenico-scarlatti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Edgard Varèse",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/edgard-varese",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fanny Mendelssohn",
+      "aliases": [
+        "Fanny Hensel",
+        "Fanny Mendelssohn Hensel"
+      ],
+      "source": "https://www.opusjournal.app/composers/fanny-mendelssohn",
+      "tier": "schooler"
+    },
+    {
+      "text": "Florence Price",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/florence-price",
+      "tier": "schooler"
+    },
+    {
+      "text": "François Couperin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/francois-couperin",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gabriel Fauré",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/gabriel-faure",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gaetano Donizetti",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/gaetano-donizetti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Georg Philipp Telemann",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/georg-philipp-telemann",
+      "tier": "schooler"
+    },
+    {
+      "text": "Giovanni Pierluigi da Palestrina",
+      "aliases": [
+        "Palestrina"
+      ],
+      "source": "https://www.opusjournal.app/composers/giovanni-pierluigi-da-palestrina",
+      "tier": "schooler"
+    },
+    {
+      "text": "Guillaume de Machaut",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/guillaume-de-machaut",
+      "tier": "schooler"
+    },
+    {
+      "text": "György Ligeti",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/gyorgy-ligeti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hector Berlioz",
+      "aliases": [
+        "Berlioz"
+      ],
+      "source": "https://www.opusjournal.app/composers/hector-berlioz",
+      "tier": "schooler"
+    },
+    {
+      "text": "Henry Purcell",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/henry-purcell",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hildegard von Bingen",
+      "aliases": [
+        "Hildegard of Bingen"
+      ],
+      "source": "https://www.opusjournal.app/composers/hildegard-von-bingen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Isaac Albéniz",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/isaac-albeniz",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jacques Offenbach",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/jacques-offenbach",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jean-Baptiste Lully",
+      "aliases": [
+        "Lully"
+      ],
+      "source": "https://www.opusjournal.app/composers/jean-baptiste-lully",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jean-Philippe Rameau",
+      "aliases": [
+        "Rameau"
+      ],
+      "source": "https://www.opusjournal.app/composers/jean-philippe-rameau",
+      "tier": "schooler"
+    },
+    {
+      "text": "Joaquín Rodrigo",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/joaquin-rodrigo",
+      "tier": "schooler"
+    },
+    {
+      "text": "John Adams",
+      "aliases": [
+        "John Coolidge Adams"
+      ],
+      "source": "https://www.opusjournal.app/composers/john-adams",
+      "tier": "schooler"
+    },
+    {
+      "text": "John Dowland",
+      "aliases": [
+        "Dowland"
+      ],
+      "source": "https://www.opusjournal.app/composers/john-dowland",
+      "tier": "schooler"
+    },
+    {
+      "text": "Josquin Des Prez",
+      "aliases": [
+        "Des Prez"
+      ],
+      "source": "https://www.opusjournal.app/composers/josquin-des-prez",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jules Massenet",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/jules-massenet",
+      "tier": "schooler"
+    },
+    {
+      "text": "Karlheinz Stockhausen",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/karlheinz-stockhausen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Krzysztof Penderecki",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/krzysztof-penderecki",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kurt Weill",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/kurt-weill",
+      "tier": "schooler"
+    },
+    {
+      "text": "Léo Delibes",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/leo-delibes",
+      "tier": "schooler"
+    },
+    {
+      "text": "Leoš Janáček",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/leos-janacek",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lili Boulanger",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/lili-boulanger",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manuel de Falla",
+      "aliases": [
+        "Falla"
+      ],
+      "source": "https://www.opusjournal.app/composers/manuel-de-falla",
+      "tier": "schooler"
+    },
+    {
+      "text": "Max Bruch",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/max-bruch",
+      "tier": "schooler"
+    },
+    {
+      "text": "Modest Mussorgsky",
+      "aliases": [
+        "Mussorgsky"
+      ],
+      "source": "https://www.opusjournal.app/composers/modest-mussorgsky",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nikolai Rimsky-Korsakov",
+      "aliases": [
+        "Rimsky-Korsakov"
+      ],
+      "source": "https://www.opusjournal.app/composers/nikolai-rimsky-korsakov",
+      "tier": "schooler"
+    },
+    {
+      "text": "Olivier Messiaen",
+      "aliases": [
+        "Messiaen"
+      ],
+      "source": "https://www.opusjournal.app/composers/olivier-messiaen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ottorino Respighi",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ottorino-respighi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Paul Dukas",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/paul-dukas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Paul Hindemith",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/paul-hindemith",
+      "tier": "schooler"
+    },
+    {
+      "text": "Philip Glass",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/philip-glass",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pietro Mascagni",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/pietro-mascagni",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ralph Vaughan Williams",
+      "aliases": [
+        "Vaughan Williams"
+      ],
+      "source": "https://www.opusjournal.app/composers/ralph-vaughan-williams",
+      "tier": "schooler"
+    },
+    {
+      "text": "Richard Strauss",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/richard-strauss",
+      "tier": "schooler"
+    },
+    {
+      "text": "Samuel Barber",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/samuel-barber",
+      "tier": "schooler"
+    },
+    {
+      "text": "Steve Reich",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/steve-reich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thomas Tallis",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/thomas-tallis",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toru Takemitsu",
+      "aliases": [
+        "Takemitsu"
+      ],
+      "source": "https://www.opusjournal.app/composers/toru-takemitsu",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vincenzo Bellini",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/vincenzo-bellini",
+      "tier": "schooler"
+    },
+    {
+      "text": "William Byrd",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/william-byrd",
+      "tier": "schooler"
+    },
+    {
+      "text": "Albert Roussel",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/albert-roussel",
+      "tier": "rare"
+    },
+    {
+      "text": "Alberto Ginastera",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alberto-ginastera",
+      "tier": "rare"
+    },
+    {
+      "text": "Alexander Glazunov",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alexander-glazunov",
+      "tier": "rare"
+    },
+    {
+      "text": "Alexander von Zemlinsky",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alexander-von-zemlinsky",
+      "tier": "rare"
+    },
+    {
+      "text": "Alfred Schnittke",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alfred-schnittke",
+      "tier": "rare"
+    },
+    {
+      "text": "Antonio Carlos Gomes",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/antonio-carlos-gomes",
+      "tier": "rare"
+    },
+    {
+      "text": "Arnold Bax",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/arnold-bax",
+      "tier": "rare"
+    },
+    {
+      "text": "Arthur Honegger",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/arthur-honegger",
+      "tier": "rare"
+    },
+    {
+      "text": "Bohuslav Martinů",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/bohuslav-martinu",
+      "tier": "rare"
+    },
+    {
+      "text": "Camargo Guarnieri",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/camargo-guarnieri",
+      "tier": "rare"
+    },
+    {
+      "text": "Carl Maria von Weber",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/carl-maria-von-weber",
+      "tier": "rare"
+    },
+    {
+      "text": "Carlo Gesualdo",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/carlo-gesualdo",
+      "tier": "rare"
+    },
+    {
+      "text": "Carlos Chávez",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/carlos-chavez",
+      "tier": "rare"
+    },
+    {
+      "text": "César Cui",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/cesar-cui",
+      "tier": "rare"
+    },
+    {
+      "text": "Charles-Marie Widor",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/charles-marie-widor",
+      "tier": "rare"
+    },
+    {
+      "text": "Darius Milhaud",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/darius-milhaud",
+      "tier": "rare"
+    },
+    {
+      "text": "Dietrich Buxtehude",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/dietrich-buxtehude",
+      "tier": "rare"
+    },
+    {
+      "text": "Dmitry Kabalevsky",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/dmitry-kabalevsky",
+      "tier": "rare"
+    },
+    {
+      "text": "Edward MacDowell",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/edward-macdowell",
+      "tier": "rare"
+    },
+    {
+      "text": "Einojuhani Rautavaara",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/einojuhani-rautavaara",
+      "tier": "rare"
+    },
+    {
+      "text": "Elliott Carter",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/elliott-carter",
+      "tier": "rare"
+    },
+    {
+      "text": "Emmanuel Chabrier",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/emmanuel-chabrier",
+      "tier": "rare"
+    },
+    {
+      "text": "Engelbert Humperdinck",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/engelbert-humperdinck",
+      "tier": "rare"
+    },
+    {
+      "text": "Enrique Granados",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/enrique-granados",
+      "tier": "rare"
+    },
+    {
+      "text": "Erich Wolfgang Korngold",
+      "aliases": [
+        "Korngold"
+      ],
+      "source": "https://www.opusjournal.app/composers/erich-wolfgang-korngold",
+      "tier": "rare"
+    },
+    {
+      "text": "Ernest Bloch",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ernest-bloch",
+      "tier": "rare"
+    },
+    {
+      "text": "Ernest Chausson",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ernest-chausson",
+      "tier": "rare"
+    },
+    {
+      "text": "Ernst von Dohnányi",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ernst-von-dohnanyi",
+      "tier": "rare"
+    },
+    {
+      "text": "Eugene Ysaÿe",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/eugene-ysaye",
+      "tier": "rare"
+    },
+    {
+      "text": "Fernando Sor",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/fernando-sor",
+      "tier": "rare"
+    },
+    {
+      "text": "Ferruccio Busoni",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ferruccio-busoni",
+      "tier": "rare"
+    },
+    {
+      "text": "Francis Poulenc",
+      "aliases": [
+        "Poulenc"
+      ],
+      "source": "https://www.opusjournal.app/composers/francis-poulenc",
+      "tier": "rare"
+    },
+    {
+      "text": "Franz Berwald",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/franz-berwald",
+      "tier": "rare"
+    },
+    {
+      "text": "Franz Schmidt",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/franz-schmidt",
+      "tier": "rare"
+    },
+    {
+      "text": "Frederick Delius",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/frederick-delius",
+      "tier": "rare"
+    },
+    {
+      "text": "George Crumb",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/george-crumb",
+      "tier": "rare"
+    },
+    {
+      "text": "George Enescu",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/george-enescu",
+      "tier": "rare"
+    },
+    {
+      "text": "Giovanni Battista Pergolesi",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/giovanni-battista-pergolesi",
+      "tier": "rare"
+    },
+    {
+      "text": "Girolamo Frescobaldi",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/girolamo-frescobaldi",
+      "tier": "rare"
+    },
+    {
+      "text": "Giuseppe Tartini",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/giuseppe-tartini",
+      "tier": "rare"
+    },
+    {
+      "text": "Guillaume Dufay",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/guillaume-dufay",
+      "tier": "rare"
+    },
+    {
+      "text": "Hans Werner Henze",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/hans-werner-henze",
+      "tier": "rare"
+    },
+    {
+      "text": "Harrison Birtwistle",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/harrison-birtwistle",
+      "tier": "rare"
+    },
+    {
+      "text": "Heinrich Franz von Biber",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/heinrich-franz-von-biber",
+      "tier": "rare"
+    },
+    {
+      "text": "Heinrich Schütz",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/heinrich-schutz",
+      "tier": "rare"
+    },
+    {
+      "text": "Heitor Villa-Lobos",
+      "aliases": [
+        "Villa-Lobos"
+      ],
+      "source": "https://www.opusjournal.app/composers/heitor-villa-lobos",
+      "tier": "rare"
+    },
+    {
+      "text": "Henri Dutilleux",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/henri-dutilleux",
+      "tier": "rare"
+    },
+    {
+      "text": "Henryk Górecki",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/henryk-gorecki",
+      "tier": "rare"
+    },
+    {
+      "text": "Hugo Wolf",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/hugo-wolf",
+      "tier": "rare"
+    },
+    {
+      "text": "Iannis Xenakis",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/iannis-xenakis",
+      "tier": "rare"
+    },
+    {
+      "text": "Jacques Ibert",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/jacques-ibert",
+      "tier": "rare"
+    },
+    {
+      "text": "Jan Pieterszoon Sweelinck",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/jan-pieterszoon-sweelinck",
+      "tier": "rare"
+    },
+    {
+      "text": "Johann Christian Bach",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/johann-christian-bach",
+      "tier": "rare"
+    },
+    {
+      "text": "Johann Nepomuk Hummel",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/johann-nepomuk-hummel",
+      "tier": "rare"
+    },
+    {
+      "text": "Johannes Ockeghem",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/johannes-ockeghem",
+      "tier": "rare"
+    },
+    {
+      "text": "John Corigliano",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/john-corigliano",
+      "tier": "rare"
+    },
+    {
+      "text": "John Field",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/john-field",
+      "tier": "rare"
+    },
+    {
+      "text": "John Taverner (Renaissance)",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers",
+      "tier": "rare"
+    },
+    {
+      "text": "Josef Suk",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/josef-suk",
+      "tier": "rare"
+    },
+    {
+      "text": "Karol Szymanowski",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/karol-szymanowski",
+      "tier": "rare"
+    },
+    {
+      "text": "Louis Spohr",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/louis-spohr",
+      "tier": "rare"
+    },
+    {
+      "text": "Luciano Berio",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/luciano-berio",
+      "tier": "rare"
+    },
+    {
+      "text": "Luigi Boccherini",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/luigi-boccherini",
+      "tier": "rare"
+    },
+    {
+      "text": "Luigi Cherubini",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/luigi-cherubini",
+      "tier": "rare"
+    },
+    {
+      "text": "Luigi Nono",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/luigi-nono",
+      "tier": "rare"
+    },
+    {
+      "text": "Malcolm Arnold",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/malcolm-arnold",
+      "tier": "rare"
+    },
+    {
+      "text": "Marc-Antoine Charpentier",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/marc-antoine-charpentier",
+      "tier": "rare"
+    },
+    {
+      "text": "Marin Marais",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/marin-marais",
+      "tier": "rare"
+    },
+    {
+      "text": "Maurice Duruflé",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/maurice-durufle",
+      "tier": "rare"
+    },
+    {
+      "text": "Max Reger",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/max-reger",
+      "tier": "rare"
+    },
+    {
+      "text": "Michael Daugherty",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/michael-daugherty",
+      "tier": "rare"
+    },
+    {
+      "text": "Michael Praetorius",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/michael-praetorius",
+      "tier": "rare"
+    },
+    {
+      "text": "Michael Tippett",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/michael-tippett",
+      "tier": "rare"
+    },
+    {
+      "text": "Mikhail Ivanovich Glinka",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/mikhail-ivanovich-glinka",
+      "tier": "rare"
+    },
+    {
+      "text": "Mily Balakirev",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/mily-balakirev",
+      "tier": "rare"
+    },
+    {
+      "text": "Orlande de Lassus",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/orlande-de-lassus",
+      "tier": "rare"
+    },
+    {
+      "text": "Orlando Gibbons",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/orlando-gibbons",
+      "tier": "rare"
+    },
+    {
+      "text": "Percy Grainger",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/percy-grainger",
+      "tier": "rare"
+    },
+    {
+      "text": "Pérotin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/perotin",
+      "tier": "rare"
+    },
+    {
+      "text": "Pierre Boulez",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/pierre-boulez",
+      "tier": "rare"
+    },
+    {
+      "text": "Reinhold Glière",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/reinhold-gliere",
+      "tier": "rare"
+    },
+    {
+      "text": "Ruggero Leoncavallo",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ruggero-leoncavallo",
+      "tier": "rare"
+    },
+    {
+      "text": "Sofia Gubaidulina",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/sofia-gubaidulina",
+      "tier": "rare"
+    },
+    {
+      "text": "Thomas Adès",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/thomas-ades",
+      "tier": "rare"
+    },
+    {
+      "text": "Tomás Luis de Victoria",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/tomas-luis-de-victoria",
+      "tier": "rare"
+    },
+    {
+      "text": "Tomaso Albinoni",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/tomaso-albinoni",
+      "tier": "rare"
+    },
+    {
+      "text": "Victor Herbert",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/victor-herbert",
+      "tier": "rare"
+    },
+    {
+      "text": "Vincent d'Indy",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/vincent-d-indy",
+      "tier": "rare"
+    },
+    {
+      "text": "William Walton",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/william-walton",
+      "tier": "rare"
+    },
+    {
+      "text": "Witold Lutoslawski",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/witold-lutoslawski",
+      "tier": "rare"
+    },
+    {
+      "text": "Wolfgang Rihm",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/wolfgang-rihm",
+      "tier": "rare"
+    },
+    {
+      "text": "Zoltán Kodály",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/zoltan-kodaly",
+      "tier": "rare"
+    },
+    {
+      "text": "Alessandro Marcello",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/alessandro-marcello",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Benedetto Marcello",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/benedetto-marcello",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carl Stamitz",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/carl-stamitz",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Clément Janequin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/clement-janequin",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Edouard Lalo",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/edouard-lalo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ernest Moeran",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ernest-moeran",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fernando Lopes-Graça",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/fernando-lopes-graca",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Francisco Mignone",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/francisco-mignone",
+      "tier": "deepcut"
+    },
+    {
+      "text": "George Antheil",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/george-antheil",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Howard Hanson",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/howard-hanson",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jacob Obrecht",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/jacob-obrecht",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karl Ditters von Dittersdorf",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/karl-ditters-von-dittersdorf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karl Goldmark",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/karl-goldmark",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Léonin",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/leonin",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Milton Babbitt",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/milton-babbitt",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Morton Gould",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/morton-gould",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ned Rorem",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/ned-rorem",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Roy Harris",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/roy-harris",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wilhelm Stenhammar",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/wilhelm-stenhammar",
+      "tier": "deepcut"
+    },
+    {
+      "text": "William Schuman",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/william-schuman",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Joly Braga Santos",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/joly-braga-santos",
+      "tier": "krillion"
+    },
+    {
+      "text": "Vagn Holmboe",
+      "aliases": [],
+      "source": "https://www.opusjournal.app/composers/vagn-holmboe",
+      "tier": "krillion"
+    }
+  ],
+  "totalDistinct": 227,
+  "limitedScopeAtLimit": true
+}

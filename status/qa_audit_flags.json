@@ -22563,6 +22563,100 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "e04c4b55f55d38b020e7c5ee469f9e58232ecbc5",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 11944,
+          "rejected": 184,
+          "unresolved": 8239
+        },
+        "aliases": {
+          "supported": 24404,
+          "rejected": 29,
+          "unresolved": 1245
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+          "stage": "dev",
+          "prompt": "Name a historic battlefield.",
+          "reviewedBytesSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143",
+          "decisionLedgerSha256": "a406890b662317984a11d8d081b29a2b3d570460423a668bfe6e6bd3f01f71b7",
+          "note": "All five Plankton names are out of scope for a battlefield. The sole Krillion is a category label. Nearby memorials, parks and structures need direct evidence of actual combat ground before inclusion.",
+          "sources": [
+            "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
+            "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
+            "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 128,
+            "rejected": 155,
+            "unresolved": 61
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-154-car-model-like-honda-civic.json",
+          "stage": "prod",
+          "prompt": "Name a car model (like Honda Civic)",
+          "reviewedBytesSha256": "8e6a5d981665792642467a327a7d5baf62bc617b1223f188ae55954742a94828",
+          "decisionLedgerSha256": "1d4558db6cc7b5689eb26b46f5635dc5c9e24c75c36b89bc1c54a530e5486944",
+          "note": "Four exact normalized keys merge distinct Saab and BMW models. There are 1,032 Plankton against the absolute allowed maximum of 50. Unresolved models include global or historic labels outside U.S. registration data. The dated Car of the Year draft is a separate predicate.",
+          "sources": [
+            "https://vpic.nhtsa.dot.gov/api/",
+            "https://saabcarmuseum.se/en/saabs-historia/",
+            "https://www.bmwgroup-classic.com/en/models/bmw-classics.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 765,
+            "rejected": 0,
+            "unresolved": 7839
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/remake-lego-set.json",
+          "stage": "prod",
+          "prompt": "Name a LEGO set.",
+          "reviewedBytesSha256": "d18c1515026c27d9eed26827f20bddcc6a53d69152b1848eacdb1deea6629d19",
+          "decisionLedgerSha256": "ff777191575015a9c14b7e647dfb859571565ec6616ac110714889d29d7659d3",
+          "note": "All 34 household titles and set numbers have exact official instruction records. Twenty-nine synthetic catalogue groupings and their internal ID aliases fail released set eligibility. Ambiguous historic editions and number aliases need review; count bands pass.",
+          "sources": [
+            "https://cdn.rebrickable.com/media/downloads/sets.csv.gz",
+            "https://www.lego.com/en-us/service/building-instructions/10316",
+            "https://www.lego.com/en-us/service/building-instructions/75304",
+            "https://www.lego.com/en-gb/product/extra-dots-series-4-41931"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 11051,
+            "rejected": 29,
+            "unresolved": 339
+          },
+          "aliases": {
+            "supported": 24404,
+            "rejected": 29,
+            "unresolved": 1245
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [

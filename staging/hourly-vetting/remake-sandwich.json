@@ -1,1 +1,1177 @@
-{"prompt":"Name a sandwich.","pack":"general","flare":"remake (0 ans)","answers":[],"limitedScopeAtLimit":true}
+{
+  "prompt": "Name a sandwich.",
+  "pack": "food",
+  "flare": "remake (0 ans)",
+  "scope": "Name a recognized sandwich with a filling between pieces of bread, in a split roll or bread pocket, or on bread in an open-faced preparation. Burgers and hot dogs served in buns count. Name the assembled dish. Tortilla wraps, filled pastries, and plain breads are outside the scope.",
+  "limitedScopeAtLimit": false,
+  "answers": [
+    {
+      "text": "Hamburger",
+      "aliases": [
+        "Burger"
+      ],
+      "source": "https://www.britannica.com/topic/hamburger",
+      "tier": "plankton",
+      "aliasSources": {
+        "Burger": "https://dictionary.cambridge.org/dictionary/english/burger"
+      }
+    },
+    {
+      "text": "Grilled cheese",
+      "aliases": [
+        "Grilled cheese sandwich",
+        "Cheese toastie",
+        "Toasted cheese sandwich",
+        "Cheese jaffle"
+      ],
+      "source": "https://www.escoffier.edu/blog/recipes/how-to-make-the-perfect-grilled-cheese-sandwich/",
+      "tier": "plankton",
+      "aliasSources": {
+        "Grilled cheese sandwich": "https://www.escoffier.edu/blog/recipes/how-to-make-the-perfect-grilled-cheese-sandwich/",
+        "Cheese toastie": "https://en.wikipedia.org/wiki/Grilled_cheese",
+        "Toasted cheese sandwich": "https://en.wikipedia.org/wiki/Grilled_cheese",
+        "Cheese jaffle": "https://en.wikipedia.org/wiki/Grilled_cheese"
+      }
+    },
+    {
+      "text": "Ham and cheese sandwich",
+      "aliases": [
+        "Ham and cheese"
+      ],
+      "source": "https://time.com/3546341/sandwiches-eating-from-hand-to-mouth/",
+      "tier": "plankton",
+      "aliasSources": {
+        "Ham and cheese": "https://www.theguardian.com/lifeandstyle/2014/aug/02/readers-recipe-swap-sandwiches-bara-chana-doubles"
+      }
+    },
+    {
+      "text": "Peanut butter and jelly sandwich",
+      "aliases": [
+        "PB&J",
+        "PBJ"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Peanut_butter_and_jelly_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "PB&J": "https://en.wikipedia.org/wiki/Peanut_butter_and_jelly_sandwich",
+        "PBJ": "https://en.wikipedia.org/wiki/Peanut_butter_and_jelly_sandwich"
+      }
+    },
+    {
+      "text": "BLT",
+      "aliases": [
+        "BLT sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/BLT",
+      "tier": "tooclever",
+      "aliasSources": {
+        "BLT sandwich": "https://en.wikipedia.org/wiki/BLT"
+      }
+    },
+    {
+      "text": "Club sandwich",
+      "aliases": [
+        "Clubhouse sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Club_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Clubhouse sandwich": "https://en.wikipedia.org/wiki/Club_sandwich"
+      }
+    },
+    {
+      "text": "Cheeseburger",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cheeseburger",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hot dog",
+      "aliases": [],
+      "source": "https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-eng.html?fchrcrdnm=20&i=&index=enb&lang=eng&sg_kp_wet=318114&srchtxt=SAUSAGE",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Submarine sandwich",
+      "aliases": [
+        "Sub",
+        "Hoagie",
+        "Hero",
+        "Grinder"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Submarine_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Sub": "https://en.wikipedia.org/wiki/Submarine_sandwich",
+        "Hoagie": "https://en.wikipedia.org/wiki/Submarine_sandwich",
+        "Hero": "https://en.wikipedia.org/wiki/Submarine_sandwich",
+        "Grinder": "https://en.wikipedia.org/wiki/Submarine_sandwich"
+      }
+    },
+    {
+      "text": "Bánh mì",
+      "aliases": [],
+      "source": "https://en.nhandan.vn/vietnamese-banh-mi-named-in-cnns-list-of-worlds-25-best-sandwiches-post160982.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Philadelphia cheesesteak",
+      "aliases": [
+        "Philly cheesesteak",
+        "Cheesesteak"
+      ],
+      "source": "https://www.visitphilly.com/articles/philadelphia/top-10-spots-for-authentic-philly-cheesesteaks/",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Philly cheesesteak": "https://www.visitphilly.com/articles/philadelphia/top-10-spots-for-authentic-philly-cheesesteaks/",
+        "Cheesesteak": "https://www.visitphilly.com/articles/philadelphia/top-10-spots-for-authentic-philly-cheesesteaks/"
+      }
+    },
+    {
+      "text": "Chicken sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chicken_sandwich",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fried chicken sandwich",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/restaurants/photos/best-sandwiches-in-america",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tuna salad sandwich",
+      "aliases": [
+        "Tuna sandwich",
+        "Tuna fish sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tuna_fish_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Tuna sandwich": "https://en.wikipedia.org/wiki/Tuna_fish_sandwich",
+        "Tuna fish sandwich": "https://en.wikipedia.org/wiki/Tuna_fish_sandwich"
+      }
+    },
+    {
+      "text": "Egg salad sandwich",
+      "aliases": [
+        "Egg mayo sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Egg_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Egg mayo sandwich": "https://www.bbcgoodfood.com/recipes/just-egg-sandwiches"
+      }
+    },
+    {
+      "text": "Panini",
+      "aliases": [
+        "Panino"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Panini_(sandwich)",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Panino": "https://en.wikipedia.org/wiki/Panini_(sandwich)"
+      }
+    },
+    {
+      "text": "Lobster roll",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lobster_roll",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cubano",
+      "aliases": [
+        "Cuban sandwich",
+        "Sándwich cubano"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cuban_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Cuban sandwich": "https://en.wikipedia.org/wiki/Cuban_sandwich",
+        "Sándwich cubano": "https://en.wikipedia.org/wiki/Cuban_sandwich"
+      }
+    },
+    {
+      "text": "Reuben sandwich",
+      "aliases": [
+        "Reuben"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Reuben_sandwich",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Reuben": "https://en.wikipedia.org/wiki/Reuben_sandwich"
+      }
+    },
+    {
+      "text": "Cheese sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cheese_sandwich",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Turkey sandwich",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/recipes/giada-de-laurentiis/mind-blowing-turkey-sandwich-5652782",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chicken salad sandwich",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/videos/chicken-salad-sandwiches-0135730",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pulled pork sandwich",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/fnk/recipes/bbq-pulled-pork-sandwich-8328937",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Po' boy",
+      "aliases": [
+        "Poor boy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Po%27_boy",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Poor boy": "https://en.wikipedia.org/wiki/Po%27_boy"
+      }
+    },
+    {
+      "text": "Roast beef sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Roast_beef_sandwich",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Croque monsieur",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Croque_monsieur",
+      "tier": "schooler"
+    },
+    {
+      "text": "French dip sandwich",
+      "aliases": [
+        "French dip",
+        "Beef dip"
+      ],
+      "source": "https://en.wikipedia.org/wiki/French_dip",
+      "tier": "schooler",
+      "aliasSources": {
+        "French dip": "https://en.wikipedia.org/wiki/French_dip",
+        "Beef dip": "https://en.wikipedia.org/wiki/French_dip"
+      }
+    },
+    {
+      "text": "Meatball sub",
+      "aliases": [
+        "Meatball sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Meatball_sandwich",
+      "tier": "schooler",
+      "aliasSources": {
+        "Meatball sandwich": "https://en.wikipedia.org/wiki/Meatball_sandwich"
+      }
+    },
+    {
+      "text": "Cucumber sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cucumber_sandwich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sloppy joe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sloppy_joe",
+      "tier": "schooler"
+    },
+    {
+      "text": "Katsu sando",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Katsu-sando",
+      "tier": "schooler"
+    },
+    {
+      "text": "Falafel pita sandwich",
+      "aliases": [
+        "Falafel sandwich"
+      ],
+      "source": "https://www.themediterraneandish.com/how-to-make-falafel/comment-page-61/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Falafel sandwich": "https://www.themediterraneandish.com/how-to-make-falafel/comment-page-61/"
+      }
+    },
+    {
+      "text": "Shawarma pita sandwich",
+      "aliases": [],
+      "source": "https://localnews8.com/life/cnn-style/2025/06/11/25-of-the-worlds-best-sandwiches/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Döner kebab sandwich",
+      "aliases": [
+        "Döner sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Doner_kebab",
+      "tier": "schooler",
+      "aliasSources": {
+        "Döner sandwich": "https://apnews.com/article/45c9582057c544935420e917c305f15a"
+      }
+    },
+    {
+      "text": "Gyro pita sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gyros",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tuna melt",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Melt_sandwich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pastrami on rye",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pastrami_on_rye",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bacon, egg and cheese sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bacon,_egg_and_cheese_sandwich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Steak sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Steak_sandwich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Croque madame",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/fnk/recipes/croque-madame-8030219",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bacon butty",
+      "aliases": [
+        "Bacon sandwich",
+        "Bacon sarnie",
+        "Bacon bap",
+        "Bacon cob"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bacon_sandwich",
+      "tier": "schooler",
+      "aliasSources": {
+        "Bacon sandwich": "https://en.wikipedia.org/wiki/Bacon_sandwich",
+        "Bacon sarnie": "https://en.wikipedia.org/wiki/Bacon_sandwich",
+        "Bacon bap": "https://en.wikipedia.org/wiki/Bacon_sandwich",
+        "Bacon cob": "https://en.wikipedia.org/wiki/Bacon_sandwich"
+      }
+    },
+    {
+      "text": "Chip butty",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chip_butty",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jambon-beurre",
+      "aliases": [
+        "Parisien"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Jambon-beurre",
+      "tier": "schooler",
+      "aliasSources": {
+        "Parisien": "https://en.wikipedia.org/wiki/Jambon-beurre"
+      }
+    },
+    {
+      "text": "Welsh rarebit",
+      "aliases": [],
+      "source": "https://www.bbcgoodfood.com/howto/guide/top-10-foods-try-wales",
+      "tier": "schooler"
+    },
+    {
+      "text": "Smørrebrød",
+      "aliases": [
+        "Smorrebrod"
+      ],
+      "source": "https://www.tasteatlas.com/smorrebrod",
+      "tier": "schooler",
+      "aliasSources": {
+        "Smorrebrod": "https://www.collinsdictionary.com/dictionary/english/smorrebrod"
+      }
+    },
+    {
+      "text": "Choripán",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chorip%C3%A1n",
+      "tier": "schooler"
+    },
+    {
+      "text": "Torta ahogada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Torta_ahogada",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vada pav",
+      "aliases": [
+        "Wada pao",
+        "Bombay burger"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vada_pav",
+      "tier": "schooler",
+      "aliasSources": {
+        "Wada pao": "https://en.wikipedia.org/wiki/Vada_pav",
+        "Bombay burger": "https://en.wikipedia.org/wiki/Vada_pav"
+      }
+    },
+    {
+      "text": "Monte Cristo sandwich",
+      "aliases": [
+        "Monte Cristo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Monte_Cristo_sandwich",
+      "tier": "schooler",
+      "aliasSources": {
+        "Monte Cristo": "https://en.wikipedia.org/wiki/Monte_Cristo_sandwich"
+      }
+    },
+    {
+      "text": "Fish finger sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fish_finger_sandwich",
+      "tier": "schooler"
+    },
+    {
+      "text": "Muffuletta",
+      "aliases": [
+        "Muffaletta"
+      ],
+      "source": "https://www.neworleans.com/restaurants/traditional-new-orleans-foods/muffulettas/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Muffaletta": "https://www.neworleans.com/restaurants/traditional-new-orleans-foods/muffulettas/"
+      }
+    },
+    {
+      "text": "Patty melt",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Patty_melt",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kaya toast",
+      "aliases": [],
+      "source": "https://guide.michelin.com/sg/en/article/features/singaporean-breakfast-kopitiam-kaya-toast-eggs",
+      "tier": "schooler"
+    },
+    {
+      "text": "Francesinha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Francesinha",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tramezzino",
+      "aliases": [
+        "Tramezzini"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tramezzino",
+      "tier": "schooler",
+      "aliasSources": {
+        "Tramezzini": "https://en.wikipedia.org/wiki/Tramezzino"
+      }
+    },
+    {
+      "text": "Bocadillo de jamón",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/bocadillo-de-jamon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pan bagnat",
+      "aliases": [
+        "Pain bagnat",
+        "Pan bagna"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pan_bagnat",
+      "tier": "schooler",
+      "aliasSources": {
+        "Pain bagnat": "https://en.wikipedia.org/wiki/Pan_bagnat",
+        "Pan bagna": "https://en.wikipedia.org/wiki/Pan_bagnat"
+      }
+    },
+    {
+      "text": "Italian beef sandwich",
+      "aliases": [
+        "Italian beef"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Italian_beef",
+      "tier": "schooler",
+      "aliasSources": {
+        "Italian beef": "https://en.wikipedia.org/wiki/Italian_beef"
+      }
+    },
+    {
+      "text": "Bologna sandwich",
+      "aliases": [
+        "Baloney sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bologna_sandwich",
+      "tier": "schooler",
+      "aliasSources": {
+        "Baloney sandwich": "https://en.wikipedia.org/wiki/Bologna_sandwich"
+      }
+    },
+    {
+      "text": "Chicago-style hot dog",
+      "aliases": [
+        "Chicago dog",
+        "Chicago red hot"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog",
+      "tier": "schooler",
+      "aliasSources": {
+        "Chicago dog": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog",
+        "Chicago red hot": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog"
+      }
+    },
+    {
+      "text": "Fluffernutter",
+      "aliases": [
+        "Peanut butter and marshmallow sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fluffernutter",
+      "tier": "schooler",
+      "aliasSources": {
+        "Peanut butter and marshmallow sandwich": "https://en.wikipedia.org/wiki/Fluffernutter"
+      }
+    },
+    {
+      "text": "Hot brown",
+      "aliases": [
+        "Louisville Hot Brown",
+        "Kentucky Hot Brown"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hot_Brown",
+      "tier": "schooler",
+      "aliasSources": {
+        "Louisville Hot Brown": "https://en.wikipedia.org/wiki/Hot_Brown",
+        "Kentucky Hot Brown": "https://en.wikipedia.org/wiki/Hot_Brown"
+      }
+    },
+    {
+      "text": "Sabich",
+      "aliases": [
+        "Sabih"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sabich",
+      "tier": "schooler",
+      "aliasSources": {
+        "Sabih": "https://en.wikipedia.org/wiki/Sabich"
+      }
+    },
+    {
+      "text": "Japanese fruit sandwich",
+      "aliases": [
+        "Fruit sando"
+      ],
+      "source": "https://www.justonecookbook.com/japanese-fruit-sandwich-fruit-sando/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Fruit sando": "https://www.justonecookbook.com/japanese-fruit-sandwich-fruit-sando/"
+      }
+    },
+    {
+      "text": "Roujiamo",
+      "aliases": [
+        "Rougamo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Roujiamo",
+      "tier": "rare",
+      "aliasSources": {
+        "Rougamo": "https://en.wikipedia.org/wiki/Roujiamo"
+      }
+    },
+    {
+      "text": "Gua bao",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gua_bao",
+      "tier": "rare"
+    },
+    {
+      "text": "Crab sandwich",
+      "aliases": [],
+      "source": "https://www.theguardian.com/food/2020/oct/26/crab-sandwich-by-calum-and-tracey-greenhalgh",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sausage sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sausage_sandwich",
+      "tier": "rare"
+    },
+    {
+      "text": "Roti john",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Roti_john",
+      "tier": "rare"
+    },
+    {
+      "text": "Chivito",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chivito_(sandwich)",
+      "tier": "rare"
+    },
+    {
+      "text": "Bifana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bifana",
+      "tier": "rare"
+    },
+    {
+      "text": "Prego sandwich",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/best-rated-sandwiches-and-wraps-in-portugal",
+      "tier": "rare"
+    },
+    {
+      "text": "Cemita poblana",
+      "aliases": [
+        "Cemita"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cemita",
+      "tier": "rare",
+      "aliasSources": {
+        "Cemita": "https://en.wikipedia.org/wiki/Cemita"
+      }
+    },
+    {
+      "text": "Cheese and pickle sandwich",
+      "aliases": [
+        "Cheese and chutney sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cheese_and_pickle_sandwich",
+      "tier": "rare",
+      "aliasSources": {
+        "Cheese and chutney sandwich": "https://en.wikipedia.org/wiki/Cheese_and_pickle_sandwich"
+      }
+    },
+    {
+      "text": "Dabeli",
+      "aliases": [
+        "Kutchi Dabeli"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dabeli",
+      "tier": "rare",
+      "aliasSources": {
+        "Kutchi Dabeli": "https://en.wikipedia.org/wiki/Dabeli"
+      }
+    },
+    {
+      "text": "Bun kebab",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bun_kebab",
+      "tier": "rare"
+    },
+    {
+      "text": "Bombay sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bombay_sandwich",
+      "tier": "rare"
+    },
+    {
+      "text": "Chacarero",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chacarero",
+      "tier": "rare"
+    },
+    {
+      "text": "Bauru",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bauru_(sandwich)",
+      "tier": "rare"
+    },
+    {
+      "text": "Mortadella sandwich",
+      "aliases": [
+        "Sanduíche de mortadela"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mortadella_sandwich",
+      "tier": "rare",
+      "aliasSources": {
+        "Sanduíche de mortadela": "https://en.wikipedia.org/wiki/Mortadella_sandwich"
+      }
+    },
+    {
+      "text": "Barros Luco",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barros_Luco",
+      "tier": "rare"
+    },
+    {
+      "text": "Sándwich de milanesa",
+      "aliases": [
+        "Sánguche de milanesa",
+        "Milanesa sandwich",
+        "Milanesa al pan"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Milanesa_sandwich",
+      "tier": "rare",
+      "aliasSources": {
+        "Sánguche de milanesa": "https://en.wikipedia.org/wiki/Milanesa_sandwich",
+        "Milanesa sandwich": "https://en.wikipedia.org/wiki/Milanesa_sandwich",
+        "Milanesa al pan": "https://en.wikipedia.org/wiki/Milanesa_sandwich"
+      }
+    },
+    {
+      "text": "Completo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Completo",
+      "tier": "rare"
+    },
+    {
+      "text": "New Jersey Italian hot dog",
+      "aliases": [
+        "Italian hot dog"
+      ],
+      "source": "https://www.jimmybuffs.com/display.php?page=home",
+      "tier": "rare",
+      "aliasSources": {
+        "Italian hot dog": "https://www.jimmybuffs.com/display.php?page=home"
+      }
+    },
+    {
+      "text": "Sonoran hot dog",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sonoran_hot_dog",
+      "tier": "rare"
+    },
+    {
+      "text": "Montreal smoked meat sandwich",
+      "aliases": [],
+      "source": "https://www.mtl.org/en/experience/guide-to-montreal-smoked-meat",
+      "tier": "rare"
+    },
+    {
+      "text": "Peameal bacon sandwich",
+      "aliases": [],
+      "source": "https://www.destinationtoronto.com/leisure-blog/post/best-sandwiches-st-lawrence-market",
+      "tier": "rare"
+    },
+    {
+      "text": "Lox and cream cheese bagel",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/restaurants/photos/best-bagels-new-york-city",
+      "tier": "rare"
+    },
+    {
+      "text": "Coronation chicken sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coronation_chicken",
+      "tier": "rare"
+    },
+    {
+      "text": "Pan con chicharrón",
+      "aliases": [],
+      "source": "https://www.peru.travel/es/inspirate/animate-a-probar-los-desayunos-peruanos-mas-representativos",
+      "tier": "rare"
+    },
+    {
+      "text": "Tripleta",
+      "aliases": [],
+      "source": "https://www.discoverpuertorico.com/article/lgbtq-guide-to-rincon",
+      "tier": "rare"
+    },
+    {
+      "text": "Sándwich de lomo",
+      "aliases": [
+        "Lomito"
+      ],
+      "source": "https://www.tasteatlas.com/best-rated-sandwiches-in-argentina",
+      "tier": "rare",
+      "aliasSources": {
+        "Lomito": "https://www.tasteatlas.com/best-rated-sandwiches-in-argentina"
+      }
+    },
+    {
+      "text": "Sándwich de miga",
+      "aliases": [],
+      "source": "https://elpais.com/gastronomia/el-comidista/2026-03-21/sandwiches-de-miga-un-clasico-argentino-para-ir-mas-alla-de-las-empanadas-y-los-alfajores.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Denver sandwich",
+      "aliases": [
+        "Western sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Denver_sandwich",
+      "tier": "rare",
+      "aliasSources": {
+        "Western sandwich": "https://en.wikipedia.org/wiki/Denver_sandwich"
+      }
+    },
+    {
+      "text": "Chopped cheese sandwich",
+      "aliases": [
+        "Chop cheese",
+        "Chopped cheese"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chopped_cheese",
+      "tier": "rare",
+      "aliasSources": {
+        "Chop cheese": "https://en.wikipedia.org/wiki/Chopped_cheese",
+        "Chopped cheese": "https://en.wikipedia.org/wiki/Chopped_cheese"
+      }
+    },
+    {
+      "text": "Juicy Lucy",
+      "aliases": [
+        "Jucy Lucy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Jucy_Lucy",
+      "tier": "rare",
+      "aliasSources": {
+        "Jucy Lucy": "https://en.wikipedia.org/wiki/Jucy_Lucy"
+      }
+    },
+    {
+      "text": "Chow mein sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chow_mein_sandwich",
+      "tier": "rare"
+    },
+    {
+      "text": "Pork tenderloin sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pork_tenderloin_sandwich",
+      "tier": "rare"
+    },
+    {
+      "text": "Loose meat sandwich",
+      "aliases": [
+        "Tavern sandwich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tavern_sandwich",
+      "tier": "rare",
+      "aliasSources": {
+        "Tavern sandwich": "https://en.wikipedia.org/wiki/Tavern_sandwich"
+      }
+    },
+    {
+      "text": "Oklahoma onion burger",
+      "aliases": [
+        "Fried onion burger"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fried_onion_burger",
+      "tier": "rare",
+      "aliasSources": {
+        "Fried onion burger": "https://en.wikipedia.org/wiki/Fried_onion_burger"
+      }
+    },
+    {
+      "text": "Gilgeori toast",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gilgeori_toast",
+      "tier": "rare"
+    },
+    {
+      "text": "Hong Kong French toast",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/hong-kong-style-french-toast",
+      "tier": "rare"
+    },
+    {
+      "text": "Pork chop bun",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pork_chop_bun",
+      "tier": "rare"
+    },
+    {
+      "text": "Balık ekmek",
+      "aliases": [
+        "Balik ekmek"
+      ],
+      "source": "https://visitistanbulofficial.com/gastronomy-and-food/street-food/balik-ekmek/",
+      "tier": "rare",
+      "aliasSources": {
+        "Balik ekmek": "https://visitistanbulofficial.com/gastronomy-and-food/street-food/balik-ekmek/"
+      }
+    },
+    {
+      "text": "Kumru sandwich",
+      "aliases": [],
+      "source": "https://www.saveur.com/best-sandwich-recipes/",
+      "tier": "rare"
+    },
+    {
+      "text": "Arayes",
+      "aliases": [],
+      "source": "https://www.recipetineats.com/arayes-lebanese-meat-stuffed-pita/",
+      "tier": "rare"
+    },
+    {
+      "text": "Gatsby",
+      "aliases": [],
+      "source": "https://www.brandsouthafrica.com/stay-updated/quick-facts/2016/six-classic-south-african-sandwiches/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bunny chow",
+      "aliases": [],
+      "source": "https://www.brandsouthafrica.com/stay-updated/quick-facts/2016/six-classic-south-african-sandwiches/",
+      "tier": "rare"
+    },
+    {
+      "text": "Kota",
+      "aliases": [],
+      "source": "https://www.kotaco.co.za/faq",
+      "tier": "rare"
+    },
+    {
+      "text": "Tunisian fricassé",
+      "aliases": [],
+      "source": "https://www.saveur.com/chicken-foot-fricassee/",
+      "tier": "rare"
+    },
+    {
+      "text": "Casse-croûte tunisien",
+      "aliases": [],
+      "source": "https://www.saveur.com/article/recipes/tunisian-tuna-sandwich/",
+      "tier": "rare"
+    },
+    {
+      "text": "Beirute",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beirute",
+      "tier": "rare"
+    },
+    {
+      "text": "Barros Jarpa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barros_Jarpa_(sandwich)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Doubles",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Doubles_(food)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bake and shark",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bake_and_shark",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Broodje kroket",
+      "aliases": [],
+      "source": "https://www.theguardian.com/lifeandstyle/2013/oct/04/broodje-kroket-sandwich-recipe",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zapiekanka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zapiekanka",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Toast Skagen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Toast_Skagen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Smörgåstårta",
+      "aliases": [
+        "Sandwich cake"
+      ],
+      "source": "https://visitsweden.com/what-to-do/food-drink/recipes/savoury-cake-aka-smorgastarta-recipe/",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Sandwich cake": "https://visitsweden.com/what-to-do/food-drink/recipes/savoury-cake-aka-smorgastarta-recipe/"
+      }
+    },
+    {
+      "text": "Leberkässemmel",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/leberkassemmel",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fischbrötchen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fischbr%C3%B6tchen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bocadillo de tortilla",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/learn-how-to-cook-the-traditional-spanish-tortilla",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bocadillo de calamares",
+      "aliases": [
+        "Squid sandwich",
+        "Bocata calamares"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Squid_sandwich",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Squid sandwich": "https://en.wikipedia.org/wiki/Squid_sandwich",
+        "Bocata calamares": "https://en.wikipedia.org/wiki/Squid_sandwich"
+      }
+    },
+    {
+      "text": "Panino con la porchetta",
+      "aliases": [
+        "Porchetta sandwich"
+      ],
+      "source": "https://www.tasteatlas.com/porchetta-sandwich",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Porchetta sandwich": "https://www.tasteatlas.com/porchetta-sandwich"
+      }
+    },
+    {
+      "text": "Crisp sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crisp_sandwich",
+      "tier": "deepcut"
+    },
+    {
+      "text": "St. Paul sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/St._Paul_sandwich",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Spiedie sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spiedie",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Beef on weck",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beef_on_weck",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Torta de la barda",
+      "aliases": [],
+      "source": "https://comunidaddelsaber.tamaulipas.gob.mx/storage/zonadescargas/manual_ejecutivo_loteria_tamaulipeca.pdf#page=13",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tulancingo guajolote",
+      "aliases": [
+        "Guajolote",
+        "Guajolote de Tulancingo"
+      ],
+      "source": "https://hidalgo.travel/inicio/tulancingo-pueblo-con-sabor/",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Guajolote": "https://www.ordenjuridico.gob.mx/Documentos/Estatal/Hidalgo/Todos%20los%20Municipios/wo120815.pdf#page=4",
+        "Guajolote de Tulancingo": "https://oem.com.mx/elsoldetulancingo/local/guajolote-de-tulancingo-o-santiago-tulantepec-historiador-expone-su-origen-24852665"
+      }
+    },
+    {
+      "text": "Torta de tamal",
+      "aliases": [
+        "Guajolota"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Guajolota",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Guajolota": "https://en.wikipedia.org/wiki/Guajolota"
+      }
+    },
+    {
+      "text": "Pambazo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pambazo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boerewors roll",
+      "aliases": [],
+      "source": "https://www.brandsouthafrica.com/stay-updated/quick-facts/2016/six-classic-south-african-sandwiches/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Braaibroodjie",
+      "aliases": [
+        "Kaapse broodjie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Braaibroodjie",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Kaapse broodjie": "https://en.wikipedia.org/wiki/Braaibroodjie"
+      }
+    },
+    {
+      "text": "Kebda Eskandarani sandwich",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/kebda-eskandarani",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hawawshi",
+      "aliases": [],
+      "source": "https://www.themediterraneandish.com/hawawshi-recipe/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arepa reina pepiada",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/arepa-reina-pepiada",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dagwood sandwich",
+      "aliases": [
+        "Dagwood"
+      ],
+      "source": "https://www.ahdictionary.com/word/search.html?q=dagwood",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Dagwood": "https://www.ahdictionary.com/word/search.html?q=dagwood"
+      }
+    },
+    {
+      "text": "Fool's Gold Loaf",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fool%27s_Gold_Loaf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fried brain sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fried_brain_sandwich",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sailor sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sailor_sandwich",
+      "tier": "krillion"
+    },
+    {
+      "text": "Gerber sandwich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gerber_sandwich",
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,1 +1,1222 @@
-{"prompt":"Name a soup.","pack":"general","flare":"remake (0 ans)","answers":[],"limitedScopeAtLimit":true}
+{
+  "prompt": "Name a soup.",
+  "pack": "food",
+  "flare": "remake (0 ans)",
+  "scope": "Name a prepared dish conventionally served as soup. Clear broths served as soups, chowders, bisques, chilled soups, and noodle soups count. Plain cooking stocks, stews, sauces, and brothless noodles are outside the scope. Optional toppings do not make a separate answer.",
+  "limitedScopeAtLimit": false,
+  "answers": [
+    {
+      "text": "Chicken soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chicken_soup",
+      "tier": "plankton"
+    },
+    {
+      "text": "Tomato soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tomato_soup",
+      "tier": "plankton"
+    },
+    {
+      "text": "Chicken noodle soup",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/recipes/tyler-florence/chicken-noodle-soup-recipe0-1941332",
+      "tier": "plankton"
+    },
+    {
+      "text": "Ramen",
+      "aliases": [],
+      "source": "https://faq.japan-travel.jnto.go.jp/en/guide/ramen/",
+      "tier": "plankton"
+    },
+    {
+      "text": "French onion soup",
+      "aliases": [
+        "Soupe à l’oignon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/French_onion_soup",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Soupe à l’oignon": "https://en.wikipedia.org/wiki/French_onion_soup"
+      }
+    },
+    {
+      "text": "Phở",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/must-try-noodles-vietnam/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Miso soup",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/japan-cuisine/japan/8/index.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Clam chowder",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Clam_chowder",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Borscht",
+      "aliases": [
+        "Borsch",
+        "Borshch"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Borscht",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Borsch": "https://en.wikipedia.org/wiki/Borscht",
+        "Borshch": "https://en.wikipedia.org/wiki/Borscht"
+      }
+    },
+    {
+      "text": "Minestrone",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Minestrone",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gazpacho",
+      "aliases": [],
+      "source": "https://www.spain.info/en/recipe/gazpacho/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tom yum",
+      "aliases": [
+        "Tom yam"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tom_yum",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Tom yam": "https://en.wikipedia.org/wiki/Tom_yum"
+      }
+    },
+    {
+      "text": "Lentil soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lentil_soup",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hot and sour soup",
+      "aliases": [],
+      "source": "https://thewoksoflife.com/hot-sour-soup/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wonton soup",
+      "aliases": [],
+      "source": "https://thewoksoflife.com/wonton-soup-recipe/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Egg drop soup",
+      "aliases": [
+        "Egg flower soup"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Egg_drop_soup",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Egg flower soup": "https://en.wikipedia.org/wiki/Egg_drop_soup"
+      }
+    },
+    {
+      "text": "Split pea soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pea_soup",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cream of mushroom soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cream_of_mushroom_soup",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pumpkin soup",
+      "aliases": [],
+      "source": "https://www.sbs.com.au/food/recipe/pumpkin-soup/cqc9oz72j",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Vegetable soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vegetable_soup",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bisque",
+      "aliases": [],
+      "source": "https://www.ihmnotes.in/assets/Docs/Books/Practical_cookery.pdf#page=81",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lobster bisque",
+      "aliases": [],
+      "source": "https://www.ihmnotes.in/assets/Docs/Books/Practical_cookery.pdf#page=81",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Potato leek soup",
+      "aliases": [
+        "Leek and potato soup"
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/soup-maker-leek-and-potato-soup",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Leek and potato soup": "https://www.bbcgoodfood.com/recipes/soup-maker-leek-and-potato-soup"
+      }
+    },
+    {
+      "text": "Matzo ball soup",
+      "aliases": [
+        "Matzah ball soup"
+      ],
+      "source": "https://www.myjewishlearning.com/the-nosher/how-to-make-gail-simmons-favorite-matzah-ball-soup-recipe/",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Matzah ball soup": "https://www.myjewishlearning.com/the-nosher/how-to-make-gail-simmons-favorite-matzah-ball-soup-recipe/"
+      }
+    },
+    {
+      "text": "Tortilla soup",
+      "aliases": [
+        "Sopa de tortilla"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tortilla_soup",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Sopa de tortilla": "https://en.wikipedia.org/wiki/Tortilla_soup"
+      }
+    },
+    {
+      "text": "Italian wedding soup",
+      "aliases": [
+        "Wedding soup"
+      ],
+      "source": "https://www.thekitchn.com/recipe-italian-wedding-soup-recipes-from-the-kitchn-136211",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Wedding soup": "https://en.wikipedia.org/wiki/Italian_wedding_soup"
+      }
+    },
+    {
+      "text": "Pozole",
+      "aliases": [
+        "Posole"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pozole",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Posole": "https://en.wikipedia.org/wiki/Pozole"
+      }
+    },
+    {
+      "text": "Laksa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Laksa",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tom kha gai",
+      "aliases": [
+        "Tom kha kai"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tom_kha_kai",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Tom kha kai": "https://en.wikipedia.org/wiki/Tom_kha_kai"
+      }
+    },
+    {
+      "text": "Corn chowder",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Corn_chowder",
+      "tier": "schooler"
+    },
+    {
+      "text": "Potato soup",
+      "aliases": [],
+      "source": "https://www.thepioneerwoman.com/food-cooking/recipes/a12045/perfect-potato-soup/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Consommé",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Consomm%C3%A9",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vichyssoise",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vichyssoise",
+      "tier": "schooler"
+    },
+    {
+      "text": "Broccoli cheddar soup",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-broccoli-cheddar-soup-8037778",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beef barley soup",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/fnk/recipes/beef-barley-and-many-vegetable-soup-9815823",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carrot soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carrot_soup",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sopa de fideo",
+      "aliases": [
+        "Sopita de fideo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sopa_de_fideo",
+      "tier": "schooler",
+      "aliasSources": {
+        "Sopita de fideo": "https://en.wikipedia.org/wiki/Sopa_de_fideo"
+      }
+    },
+    {
+      "text": "New England clam chowder",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Clam_chowder",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manhattan clam chowder",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Clam_chowder",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chicken and rice soup",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/recipes/food-network-kitchen/chicken-and-rice-soup-1973932",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cauliflower soup",
+      "aliases": [],
+      "source": "https://www.bbcgoodfood.com/recipes/cauliflower-soup",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chinese chicken corn soup",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/recipes/food-network-kitchen/chinese-chicken-corn-soup-19484794",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cream of chicken soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chicken_soup",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chickpea soup",
+      "aliases": [],
+      "source": "https://www.bbcgoodfood.com/recipes/smoky-chickpea-soup-with-herbs-and-yogurt",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cabbage soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cabbage_soup",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alphabet soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Alphabet_pasta",
+      "tier": "schooler"
+    },
+    {
+      "text": "Caldo de res",
+      "aliases": [],
+      "source": "https://www.mexicoinmykitchen.com/caldo-de-res-mexican-beef-soup/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sopa de lima",
+      "aliases": [
+        "Lime soup"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sopa_de_lima",
+      "tier": "schooler",
+      "aliasSources": {
+        "Lime soup": "https://en.wikipedia.org/wiki/Sopa_de_lima"
+      }
+    },
+    {
+      "text": "Caldo verde",
+      "aliases": [
+        "Portuguese collard greens soup"
+      ],
+      "source": "https://www.visitportugal.com/en/content/traditional-portuguese-recipes-caldo-verde-portuguese-collard-greens-soup",
+      "tier": "schooler",
+      "aliasSources": {
+        "Portuguese collard greens soup": "https://www.visitportugal.com/en/content/traditional-portuguese-recipes-caldo-verde-portuguese-collard-greens-soup"
+      }
+    },
+    {
+      "text": "Filipino sopas",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sopas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sinigang",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sinigang",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tinola",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tinola",
+      "tier": "schooler"
+    },
+    {
+      "text": "Batchoy",
+      "aliases": [
+        "Batsoy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Batchoy",
+      "tier": "schooler",
+      "aliasSources": {
+        "Batsoy": "https://en.wikipedia.org/wiki/Batchoy"
+      }
+    },
+    {
+      "text": "Bulalo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bulalo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pancit molo",
+      "aliases": [
+        "Molo soup",
+        "Molo balls soup"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pancit_Molo",
+      "tier": "schooler",
+      "aliasSources": {
+        "Molo soup": "https://en.wikipedia.org/wiki/Pancit_Molo",
+        "Molo balls soup": "https://en.wikipedia.org/wiki/Pancit_Molo"
+      }
+    },
+    {
+      "text": "Soto ayam",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Soto_ayam",
+      "tier": "schooler"
+    },
+    {
+      "text": "Soto Betawi",
+      "aliases": [],
+      "source": "https://www.indonesia.travel/id/en/travel-ideas/gastronomy/soto-betawi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rawon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rawon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sayur asem",
+      "aliases": [
+        "Sayur asam"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sayur_asem",
+      "tier": "schooler",
+      "aliasSources": {
+        "Sayur asam": "https://en.wikipedia.org/wiki/Sayur_asem"
+      }
+    },
+    {
+      "text": "Canh chua",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Canh_chua",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bún bò Huế",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/hue-best-to-eat-palace-street/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bún riêu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/B%C3%BAn_ri%C3%AAu",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mohinga",
+      "aliases": [
+        "Mont hin gar"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mohinga",
+      "tier": "schooler",
+      "aliasSources": {
+        "Mont hin gar": "https://en.wikipedia.org/wiki/Mohinga"
+      }
+    },
+    {
+      "text": "Khao soi",
+      "aliases": [],
+      "source": "https://guide.michelin.com/th/en/article/features/10-northern-thai-dishes-you-should-know",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kuy teav",
+      "aliases": [
+        "Kuyteav"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kuyteav",
+      "tier": "schooler",
+      "aliasSources": {
+        "Kuyteav": "https://en.wikipedia.org/wiki/Kuyteav"
+      }
+    },
+    {
+      "text": "Bak kut teh",
+      "aliases": [
+        "Bah kut teh"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bak_kut_teh",
+      "tier": "schooler",
+      "aliasSources": {
+        "Bah kut teh": "https://en.wikipedia.org/wiki/Bak_kut_teh"
+      }
+    },
+    {
+      "text": "Taiwanese beef noodle soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beef_noodle_soup",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lanzhou beef noodle soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lanzhou_beef_noodles",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buddha jumps over the wall",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall",
+      "tier": "schooler"
+    },
+    {
+      "text": "Janchi guksu",
+      "aliases": [
+        "Banquet noodles"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Janchi-guksu",
+      "tier": "schooler",
+      "aliasSources": {
+        "Banquet noodles": "https://en.wikipedia.org/wiki/Janchi-guksu"
+      }
+    },
+    {
+      "text": "Thukpa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Thukpa",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mulligatawny",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mulligatawny",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rasam",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rasam_(dish)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Harira",
+      "aliases": [],
+      "source": "https://www.visitmorocco.com/en/travel-info/food-drinks",
+      "tier": "schooler"
+    },
+    {
+      "text": "Samgyetang",
+      "aliases": [
+        "Samgye-tang",
+        "Ginseng chicken soup"
+      ],
+      "source": "https://folkency.nfm.go.kr/en/topic/detail/12025",
+      "tier": "rare",
+      "aliasSources": {
+        "Samgye-tang": "https://www.korea.net/koreanet/fileDownload?fileUrl=pdfdata%2F2016%2F01%2F2015K-Food_en_0112.pdf#page=126",
+        "Ginseng chicken soup": "https://folkency.nfm.go.kr/en/topic/detail/4128"
+      }
+    },
+    {
+      "text": "Chorba frik",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/chorba-frik",
+      "tier": "rare"
+    },
+    {
+      "text": "Lablabi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lablabi",
+      "tier": "rare"
+    },
+    {
+      "text": "Molokhia soup",
+      "aliases": [],
+      "source": "https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf#page=68",
+      "tier": "rare"
+    },
+    {
+      "text": "Egusi soup",
+      "aliases": [],
+      "source": "https://artsandculture.google.com/story/egusi-soup-a-royal-feast-for-any-day-pan-atlantic-university/tAWBrAh20V5KJQ?hl=en",
+      "tier": "rare"
+    },
+    {
+      "text": "Ghanaian light soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Light_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "West African pepper soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Peppersoup",
+      "tier": "rare"
+    },
+    {
+      "text": "Banga soup",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/banga-soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Ogbono soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ogbono_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Ofe nsala",
+      "aliases": [
+        "Nsala soup"
+      ],
+      "source": "https://www.allnigerianrecipes.com/soups/ofe-nsala/",
+      "tier": "rare",
+      "aliasSources": {
+        "Nsala soup": "https://www.allnigerianrecipes.com/soups/ofe-nsala/"
+      }
+    },
+    {
+      "text": "Ewedu soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ewedu_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Kırmızı mercimek çorbası",
+      "aliases": [
+        "Turkish red lentil soup"
+      ],
+      "source": "https://ekitap.ktb.gov.tr/TR-79875/kirmizi-mercimek-corbasi.html",
+      "tier": "rare",
+      "aliasSources": {
+        "Turkish red lentil soup": "https://www.sbs.com.au/food/the-cook-up-with-adam-liaw/recipe/turkish-lentil-soup/qf72856vn"
+      }
+    },
+    {
+      "text": "Ezogelin çorbası",
+      "aliases": [
+        "Ezogelin soup",
+        "Ezo gelin soup"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ezogelin_soup",
+      "tier": "rare",
+      "aliasSources": {
+        "Ezogelin soup": "https://en.wikipedia.org/wiki/Ezogelin_soup",
+        "Ezo gelin soup": "https://en.wikipedia.org/wiki/Ezogelin_soup"
+      }
+    },
+    {
+      "text": "Yayla çorbası",
+      "aliases": [
+        "Yayla corbasi"
+      ],
+      "source": "https://www.ktb.gov.tr/EN-99046/yogurt-soup.html",
+      "tier": "rare",
+      "aliasSources": {
+        "Yayla corbasi": "https://en.wikipedia.org/wiki/Yayla_%C3%A7orbas%C4%B1"
+      }
+    },
+    {
+      "text": "Ash reshteh",
+      "aliases": [
+        "Aush reshteh",
+        "Ash-e reshteh"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aush_reshteh",
+      "tier": "rare",
+      "aliasSources": {
+        "Aush reshteh": "https://en.wikipedia.org/wiki/Aush_reshteh",
+        "Ash-e reshteh": "https://en.wikipedia.org/wiki/Aush_reshteh"
+      }
+    },
+    {
+      "text": "Ash-e doogh",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ash-e_doogh",
+      "tier": "rare"
+    },
+    {
+      "text": "Dovga",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dovga",
+      "tier": "rare"
+    },
+    {
+      "text": "Mastava",
+      "aliases": [
+        "Mastoba"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mastava",
+      "tier": "rare",
+      "aliasSources": {
+        "Mastoba": "https://en.wikipedia.org/wiki/Mastava"
+      }
+    },
+    {
+      "text": "Kharcho",
+      "aliases": [
+        "Harcho"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kharcho",
+      "tier": "rare",
+      "aliasSources": {
+        "Harcho": "https://en.wikipedia.org/wiki/Kharcho"
+      }
+    },
+    {
+      "text": "Okroshka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Okroshka",
+      "tier": "rare"
+    },
+    {
+      "text": "Shchi",
+      "aliases": [
+        "Šči"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Shchi",
+      "tier": "rare",
+      "aliasSources": {
+        "Šči": "https://en.wikipedia.org/wiki/Shchi"
+      }
+    },
+    {
+      "text": "Rassolnik",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rassolnik",
+      "tier": "rare"
+    },
+    {
+      "text": "Solyanka",
+      "aliases": [
+        "Selyanka"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Solyanka",
+      "tier": "rare",
+      "aliasSources": {
+        "Selyanka": "https://en.wikipedia.org/wiki/Solyanka"
+      }
+    },
+    {
+      "text": "Ukha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ukha",
+      "tier": "rare"
+    },
+    {
+      "text": "Krupnik",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Krupnik_(soup)",
+      "tier": "rare"
+    },
+    {
+      "text": "Żurek",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sour_cereal_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Zupa ogórkowa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pickle_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Rosół",
+      "aliases": [
+        "Rosol"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ros%C3%B3%C5%82",
+      "tier": "rare",
+      "aliasSources": {
+        "Rosol": "https://whereismyspoon.co/basic-homemade-chicken-and-vegetable-soup-recipe/"
+      }
+    },
+    {
+      "text": "Šaltibarščiai",
+      "aliases": [
+        "Lithuanian cold beet soup"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cold_beet_soup",
+      "tier": "rare",
+      "aliasSources": {
+        "Lithuanian cold beet soup": "https://en.wikipedia.org/wiki/Cold_beet_soup"
+      }
+    },
+    {
+      "text": "Kulajda",
+      "aliases": [],
+      "source": "https://www.visitczechia.com/en-us/news/2021/07/n-14-tips-on-hotel-stays-wonderful-cuisine",
+      "tier": "rare"
+    },
+    {
+      "text": "Halászlé",
+      "aliases": [],
+      "source": "https://visithungary.com/de/zeitschrift/ganz-einfach-fahrradrouten-jenseits-der-theiss.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Ciorbă de burtă",
+      "aliases": [],
+      "source": "https://festivalenescu.ro/en/welcome-where-to-eat",
+      "tier": "rare"
+    },
+    {
+      "text": "Ciorbă de perișoare",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ciorb%C4%83_de_peri%C8%99oare",
+      "tier": "rare"
+    },
+    {
+      "text": "Bulgarian tarator",
+      "aliases": [],
+      "source": "https://visitbulgaria.com/recipe/tarator-bulgarian-cold-cucumber-soup/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bob chorba",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/bob-chorba",
+      "tier": "rare"
+    },
+    {
+      "text": "Avgolemono soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Avgolemono",
+      "tier": "rare"
+    },
+    {
+      "text": "Fasolada",
+      "aliases": [
+        "Fasoulada"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fasolada",
+      "tier": "rare",
+      "aliasSources": {
+        "Fasoulada": "https://en.wikipedia.org/wiki/Fasolada"
+      }
+    },
+    {
+      "text": "Magiritsa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Magiritsa",
+      "tier": "rare"
+    },
+    {
+      "text": "Ribollita",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ribollita",
+      "tier": "rare"
+    },
+    {
+      "text": "Pappa al pomodoro",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pappa_al_pomodoro",
+      "tier": "rare"
+    },
+    {
+      "text": "Stracciatella soup",
+      "aliases": [
+        "Stracciatella alla romana"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Stracciatella_(soup)",
+      "tier": "rare",
+      "aliasSources": {
+        "Stracciatella alla romana": "https://en.wikipedia.org/wiki/Stracciatella_(soup)"
+      }
+    },
+    {
+      "text": "Pasta e fagioli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pasta_e_fagioli",
+      "tier": "rare"
+    },
+    {
+      "text": "Acquacotta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Acquacotta",
+      "tier": "rare"
+    },
+    {
+      "text": "New Zealand seafood chowder",
+      "aliases": [],
+      "source": "https://www.newworld.co.nz/recipes/soup/creamy-seafood-chowder",
+      "tier": "rare"
+    },
+    {
+      "text": "Lohikeitto",
+      "aliases": [
+        "Finnish salmon soup"
+      ],
+      "source": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/",
+      "tier": "rare",
+      "aliasSources": {
+        "Finnish salmon soup": "https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/"
+      }
+    },
+    {
+      "text": "Cullen skink",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cullen_skink",
+      "tier": "rare"
+    },
+    {
+      "text": "Cock-a-leekie",
+      "aliases": [
+        "Cock-a-leekie soup"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cock-a-leekie",
+      "tier": "rare",
+      "aliasSources": {
+        "Cock-a-leekie soup": "https://en.wikipedia.org/wiki/Cock-a-leekie"
+      }
+    },
+    {
+      "text": "Scotch broth",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Scotch_broth",
+      "tier": "rare"
+    },
+    {
+      "text": "Soup joumou",
+      "aliases": [
+        "Soupe joumou",
+        "Joumou soup",
+        "Giraumon soup"
+      ],
+      "source": "https://ich.unesco.org/en/RL/joumou-soup-01853",
+      "tier": "rare",
+      "aliasSources": {
+        "Soupe joumou": "https://ich.unesco.org/fr/decisions/16.COM/19?dec=decisions&ref_decision=16.COM",
+        "Joumou soup": "https://ich.unesco.org/en/RL/joumou-soup-01853",
+        "Giraumon soup": "https://ich.unesco.org/en/RL/joumou-soup-01853"
+      }
+    },
+    {
+      "text": "She-crab soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/She-crab_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Maryland crab soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maryland_crab_soup",
+      "tier": "rare"
+    },
+    {
+      "text": "Senate bean soup",
+      "aliases": [],
+      "source": "https://www.senate.gov/about/traditions-symbols/senate-bean-soup.htm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fanesca",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fanesca",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cold cherry soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sour_cherry_soup",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tortellini in brodo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tortellini",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Khao piak sen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Khao_piak_sen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Khao poon",
+      "aliases": [
+        "Kapoon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Khao_poon",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Kapoon": "https://en.wikipedia.org/wiki/Khao_poon"
+      }
+    },
+    {
+      "text": "Aguadito de pollo",
+      "aliases": [
+        "Aguadito"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aguadito_de_pollo",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Aguadito": "https://en.wikipedia.org/wiki/Aguadito_de_pollo"
+      }
+    },
+    {
+      "text": "Parihuela",
+      "aliases": [],
+      "source": "https://www.peru.travel/gastronomy/en/peruvian-cuisine/cuisine-of-lima.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sopa de maní",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/sopa-de-mani",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Caldo de bolas de verde",
+      "aliases": [],
+      "source": "https://www.laylita.com/recipes/caldo-de-bolas-de-verde/comment-page-2/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coto Makassar",
+      "aliases": [
+        "Coto Mangkasara"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Coto_makassar",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Coto Mangkasara": "https://en.wikipedia.org/wiki/Coto_makassar"
+      }
+    },
+    {
+      "text": "Sop saudara",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sop_saudara",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sup kambing",
+      "aliases": [
+        "Sop kambing"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sup_kambing",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Sop kambing": "https://en.wikipedia.org/wiki/Sup_kambing"
+      }
+    },
+    {
+      "text": "Hủ tiếu nước",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/H%E1%BB%A7_ti%E1%BA%BFu",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Samlor kako",
+      "aliases": [
+        "Samlar kako"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Samlar_kako",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Samlar kako": "https://en.wikipedia.org/wiki/Samlar_kako"
+      }
+    },
+    {
+      "text": "Samlor machu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Samlor_machu",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Soto mie",
+      "aliases": [
+        "Soto mi",
+        "Soto mie Bogor"
+      ],
+      "source": "https://repositori.kemendikdasmen.go.id/25500/1/Buku%20Pedoman%20Resep%20Pangan%20Lokal%20Progas%202019.pdf#page=35",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Soto mi": "https://www.idntimes.com/food/recipe/resep-soto-mie-bogor-yang-kuah-pedasnya-bikin-ketagihan-01-b23q4-bq8vpd",
+        "Soto mie Bogor": "https://repositori.kemendikdasmen.go.id/25500/1/Buku%20Pedoman%20Resep%20Pangan%20Lokal%20Progas%202019.pdf#page=35"
+      }
+    },
+    {
+      "text": "Mee soto",
+      "aliases": [],
+      "source": "https://www.channelnewsasia.com/lifestyle/dining/best-local-food-singapore-mee-soto-ang-mo-kio-1975771",
+      "tier": "deepcut"
+    },
+    {
+      "text": "West Lake beef soup",
+      "aliases": [],
+      "source": "https://omnivorescookbook.com/west-lake-beef-soup/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lotus root and pork rib soup",
+      "aliases": [],
+      "source": "https://thewoksoflife.com/lotus-root-pork-soup/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kongnamulguk",
+      "aliases": [
+        "Kongnamu-guk"
+      ],
+      "source": "https://www.maangchi.com/recipe/an-maeun-kongnamulguk",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Kongnamu-guk": "https://www.maangchi.com/recipe/an-maeun-kongnamulguk"
+      }
+    },
+    {
+      "text": "Kongnamul gukbap",
+      "aliases": [
+        "Soybean sprout soup with rice"
+      ],
+      "source": "https://www.maangchi.com/recipe/kongnamul-gukbap",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Soybean sprout soup with rice": "https://www.maangchi.com/recipe/kongnamul-gukbap"
+      }
+    },
+    {
+      "text": "Miyan kuka",
+      "aliases": [],
+      "source": "https://nigerianembassythehague.nl/wp-content/uploads/2023/11/Netherlands-Food-Cuisine-Culture-Final-print-version_compressed.pdf#page=34",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Miyan taushe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Miyan_taushe",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chikhirtma",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chikhirtma",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Czernina",
+      "aliases": [
+        "Czarnina",
+        "Czarna polewka"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czernina",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Czarnina": "https://en.wikipedia.org/wiki/Czernina",
+        "Czarna polewka": "https://en.wikipedia.org/wiki/Czernina"
+      }
+    },
+    {
+      "text": "Brown Windsor soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Windsor_soup",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grießnockerlsuppe",
+      "aliases": [
+        "Griessnockerlsuppe"
+      ],
+      "source": "https://www.tasteatlas.com/griessnockerlsuppe",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Griessnockerlsuppe": "https://www.austria.info/sv/recept/griessnockerlsuppe/"
+      }
+    },
+    {
+      "text": "Chorba beïda",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/chorba-beida",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Honduran sopa de caracol",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/sopa-de-caracol",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tom chuet",
+      "aliases": [],
+      "source": "https://www.tasteatlas.com/tom-chuet",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jamaican red pea soup",
+      "aliases": [],
+      "source": "https://www.saveur.com/article/Recipes/Red-Pea-Soup/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nettle soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nettle_soup",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Knoephla soup",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Knoephla",
+      "tier": "krillion"
+    },
+    {
+      "text": "Bouyon bred",
+      "aliases": [],
+      "source": "https://ich.unesco.org/doc/src/30634-EN.pdf#page=215",
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,6 +1,378 @@
 {
-  "prompt": "Name a castle.",
+  "prompt": "Name a site listed as a castle or castle motte in Cadw’s guardianship register on December 28, 2026. Add the location when names are similar.",
   "pack": "geography",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Caernarfon Castle",
+      "aliases": [
+        "Castell Caernarfon",
+        "Caernarfon"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-caernarfon",
+      "tier": "plankton"
+    },
+    {
+      "text": "Castell Conwy (Conwy)",
+      "aliases": [
+        "Conwy Castle, Conwy",
+        "Conwy Castle, North Wales",
+        "Conwy",
+        "Conway Castle"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-conwy",
+      "tier": "plankton"
+    },
+    {
+      "text": "Caerphilly Castle",
+      "aliases": [
+        "Castell Caerffili",
+        "Caerphilly"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Harlech Castle",
+      "aliases": [
+        "Castell Harlech",
+        "Harlech"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-harlech",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Beaumaris Castle",
+      "aliases": [
+        "Castell Biwmares",
+        "Beaumaris"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Castell Coch (Tongwynlais)",
+      "aliases": [
+        "Red Castle, Tongwynlais",
+        "Castell Coch, Cardiff"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-coch",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chepstow Castle",
+      "aliases": [
+        "Castell Cas-gwent",
+        "Chepstow"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/chepstow-castle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Raglan Castle",
+      "aliases": [
+        "Castell Rhaglan",
+        "Raglan"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/raglan-castle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flint Castle",
+      "aliases": [
+        "Castell y Fflint"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/flint-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carreg Cennen Castle",
+      "aliases": [
+        "Castell Carreg Cennen"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-carreg-cennen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Criccieth Castle",
+      "aliases": [
+        "Castell Cricieth",
+        "Castell Criccieth"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-cricieth",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kidwelly Castle",
+      "aliases": [
+        "Castell Cydweli"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/kidwelly-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dolbadarn Castle",
+      "aliases": [
+        "Castell Dolbadarn"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhuddlan Castle",
+      "aliases": [
+        "Castell Rhuddlan"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-rhuddlan",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dinefwr Castle",
+      "aliases": [
+        "Castell Dinefwr"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dinefwr",
+      "tier": "schooler"
+    },
+    {
+      "text": "Swansea Castle",
+      "aliases": [
+        "Castell Abertawe"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/swansea-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Laugharne Castle",
+      "aliases": [
+        "Castell Talacharn"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/laugharne-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Denbigh Castle",
+      "aliases": [
+        "Castell Dinbych"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/denbigh-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Montgomery Castle",
+      "aliases": [
+        "Castell Trefaldwyn"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/montgomery-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ogmore Castle",
+      "aliases": [
+        "Castell Ogwr, Vale of Glamorgan"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/ogmore-castle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dolwyddelan Castle",
+      "aliases": [
+        "Castell Dolwyddelan"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dolwyddelan",
+      "tier": "rare"
+    },
+    {
+      "text": "Castell y Bere",
+      "aliases": [],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-y-bere",
+      "tier": "rare"
+    },
+    {
+      "text": "Cilgerran Castle",
+      "aliases": [
+        "Castell Cilgerran"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-cilgerran",
+      "tier": "rare"
+    },
+    {
+      "text": "White Castle",
+      "aliases": [
+        "Y Castell Gwyn, Monmouthshire"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/white-castle",
+      "tier": "rare"
+    },
+    {
+      "text": "Monmouth Castle",
+      "aliases": [
+        "Castell Trefynwy"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/monmouth-castle",
+      "tier": "rare"
+    },
+    {
+      "text": "Tretower Castle",
+      "aliases": [
+        "Tretower Court and Castle",
+        "Llys a Chastell Tretŵr",
+        "Castell Tretŵr"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/tretower-court-and-castle",
+      "tier": "rare"
+    },
+    {
+      "text": "Caergwrle Castle",
+      "aliases": [
+        "Castell Caergwrle"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-caergwrle",
+      "tier": "rare"
+    },
+    {
+      "text": "Oxwich Castle",
+      "aliases": [
+        "Castell Oxwich"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-oxwich",
+      "tier": "rare"
+    },
+    {
+      "text": "Coity Castle (Bridgend)",
+      "aliases": [
+        "Castell Coety, Bridgend",
+        "Coity Castle",
+        "Coity"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-coety",
+      "tier": "rare"
+    },
+    {
+      "text": "Newport Castle (River Usk)",
+      "aliases": [
+        "Castell Casnewydd",
+        "Newport Castle, Monmouthshire"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/newport-castle",
+      "tier": "rare"
+    },
+    {
+      "text": "Weobley Castle (Gower)",
+      "aliases": [
+        "Castell Weble"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/weobley-castle",
+      "tier": "rare"
+    },
+    {
+      "text": "Dolforwyn Castle",
+      "aliases": [
+        "Castell Dolforwyn"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dolforwyn",
+      "tier": "rare"
+    },
+    {
+      "text": "Dryslwyn Castle",
+      "aliases": [
+        "Castell Dryslwyn"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn",
+      "tier": "rare"
+    },
+    {
+      "text": "Llansteffan Castle",
+      "aliases": [
+        "Castell Llansteffan"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-llansteffan",
+      "tier": "rare"
+    },
+    {
+      "text": "Ewloe Castle",
+      "aliases": [
+        "Castell Ewloe"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-ewloe",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bronllys Castle",
+      "aliases": [
+        "Castell Bronllys"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-bronllys",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grosmont Castle",
+      "aliases": [
+        "Castell y Grysmwnt"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/grosmont-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Skenfrith Castle",
+      "aliases": [
+        "Castell Ynysgynwraidd"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/skenfrith-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Llawhaden Castle",
+      "aliases": [
+        "Castell Llanhuadain"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/llawhaden-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Loughor Castle",
+      "aliases": [
+        "Castell Casllwchwr"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/loughor-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Newcastle Castle (Bridgend)",
+      "aliases": [
+        "Y Castell Newydd"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/newcastle-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Llanblethian Castle",
+      "aliases": [
+        "Castell Llanfleiddan",
+        "St Quintin's Castle"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/llanblethian-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wiston Castle (Pembrokeshire)",
+      "aliases": [
+        "Castell Cas-wis"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/wiston-castle",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Twtil, Castle Motte",
+      "aliases": [
+        "Mwnt y Castell, Twtil",
+        "Twthill, Castle Motte"
+      ],
+      "source": "https://cadw.gov.wales/visit/places-to-visit/twtil-castle-motte",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Cadw’s 44 guardianship sites recorded as Castle or Motte & Bailey on December 28, 2026. Each scheduled monument identity counts once.",
+  "totalDistinct": 44,
+  "limitedScopeAtLimit": true
 }

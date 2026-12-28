@@ -1,7 +1,967 @@
 {
   "prompt": "Name a vampire movie.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Representative coverage of released fictional features through December 28, 2026 in which a vampire or a closely related creature identified as a vampire drives the plot. Animation and standalone features made for streaming or television count if they run over 40 minutes. Selected shared titles accept a year, language, director, or lead actor. Examples include Nosferatu (2024), Underworld (2003), Dracula (1931 Spanish), Dracula (Dan Curtis), Salem’s Lot (Lewis Pullman), and The Little Vampire (Uli Edel).",
+  "totalDistinct": 145,
+  "answers": [
+    {
+      "text": "Twilight (2008)",
+      "aliases": [
+        "Twilight (Catherine Hardwicke)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Twilight_(2008_film)",
+      "tier": "plankton"
+    },
+    {
+      "text": "Bram Stoker's Dracula (Francis Ford Coppola)",
+      "aliases": [
+        "Bram Stoker's Dracula (1992)"
+      ],
+      "source": "https://www.sonypictures.com/movies/bramstokersdracula",
+      "tier": "plankton"
+    },
+    {
+      "text": "Blade (Stephen Norrington)",
+      "aliases": [
+        "Blade (Wesley Snipes)"
+      ],
+      "source": "https://www.rottentomatoes.com/m/1083484-blade",
+      "tier": "plankton"
+    },
+    {
+      "text": "Interview with the Vampire",
+      "aliases": [
+        "Interview with the Vampire (1994)",
+        "Interview with the Vampire: The Vampire Chronicles"
+      ],
+      "source": "https://www.rottentomatoes.com/m/interview_with_the_vampire",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nosferatu (F. W. Murnau)",
+      "aliases": [
+        "Nosferatu (1922)",
+        "Nosferatu: Eine Symphonie des Grauens"
+      ],
+      "source": "https://www.bfi.org.uk/film/3d4cb177-731b-53ff-b7e3-41ef1bbd0c9d/nosferatu",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Lost Boys (Joel Schumacher)",
+      "aliases": [
+        "The Lost Boys (1987)"
+      ],
+      "source": "https://www.rottentomatoes.com/m/lost_boys",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sinners (Ryan Coogler)",
+      "aliases": [
+        "Ryan Coogler’s Sinners"
+      ],
+      "source": "https://apnews.com/article/410d755a95b5b2022c362aece9b7c07c",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dracula (Tod Browning)",
+      "aliases": [
+        "Dracula (Bela Lugosi)",
+        "Dracula (1931 English)"
+      ],
+      "source": "https://www.universalpicturesathome.com/movies/dracula-1931",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hotel Transylvania",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/hoteltransylvania4moviecollection",
+      "tier": "tooclever"
+    },
+    {
+      "text": "From Dusk Till Dawn",
+      "aliases": [],
+      "source": "https://www.rottentomatoes.com/m/from_dusk_till_dawn",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Underworld (Len Wiseman)",
+      "aliases": [
+        "Underworld (2003)"
+      ],
+      "source": "https://www.sonypictures.com/movies/underworld",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nosferatu (Robert Eggers)",
+      "aliases": [
+        "Nosferatu (2024)"
+      ],
+      "source": "https://www.focusfeatures.com/nosferatu",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Twilight Saga: New Moon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Twilight_Saga:_New_Moon",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Twilight Saga: Eclipse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Twilight_Saga:_Eclipse",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Van Helsing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Van_Helsing_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dracula Untold",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dracula_Untold",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blade II",
+      "aliases": [
+        "Blade 2"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Blade_II",
+      "tier": "tooclever"
+    },
+    {
+      "text": "What We Do in the Shadows",
+      "aliases": [
+        "What We Do in the Shadows (2014 film)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/What_We_Do_in_the_Shadows",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fright Night (Tom Holland)",
+      "aliases": [],
+      "source": "https://www.rottentomatoes.com/m/1007910-fright_night",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Let the Right One In",
+      "aliases": [
+        "Låt den rätte komma in"
+      ],
+      "source": "https://www.rottentomatoes.com/m/let_the_right_one_in",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dark Shadows",
+      "aliases": [],
+      "source": "https://watch.afi.com/movie/dark-shadows",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Salem's Lot (Gary Dauberman)",
+      "aliases": [
+        "Salem's Lot (Lewis Pullman)"
+      ],
+      "source": "https://www.hbomax.com/movie/b1aaea47-b2e8-4418-a181-91de7102d04f?clickref=1011lzJWBFxU",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Twilight Saga: Breaking Dawn – Part 1",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Twilight_Saga:_Breaking_Dawn_%E2%80%93_Part_1",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Twilight Saga: Breaking Dawn – Part 2",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Twilight_Saga:_Breaking_Dawn_%E2%80%93_Part_2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hotel Transylvania 2",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/hoteltransylvania4moviecollection",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hotel Transylvania 3: Summer Vacation",
+      "aliases": [
+        "Hotel Transylvania 3"
+      ],
+      "source": "https://www.sonypictures.com/movies/hoteltransylvania4moviecollection",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blade: Trinity",
+      "aliases": [
+        "Blade 3"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Blade:_Trinity",
+      "tier": "schooler"
+    },
+    {
+      "text": "Renfield",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Renfield_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Abigail (Radio Silence)",
+      "aliases": [
+        "Abigail (Matt Bettinelli-Olpin and Tyler Gillett)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Abigail_(2024_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Last Voyage of the Demeter",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Last_Voyage_of_the_Demeter",
+      "tier": "schooler"
+    },
+    {
+      "text": "30 Days of Night",
+      "aliases": [],
+      "source": "https://www.rottentomatoes.com/m/30_days_of_night",
+      "tier": "schooler"
+    },
+    {
+      "text": "Day Shift",
+      "aliases": [],
+      "source": "https://www.netflix.com/title/81186049",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buffy the Vampire Slayer",
+      "aliases": [
+        "Buffy the Vampire Slayer (Kristy Swanson)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Let Me In",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Let_Me_In_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queen of the Damned",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Queen_of_the_Damned_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "John Carpenter's Vampires",
+      "aliases": [
+        "Vampires (John Carpenter)"
+      ],
+      "source": "https://www.sonypictures.com/movies/johncarpentersvampires",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nosferatu the Vampyre",
+      "aliases": [
+        "Nosferatu: Phantom der Nacht",
+        "Nosferatu (1979)"
+      ],
+      "source": "https://www.bfi.org.uk/lists/10-great-vampire-films",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horror of Dracula",
+      "aliases": [
+        "Dracula (Terence Fisher)"
+      ],
+      "source": "https://www.bfi.org.uk/lists/10-great-vampire-films",
+      "tier": "schooler"
+    },
+    {
+      "text": "Abraham Lincoln: Vampire Hunter",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln:_Vampire_Hunter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Underworld: Evolution",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Underworld:_Evolution",
+      "tier": "schooler"
+    },
+    {
+      "text": "Underworld: Rise of the Lycans",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Underworld:_Rise_of_the_Lycans",
+      "tier": "schooler"
+    },
+    {
+      "text": "Underworld: Awakening",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Underworld:_Awakening",
+      "tier": "schooler"
+    },
+    {
+      "text": "Underworld: Blood Wars",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Underworld:_Blood_Wars",
+      "tier": "schooler"
+    },
+    {
+      "text": "Daybreakers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Daybreakers",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thirst (Park Chan-wook)",
+      "aliases": [
+        "Bakjwi"
+      ],
+      "source": "https://kinolorber.com/film/thirst",
+      "tier": "schooler"
+    },
+    {
+      "text": "Only Lovers Left Alive",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Only_Lovers_Left_Alive",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vampires vs. the Bronx",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampires_vs._the_Bronx",
+      "tier": "schooler"
+    },
+    {
+      "text": "Morbius",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Morbius_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zombies 4: Dawn of the Vampires",
+      "aliases": [],
+      "source": "https://www.disneyplus.com/browse/entity-5a6d8175-d20d-4587-9860-82f7c4cef1d7",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fright Night (Craig Gillespie)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fright_Night_(2011_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dracula: Dead and Loving It",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dracula:_Dead_and_Loving_It",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cirque du Freak: The Vampire’s Assistant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Vampire's_Assistant_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vampire Academy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampire_Academy_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Night Watch (Timur Bekmambetov)",
+      "aliases": [
+        "Nochnoy Dozor"
+      ],
+      "source": "https://www.bfi.org.uk/lists/my-favourite-modern-vampire-films",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Girl Walks Home Alone at Night",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/A_Girl_Walks_Home_Alone_at_Night",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blood Red Sky",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_Red_Sky",
+      "tier": "schooler"
+    },
+    {
+      "text": "Near Dark",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Near_Dark",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Little Vampire (Uli Edel)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Little_Vampire_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wes Craven Presents: Dracula 2000",
+      "aliases": [
+        "Dracula 2000 (Patrick Lussier)"
+      ],
+      "source": "https://www.miramax.com/movie/wes-craven-presents-dracula-2000/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lifeforce",
+      "aliases": [],
+      "source": "https://www.moma.org/calendar/events/9779",
+      "tier": "schooler"
+    },
+    {
+      "text": "Martin (George A. Romero)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/56832-MARTIN?cp=1&pos=1&sid=5477c17a-6a29-46e8-bd9a-e8aaf5baa909&sr=0.15950596",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dracula (John Badham)",
+      "aliases": [
+        "Dracula (Frank Langella)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dracula_(1979_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ganja & Hess",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/lists/10-great-vampire-films",
+      "tier": "schooler"
+    },
+    {
+      "text": "Daughters of Darkness",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Daughters_of_Darkness",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alucarda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Alucarda",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valerie and Her Week of Wonders",
+      "aliases": [
+        "Valerie a týden divů"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Valerie_and_Her_Week_of_Wonders_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shadow of the Vampire",
+      "aliases": [],
+      "source": "https://www.rottentomatoes.com/m/shadow_of_the_vampire",
+      "tier": "rare"
+    },
+    {
+      "text": "Dracula (Luc Besson)",
+      "aliases": [
+        "Dracula: A Love Tale"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dracula_(2025_French_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Hotel Transylvania: Transformania",
+      "aliases": [
+        "Hotel Transylvania 4"
+      ],
+      "source": "https://www.sonypictures.com/movies/hoteltransylvania4moviecollection",
+      "tier": "rare"
+    },
+    {
+      "text": "Blacula",
+      "aliases": [],
+      "source": "https://www.rottentomatoes.com/m/blacula",
+      "tier": "rare"
+    },
+    {
+      "text": "Dracula's Daughter",
+      "aliases": [],
+      "source": "https://www.universalpicturesathome.com/movies/draculas-daughter",
+      "tier": "rare"
+    },
+    {
+      "text": "The Monster Squad",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Monster_Squad",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampire Hunter D: Bloodlust",
+      "aliases": [],
+      "source": "https://www.rottentomatoes.com/m/vampire_hunter_d_bloodlust",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampire Hunter D",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampire_Hunter_D_(1985_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Byzantium",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Byzantium_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hunger",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hunger_(1983_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampyr (Carl Theodor Dreyer)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampyr",
+      "tier": "rare"
+    },
+    {
+      "text": "El vampiro",
+      "aliases": [
+        "The Vampire (Fernando Méndez)"
+      ],
+      "source": "https://conarte.org.mx/cineteca/el-vampiro/",
+      "tier": "rare"
+    },
+    {
+      "text": "Black Sunday",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Black_Sunday_(1960_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Santo vs. the Vampire Women",
+      "aliases": [
+        "Santo contra las mujeres vampiro"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Santo_vs._las_Mujeres_Vampiro",
+      "tier": "rare"
+    },
+    {
+      "text": "The Fearless Vampire Killers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Fearless_Vampire_Killers",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampire in Brooklyn",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampire_in_Brooklyn",
+      "tier": "rare"
+    },
+    {
+      "text": "Love at First Bite",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Love_at_First_Bite",
+      "tier": "rare"
+    },
+    {
+      "text": "Once Bitten",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Once_Bitten_(1985_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampire’s Kiss",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampire's_Kiss",
+      "tier": "rare"
+    },
+    {
+      "text": "Innocent Blood",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Innocent_Blood_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "My Best Friend Is a Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Best_Friend_Is_a_Vampire",
+      "tier": "rare"
+    },
+    {
+      "text": "The Addiction",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Addiction",
+      "tier": "rare"
+    },
+    {
+      "text": "The Twins Effect",
+      "aliases": [
+        "Vampire Effect"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Twins_Effect",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampires Suck",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampires_Suck",
+      "tier": "rare"
+    },
+    {
+      "text": "The Invitation (Jessica M. Thompson)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Invitation_(2022_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Moth Diaries",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Moth_Diaries_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Devil’s Plaything (Joseph W. Sarno)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Devil's_Plaything",
+      "tier": "rare"
+    },
+    {
+      "text": "Afflicted",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Afflicted_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Jakob's Wife",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jakob's_Wife",
+      "tier": "rare"
+    },
+    {
+      "text": "Humanist Vampire Seeking Consenting Suicidal Person",
+      "aliases": [
+        "Humanist Vampire Too Sensitive to Kill",
+        "Vampire humaniste cherche suicidaire consentant"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Humanist_Vampire_Seeking_Consenting_Suicidal_Person",
+      "tier": "rare"
+    },
+    {
+      "text": "Mr. Vampire",
+      "aliases": [],
+      "source": "https://www.filmarchive.gov.hk/en/web/hkfa/2026/andrew-lau-wai-keung/pe-event-2026-andrew-lau-wai-keung-fs-film02.html",
+      "tier": "rare"
+    },
+    {
+      "text": "El Conde (Pablo Larraín)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/El_Conde_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Frostbite",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Frostbite_(2006_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Bloodsuckers (Matthew Hastings)",
+      "aliases": [
+        "Vampire Wars: Battle for the Universe"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bloodsuckers_(2005_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kiss of the Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiss_of_the_Vampire_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampire Circus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampire_Circus",
+      "tier": "rare"
+    },
+    {
+      "text": "Captain Kronos – Vampire Hunter",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Captain_Kronos_%E2%80%93_Vampire_Hunter",
+      "tier": "rare"
+    },
+    {
+      "text": "Vampyros Lesbos",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampyros_Lesbos",
+      "tier": "rare"
+    },
+    {
+      "text": "Dracula II: Ascension",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dracula_II:_Ascension",
+      "tier": "rare"
+    },
+    {
+      "text": "Dracula III: Legacy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dracula_III:_Legacy",
+      "tier": "rare"
+    },
+    {
+      "text": "30 Days of Night: Dark Days",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/30daysofnightdarkdays",
+      "tier": "rare"
+    },
+    {
+      "text": "Count Dracula (Jesús Franco)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Count_Dracula_(1970_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Bram Stoker's Dracula (Dan Curtis)",
+      "aliases": [
+        "Bram Stoker's Dracula (1974)",
+        "Dan Curtis' Dracula",
+        "Dracula (Dan Curtis)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bram_Stoker%27s_Dracula_(1974_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Drácula (George Melford)",
+      "aliases": [
+        "Dracula (1931 Spanish)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dracula_(1931_Spanish-language_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Return of Dracula",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Return_of_Dracula",
+      "tier": "rare"
+    },
+    {
+      "text": "Blood for Dracula",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_for_Dracula",
+      "tier": "rare"
+    },
+    {
+      "text": "Blood and Roses",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_and_Roses",
+      "tier": "rare"
+    },
+    {
+      "text": "The Blood Spattered Bride",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Blood_Spattered_Bride",
+      "tier": "rare"
+    },
+    {
+      "text": "The Return of the Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Return_of_the_Vampire",
+      "tier": "rare"
+    },
+    {
+      "text": "I Vampiri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/I_Vampiri",
+      "tier": "rare"
+    },
+    {
+      "text": "The She-Butterfly",
+      "aliases": [
+        "Leptirica"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Leptirica",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Vampire Happening",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Vampire_Happening",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nadja",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nadja_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boys from County Hell",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Boys_from_County_Hell",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Thirst (Rod Hardy)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Thirst_(1979_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cave of the Living Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cave_of_the_Living_Dead",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Nude Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Nude_Vampire",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Shiver of the Vampires",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Shiver_of_the_Vampires",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Requiem for a Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Requiem_for_a_Vampire",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Velvet Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Velvet_Vampire",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grave of the Vampire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Grave_of_the_Vampire",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vampyres (José Ramón Larraz)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vampyres_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mary, Mary, Bloody Mary",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mary,_Mary,_Bloody_Mary",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sundown: The Vampire in Retreat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sundown:_The_Vampire_in_Retreat",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blood and Donuts",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_and_Donuts",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Night Flier",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Night_Flier_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Wisdom of Crocodiles",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crocodiles",
+      "tier": "deepcut"
+    },
+    {
+      "text": "We Are the Night",
+      "aliases": [
+        "Wir sind die Nacht"
+      ],
+      "source": "https://en.wikipedia.org/wiki/We_Are_the_Night_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kiss of the Damned",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiss_of_the_Damned",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bloodsucking Bastards",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bloodsucking_Bastards",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dracula Sir",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dracula_Sir",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blood Relatives",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_Relatives_(2022_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aswang",
+      "aliases": [],
+      "source": "https://philippinefilmarchive.ph/catalogue/aswang",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fright Night Part 2",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fright_Night_Part_2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scream Blacula Scream",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Scream_Blacula_Scream",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Little Vampire 3D",
+      "aliases": [
+        "The Little Vampire (Richard Claus and Karsten Kiilerich)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Little_Vampire_3D",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nosferatu (David Lee Fisher)",
+      "aliases": [
+        "Nosferatu (2023)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Nosferatu_(2023_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Vampire’s Coffin",
+      "aliases": [
+        "El ataúd del vampiro"
+      ],
+      "source": "https://www.powerhousefilms.co.uk/collections/frontpage/products/el-vampiro-two-bloodsucking-tales-from-mexico-le",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Drakula İstanbul'da",
+      "aliases": [
+        "Dracula in Istanbul"
+      ],
+      "source": "https://www.cinematheque.fr/film/dracula-a-istanbul-155977",
+      "tier": "krillion"
+    }
+  ]
 }

@@ -1,1 +1,950 @@
-{"prompt":"Name a rice dish.","pack":"food-brands","flare":"remake (0 ans)","answers":[],"limitedScopeAtLimit":true}
+{
+  "prompt": "Name a rice dish.",
+  "pack": "food",
+  "flare": "remake (0 ans)",
+  "scope": "Name a prepared dish in which cooked rice grains are a defining ingredient or an essential part of the named serving. Dishes made by pressing or pounding cooked rice count. Excludes plain rice, optional rice sides, drinks, and dishes that use rice only as flour, wrappers, or noodles.",
+  "answers": [
+    {
+      "text": "Sushi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sushi",
+      "tier": "plankton"
+    },
+    {
+      "text": "Fried rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fried_rice",
+      "tier": "plankton"
+    },
+    {
+      "text": "Biryani",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Biryani",
+      "tier": "plankton"
+    },
+    {
+      "text": "Paella",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Paella",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Risotto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Risotto",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rice pudding",
+      "aliases": [
+        "Arroz con leche"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rice_pudding",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Arroz con leche": "https://www.spain.info/es/receta/arroz-con-leche/"
+      }
+    },
+    {
+      "text": "Jambalaya",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jambalaya",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Congee",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Congee",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bibimbap",
+      "aliases": [
+        "Bi bim bap",
+        "Bi bim bop"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bibimbap",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Bi bim bap": "https://en.wikipedia.org/wiki/Bibimbap",
+        "Bi bim bop": "https://en.wikipedia.org/wiki/Bibimbap"
+      }
+    },
+    {
+      "text": "Rice and beans",
+      "aliases": [
+        "Beans and rice"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rice_and_beans",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Beans and rice": "https://en.wikipedia.org/wiki/Rice_and_beans"
+      }
+    },
+    {
+      "text": "Jollof rice",
+      "aliases": [
+        "Jollof"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Jollof_rice",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Jollof": "https://en.wikipedia.org/wiki/Jollof_rice"
+      }
+    },
+    {
+      "text": "Mochi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mochi",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nigiri sushi",
+      "aliases": [
+        "Nigiri",
+        "Nigiri-zushi"
+      ],
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1121/index.html",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Nigiri": "https://www.japan.travel/en/guide/sushi-in-japan/",
+        "Nigiri-zushi": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1121/index.html"
+      }
+    },
+    {
+      "text": "Onigiri",
+      "aliases": [
+        "Omusubi",
+        "Nigirimeshi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Onigiri",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Omusubi": "https://en.wikipedia.org/wiki/Onigiri",
+        "Nigirimeshi": "https://en.wikipedia.org/wiki/Onigiri"
+      }
+    },
+    {
+      "text": "Nasi goreng (Indonesian fried rice)",
+      "aliases": [
+        "Indonesian fried rice",
+        "Nassi goreng"
+      ],
+      "source": "https://www.indonesia.travel/au/en/travel-ideas/gastronomy/don-t-leave-indonesia-before-you-get-a-taste-of-these-12-favorite-local-foods",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Indonesian fried rice": "https://www.indonesia.travel/au/en/travel-ideas/gastronomy/don-t-leave-indonesia-before-you-get-a-taste-of-these-12-favorite-local-foods",
+        "Nassi goreng": "https://isuu00001library102stg.blob.core.windows.net/digital-objects/cookbooks/pdf/tx715-2-m53-d38x-1974.pdf#page=39"
+      }
+    },
+    {
+      "text": "Rice pilaf",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pilaf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mango sticky rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mango_sticky_rice",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Arroz con pollo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arroz_con_pollo",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hainanese chicken rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gimbap",
+      "aliases": [
+        "Kimbap"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gimbap",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Kimbap": "https://en.wikipedia.org/wiki/Gimbap"
+      }
+    },
+    {
+      "text": "Arancini",
+      "aliases": [
+        "Arancine"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Arancini",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Arancine": "https://en.wikipedia.org/wiki/Arancini"
+      }
+    },
+    {
+      "text": "Nasi lemak",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_lemak",
+      "tier": "schooler"
+    },
+    {
+      "text": "Omurice",
+      "aliases": [
+        "Omu-rice",
+        "Omu-raisu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Omurice",
+      "tier": "schooler",
+      "aliasSources": {
+        "Omu-rice": "https://en.wikipedia.org/wiki/Omurice",
+        "Omu-raisu": "https://en.wikipedia.org/wiki/Omurice"
+      }
+    },
+    {
+      "text": "Red beans and rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Red_beans_and_rice",
+      "tier": "schooler"
+    },
+    {
+      "text": "Donburi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Donburi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mexican rice",
+      "aliases": [
+        "Arroz a la mexicana",
+        "Arroz mexicano",
+        "Arroz rojo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mexican_rice",
+      "tier": "schooler",
+      "aliasSources": {
+        "Arroz a la mexicana": "https://en.wikipedia.org/wiki/Mexican_rice",
+        "Arroz mexicano": "https://en.wikipedia.org/wiki/Mexican_rice",
+        "Arroz rojo": "https://en.wikipedia.org/wiki/Mexican_rice"
+      }
+    },
+    {
+      "text": "Spam musubi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spam_musubi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koshari",
+      "aliases": [
+        "Koshary",
+        "Kushari"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Koshary",
+      "tier": "schooler",
+      "aliasSources": {
+        "Koshary": "https://en.wikipedia.org/wiki/Koshary",
+        "Kushari": "https://en.wikipedia.org/wiki/Koshary"
+      }
+    },
+    {
+      "text": "Loco moco",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Loco_moco",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zongzi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zongzi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oyakodon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Oyakodon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Katsudon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Katsudon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kimchi fried rice",
+      "aliases": [
+        "Kimchi-bokkeum-bap"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kimchi_fried_rice",
+      "tier": "schooler",
+      "aliasSources": {
+        "Kimchi-bokkeum-bap": "https://en.wikipedia.org/wiki/Kimchi_fried_rice"
+      }
+    },
+    {
+      "text": "Hoppin' John",
+      "aliases": [
+        "Carolina peas and rice"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hoppin%27_John",
+      "tier": "schooler",
+      "aliasSources": {
+        "Carolina peas and rice": "https://en.wikipedia.org/wiki/Hoppin%27_John"
+      }
+    },
+    {
+      "text": "Thai fried rice",
+      "aliases": [
+        "Khao phat"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Thai_fried_rice",
+      "tier": "schooler",
+      "aliasSources": {
+        "Khao phat": "https://en.wikipedia.org/wiki/Thai_fried_rice"
+      }
+    },
+    {
+      "text": "Japanese curry rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Japanese_curry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kabsa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kabsa",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khichdi",
+      "aliases": [
+        "Khichri"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Khichdi",
+      "tier": "schooler",
+      "aliasSources": {
+        "Khichri": "https://en.wikipedia.org/wiki/Khichdi"
+      }
+    },
+    {
+      "text": "Coconut rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coconut_rice",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dirty rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dirty_rice",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arroz con gandules",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arroz_con_gandules",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gallo pinto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gallo_pinto",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rice kheer",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kheer",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gyūdon",
+      "aliases": [
+        "Gyūmeshi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gy%C5%ABdon",
+      "tier": "schooler",
+      "aliasSources": {
+        "Gyūmeshi": "https://en.wikipedia.org/wiki/Gy%C5%ABdon"
+      }
+    },
+    {
+      "text": "Kabuli pulao",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kabuli_pulao",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kedgeree",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kedgeree",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ceebu jën",
+      "aliases": [
+        "Thieboudienne"
+      ],
+      "source": "https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748",
+      "tier": "schooler",
+      "aliasSources": {
+        "Thieboudienne": "https://en.wikipedia.org/wiki/Thieboudienne"
+      }
+    },
+    {
+      "text": "Nasi Padang",
+      "aliases": [],
+      "source": "https://guide.michelin.com/sg/en/article/features/ultimate-guide-to-nasi-padang",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maqluba",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maqluba",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arroz chaufa",
+      "aliases": [
+        "Chaufa"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Arroz_chaufa",
+      "tier": "schooler",
+      "aliasSources": {
+        "Chaufa": "https://en.wikipedia.org/wiki/Arroz_chaufa"
+      }
+    },
+    {
+      "text": "Arròs negre",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arr%C3%B2s_negre",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rice and peas",
+      "aliases": [
+        "Peas and rice"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rice_and_peas",
+      "tier": "schooler",
+      "aliasSources": {
+        "Peas and rice": "https://en.wikipedia.org/wiki/Rice_and_peas"
+      }
+    },
+    {
+      "text": "Waakye",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Waakye",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cơm tấm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/C%C6%A1m_t%E1%BA%A5m",
+      "tier": "rare"
+    },
+    {
+      "text": "Arroz caldo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arroz_caldo",
+      "tier": "rare"
+    },
+    {
+      "text": "Yangzhou fried rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yangzhou_fried_rice",
+      "tier": "rare"
+    },
+    {
+      "text": "Claypot rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Claypot_rice",
+      "tier": "rare"
+    },
+    {
+      "text": "Curd rice",
+      "aliases": [
+        "Yogurt rice"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Curd_rice",
+      "tier": "rare",
+      "aliasSources": {
+        "Yogurt rice": "https://en.wikipedia.org/wiki/Curd_rice"
+      }
+    },
+    {
+      "text": "Pongal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pongal_(dish)",
+      "tier": "rare"
+    },
+    {
+      "text": "Bánh chưng",
+      "aliases": [
+        "Chung cake"
+      ],
+      "source": "https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng",
+      "tier": "rare",
+      "aliasSources": {
+        "Chung cake": "https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng"
+      }
+    },
+    {
+      "text": "Khao kha mu",
+      "aliases": [
+        "Khao kha moo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Khao_kha_mu",
+      "tier": "rare",
+      "aliasSources": {
+        "Khao kha moo": "https://en.wikipedia.org/wiki/Khao_kha_mu"
+      }
+    },
+    {
+      "text": "Riz gras",
+      "aliases": [
+        "Riz au gras"
+      ],
+      "source": "https://www.tasteatlas.com/riz-gras",
+      "tier": "rare",
+      "aliasSources": {
+        "Riz au gras": "https://en.wikipedia.org/wiki/Riz_gras"
+      }
+    },
+    {
+      "text": "Suman",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Suman_(food)",
+      "tier": "rare"
+    },
+    {
+      "text": "Biko",
+      "aliases": [
+        "Sinukmani"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Biko_(food)",
+      "tier": "rare",
+      "aliasSources": {
+        "Sinukmani": "https://en.wikipedia.org/wiki/Biko_(food)"
+      }
+    },
+    {
+      "text": "Nasi kuning",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_kuning",
+      "tier": "rare"
+    },
+    {
+      "text": "Nasi kerabu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_kerabu",
+      "tier": "rare"
+    },
+    {
+      "text": "Tumpeng",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tumpeng",
+      "tier": "rare"
+    },
+    {
+      "text": "Ketupat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ketupat",
+      "tier": "rare"
+    },
+    {
+      "text": "Lontong",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lontong",
+      "tier": "rare"
+    },
+    {
+      "text": "Minced pork rice",
+      "aliases": [
+        "Lu rou fan",
+        "Lou-rou-fan"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Minced_pork_rice",
+      "tier": "rare",
+      "aliasSources": {
+        "Lu rou fan": "https://en.wikipedia.org/wiki/Minced_pork_rice",
+        "Lou-rou-fan": "https://en.wikipedia.org/wiki/Minced_pork_rice"
+      }
+    },
+    {
+      "text": "Tahchin",
+      "aliases": [
+        "Tahcheen"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tahchin",
+      "tier": "rare",
+      "aliasSources": {
+        "Tahcheen": "https://en.wikipedia.org/wiki/Tahchin"
+      }
+    },
+    {
+      "text": "Uzbek palov",
+      "aliases": [
+        "Uzbek plov"
+      ],
+      "source": "https://ich.unesco.org/en/RL/palov-culture-and-tradition-01166",
+      "tier": "rare",
+      "aliasSources": {
+        "Uzbek plov": "https://ich.unesco.org/doc/src/Signed%20periodic%20report%20-%20Periodic%20report-67225.pdf#page=112"
+      }
+    },
+    {
+      "text": "Sekihan",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1072/index.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Ochazuke",
+      "aliases": [
+        "Chazuke"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chazuke",
+      "tier": "rare",
+      "aliasSources": {
+        "Chazuke": "https://en.wikipedia.org/wiki/Chazuke"
+      }
+    },
+    {
+      "text": "Moros y cristianos",
+      "aliases": [
+        "Arroz moro"
+      ],
+      "source": "https://www.goya.com/en/recipes/moros-y-cristianos/",
+      "tier": "rare",
+      "aliasSources": {
+        "Arroz moro": "https://www.goya.com/en/recipes/moros-y-cristianos/"
+      }
+    },
+    {
+      "text": "Arroz a la cubana",
+      "aliases": [
+        "Arroz cubano"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Arroz_a_la_cubana",
+      "tier": "rare",
+      "aliasSources": {
+        "Arroz cubano": "https://en.wikipedia.org/wiki/Arroz_a_la_cubana"
+      }
+    },
+    {
+      "text": "Tacu tacu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tacu-tacu",
+      "tier": "rare"
+    },
+    {
+      "text": "Asopao de pollo",
+      "aliases": [],
+      "source": "https://www.goya.com/en/recipes/asopao-pollo/",
+      "tier": "rare"
+    },
+    {
+      "text": "Zarda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zarda_(food)",
+      "tier": "rare"
+    },
+    {
+      "text": "Pulihora",
+      "aliases": [
+        "Puliyodarai",
+        "Puliyogare"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pulihora",
+      "tier": "rare",
+      "aliasSources": {
+        "Puliyodarai": "https://en.wikipedia.org/wiki/Pulihora",
+        "Puliyogare": "https://en.wikipedia.org/wiki/Pulihora"
+      }
+    },
+    {
+      "text": "Bisi bele bath",
+      "aliases": [
+        "Bisi bele bhat",
+        "Bisi bele bhath"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+      "tier": "rare",
+      "aliasSources": {
+        "Bisi bele bhat": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+        "Bisi bele bhath": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat"
+      }
+    },
+    {
+      "text": "Chitranna",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chitranna",
+      "tier": "rare"
+    },
+    {
+      "text": "Xôi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/X%C3%B4i",
+      "tier": "rare"
+    },
+    {
+      "text": "Fan tuan",
+      "aliases": [],
+      "source": "https://shrinekitchen.com/fan-tuan/",
+      "tier": "rare"
+    },
+    {
+      "text": "Lo mai fan",
+      "aliases": [
+        "No mai fan"
+      ],
+      "source": "https://www.bonappetit.com/recipe/dutch-oven-no-mai-fan",
+      "tier": "rare",
+      "aliasSources": {
+        "No mai fan": "https://www.bonappetit.com/recipe/dutch-oven-no-mai-fan"
+      }
+    },
+    {
+      "text": "Lo mai gai",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lo_mai_gai",
+      "tier": "rare"
+    },
+    {
+      "text": "Sinangag",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sinangag",
+      "tier": "rare"
+    },
+    {
+      "text": "Nasi uduk",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_uduk",
+      "tier": "rare"
+    },
+    {
+      "text": "Takikomi gohan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Takikomi_gohan",
+      "tier": "rare"
+    },
+    {
+      "text": "Nasi bakar",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_bakar",
+      "tier": "rare"
+    },
+    {
+      "text": "Omo tuo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Omo_tuo",
+      "tier": "rare"
+    },
+    {
+      "text": "Charleston red rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Charleston_red_rice",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Diri djondjon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Diri_djondjon",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sholeh zard",
+      "aliases": [],
+      "source": "https://www.sbs.com.au/food/article/this-persian-saffron-rice-pudding-is-gold/a4wad0jqf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baghali polo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baghali_polo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sabzi polo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sabzi_polo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zereshk polo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zereshk_polo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Spanakorizo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spanakorizo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Poule au riz",
+      "aliases": [],
+      "source": "https://www.france.fr/en/article/jean-imbert-poule-au-riz/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vary amin'anana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Malagasy_cuisine",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Risi e bisi",
+      "aliases": [],
+      "source": "https://bur.regione.veneto.it/BurvServices/pubblica/burvGalleryDettaglio.aspx?id=1326",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Supplì",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Suppl%C3%AC",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arroz al horno",
+      "aliases": [],
+      "source": "https://www.comunitatvalenciana.com/es/turismo-gastronomico/recetas/arroz-al-horno",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Juane",
+      "aliases": [],
+      "source": "https://www.peru.travel/es/inspirate/juane-conoce-el-origen-del-plato-mas-representativo-del-oriente-peruano",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zōsui",
+      "aliases": [
+        "Ojiya"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zosui",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Ojiya": "https://en.wikipedia.org/wiki/Zosui"
+      }
+    },
+    {
+      "text": "Arròs a banda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arr%C3%B2s_a_banda",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nasi dagang (rice with fish curry)",
+      "aliases": [
+        "Nasi Dagan",
+        "Nasi dagang"
+      ],
+      "source": "https://www.malaysia.travel/explore/eat-like-a-local-your-insider-s-guide-to-terengganu-s-delicacies",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Nasi Dagan": "https://ozasiatraveller.com/destination/malaysia/kaula-terengganu-an-amazing-malaysian-destination/",
+        "Nasi dagang": "https://www.malaysia.travel/explore/eat-like-a-local-your-insider-s-guide-to-terengganu-s-delicacies"
+      }
+    },
+    {
+      "text": "Nasi liwet",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_liwet",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kiribath",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kiribath",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nasi ambeng",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nasi_ambeng",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arroz mamposteao",
+      "aliases": [],
+      "source": "https://www.foodnetwork.com/fnk/recipes/arroz-mamposteao-11289351",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arroz de lisa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arroz_de_lisa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arroz con costra",
+      "aliases": [],
+      "source": "https://www.spain.info/en/discover-spain/costa-blanca-rice/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chiayi turkey rice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chiayi_turkey_rice",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Geelrys",
+      "aliases": [],
+      "source": "https://www.yellowcook.co.za/wp-content/uploads/2024/06/Traditional-South-African-Cooking-PDFDrive-.pdf#page=192",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kongnamulbap",
+      "aliases": [
+        "Bean sprout rice"
+      ],
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=179077",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Bean sprout rice": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=179077"
+      }
+    },
+    {
+      "text": "Arroz a la tumbada",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arroz_a_la_tumbada",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nasi daging",
+      "source": "https://www.malaymail.com/news/eat-drink/2026/10/05/restoran-langgaq-in-desa-melawati-is-the-place-for-kedah-eats-like-nasi-daging-bihun-sup-daging-and-a-huge-cucur-udang/237713",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nasi kucing",
+      "source": "https://visitingjogja.jogjaprov.go.id/38154/nasi-kucing-nasi-favorit-penikmat-angkringan/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nasi udang",
+      "source": "https://budaya-indonesia.org/Nasi-Udang-Malinau",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vangi bath",
+      "aliases": [],
+      "source": "https://karnatakatourism.org/en/experiences/vangi-bath/",
+      "tier": "krillion"
+    },
+    {
+      "text": "Cơm hến",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/C%C6%A1m_h%E1%BA%BFn",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": false
+}

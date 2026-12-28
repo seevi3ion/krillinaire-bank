@@ -892,6 +892,38 @@
     "flare": "submitted by elirobmce14"
   },
   {
+    "file": "remake-classical-music-composer.json",
+    "prompt": "Name a classical composer in the Opus Journal catalog as of December 28, 2026. Use a distinguishing name or era for similar names.",
+    "pack": "music",
+    "totalDistinct": 227,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 34,
+      "schooler": 74,
+      "rare": 92,
+      "deepcut": 20,
+      "krillion": 2
+    },
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-musical-duo.json",
+    "prompt": "Name a musical duo.",
+    "pack": "music",
+    "totalDistinct": 224,
+    "tierCounts": {
+      "plankton": 4,
+      "tooclever": 31,
+      "schooler": 65,
+      "rare": 74,
+      "deepcut": 48,
+      "krillion": 2
+    },
+    "scope": "A dedicated two-person recording or live act with music released or professional concerts billed under its act name. A documented two-member period counts even if the lineup changed. Backing and touring musicians do not affect the count. Production duos count when they have an artist credit on their own release or are billed performers. One-off duet, guest, or behind-the-scenes credits do not count.",
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
     "prompt": "Name a player who reached a men's or women's Grand Slam singles final in the Open Era through 2026.",
     "pack": "sports",
@@ -1020,6 +1052,53 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-soup.json",
+    "prompt": "Name a soup.",
+    "pack": "food",
+    "totalDistinct": 160,
+    "tierCounts": {
+      "plankton": 4,
+      "tooclever": 25,
+      "schooler": 45,
+      "rare": 51,
+      "deepcut": 33,
+      "krillion": 2
+    },
+    "scope": "Name a prepared dish conventionally served as soup. Clear broths served as soups, chowders, bisques, chilled soups, and noodle soups count. Plain cooking stocks, stews, sauces, and brothless noodles are outside the scope. Optional toppings do not make a separate answer.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "auto-staged-name-a-vampire-movie.json",
+    "prompt": "Name a vampire movie.",
+    "pack": "cinema",
+    "totalDistinct": 145,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 19,
+      "schooler": 44,
+      "rare": 50,
+      "deepcut": 28,
+      "krillion": 1
+    },
+    "scope": "Representative coverage of released fictional features through December 28, 2026 in which a vampire or a closely related creature identified as a vampire drives the plot. Animation and standalone features made for streaming or television count if they run over 40 minutes. Selected shared titles accept a year, language, director, or lead actor. Examples include Nosferatu (2024), Underworld (2003), Dracula (1931 Spanish), Dracula (Dan Curtis), Salem’s Lot (Lewis Pullman), and The Little Vampire (Uli Edel)."
+  },
+  {
+    "file": "remake-sandwich.json",
+    "prompt": "Name a sandwich.",
+    "pack": "food",
+    "totalDistinct": 142,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 22,
+      "schooler": 40,
+      "rare": 47,
+      "deepcut": 28,
+      "krillion": 2
+    },
+    "scope": "Name a recognized sandwich with a filling between pieces of bread, in a split roll or bread pocket, or on bread in an open-faced preparation. Burgers and hot dogs served in buns count. Name the assembled dish. Tortilla wraps, filled pastries, and plain breads are outside the scope.",
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "auto-staged-name-a-disaster-movie.json",
     "prompt": "Name a disaster movie.",
     "pack": "cinema",
@@ -1035,6 +1114,36 @@
     "scope": "Released narrative movies in which an impending or unfolding large-scale disaster, the immediate survival effort, or both drive the main plot. Includes theatrical, streaming and standalone television films. Story categories include natural, transport, industrial, epidemic and existential disasters. Coverage is selective."
   },
   {
+    "file": "auto-staged-name-a-zombie-movie.json",
+    "prompt": "Name a zombie movie. If a title is shared or doesn’t score, try its full subtitle, year, or director.",
+    "pack": "cinema",
+    "totalDistinct": 130,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 15,
+      "schooler": 38,
+      "rare": 41,
+      "deepcut": 32,
+      "krillion": 1
+    },
+    "scope": "Representative coverage of released fictional features through December 28, 2026 in which zombies drive events in the film’s main story world. This includes reanimated dead, folklore zombies and zombie-like infected in established zombie films. Animation, comedy and feature-length television or streaming films count. For shared film titles use an identifying year, subtitle, actor or director. For example, enter [REC] (2007), REC 3, Diary of the Dead (2007), Day of the Dead (Steve Miner), or #Alive (2020 Korean film). For numbered sequels, try ordinary digits or a documented subtitle. For regional titles, try a credited director, as in Zombi 3 (Lucio Fulci)."
+  },
+  {
+    "file": "auto-staged-name-a-silent-film.json",
+    "prompt": "Name a silent film.",
+    "pack": "cinema",
+    "totalDistinct": 127,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 18,
+      "schooler": 38,
+      "rare": 43,
+      "deepcut": 25,
+      "krillion": 1
+    },
+    "scope": "Released silent shorts and features, including animation and documentaries. Mostly silent films with brief spoken sequences count, including transition-era releases such as The Iron Mask and later films made in silent-film style. Each film counts once. If a short title does not score, try its director or star, as in Speedy (Harold Lloyd) or Strike (Sergei Eisenstein)."
+  },
+  {
     "file": "auto-staged-name-a-heist-movie.json",
     "prompt": "Name a heist movie.",
     "pack": "cinema",
@@ -1048,6 +1157,37 @@
       "krillion": 1
     },
     "scope": "Released narrative movies built around a major planned theft or robbery, including the preparation, execution, or consequences of that central heist. Includes capers and other genre hybrids with a central heist. Coverage is selective across eras and film industries."
+  },
+  {
+    "file": "remake-rice-dish.json",
+    "prompt": "Name a rice dish.",
+    "pack": "food",
+    "totalDistinct": 122,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 18,
+      "schooler": 32,
+      "rare": 38,
+      "deepcut": 29,
+      "krillion": 2
+    },
+    "scope": "Name a prepared dish in which cooked rice grains are a defining ingredient or an essential part of the named serving. Dishes made by pressing or pounding cooked rice count. Excludes plain rice, optional rice sides, drinks, and dishes that use rice only as flour, wrappers, or noodles.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "v11-vetted-006-ball-sport.json",
+    "prompt": "Name an organized sport that uses a ball as its main object of play. Use the specific sport name if several sports share it.",
+    "pack": "sports",
+    "totalDistinct": 112,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 11,
+      "schooler": 33,
+      "rare": 39,
+      "deepcut": 25,
+      "krillion": 2
+    },
+    "scope": "Representative roster of organized competitive ball sports and separately named rules codes. Ball-based hockey codes, bat-and-ball games, cue sports, pin bowling and bowls count, including organized adaptive sports and documented historical codes. Pin-bowling forms share the bowling entry. Lawn bowls, bocce, boccia and pétanque are distinct sports. Puck, ring and shuttlecock games, exercise equipment, pure distance throws and judged apparatus routines fall outside this scope."
   },
   {
     "file": "v11-vetted-008-pasta.json",
@@ -1180,6 +1320,21 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "v11-vetted-025-batman-villain.json",
+    "prompt": "Name a villain from the original Batman: The Animated Series (1992–1995).",
+    "pack": "cinema",
+    "totalDistinct": 80,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 11,
+      "schooler": 23,
+      "rare": 26,
+      "deepcut": 16,
+      "krillion": 2
+    },
+    "scope": "Named villains and accomplices who knowingly take part in an on-screen criminal or hostile plot in the original 85 episodes, including the episodes aired as The Adventures of Batman & Robin. Use a distinguishing name when different characters share an identity label."
+  },
+  {
     "file": "krillion-io-2026-12-28-01.json",
     "prompt": "Name a country where bears live in the wild",
     "pack": "geography",
@@ -1281,6 +1436,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-castle.json",
+    "prompt": "Name a site listed as a castle or castle motte in Cadw’s guardianship register on December 28, 2026. Add the location when names are similar.",
+    "pack": "geography",
+    "totalDistinct": 44,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 14,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Cadw’s 44 guardianship sites recorded as Castle or Motte & Bailey on December 28, 2026. Each scheduled monument identity counts once.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-003-european-country.json",
     "prompt": "Name a sovereign country in the UN’s Europe region.",
     "pack": "geography",
@@ -1294,6 +1466,22 @@
       "krillion": 1
     },
     "scope": "The 43 United Nations member states and the Holy See (Vatican City) classified in Europe by UN M49.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-029-flower.json",
+    "prompt": "Name an official U.S. state flower or state floral emblem as of December 28, 2026. Use the designated name for a group.",
+    "pack": "science",
+    "totalDistinct": 44,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 15,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use a current official title of state flower or state floral emblem in one of the 50 states. When the designation names a group, give the group's designated name. A separately designated species or cultivar has its own answer. Identical designations shared by states count once. Separate state wildflower, cultivated flower, rose, tree and territorial titles are outside this roster.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1330,6 +1518,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-tree.json",
+    "prompt": "Name an official U.S. state tree as of December 28, 2026. Use the designated name for a group.",
+    "pack": "science",
+    "totalDistinct": 39,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 10,
+      "rare": 13,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use an operative official state-tree designation among the 50 U.S. states. A legally named group counts once at the level designated. A separately designated species or infraspecific taxon has its own answer. Each identical designation used by more than one state counts once. Separate tree-related emblem titles, individual historic specimens, the national tree and territorial designations do not qualify by themselves.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-painting-held-in-a-museum-collection.json",
     "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
     "pack": "words",
@@ -1344,6 +1549,22 @@
     },
     "scope": "The 36 paintings on the National Gallery, London’s official “Highlights from the collection” page on December 28, 2026. Each work counts once by gallery accession. Paintings on loan or temporarily off display count if they appear on that dated page.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-024-bird.json",
+    "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
+    "pack": "science",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 8,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the official state bird designation from one of the 50 states. Name the specific subspecies when a designation specifies one. A species also counts where a state designates it at species rank. Domestic breeds, unspecified groups and separate titles such as state game bird, state songbird or state raptor do not qualify. Repeated selections count once. Scientific names are accepted.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1429,6 +1650,22 @@
     },
     "scope": "Name the specific insect selected in a designation titled state insect or state bug in one of the 50 states. Separate titles such as state butterfly, state bee, state dragonfly and state agricultural insect do not qualify on their own. Designations that select only a broader group do not count. An insect selected by multiple states counts once. Scientific names are accepted.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-famous-street-or-avenue.json",
+    "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
+    "pack": "geography",
+    "totalDistinct": 12,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 1,
+      "schooler": 3,
+      "rare": 4,
+      "deepcut": 2,
+      "krillion": 1
+    },
+    "scope": "The twelve named avenues that join Place Charles de Gaulle (Place de l’Étoile) at street level. Use the official avenue name or its unambiguous short form.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1552,20 +1789,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-famous-street-or-avenue.json",
-    "prompt": "Name a famous street or avenue.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-game-boy-game.json",
     "prompt": "Name a Game Boy game.",
     "pack": "gaming",
@@ -1667,20 +1890,6 @@
     "file": "auto-staged-name-a-shrimp-or-prawn-species.json",
     "prompt": "Name a shrimp or prawn species.",
     "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-silent-film.json",
-    "prompt": "Name a silent film.",
-    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1821,34 +2030,6 @@
     "file": "auto-staged-name-a-ufc-or-mma-fighter.json",
     "prompt": "Name a UFC or MMA fighter.",
     "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-vampire-movie.json",
-    "prompt": "Name a vampire movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-zombie-movie.json",
-    "prompt": "Name a zombie movie.",
-    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2037,36 +2218,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-castle.json",
-    "prompt": "Name a castle.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-classical-music-composer.json",
-    "prompt": "Name a classical music composer.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-cyclist-who-competed-in-the-tour-de-france.json",
     "prompt": "Name a cyclist who competed in the Tour de France.",
     "pack": "geography",
@@ -2215,22 +2366,6 @@
       "krillion": 0
     },
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-musical-duo.json",
-    "prompt": "Name a musical duo.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
   },
   {
     "file": "remake-name-something-that-comes-in-pairs.json",
@@ -2384,22 +2519,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-rice-dish.json",
-    "prompt": "Name a rice dish.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "remake-rock-band.json",
     "prompt": "Name a rock band.",
     "pack": "music",
@@ -2445,22 +2564,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-sandwich.json",
-    "prompt": "Name a sandwich.",
-    "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "remake-soccer-club.json",
     "prompt": "Name a soccer club.",
     "pack": "sports",
@@ -2491,40 +2594,9 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-soup.json",
-    "prompt": "Name a soup.",
-    "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "remake-star-wars-character.json",
     "prompt": "Name a Star Wars character.",
     "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-tree.json",
-    "prompt": "Name a tree.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2641,48 +2713,6 @@
     }
   },
   {
-    "file": "v11-vetted-006-ball-sport.json",
-    "prompt": "Name a sport played with a ball.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-024-bird.json",
-    "prompt": "Name a bird.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-025-batman-villain.json",
-    "prompt": "Name a Batman villain.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "v11-vetted-027-cheese.json",
     "prompt": "Name a cheese.",
     "pack": "food-brands",
@@ -2700,20 +2730,6 @@
     "file": "v11-vetted-028-percussion-instrument.json",
     "prompt": "Name a percussion instrument.",
     "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-029-flower.json",
-    "prompt": "Name a flower.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

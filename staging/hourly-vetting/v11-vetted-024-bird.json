@@ -1,11 +1,251 @@
 {
   "id": "v11-vetted-024-bird",
-  "prompt": "Name a bird.",
+  "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
   "pack": "science",
   "themeId": "science",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
-  "limitedScopeAtLimit": false,
-  "answers": []
+  "limitedScopeAtLimit": true,
+  "scope": "Use the official state bird designation from one of the 50 states. Name the specific subspecies when a designation specifies one. A species also counts where a state designates it at species rank. Domestic breeds, unspecified groups and separate titles such as state game bird, state songbird or state raptor do not qualify. Repeated selections count once. Scientific names are accepted.",
+  "totalDistinct": 27,
+  "answers": [
+    {
+      "text": "Northern cardinal",
+      "aliases": [
+        "Cardinalis cardinalis",
+        "Cardinal",
+        "Kentucky cardinal"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Northern_Cardinal/overview",
+      "tier": "plankton"
+    },
+    {
+      "text": "Greater roadrunner",
+      "aliases": [
+        "Geococcyx californianus",
+        "Roadrunner",
+        "Chaparral bird"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Greater_Roadrunner/overview",
+      "tier": "tooclever"
+    },
+    {
+      "text": "American robin",
+      "aliases": [
+        "Turdus migratorius"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/American_Robin/overview",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Northern mockingbird (Mimus polyglottos)",
+      "aliases": [
+        "Mimus polyglottos",
+        "Mockingbird"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Northern_Mockingbird/overview",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Brown pelican",
+      "aliases": [
+        "Pelecanus occidentalis"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Brown_Pelican/overview",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Common loon",
+      "aliases": [
+        "Gavia immer",
+        "Great northern diver"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Common_Loon/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ring-necked pheasant",
+      "aliases": [
+        "Phasianus colchicus",
+        "Common pheasant",
+        "Ring-neck pheasant"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Ring-necked_Pheasant/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "Black-capped chickadee",
+      "aliases": [
+        "Poecile atricapillus",
+        "Parus atricapillus",
+        "Penthestes atricapillus"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Black-capped_Chickadee/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "Eastern bluebird (Sialia sialis)",
+      "aliases": [
+        "Sialia sialis"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Eastern_Bluebird/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baltimore oriole",
+      "aliases": [
+        "Icterus galbula"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Baltimore_Oriole/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "Northern flicker",
+      "aliases": [
+        "Colaptes auratus",
+        "Common flicker"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Northern_Flicker/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "California quail",
+      "aliases": [
+        "Callipepla californica",
+        "Valley quail",
+        "California valley quail",
+        "Lophortyx californica"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/California_Quail/overview",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nene",
+      "aliases": [
+        "Branta sandvicensis",
+        "Hawaiian goose"
+      ],
+      "source": "https://dlnr.hawaii.gov/wildlife/birds/nene/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Western meadowlark (Sturnella neglecta)",
+      "aliases": [
+        "Sturnella neglecta"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Western_Meadowlark/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Mountain bluebird",
+      "aliases": [
+        "Sialia currucoides"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Mountain_Bluebird/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Willow ptarmigan",
+      "aliases": [
+        "Lagopus lagopus",
+        "Willow grouse"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Willow_Ptarmigan/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Purple finch",
+      "aliases": [
+        "Haemorhous purpureus",
+        "Carpodacus purpureus"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Purple_Finch/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Carolina wren",
+      "aliases": [
+        "Thryothorus ludovicianus"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Carolina_Wren/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "California gull",
+      "aliases": [
+        "Larus californicus"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/California_Gull/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Brown thrasher",
+      "aliases": [
+        "Toxostoma rufum"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Brown_Thrasher/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Hermit thrush",
+      "aliases": [
+        "Catharus guttatus",
+        "Hylocichla guttata"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Hermit_Thrush/overview",
+      "tier": "rare"
+    },
+    {
+      "text": "Scissor-tailed flycatcher",
+      "aliases": [
+        "Tyrannus forficatus",
+        "Muscivora forficata"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Scissor-tailed_Flycatcher/overview",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coues' cactus wren",
+      "aliases": [
+        "Campylorhynchus brunneicapillus couesi",
+        "Heleodytes brunneicapillus couesi"
+      ],
+      "source": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=A7212A99526867FE&lang=EN",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Northern cardinal (cardinalis)",
+      "aliases": [
+        "Cardinalis cardinalis cardinalis",
+        "Richmondena cardinalis cardinalis"
+      ],
+      "source": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=A43B7332AC0B8EB4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lark bunting",
+      "aliases": [
+        "Calamospiza melanocorys"
+      ],
+      "source": "https://www.allaboutbirds.org/guide/Lark_Bunting/overview",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Eastern goldfinch",
+      "aliases": [
+        "Spinus tristis tristis"
+      ],
+      "source": "https://libguides.njstatelib.org/nj-symbols/bird",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Willow goldfinch",
+      "aliases": [
+        "Spinus tristis salicamans"
+      ],
+      "source": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=5170133BA49995A4",
+      "tier": "krillion"
+    }
+  ]
 }

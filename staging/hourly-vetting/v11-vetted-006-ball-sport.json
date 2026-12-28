@@ -1,11 +1,809 @@
 {
   "id": "v11-vetted-006-ball-sport",
-  "prompt": "Name a sport played with a ball.",
+  "prompt": "Name an organized sport that uses a ball as its main object of play. Use the specific sport name if several sports share it.",
   "pack": "sports",
   "themeId": "sports",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
   "limitedScopeAtLimit": false,
-  "answers": []
+  "answers": [
+    {
+      "text": "Association football",
+      "aliases": [
+        "Soccer"
+      ],
+      "source": "https://www.theifab.com/laws/latest/the-ball/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Basketball",
+      "aliases": [],
+      "source": "https://about.fiba.basketball/en/our-sport/official-basketball-rules",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cricket",
+      "aliases": [],
+      "source": "https://www.lords.org/mcc/about-the-laws-of-cricket",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tennis",
+      "aliases": [
+        "Lawn tennis",
+        "Professional tennis",
+        "Pro tennis"
+      ],
+      "source": "https://www.world.tennis/en/about-us/governance/rules-and-regulations/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Volleyball",
+      "aliases": [
+        "Indoor volleyball"
+      ],
+      "source": "https://www.fivb.com/volleyball/the-game/official-volleyball-rules/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Baseball",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baseball",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Golf",
+      "aliases": [],
+      "source": "https://www.randa.org/rog/the-rules-of-golf/rule-4",
+      "tier": "tooclever"
+    },
+    {
+      "text": "American football",
+      "aliases": [],
+      "source": "https://operations.nfl.com/the-rules/nfl-rulebook/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Table tennis",
+      "aliases": [
+        "Ping-pong"
+      ],
+      "source": "https://www.ittf.com/history/documents/historyoftabletennis/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bowling",
+      "aliases": [
+        "Ten-pin bowling",
+        "Tenpin bowling",
+        "Candlepin bowling",
+        "Duckpin bowling",
+        "Five-pin bowling",
+        "Nine-pin bowling",
+        "Fivepin bowling",
+        "Ninepin bowling"
+      ],
+      "source": "https://bowl.com/rules",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Field hockey",
+      "aliases": [],
+      "source": "https://www.fih.hockey/about-fih/official-documents/rules-of-hockey",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rugby union",
+      "aliases": [
+        "Rugby sevens",
+        "Rugby 7s",
+        "XRugby sevens"
+      ],
+      "source": "https://passport.world.rugby/laws-of-the-game/laws-by-number/2-ball/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Softball",
+      "aliases": [],
+      "source": "https://www.wbsc.org/en/organisation/what-we-do/softball",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Water polo",
+      "aliases": [],
+      "source": "https://www.worldaquatics.com/water-polo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Squash",
+      "aliases": [
+        "Squash rackets"
+      ],
+      "source": "https://worldsquashofficiating.com/rules-of-squash/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lacrosse",
+      "aliases": [
+        "Field lacrosse"
+      ],
+      "source": "https://worldlacrosse.sport/playing-rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rugby league",
+      "aliases": [],
+      "source": "https://www.intrl.sport/about/laws-of-the-game",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lawn bowls",
+      "aliases": [
+        "Lawn bowling"
+      ],
+      "source": "https://www.worldbowls.com/laws-of-the-sport/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Snooker",
+      "aliases": [],
+      "source": "https://wpbsa.com/rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pool",
+      "aliases": [
+        "Eight-ball",
+        "Nine-ball",
+        "Ten-ball"
+      ],
+      "source": "https://wpapool.com/rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Polo",
+      "aliases": [],
+      "source": "https://www.fippolo.com/rules-procedures",
+      "tier": "schooler"
+    },
+    {
+      "text": "Team handball",
+      "aliases": [
+        "Olympic handball"
+      ],
+      "source": "https://www.ihf.info/regulations-documents/361",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beach volleyball",
+      "aliases": [],
+      "source": "https://www.fivb.com/beach-volleyball/the-game/basic-rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pickleball",
+      "aliases": [],
+      "source": "https://usapickleball.org/rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dodgeball",
+      "aliases": [],
+      "source": "https://worlddodgeballfederation.com/rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Netball",
+      "aliases": [],
+      "source": "https://netball.sport/wp-content/uploads/2024/01/World-Netball-Rules-Book-2024.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Futsal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Futsal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Padel",
+      "aliases": [
+        "Padel tennis"
+      ],
+      "source": "https://www.padelfip.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pétanque",
+      "aliases": [],
+      "source": "https://www.theworldgames.org/sports/Boules_Sports-24",
+      "tier": "schooler"
+    },
+    {
+      "text": "Australian rules football",
+      "aliases": [
+        "Australian football",
+        "Aussie rules"
+      ],
+      "source": "https://www.afl.com.au/about-afl/laws-of-the-game",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gaelic football",
+      "aliases": [],
+      "source": "https://www.gaa.ie/the-gaa/games/our-games",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gaelic hurling",
+      "aliases": [
+        "Irish hurling",
+        "Iománaíocht"
+      ],
+      "source": "https://www.gaa.ie/the-gaa/games/our-games",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bocce",
+      "aliases": [],
+      "source": "https://www.specialolympics.org/what-we-do/sports/bocce",
+      "tier": "schooler"
+    },
+    {
+      "text": "Croquet",
+      "aliases": [],
+      "source": "https://worldcroquet.org/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beach soccer",
+      "aliases": [
+        "Beach football"
+      ],
+      "source": "https://beachsoccer.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Racquetball",
+      "aliases": [],
+      "source": "https://www.internationalracquetball.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flag football",
+      "aliases": [],
+      "source": "https://www.usafootball.com/flag",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wheelchair basketball",
+      "aliases": [],
+      "source": "https://www.paralympic.org/wheelchair-basketball",
+      "tier": "schooler"
+    },
+    {
+      "text": "Table soccer",
+      "aliases": [
+        "Foos-ball",
+        "Tablefootball"
+      ],
+      "source": "https://www.tablesoccer.org/rules/documents/Standard_Matchplay_Rules_2024.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kickball",
+      "aliases": [],
+      "source": "https://www.kickball.com/rules",
+      "tier": "schooler"
+    },
+    {
+      "text": "Floorball",
+      "aliases": [],
+      "source": "https://floorball.sport/rules-and-regulations/rules-of-the-game/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Canadian football",
+      "aliases": [],
+      "source": "https://static.cfl.ca/wp-content/uploads/2026_Rule-Book.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boccia",
+      "aliases": [],
+      "source": "https://www.paralympic.org/boccia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bandy",
+      "aliases": [],
+      "source": "https://www.worldbandy.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Box lacrosse",
+      "aliases": [
+        "Indoor lacrosse"
+      ],
+      "source": "https://worldlacrosse.sport/playing-rules/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miniature golf",
+      "aliases": [
+        "Mini golf"
+      ],
+      "source": "https://minigolfsport.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sepak takraw",
+      "aliases": [],
+      "source": "https://aims.sport/members/full-members/",
+      "tier": "rare"
+    },
+    {
+      "text": "Goalball",
+      "aliases": [],
+      "source": "https://ibsasport.org/goalball",
+      "tier": "rare"
+    },
+    {
+      "text": "Rounders",
+      "aliases": [],
+      "source": "https://www.gaa.ie/article/rounders",
+      "tier": "rare"
+    },
+    {
+      "text": "Camogie",
+      "aliases": [],
+      "source": "https://camogie.ie/wp-content/uploads/2024/09/Part-2-Official-Rules-30-09-24-A4-web.pdf#page=7",
+      "tier": "rare"
+    },
+    {
+      "text": "Wheelchair rugby",
+      "aliases": [
+        "Murderball"
+      ],
+      "source": "https://www.paralympic.org/feature/sport-week-welcome-wheelchair-rugby",
+      "tier": "rare"
+    },
+    {
+      "text": "Jai alai",
+      "aliases": [
+        "Cesta punta"
+      ],
+      "source": "https://www.fipv.net/",
+      "tier": "rare"
+    },
+    {
+      "text": "Beach handball",
+      "aliases": [],
+      "source": "https://www.ihf.info/regulations-documents/361",
+      "tier": "rare"
+    },
+    {
+      "text": "Blind football",
+      "aliases": [
+        "Blind soccer"
+      ],
+      "source": "https://ibsasport.org/football/rules-and-downloads",
+      "tier": "rare"
+    },
+    {
+      "text": "Indoor hockey",
+      "aliases": [
+        "Indoor field hockey"
+      ],
+      "source": "https://www.fih.hockey/about-fih/official-documents/rules-of-hockey",
+      "tier": "rare"
+    },
+    {
+      "text": "Ball hockey",
+      "aliases": [],
+      "source": "https://isbhf.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Gaelic handball",
+      "aliases": [
+        "Irish handball"
+      ],
+      "source": "https://www.gaahandball.ie/about/gaa-handball/the-sport-of-handball",
+      "tier": "rare"
+    },
+    {
+      "text": "Hardcourt bike polo",
+      "aliases": [],
+      "source": "https://www.nahardcourt.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Quad roller hockey",
+      "aliases": [
+        "Quad hockey",
+        "Rink roller hockey"
+      ],
+      "source": "https://indiaskate.com/wp-content/uploads/2018/11/Rules-Regulation-2019-Roller-Hockey-1.pdf#page=65",
+      "tier": "rare"
+    },
+    {
+      "text": "Sitting volleyball",
+      "aliases": [],
+      "source": "https://www.paralympic.org/sitting-volleyball",
+      "tier": "rare"
+    },
+    {
+      "text": "Canoe polo",
+      "aliases": [
+        "Kayak polo"
+      ],
+      "source": "https://www.canoeicf.com/disciplines/canoe-polo",
+      "tier": "rare"
+    },
+    {
+      "text": "Korfball",
+      "aliases": [],
+      "source": "https://korfball.sport/",
+      "tier": "rare"
+    },
+    {
+      "text": "Footgolf",
+      "aliases": [],
+      "source": "https://www.footgolf.sport/",
+      "tier": "rare"
+    },
+    {
+      "text": "English billiards",
+      "aliases": [],
+      "source": "https://world-billiards.com/wp-content/uploads/2014/02/official_rules.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Fistball",
+      "aliases": [
+        "Faustball"
+      ],
+      "source": "https://www.theworldgames.org/sports/Fistball-15",
+      "tier": "rare"
+    },
+    {
+      "text": "Carom billiards",
+      "aliases": [
+        "Carambole billiards",
+        "Three-cushion billiards"
+      ],
+      "source": "https://www.umb-carom.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Roundnet",
+      "aliases": [],
+      "source": "https://www.roundnetfederation.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Platform tennis",
+      "aliases": [],
+      "source": "https://new.platformtennis.org/home/rules",
+      "tier": "rare"
+    },
+    {
+      "text": "Real tennis",
+      "aliases": [
+        "Court tennis",
+        "Royal tennis",
+        "Jeu de paume"
+      ],
+      "source": "https://www.irtpa.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Quadball",
+      "aliases": [],
+      "source": "https://www.iqasport.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Road tennis",
+      "aliases": [],
+      "source": "https://www.commonwealthsport.com/news/4506223/road-tennis-and-the-shape-of-sport",
+      "tier": "rare"
+    },
+    {
+      "text": "POP Tennis",
+      "aliases": [
+        "Paddle tennis"
+      ],
+      "source": "https://www.poptennis.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Racketball",
+      "aliases": [
+        "Squash 57",
+        "Squash57"
+      ],
+      "source": "https://www.englandsquash.com/news/racketball-becomes-squash-57-in-global-rebranding",
+      "tier": "rare"
+    },
+    {
+      "text": "American handball",
+      "aliases": [],
+      "source": "https://www.ushandball.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Underwater rugby",
+      "aliases": [],
+      "source": "https://www.cmas.org/rugby/fun-facts.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Tee-ball",
+      "aliases": [
+        "T-ball"
+      ],
+      "source": "https://www.littleleague.org/play-little-league/tee-ball/",
+      "tier": "rare"
+    },
+    {
+      "text": "Touch rugby",
+      "aliases": [],
+      "source": "https://internationaltouch.org/what-is-touch/the-rules/rules-of-the-game/",
+      "tier": "rare"
+    },
+    {
+      "text": "Broomball",
+      "aliases": [],
+      "source": "https://www.internationalbroomball.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Scottish shinty",
+      "aliases": [
+        "Camanachd"
+      ],
+      "source": "https://shinty.com/wp-content/uploads/2026/03/BYELAW-5-2026.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Basque pelota",
+      "aliases": [
+        "Pelota vasca"
+      ],
+      "source": "https://www.fipv.net/",
+      "tier": "rare"
+    },
+    {
+      "text": "Horseball",
+      "aliases": [
+        "Horse ball"
+      ],
+      "source": "https://www.fihb-horseball.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Teqball",
+      "aliases": [],
+      "source": "https://assets.fiteq.org/teqball/documents/official-rules-and-regulations-of-teqball.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Footvolley",
+      "aliases": [],
+      "source": "https://www.footvolley.de/footvolley-world-challenge-2022-in-graz/",
+      "tier": "rare"
+    },
+    {
+      "text": "Soft tennis",
+      "aliases": [],
+      "source": "https://www.soft-tennis.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Irish road bowling",
+      "aliases": [
+        "Road bowling",
+        "Ból an bhóthair"
+      ],
+      "source": "https://www.rte.ie/brainstorm/2025/1002/1522577-road-bowling-ireland-sport-heritage-tradition-cork-armagh-tiktok-instagram/",
+      "tier": "rare"
+    },
+    {
+      "text": "Polocrosse",
+      "aliases": [],
+      "source": "https://polocrosse.org.au/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tchoukball",
+      "aliases": [],
+      "source": "https://fitb.org/rules/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kin-Ball",
+      "aliases": [],
+      "source": "https://www.kin-ball.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baseball5",
+      "aliases": [
+        "Baseball Five"
+      ],
+      "source": "https://static.wbsc.org/uploads/federations/0/cms/documents/8cdb67cc-fcd0-6e9a-29d2-b9287ac5be93.pdf#page=3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Indoor cricket",
+      "aliases": [],
+      "source": "https://www.worldindoorcricketfederation.com/about.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gateball",
+      "aliases": [],
+      "source": "https://gateball.ch/about-gateball/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cycle ball",
+      "aliases": [
+        "Cycleball",
+        "Radball"
+      ],
+      "source": "https://www.uci.org/article/cycle-ball-at-the-uci-indoor-cycling-world-championships-a-brief-history-and-explainer/3z4hGju4f6xZCzrgnaMyw8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Woodball",
+      "aliases": [
+        "Beach woodball"
+      ],
+      "source": "https://www.iwbf-woodball.org/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pesäpallo",
+      "aliases": [
+        "Finnish baseball"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pes%C3%A4pallo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Beach tennis",
+      "aliases": [],
+      "source": "https://www.world.tennis/en/itf-tours/beach-tennis-world-tour/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Torball",
+      "aliases": [],
+      "source": "https://ibsasport.org/torball",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pato",
+      "aliases": [
+        "El pato"
+      ],
+      "source": "https://www.argentina.gob.ar/node/213030",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wiffle ball",
+      "aliases": [],
+      "source": "https://www.wiffle.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fives",
+      "aliases": [
+        "Eton fives",
+        "Rugby fives",
+        "Winchester fives"
+      ],
+      "source": "https://etonfives.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ball badminton",
+      "aliases": [],
+      "source": "https://ballbadmintonindia.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Powerchair football",
+      "aliases": [
+        "Power soccer",
+        "Powerchair soccer"
+      ],
+      "source": "https://fipfa.org/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Korbball",
+      "aliases": [],
+      "source": "https://www.turnverband.ch/wp-content/uploads/2025/10/Korbball_Reglement_2026_V1.0.pdf#page=1",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fowling",
+      "aliases": [],
+      "source": "https://fowling.net/about-the-game.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bando",
+      "aliases": [
+        "Welsh bando"
+      ],
+      "source": "https://www.sportingheritage.org.uk/content/news/features/bando-the-original-national-sport-of-cymru",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ringball",
+      "aliases": [],
+      "source": "https://ringballsa.com/rulebook/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rackets",
+      "aliases": [
+        "Racquets"
+      ],
+      "source": "https://tennisandrackets.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Roque",
+      "aliases": [],
+      "source": "https://www.olympedia.org/sports/ROQ",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rinkball",
+      "aliases": [
+        "Kaukalopallo"
+      ],
+      "source": "https://kaukalopalloliitto.fi/saannot-ja-sopimukset/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tennis polo",
+      "aliases": [
+        "Toccer"
+      ],
+      "source": "https://www.topendsports.com/sport/list/polo-tennis.htm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boules lyonnaises",
+      "aliases": [
+        "Lyonnaise",
+        "Sport-boules"
+      ],
+      "source": "https://www.theworldgames.org/sports/Boules_Sports-24",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pang Pong",
+      "aliases": [
+        "Panpon"
+      ],
+      "source": "https://www.city.hitachi.lg.jp/citypromotion/hitachi_donnamachi/1007477/1011149/1010610/1004713/1008648/1004725.html",
+      "tier": "krillion"
+    },
+    {
+      "text": "Oină",
+      "aliases": [],
+      "source": "https://www.unesco-centerbg.org/en/2021/05/31/oina-game-in-romania/",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Representative roster of organized competitive ball sports and separately named rules codes. Ball-based hockey codes, bat-and-ball games, cue sports, pin bowling and bowls count, including organized adaptive sports and documented historical codes. Pin-bowling forms share the bowling entry. Lawn bowls, bocce, boccia and pétanque are distinct sports. Puck, ring and shuttlecock games, exercise equipment, pure distance throws and judged apparatus routines fall outside this scope.",
+  "totalDistinct": 112
 }

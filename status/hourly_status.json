@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T10:10:59Z",
+  "updatedAt": "2026-12-28T10:35:08Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T10:35:08Z",
+      "batchSize": 15,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T09:31:35Z",
       "batchSize": 15,
@@ -259,10 +266,10 @@
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 12,
+      "independentlyVerifiedChecking": 16,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 12,
-      "rawPopulatedChecking": 13,
+      "independentlyVerifiedTotal": 16,
+      "rawPopulatedChecking": 17,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -273,10 +280,10 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 4,
+      "independentlyVerifiedChecking": 7,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 4,
-      "rawPopulatedChecking": 6,
+      "independentlyVerifiedTotal": 7,
+      "rawPopulatedChecking": 9,
       "rawPopulatedDev": 0
     },
     "food-brands": {
@@ -301,10 +308,10 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 11,
+      "independentlyVerifiedChecking": 13,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 11,
-      "rawPopulatedChecking": 18,
+      "independentlyVerifiedTotal": 13,
+      "rawPopulatedChecking": 20,
       "rawPopulatedDev": 9
     },
     "history": {
@@ -315,24 +322,24 @@
       "rawPopulatedDev": 3
     },
     "music": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 2,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 5,
+      "independentlyVerifiedTotal": 2,
+      "rawPopulatedChecking": 7,
       "rawPopulatedDev": 5
     },
     "science": {
-      "independentlyVerifiedChecking": 11,
+      "independentlyVerifiedChecking": 14,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 11,
-      "rawPopulatedChecking": 15,
+      "independentlyVerifiedTotal": 14,
+      "rawPopulatedChecking": 18,
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 8,
+      "independentlyVerifiedChecking": 9,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 8,
-      "rawPopulatedChecking": 10,
+      "independentlyVerifiedTotal": 9,
+      "rawPopulatedChecking": 11,
       "rawPopulatedDev": 3
     },
     "words": {
@@ -344,21 +351,21 @@
     }
   },
   "waveTotals": {
-    "wavesPublished": 3,
-    "latestWave": 3,
-    "latestBatch": 7,
+    "wavesPublished": 4,
+    "latestWave": 4,
+    "latestBatch": 8,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 55,
+    "independentlyVerifiedChecking": 70,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 55,
+    "independentlyVerifiedTotal": 70,
     "target": 1000,
-    "rawPopulatedChecking": 89,
+    "rawPopulatedChecking": 104,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 160,
-    "zeroAnswerStaging": 88,
-    "regularWavesPublished": 3,
+    "rawPopulatedTotal": 175,
+    "zeroAnswerStaging": 73,
+    "regularWavesPublished": 4,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -386,16 +393,23 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 3,
-      "batch": 7,
-      "rawCanonicalVerified": 2542,
-      "rawAliasesVerified": 877,
+      "wave": 4,
+      "batch": 8,
+      "rawCanonicalVerified": 1635,
+      "rawAliasesVerified": 915,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 7,
-      "redundantIdeasReconciled": 2,
-      "olderVerifiedFingerprintsAbsentOnCurrentBase": 0
+      "scopeNotesUpdated": 9,
+      "redundantIdeasReconciled": 0,
+      "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
+      "belowDevProdTechnicalMinimum": [
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+          "answers": 12,
+          "technicalMinimum": 21
+        }
+      ]
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,
@@ -497,16 +511,16 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 4,
+      "questionsCompared": 3,
       "canonical": {
-        "supported": 640,
-        "rejected": 76,
-        "unresolved": 1547
+        "supported": 11944,
+        "rejected": 184,
+        "unresolved": 8239
       },
       "aliases": {
-        "supported": 16,
-        "rejected": 0,
-        "unresolved": 12
+        "supported": 24404,
+        "rejected": 29,
+        "unresolved": 1245
       },
       "fullyQaCleared": 0
     },
@@ -565,12 +579,12 @@
     }
   },
   "activeBlockers": [
-    "Protected Australia town-or-city payload c4e033dc is flagged HIGH for six confirmed people or newspaper names among Plankton. Stored tier counts meet the applicable bands. Its cross-stage prompt overlap remains open.",
+    "Protected Australia town-or-city c4e033dc remains HIGH for six ineligible Plankton entities and a separate prompt overlap. Its 21 Plankton and four Krillion meet the applicable counts.",
     "Protected Prod Day 10 eligibility flag remains open. Independent baseline follow-up found 235 ineligible non-person labels in the WWE wrestler question (SHA-256 8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003), including every Plankton row. Protected payloads are unchanged.",
     "Gameplay holds for programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, and original PlayStation 0a870f58 reflect wrong answer ownership on real adjacent names.",
     "Gameplay holds for NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98 reflect real adjacent players, teams or places receiving credit or ordinary intended qualifications failing.",
     "Exoplanets 458b8fc6, AFI musical ballot 1b72a906, Simpsons dd234ff0, shrimp e2cd6fd6 and spy films 55f62a1f have outstanding exact scoring holds. Novel, Italy, Canada, mountain, south-of-equator, palace, dinosaur and sports-movie draft holds remain zero-answer.",
-    "Next-wave exact reviews continue. Current targeted scoring holds include sandwich eef6d787, rice c3442188 and vampire films a1735d28. Batman alias successor 0aaee8ab and Paris avenues 972b12c5 are reserved for independent review.",
+    "Additional exact holds include salad 16195166 (real condiment names receive salad credit), valley fceb4cd0 (one outside physical scope and real owner errors), hard candy 686f1e70 (Chakki receives Chikki credit), and pop album cf9b3a02, other targeted exact corrections pending independent review. Star Wars, jazz and mountain range preflights left their empty drafts intact.",
     "Targeted Staging repairs and baseline factual audits are tracked separately from independently verified Checking and Dev questions."
   ]
 }

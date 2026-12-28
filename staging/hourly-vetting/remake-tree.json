@@ -1,6 +1,359 @@
 {
-  "prompt": "Name a tree.",
+  "prompt": "Name an official U.S. state tree as of December 28, 2026. Use the designated name for a group.",
   "pack": "science",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "Use an operative official state-tree designation among the 50 U.S. states. A legally named group counts once at the level designated. A separately designated species or infraspecific taxon has its own answer. Each identical designation used by more than one state counts once. Separate tree-related emblem titles, individual historic specimens, the national tree and territorial designations do not qualify by themselves.",
+  "totalDistinct": 39,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Oak",
+      "aliases": [
+        "Quercus",
+        "Oak tree"
+      ],
+      "source": "https://www.legis.iowa.gov/docs/publications/iactc/59.1/RES0349.pdf#page=1",
+      "tier": "plankton"
+    },
+    {
+      "text": "Pine",
+      "aliases": [
+        "Pinus",
+        "Pine tree"
+      ],
+      "source": "https://encyclopediaofarkansas.net/entries/official-state-tree-3139/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Pecan",
+      "aliases": [
+        "Carya illinoinensis",
+        "Pecan tree"
+      ],
+      "source": "https://www.tsl.texas.gov/ref/abouttx/symbols",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Giant sequoia",
+      "aliases": [
+        "Sequoiadendron giganteum",
+        "Sequoia gigantea",
+        "Sierra redwood"
+      ],
+      "source": "https://capitolmuseum.ca.gov/state-symbols/tree-coast-redwood-and-giant-sequoia/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Coast redwood",
+      "aliases": [
+        "Sequoia sempervirens",
+        "Coastal redwood"
+      ],
+      "source": "https://capitolmuseum.ca.gov/state-symbols/tree-coast-redwood-and-giant-sequoia/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sugar maple",
+      "aliases": [
+        "Acer saccharum Marshall"
+      ],
+      "source": "https://www.nysenate.gov/legislation/laws/STL/76",
+      "tier": "tooclever"
+    },
+    {
+      "text": "White oak",
+      "aliases": [
+        "Quercus alba"
+      ],
+      "source": "https://portal.ct.gov/SOTS/Register-Manual/Section-X/Sites-Seals-Symbols",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Douglas fir",
+      "aliases": [
+        "Pseudotsuga menziesii"
+      ],
+      "source": "https://sos.oregon.gov/blue-book/explore/Pages/almanac-s-w.aspx",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Southern magnolia",
+      "aliases": [
+        "Magnolia grandiflora",
+        "Evergreen magnolia"
+      ],
+      "source": "https://law.justia.com/codes/mississippi/title-3/chapter-3/section-3-3-9/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Red maple",
+      "aliases": [
+        "Acer rubrum"
+      ],
+      "source": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-4/42-4-8.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cottonwood",
+      "aliases": [
+        "Cottonwood tree"
+      ],
+      "source": "https://www.kslegislature.gov/media/statute/073_000_0000_chapter/073_010_0000_article/073_010_0001_section/073_010_0001_k.pdf#page=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Quaking aspen",
+      "aliases": [
+        "Populus tremuloides",
+        "Trembling aspen"
+      ],
+      "source": "https://onlinelibrary.utah.gov/state-symbol/tree/",
+      "tier": "schooler"
+    },
+    {
+      "text": "American elm",
+      "aliases": [
+        "Ulmus americana"
+      ],
+      "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleI/Chapter2/Section8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Eastern white pine",
+      "aliases": [
+        "Pinus strobus",
+        "White pine"
+      ],
+      "source": "https://legislature.maine.gov/statutes/1/title1sec208.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Colorado blue spruce",
+      "aliases": [
+        "Picea pungens",
+        "Blue spruce"
+      ],
+      "source": "https://csfs.colostate.edu/wp-content/uploads/2023/12/CO_blue_spruce_poster.pdf#page=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "American holly",
+      "aliases": [
+        "Ilex opaca"
+      ],
+      "source": "https://delcode.delaware.gov/title29/c003/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flowering dogwood",
+      "aliases": [
+        "Cornus florida",
+        "American dogwood"
+      ],
+      "source": "https://www.revisor.mo.gov/main/OneSection.aspx?section=10.040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tulip tree",
+      "aliases": [
+        "Liriodendron tulipifera",
+        "Tulip poplar",
+        "Yellow poplar"
+      ],
+      "source": "https://openindianalaw.org/code/1-2-7-1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bald cypress",
+      "aliases": [
+        "Taxodium distichum",
+        "Baldcypress"
+      ],
+      "source": "https://www.legis.la.gov/Legis/Law.aspx?d=103553",
+      "tier": "rare"
+    },
+    {
+      "text": "Northern red oak (Quercus rubra)",
+      "aliases": [
+        "Quercus rubra",
+        "Red oak",
+        "Quercus borealis maxima",
+        "Quercus borealis var. maxima"
+      ],
+      "source": "https://www.njstatehousetours.org/160/State-Symbols",
+      "tier": "rare"
+    },
+    {
+      "text": "Southern live oak",
+      "aliases": [
+        "Quercus virginiana",
+        "Live oak"
+      ],
+      "source": "https://law.justia.com/codes/georgia/title-50/chapter-3/article-3/section-50-3-55/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sabal palm",
+      "aliases": [
+        "Sabal palmetto",
+        "Cabbage palm",
+        "Cabbage palmetto",
+        "Palmetto tree",
+        "Sabal palmetto palm"
+      ],
+      "source": "https://www.flsenate.gov/Laws/Statutes/2026/15.031",
+      "tier": "rare"
+    },
+    {
+      "text": "Paper birch",
+      "aliases": [
+        "Betula papyrifera",
+        "White birch",
+        "Canoe birch"
+      ],
+      "source": "https://www.gc.nh.gov/rsa/html/I/3/3-6.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Ponderosa pine",
+      "aliases": [
+        "Pinus ponderosa"
+      ],
+      "source": "https://mhs.mt.gov/education/docs/Footlocker/Symbols.pdf#page=89",
+      "tier": "rare"
+    },
+    {
+      "text": "Eastern hemlock",
+      "aliases": [
+        "Tsuga canadensis",
+        "Canadian hemlock"
+      ],
+      "source": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ActNum=0233.&SessInd=0&SessYr=1931&txtType=PDF#page=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Western hemlock",
+      "aliases": [
+        "Tsuga heterophylla"
+      ],
+      "source": "https://app.leg.wa.gov/rcw/default.aspx?cite=1.20.020",
+      "tier": "rare"
+    },
+    {
+      "text": "Redbud",
+      "aliases": [
+        "Cercis",
+        "Redbud tree"
+      ],
+      "source": "https://law.justia.com/codes/oklahoma/title-2/section-2-16-69/",
+      "tier": "rare"
+    },
+    {
+      "text": "Red pine",
+      "aliases": [
+        "Pinus resinosa",
+        "Norway pine"
+      ],
+      "source": "https://www.revisor.mn.gov/statutes/cite/1.143",
+      "tier": "rare"
+    },
+    {
+      "text": "Longleaf pine",
+      "aliases": [
+        "Pinus palustris",
+        "Southern longleaf pine"
+      ],
+      "source": "https://alaleg.gov/code-of-alabama?section=1-2-12",
+      "tier": "rare"
+    },
+    {
+      "text": "Sitka spruce",
+      "aliases": [
+        "Picea sitchensis"
+      ],
+      "source": "https://legislative.observer/statutes/2024/44.09.070/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ohio buckeye",
+      "aliases": [
+        "Aesculus glabra"
+      ],
+      "source": "https://codes.ohio.gov/ohio-revised-code/section-5.05",
+      "tier": "rare"
+    },
+    {
+      "text": "Western white pine",
+      "aliases": [
+        "Pinus monticola"
+      ],
+      "source": "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH45/SECT67-4504/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pinyon pine",
+      "aliases": [
+        "Pinus edulis",
+        "Two-needle pinyon",
+        "Colorado pinyon",
+        "Piñon tree",
+        "Pinyon tree",
+        "Nut pine"
+      ],
+      "source": "https://www.sos.nm.gov/about-new-mexico/state-tree/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Singleleaf pinyon",
+      "aliases": [
+        "Pinus monophylla",
+        "Single-leaf pinon",
+        "Singleleaf pinyon pine"
+      ],
+      "source": "https://www.leg.state.nv.us/division/legal/lawlibrary/nrs/NRS-235.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Great Basin bristlecone pine",
+      "aliases": [
+        "Pinus longaeva",
+        "Bristlecone pine"
+      ],
+      "source": "https://www.leg.state.nv.us/division/legal/lawlibrary/nrs/NRS-235.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Palo verde",
+      "aliases": [
+        "Cercidium"
+      ],
+      "source": "https://www.azleg.gov/ars/41/00856.htm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Candlenut tree",
+      "aliases": [
+        "Kukui",
+        "Aleurites moluccanus",
+        "Aleurites moluccana",
+        "Candlenut"
+      ],
+      "source": "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0005/HRS_0005-0008.htm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Black Hills spruce",
+      "aliases": [],
+      "source": "https://sdlegislature.gov/api/Statutes/1-6-11.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Plains cottonwood",
+      "aliases": [
+        "Populus sargentii"
+      ],
+      "source": "https://www.wyoleg.gov/statutes/compress/title08.pdf#page=12",
+      "tier": "krillion"
+    }
+  ]
 }
