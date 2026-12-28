@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T09:31:35Z",
+  "updatedAt": "2026-12-28T09:48:14Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -497,21 +497,56 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 11,
+      "questionsCompared": 4,
       "canonical": {
-        "supported": 3157,
-        "rejected": 260,
-        "unresolved": 389
+        "supported": 2912,
+        "rejected": 233,
+        "unresolved": 6168
       },
       "aliases": {
-        "supported": 213,
-        "rejected": 33,
-        "unresolved": 38
+        "supported": 78,
+        "rejected": 30,
+        "unresolved": 6
       },
       "fullyQaCleared": 0
+    },
+    "latestOwnerFacingFlagCheckpoint": {
+      "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
+      "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
+      "historicalFlaggedQuestions": 205,
+      "activeFlaggedQuestions": 178,
+      "activeFlagsBySeverity": {
+        "MEDIUM": 110,
+        "HIGH": 66,
+        "CRITICAL": 2
+      },
+      "activeFlagsByStage": {
+        "staging": 39,
+        "checking": 27,
+        "dev": 50,
+        "prod": 62
+      },
+      "retiredRankingDocumentationReasons": 84,
+      "removedRowsWithoutOtherFindings": 27,
+      "updatedProtectedFlags": [
+        {
+          "file": "source/questions/v11-vetted-180-professional-wrestler-who-has-competed-in-wwe.json",
+          "severity": "CRITICAL",
+          "previewPrompt": "Name a professional wrestler who has competed in WWE.",
+          "reviewedBytesSha256": "8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003"
+        },
+        {
+          "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a town or city in Australia.",
+          "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd"
+        }
+      ],
+      "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
     }
   },
   "activeBlockers": [
+    "Protected Australia town-or-city payload c4e033dc is flagged HIGH for six confirmed people or newspaper names among Plankton and observed tier cap overruns. Its cross-stage prompt overlap remains open.",
     "Protected Prod Day 10 eligibility flag remains open. Independent baseline follow-up found 235 ineligible non-person labels in the WWE wrestler question (SHA-256 8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003), including every Plankton row. Protected payloads are unchanged.",
     "Gameplay holds for programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, and original PlayStation 0a870f58 reflect wrong answer ownership on real adjacent names.",
     "Gameplay holds for NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98 reflect real adjacent players, teams or places receiving credit or ordinary intended qualifications failing.",

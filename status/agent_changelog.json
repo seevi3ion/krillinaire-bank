@@ -1,5 +1,46 @@
 [
   {
+    "timestamp": "2026-12-28T09:48:14Z",
+    "type": "ownerQaFlagMetadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/v11-vetted-180-professional-wrestler-who-has-competed-in-wwe.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a professional wrestler who has competed in WWE.",
+        "reviewedBytesSha256": "8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003"
+      },
+      {
+        "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a town or city in Australia.",
+        "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 110,
+      "HIGH": 66,
+      "CRITICAL": 2
+    },
+    "retiredRankingDocumentationReasons": 84,
+    "protectedFactualFollowup": {
+      "questionsCompared": 4,
+      "canonical": {
+        "supported": 2912,
+        "rejected": 233,
+        "unresolved": 6168
+      },
+      "aliases": {
+        "supported": 78,
+        "rejected": 30,
+        "unresolved": 6
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-28T09:31:35Z",
     "processed": 15,
     "autoPushedDev": 0,

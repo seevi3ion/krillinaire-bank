@@ -569,29 +569,20 @@
       "severity": "MEDIUM",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "All 229 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Rock and metal band scopes overlap heavily, and many candidates also qualify for the pre-2000 question."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
           "severity": "MEDIUM",
           "issue": "All 229 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -646,18 +637,16 @@
       "prompt": "Name a music genre",
       "severity": "HIGH",
       "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
         "All 236 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "'Afrobeat' is stored as an alias for 'Afrobeats'. These labels distinguish different musical movements.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "'Afrobeat' is stored as an alias for 'Afrobeats'. These labels distinguish different musical movements."
       ],
       "sampleBadAnswers": [
         "Afrobeats → Afrobeat"
       ],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Keep the entities distinct and verify overlapping genre aliases before promotion. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Keep the entities distinct and verify overlapping genre aliases before promotion.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -677,13 +666,6 @@
           "sources": [
             "https://www.grammy.com/news/three-new-categories-added-for-the-2024-grammys/"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ],
       "sources": [
@@ -998,13 +980,11 @@
       "severity": "HIGH",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "All 100 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "Bare brand names can map to different active ingredients depending on product or country. These matches need product-specific label verification.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "OTC drug eligibility depends on country, formulation, route and dose. A global question with no reference jurisdiction has no stable list.",
         "OTC products are a subset of the medication draft."
       ],
@@ -1013,7 +993,7 @@
         "Doxylamine → Unisom",
         "Calcium Carbonate → Rolaids"
       ],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify aliases against specific product labels and use formulation-qualified aliases where appropriate. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose a jurisdiction or require market and formulation evidence for each accepted answer. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify aliases against specific product labels and use formulation-qualified aliases where appropriate. Choose a jurisdiction or require market and formulation evidence for each accepted answer. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -1032,13 +1012,6 @@
             "Doxylamine → Unisom",
             "Calcium Carbonate → Rolaids"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         },
         {
           "category": "PROMPT",
@@ -2787,11 +2760,10 @@
       "issues": [
         "All 326 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 1 of 326; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Rock and metal band scopes overlap heavily, and many candidates also qualify for the pre-2000 question."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -2805,13 +2777,6 @@
           "severity": "MEDIUM",
           "issue": "krillion contains 1 of 326; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -2838,29 +2803,20 @@
       "severity": "HIGH",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "All 257 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The prompt asks for famous chefs, while the recorded scope also admits restaurateurs and culinary authors without a chef criterion."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence. Keep an explicit chef predicate or revise the prompt before evaluating the broader pool.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Keep an explicit chef predicate or revise the prompt before evaluating the broader pool.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
           "severity": "MEDIUM",
           "issue": "All 257 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -2888,13 +2844,11 @@
       "severity": "HIGH",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "All 242 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "Mooncake and Yuebing are a single answer concept. Several aliases also map a subtype onto a broader food.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The recorded scope merges food tied to a named tradition with generic street-festival food. The word “usually” has no consistent test across those scopes.",
         "Christmas food is a substantial subset of the broadly defined festival-food question."
       ],
@@ -2902,7 +2856,7 @@
         "Mooncake / Yuebing",
         "Popcorn → Kettle Corn"
       ],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Merge verified synonyms with source evidence and review subtype handling separately. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose a documented festival association and define whether fair concessions qualify. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Merge verified synonyms with source evidence and review subtype handling separately. Choose a documented festival association and define whether fair concessions qualify. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -2923,13 +2877,6 @@
           "sources": [
             "https://llc.uncg.edu/the-2023-uncg-asian-autumn-festival/"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         },
         {
           "category": "PROMPT",
@@ -3025,70 +2972,22 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/036-v11-expansion-036.json",
-      "prompt": "Name a song with a color in its title.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/118-v11-expansion-118.json",
-      "prompt": "Name an animal that lays eggs.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/153-v11-expansion-153.json",
       "prompt": "Name a strategy video game.",
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
         "Invalid question pack 'daily' under the bank authoring rules.",
-        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label."
       ],
       "sampleBadAnswers": [
         "XCOM / X-COM",
         "Dragon Force / D.R.A.G.O.N. Force"
       ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3106,13 +3005,6 @@
             "XCOM / X-COM",
             "Dragon Force / D.R.A.G.O.N. Force"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -3122,16 +3014,14 @@
       "prompt": "Name a game released for the Nintendo Switch.",
       "severity": "HIGH",
       "categories": [
-        "PROMPT",
-        "RANKING"
+        "PROMPT"
       ],
       "issues": [
         "Invalid question pack 'daily' under the bank authoring rules.",
-        "Equivalent prompts.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "Equivalent prompts."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose the canonical question with the owner or document distinct eligible answer sets. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3149,63 +3039,10 @@
           "relatedFiles": [
             "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/159-v11-expansion-159.json",
-      "prompt": "Name a boss character in a video game.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/170-v11-expansion-170.json",
-      "prompt": "Name a professional sports league.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
       ]
     },
     {
@@ -3217,24 +3054,16 @@
         "RANKING"
       ],
       "issues": [
-        "krillion contains 4 of 1304; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1304; expected 2–3."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 1304; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -3245,23 +3074,14 @@
       "prompt": "Name a bay or gulf.",
       "severity": "MEDIUM",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Bay and gulf scope is contained within the sea, gulf or bay prompt."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
@@ -3286,24 +3106,16 @@
         "RANKING"
       ],
       "issues": [
-        "krillion contains 4 of 1812; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1812; expected 2–3."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 1812; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -3314,18 +3126,16 @@
       "prompt": "Name a sci-fi TV series.",
       "severity": "MEDIUM",
       "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label."
       ],
       "sampleBadAnswers": [
         "Meleon Grayza / Mele on Grayza",
         "Commandant Meleon / Commandant Mele on"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -3336,13 +3146,6 @@
             "Meleon Grayza / Mele on Grayza",
             "Commandant Meleon / Commandant Mele on"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -3353,32 +3156,23 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "RANKING",
         "ANSWER_TEXT"
       ],
       "issues": [
         "Invalid question pack 'daily' under the bank authoring rules.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The recorded tracks Papua New Guinea and Swamp Thing reached #22 and #3 respectively on the Official Singles Chart."
       ],
       "sampleBadAnswers": [
         "Papua New Guinea",
         "Swamp Thing"
       ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Record the provenance for the existing ranking or review all tiers using actual evidence. Rebuild membership using Official Singles Chart number-one records and explicit track/artist identity.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Rebuild membership using Official Singles Chart number-one records and explicit track/artist identity.",
       "findings": [
         {
           "category": "PROMPT",
           "severity": "HIGH",
           "issue": "Invalid question pack 'daily' under the bank authoring rules.",
           "action": "Have the owner assign the applicable named pack before the next push.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -3417,50 +3211,18 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/912-expand-12.json",
-      "prompt": "Name a railway station.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/913-expand-13.json",
       "prompt": "Name a curry.",
       "severity": "MEDIUM",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
@@ -3472,51 +3234,19 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/943-expand-43.json",
-      "prompt": "Name a music festival.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/approved-camera-model-or-brand-2674.json",
       "prompt": "Name a camera model or brand.",
       "severity": "MEDIUM",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Camera model scope is contained within the camera model or brand prompt.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
@@ -3550,13 +3280,12 @@
       ],
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "krillion contains 4 of 1778; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1778; expected 2–3."
       ],
       "sampleBadAnswers": [
         "Narrowboat / Narrow Boat"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -3573,36 +3302,6 @@
           "issue": "krillion contains 4 of 1778; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
-      "prompt": "Name a canyon or gorge.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -3612,23 +3311,14 @@
       "prompt": "Name a cocktail or mocktail.",
       "severity": "MEDIUM",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
@@ -3640,77 +3330,22 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/approved-comic-book-publisher-or-imprint-2437.json",
-      "prompt": "Name a comic book publisher or imprint.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-gemstone-or-crystal-6828.json",
-      "prompt": "Name a gemstone or crystal.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/approved-human-bone-4115.json",
       "prompt": "Name a human bone.",
       "severity": "HIGH",
       "categories": [
-        "RANKING",
         "PROMPT",
         "ANSWER_TEXT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "The question does not define whether a bone type, an individual paired bone, or a group of fused bones is the scoring unit, but the file asserts limitedScopeAtLimit.",
         "The top-tier pool treats Skull as a single bone and Cranium as its alias, mixing a composite structure with an individual-bone prompt."
       ],
       "sampleBadAnswers": [
         "Skull → Cranium"
       ],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Define the anatomical granularity and reconcile the limited-scope claim. Define the scoring unit, then validate individual bone names and equivalent aliases against an anatomy reference.",
+      "recommendedAction": "Define the anatomical granularity and reconcile the limited-scope claim. Define the scoring unit, then validate individual bone names and equivalent aliases against an anatomy reference.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
@@ -3754,29 +3389,6 @@
           "fullyQaCleared": false
         }
       }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-human-muscle-2521.json",
-      "prompt": "Name a human muscle.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
     },
     {
       "stage": "dev",
@@ -4969,136 +4581,19 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/remake-fighting-video-game.json",
-      "prompt": "Name a fighting video game.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-figure-from-greek-mythology.json",
-      "prompt": "Name a figure from Greek mythology.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-game-released-for-the-nintendo-ds.json",
-      "prompt": "Name a game released for the Nintendo DS.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-island.json",
-      "prompt": "Name an island.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-lake.json",
-      "prompt": "Name a lake.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/remake-mammal.json",
       "prompt": "Name a mammal.",
       "severity": "HIGH",
       "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "1 answer or alias strings hit a narrow sensitive-content screen; context review is required."
       ],
       "sampleBadAnswers": [
         "Anti-rape device"
       ],
-      "recommendedAction": "Review context against the prompt and audience policy before promotion or replay. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Review context against the prompt and audience policy before promotion or replay.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5108,13 +4603,6 @@
           "samples": [
             "Anti-rape device"
           ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ],
       "coverage": {
@@ -5134,91 +4622,20 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/remake-national-park.json",
-      "prompt": "Name a national park.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-puzzle-video-game.json",
-      "prompt": "Name a puzzle video game.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-racing-video-game.json",
-      "prompt": "Name a racing video game.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
       "prompt": "Name a TV channel for kids",
       "severity": "MEDIUM",
       "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 839 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source."
+        "All 839 answer records lack an answer-specific URL (generic, missing, or malformed)."
       ],
       "sampleBadAnswers": [
         "Teletoon / Télétoon+"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5235,13 +4652,6 @@
           "issue": "All 839 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -5251,28 +4661,19 @@
       "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
       "severity": "MEDIUM",
       "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "All 46 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source."
+        "All 46 answer records lack an answer-specific URL (generic, missing, or malformed)."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
           "severity": "MEDIUM",
           "issue": "All 46 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ],
@@ -5295,23 +4696,14 @@
       "prompt": "Name a game released for the PlayStation 2.",
       "severity": "HIGH",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Equivalent prompts."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "HIGH",
@@ -5338,26 +4730,18 @@
       ],
       "issues": [
         "krillion contains 4 of 1213; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The pool contains a film title linked to a film page as if it were a laureate. The laureate entry is Mother Teresa."
       ],
       "sampleBadAnswers": [
         "Mother Teresa of Calcutta"
       ],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Join to the Nobel Foundation laureate roster by identity and resolve unmatched record names.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Join to the Nobel Foundation laureate roster by identity and resolve unmatched record names.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 1213; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -5395,29 +4779,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-165-blues-musician.json",
-      "prompt": "Name a blues musician.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
       "prompt": "Name a historic battlefield.",
       "severity": "MEDIUM",
@@ -5425,24 +4786,16 @@
         "RANKING"
       ],
       "issues": [
-        "krillion contains 1 of 344; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 1 of 344; expected 2–3."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 1 of 344; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -5460,11 +4813,10 @@
       "issues": [
         "All 875 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 4 of 875; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5478,13 +4830,6 @@
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 875; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -5502,23 +4847,14 @@
       "prompt": "Name a dish made with potatoes.",
       "severity": "MEDIUM",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
@@ -5540,14 +4876,13 @@
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "1 normalized alias key(s) accept more than one distinct canonical answer.",
-        "krillion contains 4 of 1426; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1426; expected 2–3."
       ],
       "sampleBadAnswers": [
         "Master Minds / Masterminds",
         "thepriceisright → The Price Is Right / The Price Is Right (U.S.)"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5573,13 +4908,6 @@
           "issue": "krillion contains 4 of 1426; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -5589,51 +4917,19 @@
       "prompt": "Name a type of sausage.",
       "severity": "MEDIUM",
       "categories": [
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
       "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
         {
           "category": "PROMPT",
           "severity": "MEDIUM",
           "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-182-fairy-tale.json",
-      "prompt": "Name a fairy tale.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -5720,29 +5016,6 @@
     },
     {
       "stage": "prod",
-      "file": "source/questions/029-v11-expansion-029.json",
-      "prompt": "Name a movie sequel.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
       "file": "source/questions/030-v11-expansion-030.json",
       "prompt": "Name a movie featuring time travel.",
       "severity": "MEDIUM",
@@ -5752,14 +5025,13 @@
       ],
       "issues": [
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "krillion contains 4 of 1009; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1009; expected 2–3."
       ],
       "sampleBadAnswers": [
         "100,000 BC / 100,000 B.C.",
         "Kandyman / Kandy Man"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5777,36 +5049,6 @@
           "issue": "krillion contains 4 of 1009; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/173-v11-expansion-173.json",
-      "prompt": "Name a houseplant.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -5817,21 +5059,19 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "RANKING",
         "ANSWER_TEXT"
       ],
       "issues": [
         "Invalid question pack 'daily' under the bank authoring rules.",
         "“Rock” could mean geology or music. The pool includes musical entities without an explicit music meaning in the prompt.",
         "The geology draft overlaps the geological reading of the published rock prompt.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres."
       ],
       "sampleBadAnswers": [
         "Michael Jackson",
         "Good Apollo, I'm Burning Star IV, Volume One: From Fear Through the Eyes of Madness"
       ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose a geology or music-genre prompt with a reference-backed pool. Choose the canonical question with the owner or document distinct eligible answer sets. Record the provenance for the existing ranking or review all tiers using actual evidence. Request owner review of the whole published pool before any authorized repair.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose a geology or music-genre prompt with a reference-backed pool. Choose the canonical question with the owner or document distinct eligible answer sets. Request owner review of the whole published pool before any authorized repair.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5861,13 +5101,6 @@
           ]
         },
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
-        {
           "category": "ANSWER_TEXT",
           "severity": "HIGH",
           "issue": "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres.",
@@ -5892,54 +5125,15 @@
     },
     {
       "stage": "prod",
-      "file": "source/questions/178-v11-expansion-178.json",
-      "prompt": "Name a unit of measurement.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ],
-      "coverage": {
-        "secondPinnedFactualFollowup": {
-          "contentSha256": "a054040489b33c9f9aaf4dbcfb27d02d22497628f80ff370126eee74120e97b0",
-          "canonicalOutcomes": {
-            "unresolved": 199,
-            "supported": 19,
-            "rejected": 50
-          },
-          "aliasOutcomes": {},
-          "catalogExpected": 29,
-          "catalogRepresented": 2,
-          "fullyQaCleared": false
-        }
-      }
-    },
-    {
-      "stage": "prod",
       "file": "source/questions/908-expand-8.json",
       "prompt": "Name an album with a one-word title.",
       "severity": "CRITICAL",
       "categories": [
         "PROMPT",
-        "RANKING",
         "ANSWER_TEXT"
       ],
       "issues": [
         "Invalid question pack 'daily' under the bank authoring rules.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Day 10 accepts a band and a poet as album titles. Runrig's site identifies the band and the Poetry Foundation identifies Patrick Kavanagh as a poet.",
         "51 canonical labels fail the displayed-text test that the answer has a single-word title."
       ],
@@ -5954,20 +5148,13 @@
         "Thomas Kinsella",
         "Seán Ó Riada"
       ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Record the provenance for the existing ranking or review all tiers using actual evidence. Escalate to the single publisher for a sourced album-title rebuild and authorized remediation. Confirm display names and any valid alternate naming rules before keeping these records.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Escalate to the single publisher for a sourced album-title rebuild and authorized remediation. Confirm display names and any valid alternate naming rules before keeping these records.",
       "findings": [
         {
           "category": "PROMPT",
           "severity": "HIGH",
           "issue": "Invalid question pack 'daily' under the bank authoring rules.",
           "action": "Have the owner assign the applicable named pack before the next push.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -7286,29 +6473,6 @@
     },
     {
       "stage": "prod",
-      "file": "source/questions/remake-historical-person-depicted-on-a-banknote.json",
-      "prompt": "Name a historical person depicted on a banknote.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
       "file": "source/questions/remake-lego-set.json",
       "prompt": "Name a LEGO set.",
       "severity": "MEDIUM",
@@ -7332,29 +6496,6 @@
     },
     {
       "stage": "prod",
-      "file": "source/questions/remake-musical-performed-on-broadway.json",
-      "prompt": "Name a musical performed on Broadway.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
       "file": "source/questions/v11-vetted-114-type-of-cookie.json",
       "prompt": "Name a type of cookie.",
       "severity": "MEDIUM",
@@ -7367,7 +6508,6 @@
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "4 normalized alias key(s) accept more than one distinct canonical answer.",
         "krillion contains 1 of 605; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [
@@ -7377,7 +6517,7 @@
         "chinesewalnutcookie → Chinese walnut cookie / Tao su",
         "rosquillo → Rosquillo / Rosquillos"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7408,13 +6548,6 @@
           "samples": []
         },
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
-        {
           "category": "PROMPT",
           "severity": "MEDIUM",
           "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
@@ -7434,11 +6567,10 @@
       ],
       "issues": [
         "All 25 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Middle-tier mix is materially off target: schooler 41% vs ~30%, rare 23% vs ~34%.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "Middle-tier mix is materially off target: schooler 41% vs ~30%, rare 23% vs ~34%."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Review the full middle-tier distribution after evidence-based ordering. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Review the full middle-tier distribution after evidence-based ordering.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7452,13 +6584,6 @@
           "severity": "MEDIUM",
           "issue": "Middle-tier mix is materially off target: schooler 41% vs ~30%, rare 23% vs ~34%.",
           "action": "Review the full middle-tier distribution after evidence-based ordering.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ],
@@ -7482,29 +6607,20 @@
       "severity": "MEDIUM",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "All 50 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The broad prompt has a 50-record pool with no completeness designation or named award scope."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose all Academy Award-winning films from an identified range, or narrow the prompt to a stated award category.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Choose all Academy Award-winning films from an identified range, or narrow the prompt to a stated award category.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
           "severity": "MEDIUM",
           "issue": "All 50 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -7549,14 +6665,13 @@
         "All 13101 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "plankton contains 1571 of 13101; expected 10–50.",
         "Middle-tier mix is materially off target: tooclever 25% vs ~14%.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Spotify listener counts change and the eligible roster depends on historical membership dates."
       ],
       "sampleBadAnswers": [
         "Kim Chaewon / Kim Chae-won",
         "B.J. Miller / BJ Miller"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full middle-tier distribution after evidence-based ordering. Record the provenance for the existing ranking or review all tiers using actual evidence. Pin a Spotify observation date, artist ID and historical lineup source.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full middle-tier distribution after evidence-based ordering. Pin a Spotify observation date, artist ID and historical lineup source.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7590,13 +6705,6 @@
           "samples": []
         },
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
-        {
           "category": "PROMPT",
           "severity": "HIGH",
           "issue": "Spotify listener counts change and the eligible roster depends on historical membership dates.",
@@ -7620,7 +6728,6 @@
         "All 8604 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "plankton contains 1032 of 8604; expected 10–50.",
         "Middle-tier mix is materially off target: tooclever 25% vs ~14%.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Equivalent prompts."
       ],
       "sampleBadAnswers": [
@@ -7629,7 +6736,7 @@
         "BMW 315 / BMW 3/15",
         "BMW 320 / BMW 3/20"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full middle-tier distribution after evidence-based ordering. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full middle-tier distribution after evidence-based ordering. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7665,13 +6772,6 @@
           "samples": []
         },
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
-        {
           "category": "PROMPT",
           "severity": "HIGH",
           "issue": "Equivalent prompts.",
@@ -7692,28 +6792,19 @@
       "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
       "severity": "MEDIUM",
       "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "All 7743 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source."
+        "All 7743 answer records lack an answer-specific URL (generic, missing, or malformed)."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
           "severity": "MEDIUM",
           "issue": "All 7743 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -7722,23 +6813,52 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
       "prompt": "Name a town or city in Australia.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
+        "ANSWER_TEXT",
         "RANKING",
         "PROMPT"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source.",
+        "Six Plankton answers denote people or a newspaper under the Australian town-or-city prompt. The broader review supported 1,425 settlements, rejected 230 labels and retained 5,371 unresolved.",
+        "The pool contains 21 Plankton and four Krillion answers. The applicable limits are 18 and three.",
         "The three-country prompt contains both the Canadian draft and the published Australian question."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "sampleBadAnswers": [
+        "Tony Stewart",
+        "The Daily Telegraph",
+        "Hal Colebatch",
+        "Alannah MacTiernan",
+        "Chris Minns",
+        "Elizabeth Farrelly"
+      ],
+      "recommendedAction": "Review settlement eligibility and jurisdiction with the owner, then rerank to the applicable caps. Resolve the separate overlap with the three-country prompt. Rerank the sourced eligible pool to the applicable tier caps after owner review. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Six Plankton answers denote people or a newspaper under the Australian town-or-city prompt. The broader review supported 1,425 settlements, rejected 230 labels and retained 5,371 unresolved.",
+          "action": "Review settlement eligibility and jurisdiction with the owner, then rerank to the applicable caps. Resolve the separate overlap with the three-country prompt.",
+          "samples": [
+            "Tony Stewart",
+            "The Daily Telegraph",
+            "Hal Colebatch",
+            "Alannah MacTiernan",
+            "Chris Minns",
+            "Elizabeth Farrelly"
+          ],
+          "sources": [
+            "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0",
+            "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=108",
+            "https://adb.anu.edu.au/biography/colebatch-sir-harry-pateshall-hal-5725",
+            "https://www.nsw.gov.au/about-nsw/premiers-of-nsw"
+          ]
+        },
+        {
           "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
+          "severity": "HIGH",
+          "issue": "The pool contains 21 Plankton and four Krillion answers. The applicable limits are 18 and three.",
+          "action": "Rerank the sourced eligible pool to the applicable tier caps after owner review.",
           "samples": []
         },
         {
@@ -7756,6 +6876,14 @@
       "relatedFiles": [
         "source/questions/krillion-io-2026-12-20-04.json",
         "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-canada.json"
+      ],
+      "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd",
+      "decisionLedgerSha256": "2fee841b8e18011d5431043c51337b4a515ce3c5680a9a61ad9c841ecf247398",
+      "sources": [
+        "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0",
+        "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=108",
+        "https://adb.anu.edu.au/biography/colebatch-sir-harry-pateshall-hal-5725",
+        "https://www.nsw.gov.au/about-nsw/premiers-of-nsw"
       ]
     },
     {
@@ -7765,19 +6893,17 @@
       "severity": "MEDIUM",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "All 4047 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [
         "beatXP / Beat XP"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7796,13 +6922,6 @@
           "samples": []
         },
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
-        {
           "category": "PROMPT",
           "severity": "MEDIUM",
           "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
@@ -7818,16 +6937,14 @@
       "severity": "MEDIUM",
       "categories": [
         "ANSWER_TEXT",
-        "RANKING",
         "PROMPT"
       ],
       "issues": [
         "All 2702 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Regional theatrical dates and the meaning of protagonist change title eligibility."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Record the provenance for the existing ranking or review all tiers using actual evidence. Pin a release territory and date range, then require credited role evidence.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Pin a release territory and date range, then require credited role evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7837,40 +6954,10 @@
           "samples": []
         },
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        },
-        {
           "category": "PROMPT",
           "severity": "MEDIUM",
           "issue": "Regional theatrical dates and the meaning of protagonist change title eligibility.",
           "action": "Pin a release territory and date range, then require credited role evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/v11-vetted-160-country-singer.json",
-      "prompt": "Name a country singer.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -7888,11 +6975,10 @@
       "issues": [
         "All 1136 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 4 of 1136; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7906,13 +6992,6 @@
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 1136; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -7933,24 +7012,16 @@
         "RANKING"
       ],
       "issues": [
-        "krillion contains 1 of 373; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 1 of 373; expected 2–3."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 1 of 373; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -7966,7 +7037,6 @@
       ],
       "issues": [
         "krillion contains 1 of 370; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "At least two specialist viruses occupy plankton, including the first two alphabetically listed entries. The file lacks persisted evidence that they are household answers.",
         "A timeline page is in the virus list. A timeline of an Omicron variant is a document about the virus rather than a named virus."
       ],
@@ -7975,20 +7045,13 @@
         "Abalone shriveling syndrome-associated virus",
         "Timeline of the SARS-CoV-2 Omicron variant"
       ],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Review the full order and assign plankton only to globally recognizable, valid virus names. Review the canonical pool against an authoritative taxonomy and reconcile disease and variant names.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full order and assign plankton only to globally recognizable, valid virus names. Review the canonical pool against an authoritative taxonomy and reconcile disease and variant names.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 1 of 370; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -8031,11 +7094,10 @@
       "issues": [
         "All 321 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 1 of 321; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The scoring rule needs a country universe and a rule for enclaves, overseas territory, historical borders, and answer order."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Specify current recognized entities and treatment of dependencies, as well as reversed pairs.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Specify current recognized entities and treatment of dependencies, as well as reversed pairs.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8049,13 +7111,6 @@
           "severity": "MEDIUM",
           "issue": "krillion contains 1 of 321; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -8080,8 +7135,7 @@
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
         "All 20170 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "28 canonical labels fail the displayed-text test that the answer ends in O.",
-        "plankton contains 2016 of 20170; expected 10–50.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "plankton contains 2016 of 20170; expected 10–50."
       ],
       "sampleBadAnswers": [
         "Shek O / Sheko",
@@ -8095,7 +7149,7 @@
         "Kragerø",
         "Farsø"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm display names and any valid alternate naming rules before keeping these records. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm display names and any valid alternate naming rules before keeping these records. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8136,13 +7190,6 @@
           "issue": "plankton contains 2016 of 20170; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -8158,13 +7205,12 @@
       "issues": [
         "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
         "All 8804 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "plankton contains 880 of 8804; expected 10–50.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "plankton contains 880 of 8804; expected 10–50."
       ],
       "sampleBadAnswers": [
         "Child abuse pediatrics"
       ],
-      "recommendedAction": "Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8188,13 +7234,6 @@
           "issue": "plankton contains 880 of 8804; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -8210,14 +7249,13 @@
       "issues": [
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
         "All 8650 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "plankton contains 864 of 8650; expected 10–50.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "plankton contains 864 of 8650; expected 10–50."
       ],
       "sampleBadAnswers": [
         "Lemon soda / Lemonsoda",
         "Feldschlösschen / Feldschlößchen"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8242,13 +7280,6 @@
           "issue": "plankton contains 864 of 8650; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -8264,8 +7295,7 @@
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "3 normalized alias key(s) accept more than one distinct canonical answer.",
-        "krillion contains 4 of 943; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 943; expected 2–3."
       ],
       "sampleBadAnswers": [
         "Suikoden III / Suikoden I & II",
@@ -8273,7 +7303,7 @@
         "aliceinwonderland → Alice in Wonderland / Alice in Wonderland (2010)",
         "dune → Dune / Dune (2021)"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8301,13 +7331,6 @@
           "issue": "krillion contains 4 of 943; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -8322,24 +7345,16 @@
       ],
       "issues": [
         "krillion contains 1 of 319; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "MEDIUM",
           "issue": "krillion contains 1 of 319; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -8355,46 +7370,60 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-180-professional-wrestler-who-has-competed-in-wwe.json",
       "prompt": "Name a professional wrestler who has competed in WWE.",
-      "severity": "MEDIUM",
+      "severity": "CRITICAL",
       "categories": [
+        "ANSWER_TEXT",
         "RANKING"
       ],
       "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
+        "235 of 291 saved answers are teams, groups, organizational or other non-person labels. The exact prompt asks for an individual professional wrestler who competed in WWE. The review supported 50 other labels and held six for evidence or scope.",
+        "All seven Plankton rows fail the individual-wrestler requirement."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "sampleBadAnswers": [
+        "3-Minute Warning",
+        "946",
+        "A-Town Down Under",
+        "Acolytes Protection Agency",
+        "AJ Styles and Omos",
+        "The Alliance",
+        "Allied Powers"
+      ],
+      "recommendedAction": "Escalate to the owner and release reviewer before using this question. Rebuild a sourced roster of eligible individuals and rerank it after resolving disputed match participation. Rerank the sourced eligible pool to the applicable tier caps after owner review.",
       "findings": [
         {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/v11-vetted-181-astronaut-who-has-traveled-into-space.json",
-      "prompt": "Name an astronaut who has traveled into space.",
-      "severity": "MEDIUM",
-      "categories": [
-        "RANKING"
-      ],
-      "issues": [
-        "No persisted numerical popularity or documented ranking method and source."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-      "findings": [
+          "category": "ANSWER_TEXT",
+          "severity": "CRITICAL",
+          "issue": "235 of 291 saved answers are teams, groups, organizational or other non-person labels. The exact prompt asks for an individual professional wrestler who competed in WWE. The review supported 50 other labels and held six for evidence or scope.",
+          "action": "Escalate to the owner and release reviewer before using this question. Rebuild a sourced roster of eligible individuals and rerank it after resolving disputed match participation.",
+          "samples": [
+            "3-Minute Warning",
+            "946",
+            "A-Town Down Under",
+            "Acolytes Protection Agency",
+            "AJ Styles and Omos",
+            "The Alliance",
+            "Allied Powers"
+          ],
+          "sources": [
+            "https://www.wwe.com/superstars",
+            "https://www.wwe.com/shows/summerslam/2014/brie-bella-vs-stephanie-mcmahon",
+            "https://www.wwe.com/shows/raw/archive/01112010/mainarticle"
+          ]
+        },
         {
           "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
+          "severity": "CRITICAL",
+          "issue": "All seven Plankton rows fail the individual-wrestler requirement.",
+          "action": "Rerank the sourced eligible pool to the applicable tier caps after owner review.",
           "samples": []
         }
+      ],
+      "reviewedBytesSha256": "8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003",
+      "decisionLedgerSha256": "7d31816a6c9b8dcab597ae3f20ee2187c832e7aa877f98ee39d7c8925574500b",
+      "sources": [
+        "https://www.wwe.com/superstars",
+        "https://www.wwe.com/shows/summerslam/2014/brie-bella-vs-stephanie-mcmahon",
+        "https://www.wwe.com/shows/raw/archive/01112010/mainarticle"
       ]
     },
     {
@@ -8407,11 +7436,10 @@
       ],
       "issues": [
         "plankton contains 189 of 1901; expected 5–18.",
-        "krillion contains 4 of 1901; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1901; expected 2–3."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
@@ -8425,13 +7453,6 @@
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 1901; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -8447,24 +7468,16 @@
       ],
       "issues": [
         "plankton contains 301 of 3018; expected 10–50.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "The mainland China scope overlaps the China portion of the published China or Russia question."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "HIGH",
           "issue": "plankton contains 301 of 3018; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -8491,24 +7504,16 @@
         "RANKING"
       ],
       "issues": [
-        "plankton contains 1399 of 14000; expected 10–50.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "plankton contains 1399 of 14000; expected 10–50."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "HIGH",
           "issue": "plankton contains 1399 of 14000; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -8525,8 +7530,7 @@
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "5 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "plankton contains 1033 of 10338; expected 10–50.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "plankton contains 1033 of 10338; expected 10–50."
       ],
       "sampleBadAnswers": [
         "Cease Fire / Ceasefire",
@@ -8536,7 +7540,7 @@
         "The Greatest Silence: Rape in the Congo",
         "Lessons from a School Shooting: Notes from Dunblane"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Review context against the prompt and audience policy before promotion or replay. Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Review context against the prompt and audience policy before promotion or replay. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8566,13 +7570,6 @@
           "issue": "plankton contains 1033 of 10338; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
-          "samples": []
         }
       ]
     },
@@ -8587,24 +7584,16 @@
       ],
       "issues": [
         "plankton contains 16 of 161; expected 2–7.",
-        "No persisted numerical popularity or documented ranking method and source.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "HIGH",
           "issue": "plankton contains 16 of 161; expected 2–7.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         },
         {
@@ -8625,24 +7614,16 @@
         "RANKING"
       ],
       "issues": [
-        "plankton contains 10 of 165; expected 2–7.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "plankton contains 10 of 165; expected 2–7."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
           "severity": "HIGH",
           "issue": "plankton contains 10 of 165; expected 2–7.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -8657,11 +7638,10 @@
       ],
       "issues": [
         "plankton contains 107 of 1081; expected 5–18.",
-        "krillion contains 4 of 1081; expected 2–3.",
-        "No persisted numerical popularity or documented ranking method and source."
+        "krillion contains 4 of 1081; expected 2–3."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Record the provenance for the existing ranking or review all tiers using actual evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
       "findings": [
         {
           "category": "RANKING",
@@ -8675,13 +7655,6 @@
           "severity": "MEDIUM",
           "issue": "krillion contains 4 of 1081; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "No persisted numerical popularity or documented ranking method and source.",
-          "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
       ]
@@ -23350,6 +22323,128 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "reviewLiveReference": "5f40f834758e23ad980235c244027ac80e6eafd8",
+      "liveReference": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 4,
+        "canonical": {
+          "supported": 2912,
+          "rejected": 233,
+          "unresolved": 6168
+        },
+        "aliases": {
+          "supported": 78,
+          "rejected": 30,
+          "unresolved": 6
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+          "stage": "dev",
+          "prompt": "Name a camera model or brand.",
+          "reviewedBytesSha256": "bba4c6422a51b034c4182653ade4ff58cf005c95e72f518b88d972d29a646b62",
+          "decisionLedgerSha256": "b7b964ca547126e896b0430f298ec93ff59cfc8389324ddb0f79c203bded51ad",
+          "note": "Separate camera models and commercial brands may qualify. Twenty-six aliases cross model, generation or brand identities. Krasnogorsk and two alias labels remain unresolved. Existing camera scope overlap also remains open.",
+          "sources": [
+            "https://www.fujifilm-x.com/en-us/news/introducing-fujifilm-x100vi/",
+            "https://www.hasselblad.com/about/history/500-series/",
+            "https://note.jp.omsystem.com/n/nc08aa43ce8d8?hl=en",
+            "https://collection.sciencemuseumgroup.org.uk/people/cp127609/mechanical-factory-of-krasnogorsk"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 90,
+            "rejected": 0,
+            "unresolved": 1
+          },
+          "aliases": {
+            "supported": 36,
+            "rejected": 26,
+            "unresolved": 2
+          }
+        },
+        {
+          "file": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+          "stage": "dev",
+          "prompt": "Name a cocktail or mocktail.",
+          "reviewedBytesSha256": "4c242c9d224fc5fd648e7aaab641c4d23ac1149a29adce5bd296814e51d49c64",
+          "decisionLedgerSha256": "839ffd6a0cd18774dc728b2f0bde7bedffb9404fc697e3ba41507e27d84850b0",
+          "note": "Unnumbered Corpse Reviver needs family scope review. Three aliases merge distinct drinks or family names. Dry Martini remains unresolved against generic Martini.",
+          "sources": [
+            "https://iba-world.com/cocktails/all-cocktails/",
+            "https://iba-world.com/iba-cocktail/corpse-reviver-2/",
+            "https://www.diffordsguide.com/cocktails/recipe/930/hanky-panky"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 98,
+            "rejected": 0,
+            "unresolved": 1
+          },
+          "aliases": {
+            "supported": 15,
+            "rejected": 3,
+            "unresolved": 1
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-national-park.json",
+          "stage": "dev",
+          "prompt": "Name a national park.",
+          "reviewedBytesSha256": "3555f165547191e251056e3528a5295aa8949bf38991060152e63c045a7f6486",
+          "decisionLedgerSha256": "a79abed6646260e2c7c51556bd7eba383680c3bf50e4c5ffb8c970341e04d75a",
+          "note": "Three names are officially designated as other park types. Kali Tiger Reserve is broader than the alias owner. Reserve, proposed or unverified labels stay unresolved pending further jurisdiction records.",
+          "sources": [
+            "https://data-gis.unep-wcmc.org/server/rest/services/ProtectedSites/The_World_Database_of_Protected_Areas/FeatureServer/",
+            "https://www.tobagocays.org/history/",
+            "https://www.sabahparks.org.my/about-us/enforcement/reader",
+            "https://sabahparks.org.my/sipadan-island-park",
+            "https://karnatakatourism.org/en/attractions/kali-tiger-reserve/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 1299,
+            "rejected": 3,
+            "unresolved": 795
+          },
+          "aliases": {
+            "supported": 27,
+            "rejected": 1,
+            "unresolved": 3
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
+          "stage": "prod",
+          "prompt": "Name a town or city in Australia.",
+          "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd",
+          "decisionLedgerSha256": "2fee841b8e18011d5431043c51337b4a515ce3c5680a9a61ad9c841ecf247398",
+          "note": "Six specifically identified people or newspaper names occupy Plankton. The broader review confirmed 230 rejected names and held 5,371 unresolved, including unmatched and partially documented place labels. Plankton 21 and Krillion 4 exceed caps of 18 and 3. Cross-stage prompt overlap remains open.",
+          "sources": [
+            "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0",
+            "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=108",
+            "https://adb.anu.edu.au/biography/colebatch-sir-harry-pateshall-hal-5725",
+            "https://www.nsw.gov.au/about-nsw/premiers-of-nsw"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 1425,
+            "rejected": 230,
+            "unresolved": 5371
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -23903,5 +22998,39 @@
       ],
       "fullyQaCleared": 0
     }
-  ]
+  ],
+  "activeFlagPolicy": {
+    "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
+    "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
+    "historicalFlaggedQuestions": 205,
+    "activeFlaggedQuestions": 178,
+    "activeFlagsBySeverity": {
+      "MEDIUM": 110,
+      "HIGH": 66,
+      "CRITICAL": 2
+    },
+    "activeFlagsByStage": {
+      "staging": 39,
+      "checking": 27,
+      "dev": 50,
+      "prod": 62
+    },
+    "retiredRankingDocumentationReasons": 84,
+    "removedRowsWithoutOtherFindings": 27,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/v11-vetted-180-professional-wrestler-who-has-competed-in-wwe.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a professional wrestler who has competed in WWE.",
+        "reviewedBytesSha256": "8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003"
+      },
+      {
+        "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a town or city in Australia.",
+        "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd"
+      }
+    ],
+    "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
+  }
 }
