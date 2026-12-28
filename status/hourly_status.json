@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T07:37:59Z",
+  "updatedAt": "2026-12-28T07:42:42Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T07:42:42Z",
+      "batchSize": 3,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T07:37:59Z",
       "batchSize": 3,
@@ -231,9 +238,9 @@
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 2,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 2,
+      "independentlyVerifiedTotal": 3,
       "rawPopulatedChecking": 4,
       "rawPopulatedDev": 7
     },
@@ -273,9 +280,9 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedChecking": 7,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 5,
+      "independentlyVerifiedTotal": 7,
       "rawPopulatedChecking": 14,
       "rawPopulatedDev": 9
     },
@@ -322,9 +329,9 @@
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 20,
+    "independentlyVerifiedChecking": 23,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 20,
+    "independentlyVerifiedTotal": 23,
     "target": 1000,
     "rawPopulatedChecking": 59,
     "rawPopulatedDev": 71,
@@ -463,14 +470,14 @@
       "step": "recalibrate_common_tiers",
       "affectedPreviouslyVerified": 10,
       "changedAnswerTiers": 165,
-      "pendingIndependentRankReview": 5,
+      "pendingIndependentRankReview": 2,
       "externalUnverifiedImports": 7,
-      "fullyVerifiedRankRestorations": 5,
-      "lastRestorationBase": "5a6ca15dad8d8aab9fdd1c4d102b05c39ced896c"
+      "fullyVerifiedRankRestorations": 8,
+      "lastRestorationBase": "028f3ca741021df40f796aa379a0e2c6133848b3"
     }
   },
   "activeBlockers": [
-    "Nightly maintenance changed tiers on 5 previously verified Checking questions still awaiting independent rank revalidation.",
+    "Nightly maintenance changed tiers on 2 previously verified Checking questions still awaiting independent rank revalidation.",
     "The next wave is in independent factual, alias, scope and familiarity review. Active findings include India’s current settlement identities, pastry eligibility and aliases, and exact film and taxonomy revisions.",
     "Prior baseline flags remain recorded, including the protected Critical Day 10 Prod answer eligibility finding. Remaining song eligibility and familiarity tiers are still under review."
   ]

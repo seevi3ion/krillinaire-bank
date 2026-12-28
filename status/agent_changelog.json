@@ -1,5 +1,171 @@
 [
   {
+    "timestamp": "2026-12-28T07:42:42Z",
+    "processed": 3,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-looney-tunes-character.json",
+        "prompt": "Name a Looney Tunes character.",
+        "pack": "cinema",
+        "before": 95,
+        "after": 95,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "55d0b2d01c23d0805fd4b67951f820eb7970d213c77635e0a947a01a628996ca",
+          "payloadFingerprint": "7721f816058153bf133be0437f1460b86827709024a537554fa32b416ee8c80c",
+          "canonicalVerified": 95,
+          "aliasesVerified": 58,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 15,
+            "schooler": 25,
+            "rare": 33,
+            "deepcut": 18,
+            "krillion": 2
+          },
+          "verification": "The independent review supports all 95 named screen characters and 58 aliases. The exact sole correction removes the Cicero Pig alias from the Pinky record and reconciles it with the independent review of the preceding 95-character snapshot. Five individual Space Jam Nerdlucks and documented Marc Anthony and Marc Antony spellings are supported. The scoped set covers 39 of 40 editorial ranked entries in full and one member of the paired 40th entry. Remaining one-off and spinoff characters, including Spike of the Spike and Chester pair, are residual open coverage.",
+          "sources": [
+            "https://www.spacejam.com/1996/cmp/jamcentral/prodnotes.html",
+            "https://www.bcdb.com/cartoon/23612-space-jam",
+            "https://chuckjones.com/characters/marc-anthony/",
+            "https://cartoonresearch.com/index.php/hit-the-beach-part-3/",
+            "https://www.comics.org/issue/12697/",
+            "https://www.avclub.com/looney-tunes-best-characters-ranked-1850290213"
+          ],
+          "reviewer": "krillionaire-13",
+          "repairs": [
+            "Removed the Cicero Pig alias from Pinky after the production and comics name comparison."
+          ],
+          "originalReviewedBytesSha256": "1300d559381e0c0745537f8ae4e36a66041c1519748976ad57b6a2db045252e2",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "1300d559381e0c0745537f8ae4e36a66041c1519748976ad57b6a2db045252e2",
+            "externallyRecalibratedGitSha256": "c8a21bb30cf611557333ffc49df26409f9e4f2addf2795f9b4872afc65e574b0",
+            "nightlyPlanktonCap": 2,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Tweety",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Tasmanian Devil",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Porky Pig",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-13",
+            "basis": "All 95 independently verified names, 58 aliases, sources and answer order carry forward. Bugs Bunny and Daffy Duck are the top pair in the A.V. Club franchise retrospective and official studio material. Three earlier household characters remain in familiar tooclever. Actual maintenance function verified no write at cap two."
+          }
+        }
+      },
+      {
+        "file": "staging/hourly-vetting/remake-african-country.json",
+        "prompt": "Name an African country that is a UN member state.",
+        "pack": "geography",
+        "before": 54,
+        "after": 54,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "30c881a395d3f36b04f1f1ddf3f73a8edb53880fcbd442f48349fa872128059c",
+          "payloadFingerprint": "bcfd06fc6534a64c542847df0e9e8a7d4437a2b6d9cb61ba64fc24a3c115ecd4",
+          "canonicalVerified": 54,
+          "aliasesVerified": 24,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 15,
+            "rare": 16,
+            "deepcut": 11,
+            "krillion": 2
+          },
+          "verification": "Independent exact equality against 54 official United Nations member-state codes in UN M49 Africa. All aliases matched UN or African Union formal and former names, geographic authorities for Congo disambiguation, or documented orthographic variants. Egypt, South Africa and Nigeria form the editorial household tier with recent readership evidence. Player-facing UN membership boundary excludes nonmember territories and Western Sahara.",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states",
+            "https://au.int/en/member_states/countryprofiles2",
+            "https://yen.uneca.org/country-profile/cd/congo-democratic-republic"
+          ],
+          "originalReviewedBytesSha256": "73b8740b2c07172c65961aef29fdc583872833462b33af1c3963ed4128fc2398",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "73b8740b2c07172c65961aef29fdc583872833462b33af1c3963ed4128fc2398",
+            "externallyRecalibratedGitSha256": "2e67822657b538a525ea1b74b23297c74eb8266ae0c2b6a2efb8f9953cda7fdf",
+            "nightlyPlanktonCap": 2,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Nigeria",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-13",
+            "basis": "All 54 UN member-state canonicals, 24 aliases, membership scope, sources and order remain identical. Egypt and South Africa are defensible household anchors, with Nigeria first in the next tier. Actual maintenance function verified no write at cap two."
+          }
+        }
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-003-european-country.json",
+        "prompt": "Name a sovereign country in the UN’s Europe region.",
+        "pack": "geography",
+        "before": 44,
+        "after": 44,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "fa2490041f1147d7432e8e466766532fc1d71732d1727903e2e88ee34b752ce7",
+          "payloadFingerprint": "a48c8b8a40948ad5e4bffe51442c99b1700adc96d801779a1428d962e14ae62d",
+          "canonicalVerified": 44,
+          "aliasesVerified": 33,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 12,
+            "rare": 13,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independent exact equality with 43 official United Nations member-state codes and VA/VAT in UN M49 Europe. Verified aliases use the same country identities, including national-language and formal names. Holy See is the UN label associated with the Vatican City territorial identity. France, United Kingdom and Germany anchor the editorial household tier, supported by recent readership.",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states",
+            "https://www.un.org/en/about-us/non-member-states",
+            "https://www.gov.uk/government/publications/country-names/country-names-the-permanent-committee-on-geographical-names-for-british-official-use"
+          ],
+          "originalReviewedBytesSha256": "38d8823e7f3367d71253a1125f53654652642140972400742d5c0d62ceb38aed",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "38d8823e7f3367d71253a1125f53654652642140972400742d5c0d62ceb38aed",
+            "externallyRecalibratedGitSha256": "fe228947b9a677223db122f3ca29fdd985104787b50223cd26067c8df7adc7f7",
+            "nightlyPlanktonCap": 2,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Germany",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-13",
+            "basis": "All 44 geographically bounded canonicals, 33 aliases, sources and order unchanged. France and the United Kingdom retain their original priority, with Germany at the next household-adjacent rank. Actual maintenance function verified no write at cap two."
+          }
+        }
+      }
+    ],
+    "publicationKind": "independent rank verification restored after scheduled tier changes",
+    "independentlyVerified": 0,
+    "restoredIndependentVerification": 3,
+    "restorationPending": 2,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T07:37:59Z",
     "processed": 3,
     "autoPushedDev": 0,
