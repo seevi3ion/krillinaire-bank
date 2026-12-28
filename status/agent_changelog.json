@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-28T12:24:18Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/v11-vetted-166-first-person-shooter-video-game.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a first-person shooter video game.",
+        "reviewedBytesSha256": "1c4cbd56218aa15c0ead5d1ce17e0588e4b7f6601d5266e814b6c77fb5f47fcf"
+      },
+      {
+        "file": "source/dev/questions/943-expand-43.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a music festival.",
+        "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 107,
+      "HIGH": 70,
+      "CRITICAL": 5
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 6,
+      "canonical": {
+        "supported": 8520,
+        "rejected": 490,
+        "unresolved": 2412
+      },
+      "aliases": {
+        "supported": 42,
+        "rejected": 0,
+        "unresolved": 2
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-28T12:05:49Z",
     "processed": 15,
     "autoPushedDev": 0,

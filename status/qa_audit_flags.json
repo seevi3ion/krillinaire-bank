@@ -7201,15 +7201,23 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-166-first-person-shooter-video-game.json",
       "prompt": "Name a first-person shooter video game.",
-      "severity": "MEDIUM",
+      "severity": "CRITICAL",
       "categories": [
-        "RANKING"
+        "RANKING",
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "krillion contains 1 of 373; expected 2–3."
+        "krillion contains 1 of 373; expected 2–3.",
+        "Independent review confirmed 307 of 373 labels are outside the first-person shooter title scope. A contiguous block of 228 character or category rows repeats the names and citations from the Dev boss-character corpus. 49 are supported and 17 remain unresolved.",
+        "Four of five Plankton are supported. One Plankton and the sole Krillion remain unresolved. The one Krillion is below the required two-to-three band."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "sampleBadAnswers": [
+        "343 Guilty Spark",
+        "Bowser",
+        "Zote",
+        "Machines"
+      ],
+      "recommendedAction": "Prioritize an owner-authorized source-driven game-title roster and rerank after membership and match review.",
       "findings": [
         {
           "category": "RANKING",
@@ -7217,8 +7225,67 @@
           "issue": "krillion contains 1 of 373; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "CRITICAL",
+          "issue": "Independent review confirmed 307 of 373 labels are outside the first-person shooter title scope. A contiguous block of 228 character or category rows repeats the names and citations from the Dev boss-character corpus. 49 are supported and 17 remain unresolved.",
+          "action": "Prioritize an owner-authorized source-driven game-title roster and rerank after membership and match review.",
+          "samples": [
+            "343 Guilty Spark",
+            "Bowser",
+            "Zote",
+            "Machines"
+          ],
+          "sources": [
+            "https://www.bohemia.net/en/games/arma2",
+            "https://store.steampowered.com/app/301650/Battlezone_98_Redux/",
+            "https://www.mobygames.com/game/7908/machines/",
+            "https://www.mobygames.com/game/33258/medal-of-honor-infiltrator/",
+            "https://store.steampowered.com/app/630/Alien_Swarm/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "CRITICAL",
+          "issue": "Four of five Plankton are supported. One Plankton and the sole Krillion remain unresolved. The one Krillion is below the required two-to-three band.",
+          "action": "Prioritize an owner-authorized source-driven game-title roster and rerank after membership and match review.",
+          "samples": [
+            "343 Guilty Spark",
+            "Bowser",
+            "Zote",
+            "Machines"
+          ],
+          "sources": [
+            "https://www.bohemia.net/en/games/arma2",
+            "https://store.steampowered.com/app/301650/Battlezone_98_Redux/",
+            "https://www.mobygames.com/game/7908/machines/",
+            "https://www.mobygames.com/game/33258/medal-of-honor-infiltrator/",
+            "https://store.steampowered.com/app/630/Alien_Swarm/"
+          ]
         }
-      ]
+      ],
+      "sources": [
+        "https://www.bohemia.net/en/games/arma2",
+        "https://store.steampowered.com/app/301650/Battlezone_98_Redux/",
+        "https://www.mobygames.com/game/7908/machines/",
+        "https://www.mobygames.com/game/33258/medal-of-honor-infiltrator/",
+        "https://store.steampowered.com/app/630/Alien_Swarm/"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 49,
+          "rejected": 307,
+          "unresolved": 17
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "1c4cbd56218aa15c0ead5d1ce17e0588e4b7f6601d5266e814b6c77fb5f47fcf",
+        "decisionLedgerSha256": "0311226049b463ba7b754cd06888aac0319fa39d3a04f792199b3db595079991"
+      }
     },
     {
       "stage": "prod",
@@ -8593,6 +8660,94 @@
         },
         "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2",
         "decisionLedgerSha256": "1f8eb6804c4905d5babf79a0a75ae04cfb28e72e62a58e8e1957520af52e8968"
+      }
+    },
+    {
+      "stage": "dev",
+      "file": "source/dev/questions/943-expand-43.json",
+      "prompt": "Name a music festival.",
+      "severity": "HIGH",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "Independent text-metadata review confirmed 163 of 260 labels identify tracks, performers, venues, a separate television show, an organizer or a site outside the music-festival scope. It supports two festival names and 94 completed dated editions, with one entry unresolved.",
+        "Five of six Plankton and the sole Krillion are out of scope. The saved tier counts alone fit the numeric bands."
+      ],
+      "sampleBadAnswers": [
+        "Rose su rose",
+        "Sanremo Casino",
+        "Sanremo Young",
+        "Teatro Ariston",
+        "Tutta l'Italia",
+        "Senza pietà"
+      ],
+      "recommendedAction": "Hold promotion for a verified festival roster and an explicit rule on whether individual dated editions score separately.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Independent text-metadata review confirmed 163 of 260 labels identify tracks, performers, venues, a separate television show, an organizer or a site outside the music-festival scope. It supports two festival names and 94 completed dated editions, with one entry unresolved.",
+          "action": "Hold promotion for a verified festival roster and an explicit rule on whether individual dated editions score separately.",
+          "samples": [
+            "Rose su rose",
+            "Sanremo Casino",
+            "Sanremo Young",
+            "Teatro Ariston",
+            "Tutta l'Italia",
+            "Senza pietà"
+          ],
+          "sources": [
+            "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
+            "https://www.bonnaroo.com/",
+            "https://app.getreso.app/series/bonnaroo",
+            "https://showcase.ebu.ch/program/sanremo-young",
+            "https://www.spaziosanremo.it/edizioni/1999"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Five of six Plankton and the sole Krillion are out of scope. The saved tier counts alone fit the numeric bands.",
+          "action": "Hold promotion for a verified festival roster and an explicit rule on whether individual dated editions score separately.",
+          "samples": [
+            "Rose su rose",
+            "Sanremo Casino",
+            "Sanremo Young",
+            "Teatro Ariston",
+            "Tutta l'Italia",
+            "Senza pietà"
+          ],
+          "sources": [
+            "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
+            "https://www.bonnaroo.com/",
+            "https://app.getreso.app/series/bonnaroo",
+            "https://showcase.ebu.ch/program/sanremo-young",
+            "https://www.spaziosanremo.it/edizioni/1999"
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
+        "https://www.bonnaroo.com/",
+        "https://app.getreso.app/series/bonnaroo",
+        "https://showcase.ebu.ch/program/sanremo-young",
+        "https://www.spaziosanremo.it/edizioni/1999"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 96,
+          "rejected": 163,
+          "unresolved": 1
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e",
+        "decisionLedgerSha256": "3ab9063b1c169c748268d5245a73302bcf1d19c2eeec717f0b7338a61040691a"
       }
     }
   ],
@@ -23808,6 +23963,183 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "d03ba2c2404bd92e5122abaeb3f96748dfcd78ba",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 6,
+        "canonical": {
+          "supported": 8520,
+          "rejected": 490,
+          "unresolved": 2412
+        },
+        "aliases": {
+          "supported": 42,
+          "rejected": 0,
+          "unresolved": 2
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/remake-lake.json",
+          "stage": "dev",
+          "prompt": "Name a lake.",
+          "reviewedBytesSha256": "0e3bf095e154f04632f6ad7cc01f2d526c757d21d5edb811da9d6722f9ef3b14",
+          "decisionLedgerSha256": "fdcfa2351818e93a9f7735f897692988851cbd6ad8be483e3ef786753b7fea2a",
+          "note": "Official and specialist waterbody gazetteers support 756 named inland feature labels, including named artificial and endorheic lakes. Aral Sea basin and current feature scope remain unresolved, as do a Florida-only Lake Seminole qualifier and two aliases. All 21 endpoint identities are supported and their counts fit. No literal collisions and rank evidence remains open.",
+          "sources": [
+            "https://largelakes.jpl.nasa.gov/world-lakes/",
+            "https://wldb.ilec.or.jp/",
+            "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/7",
+            "https://www.sam.usace.army.mil/Missions/Civil-Works/Recreation/Lake-Seminole/",
+            "https://pinellas.gov/lake-seminole-management-area/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 756,
+            "rejected": 0,
+            "unresolved": 1037
+          },
+          "aliases": {
+            "supported": 42,
+            "rejected": 0,
+            "unresolved": 2
+          }
+        },
+        {
+          "file": "source/dev/questions/943-expand-43.json",
+          "stage": "dev",
+          "prompt": "Name a music festival.",
+          "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e",
+          "decisionLedgerSha256": "3ab9063b1c169c748268d5245a73302bcf1d19c2eeec717f0b7338a61040691a",
+          "note": "Two festivals and 94 completed named editions are documented. Whether the dated editions get separate scoring identities needs a scope decision. 163 labels are confirmed outside the music-festival question, including 121 recorded tracks, 37 performers, two venues, a separate television show, an organizer and a site. Five of six Plankton and the sole Krillion are ineligible. The announced 2027 edition remains unresolved. Catalog metadata only.",
+          "sources": [
+            "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
+            "https://www.bonnaroo.com/",
+            "https://app.getreso.app/series/bonnaroo",
+            "https://showcase.ebu.ch/program/sanremo-young",
+            "https://www.spaziosanremo.it/edizioni/1999"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 96,
+            "rejected": 163,
+            "unresolved": 1
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+          "stage": "prod",
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "reviewedBytesSha256": "6491182fd535d49e4253023049622d42197d6d8670280eafd32b0035884e0782",
+          "decisionLedgerSha256": "bfd852c0f5b5641688bf3d2d74ca40089f3ab48ca0d483802588b1629220b416",
+          "note": "7,332 senior tournament on-field participants supported. Unused 2006 Brazil defender Cris is a confirmed ineligible row. 410 remain unresolved for squad-only, record and identity gaps. All 27 endpoint entries are factually supported within count bands, with ranking evidence open. Verify exact player identities when comparing documented homonyms and use match logs where aggregate fields differ.",
+          "sources": [
+            "https://github.com/jfjelstul/worldcup",
+            "https://www.rsssf.org/tablesw/wcf-full-intro.html",
+            "https://github.com/statsbomb/open-data",
+            "https://www.si.com/soccer/brazil-2006-world-cup-squad-where-are-they-now",
+            "https://datencenter.dfb.de/en/data-center/fifa-world-cup/1966-in-england/group-3/136961"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 7332,
+            "rejected": 1,
+            "unresolved": 410
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/159-v11-expansion-159.json",
+          "stage": "dev",
+          "prompt": "Name a boss character in a video game.",
+          "reviewedBytesSha256": "033f91bf6684bdf1281681fbee7944861f080ff5c64f840f8826d53a9e15df2a",
+          "decisionLedgerSha256": "078617e6421fd4064fde095d37d62d43f93d597160e40ec4813e4c4651ce9664",
+          "note": "Named boss encounter evidence supports 135 canonicals. Generic Boss, factions, creature classes and an unsupported composite of three named bosses account for 11 rejects, including one Plankton. Remaining role, name/cast and form ambiguities stay unresolved. Rank bands fit. This is a separate boss identity predicate from the protected first-person shooter title corpus.",
+          "sources": [
+            "https://www.halopedia.org/Boss",
+            "https://www.gamesradar.com/the-last-of-us-part-2-ending/",
+            "https://samurai-gamers.com/persona-5/goro-akechi-boss-guide/",
+            "https://hollowknight.wiki/w/Zote_the_Mighty",
+            "https://deltarune.wiki/w/Flowery_fight"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 135,
+            "rejected": 11,
+            "unresolved": 83
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-166-first-person-shooter-video-game.json",
+          "stage": "prod",
+          "prompt": "Name a first-person shooter video game.",
+          "reviewedBytesSha256": "1c4cbd56218aa15c0ead5d1ce17e0588e4b7f6601d5266e814b6c77fb5f47fcf",
+          "decisionLedgerSha256": "0311226049b463ba7b754cd06888aac0319fa39d3a04f792199b3db595079991",
+          "note": "307 confirmed outside the first-person shooter title scope. 228 consecutive rows exactly reuse character/category names and references from the separate Dev boss-character corpus. Other rejects include soundtrack tracks, people, franchises or games without qualifying main first-person play. Machines is a matching label with distinct intended sources and the stored shooter-lane title is a real-time strategy game. 49 titles supported, 17 unresolved, including hybrids/mod scope. Five Plankton fit, with four supported and one unresolved. The sole Krillion is unresolved and below the count minimum.",
+          "sources": [
+            "https://www.bohemia.net/en/games/arma2",
+            "https://store.steampowered.com/app/301650/Battlezone_98_Redux/",
+            "https://www.mobygames.com/game/7908/machines/",
+            "https://www.mobygames.com/game/33258/medal-of-honor-infiltrator/",
+            "https://store.steampowered.com/app/630/Alien_Swarm/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 49,
+            "rejected": 307,
+            "unresolved": 17
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-194-sport-or-event-scored-by-height-distance-or-accu.json",
+          "stage": "prod",
+          "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+          "reviewedBytesSha256": "f454a60f95beb3d2edf9f8095b0a15cf304d80bbff8c78937f4ca8f567c231e7",
+          "decisionLedgerSha256": "d46b60679d6eb8c4c44bad01fa9b4f33fbd8cbb7cc1973f148501109de50ca97",
+          "note": "152 measured competitive event identities supported, including fixed-time events decided by distance. Eight umbrella labels and general fitness tests are confirmed outside the exact event scope. 864 remain unresolved. All fourteen endpoint identities supported; four Krillion exceeds the three ceiling. Scoped variant/name families need owner interpretation and answer-level rank provenance is absent.",
+          "sources": [
+            "https://worldcurling.org/about/curling/",
+            "https://www.worldarchery.sport/sport/disciplines",
+            "https://iau-ultramarathon.org/24h.html",
+            "https://www.fai.org/news/nine-tasks-two-flights-start-26th-fai-world-hot-air-balloon-championship",
+            "https://flycasting.org/disciplines/seatrout-distance"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 152,
+            "rejected": 8,
+            "unresolved": 864
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -24366,16 +24698,16 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 181,
+    "activeFlaggedQuestions": 182,
     "activeFlagsBySeverity": {
-      "MEDIUM": 108,
-      "HIGH": 69,
-      "CRITICAL": 4
+      "MEDIUM": 107,
+      "HIGH": 70,
+      "CRITICAL": 5
     },
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
-      "dev": 52,
+      "dev": 53,
       "prod": 63
     },
     "retiredRankingDocumentationReasons": 84,
@@ -24440,6 +24772,18 @@
         "severity": "HIGH",
         "previewPrompt": "Name a superhero movie.",
         "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045"
+      },
+      {
+        "file": "source/questions/v11-vetted-166-first-person-shooter-video-game.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a first-person shooter video game.",
+        "reviewedBytesSha256": "1c4cbd56218aa15c0ead5d1ce17e0588e4b7f6601d5266e814b6c77fb5f47fcf"
+      },
+      {
+        "file": "source/dev/questions/943-expand-43.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a music festival.",
+        "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

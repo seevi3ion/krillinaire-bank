@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T12:05:49Z",
+  "updatedAt": "2026-12-28T12:24:18Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -519,16 +519,16 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 9,
+      "questionsCompared": 6,
       "canonical": {
-        "supported": 8590,
-        "rejected": 273,
-        "unresolved": 18897
+        "supported": 8520,
+        "rejected": 490,
+        "unresolved": 2412
       },
       "aliases": {
-        "supported": 439,
-        "rejected": 3,
-        "unresolved": 9
+        "supported": 42,
+        "rejected": 0,
+        "unresolved": 2
       },
       "fullyQaCleared": 0
     },
@@ -536,16 +536,16 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 181,
+      "activeFlaggedQuestions": 182,
       "activeFlagsBySeverity": {
-        "MEDIUM": 108,
-        "HIGH": 69,
-        "CRITICAL": 4
+        "MEDIUM": 107,
+        "HIGH": 70,
+        "CRITICAL": 5
       },
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
-        "dev": 52,
+        "dev": 53,
         "prod": 63
       },
       "retiredRankingDocumentationReasons": 84,
@@ -610,6 +610,18 @@
           "severity": "HIGH",
           "previewPrompt": "Name a superhero movie.",
           "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045"
+        },
+        {
+          "file": "source/questions/v11-vetted-166-first-person-shooter-video-game.json",
+          "severity": "CRITICAL",
+          "previewPrompt": "Name a first-person shooter video game.",
+          "reviewedBytesSha256": "1c4cbd56218aa15c0ead5d1ce17e0588e4b7f6601d5266e814b6c77fb5f47fcf"
+        },
+        {
+          "file": "source/dev/questions/943-expand-43.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a music festival.",
+          "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
