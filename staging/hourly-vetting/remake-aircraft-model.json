@@ -1,1 +1,84 @@
-{"prompt":"Name an aircraft model.","pack":"general","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name an original full-size airplane in the Smithsonian’s 2025 Pioneers of Flight exhibit.",
+  "pack": "history",
+  "flare": "remake (0 ans)",
+  "limitedScopeAtLimit": true,
+  "scope": "All seven original full-size airplanes cataloged in the Barron Hilton Pioneers of Flight exhibition that opened July 28, 2025 at the National Air and Space Museum in Washington, DC. Each accession counts once. Full model and historical names identify the exhibit aircraft. Select the full label if suggested. Replicas, scale models, parts, gliders, balloons and spacecraft are excluded.",
+  "totalDistinct": 7,
+  "answers": [
+    {
+      "text": "Spirit of St. Louis",
+      "aliases": [
+        "Ryan NYP",
+        "Spirit of Saint Louis"
+      ],
+      "source": "https://www.si.edu/object/nasm_A19280021000",
+      "tier": "plankton"
+    },
+    {
+      "text": "Lockheed Vega 5B (NR-7952, Amelia Earhart)",
+      "aliases": [
+        "Amelia Earhart’s Lockheed Vega",
+        "Earhart’s Vega",
+        "Little Red Bus",
+        "Lockheed 5B Vega (Little Red Bus)"
+      ],
+      "source": "https://www.si.edu/object/nasm_A19670093000",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Piper J-2 Cub (NC 20137, Piper company aircraft)",
+      "aliases": [
+        "J2",
+        "J-2"
+      ],
+      "source": "https://www.si.edu/object/piper-j-2-cub%3Anasm_A19850059000",
+      "tier": "schooler"
+    },
+    {
+      "text": "Douglas World Cruiser Chicago",
+      "aliases": [
+        "Douglas World Cruiser",
+        "World Cruiser Chicago"
+      ],
+      "source": "https://www.si.edu/object/douglas-world-cruiser-chicago%3Anasm_A19250008000",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lockheed Sirius Tingmissartoq",
+      "aliases": [
+        "Lockheed Sirius",
+        "Tingmissartoq",
+        "Lockheed Model 8 Sirius (Tingmissartoq)",
+        "Lockheed 8 Sirius (Tingmissartoq)"
+      ],
+      "source": "https://www.si.edu/object/lockheed-sirius-tingmissartoq-charles-lindbergh%3Anasm_A19600014000",
+      "tier": "rare"
+    },
+    {
+      "text": "Curtiss R3C-2 (Doolittle’s Schneider Trophy racer)",
+      "aliases": [
+        "R3C2",
+        "R3C1",
+        "R3C",
+        "Doolittle’s Curtiss Racer",
+        "Curtiss R3C-1 (Bettis’s Pulitzer Trophy racer)"
+      ],
+      "source": "https://www.si.edu/object/nasm_A19280002000",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mignet HM.14 Pou du Ciel La Cucaracha",
+      "aliases": [
+        "La Cucaracha",
+        "Flying Flea",
+        "Pou du Ciel",
+        "Mignet Flying Flea",
+        "HM14",
+        "Mignet HM14 La Cucaracha"
+      ],
+      "source": "https://www.si.edu/object/mignet-hm14-pou-du-ciel-la-cucaracha%3Anasm_A19610020000",
+      "tier": "krillion"
+    }
+  ]
+}

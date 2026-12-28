@@ -1,6 +1,174 @@
 {
-  "prompt": "Name a movie with a one-word title.",
+  "prompt": "Name a movie with a one-word title as listed in the American Film Institute’s 2007 Top 100. Punctuation within a word counts. Select the correct version for shared titles.",
   "pack": "cinema",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "All films whose English listing title has no spaces in the American Film Institute’s 100 Years…100 Movies 10th Anniversary Edition (2007). A trailing index article counts in its normal position. Hyphens and asterisks inside a listing title do not split it. AFI’s short labels Sunrise and Intolerance qualify. The year and filmmaker identify the film and are not part of its listing title.",
+  "totalDistinct": 20,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Titanic (1997, James Cameron)",
+      "aliases": [
+        "Titanic (James Cameron)"
+      ],
+      "source": "https://catalog.afi.com/Film/55202-titanic",
+      "tier": "plankton"
+    },
+    {
+      "text": "Jaws",
+      "aliases": [
+        "Jaws (Steven Spielberg)"
+      ],
+      "source": "https://catalog.afi.com/Film/55193-JAWS",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rocky (1976, John G. Avildsen)",
+      "aliases": [
+        "Rocky (John G. Avildsen)"
+      ],
+      "source": "https://catalog.afi.com/Film/53862-ROCKY",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Psycho (1960, Alfred Hitchcock)",
+      "aliases": [
+        "Psycho (Alfred Hitchcock)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/moviedetails/53260",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Casablanca (1942, Michael Curtiz)",
+      "aliases": [
+        "Casablanca (Michael Curtiz)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/27175",
+      "tier": "schooler"
+    },
+    {
+      "text": "Goodfellas",
+      "aliases": [
+        "Goodfellas (Martin Scorsese)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/55206",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ben-Hur (1959, William Wyler)",
+      "aliases": [
+        "Ben-Hur (William Wyler)"
+      ],
+      "source": "https://catalog.afi.com/Film/52827-BEN-HUR",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vertigo (1958, Alfred Hitchcock)",
+      "aliases": [
+        "Vertigo (Alfred Hitchcock)"
+      ],
+      "source": "https://catalog.afi.com/Film/52788-",
+      "tier": "schooler"
+    },
+    {
+      "text": "Spartacus (1960, Stanley Kubrick)",
+      "aliases": [
+        "Spartacus (Stanley Kubrick)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/moviedetails/53291",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chinatown (1974, Roman Polanski)",
+      "aliases": [
+        "Chinatown (Roman Polanski)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/moviedetails/54409",
+      "tier": "schooler"
+    },
+    {
+      "text": "Platoon",
+      "aliases": [
+        "Platoon (Oliver Stone)"
+      ],
+      "source": "https://catalog.afi.com/Film/68355-PLATOON",
+      "tier": "rare"
+    },
+    {
+      "text": "Unforgiven (1992, Clint Eastwood)",
+      "aliases": [
+        "Unforgiven (Clint Eastwood)"
+      ],
+      "source": "https://catalog.afi.com/Film/67274-UNFORGIVEN",
+      "tier": "rare"
+    },
+    {
+      "text": "M*A*S*H (1970, Robert Altman)",
+      "aliases": [
+        "M*A*S*H (Robert Altman)",
+        "MASH (Robert Altman)",
+        "MASH (1970, Robert Altman)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/moviedetails/23421",
+      "tier": "rare"
+    },
+    {
+      "text": "Tootsie",
+      "aliases": [
+        "Tootsie (Sydney Pollack)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/55197",
+      "tier": "rare"
+    },
+    {
+      "text": "Cabaret (1972, Bob Fosse)",
+      "aliases": [
+        "Cabaret (Bob Fosse)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/moviedetails/54427?simple=True",
+      "tier": "rare"
+    },
+    {
+      "text": "Network (1976, Sidney Lumet)",
+      "aliases": [
+        "Network (Sidney Lumet)"
+      ],
+      "source": "https://catalog.afi.com/Film/54924-NETWORK",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shane (1953, George Stevens)",
+      "aliases": [
+        "Shane (George Stevens)"
+      ],
+      "source": "https://catalog.afi.com/Film/51022-SHANE",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nashville (1975, Robert Altman)",
+      "aliases": [
+        "Nashville (Robert Altman)"
+      ],
+      "source": "https://catalog.afi.com/Film/55194-NASHVILLE",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sunrise (1927, F. W. Murnau)",
+      "aliases": [
+        "Sunrise (F. W. Murnau)",
+        "Sunrise: A Song of Two Humans"
+      ],
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/12490",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Intolerance (1916, D. W. Griffith)",
+      "aliases": [
+        "Intolerance (D. W. Griffith)",
+        "Intolerance: A Sun-play of the Ages"
+      ],
+      "source": "https://catalog.afi.com/Film/16253-INTOLERANCE",
+      "tier": "krillion"
+    }
+  ]
 }

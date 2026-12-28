@@ -1,1 +1,170 @@
-{"prompt":"Name a pop singer.","pack":"music","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a solo singer whose album won the Grammy for Best Pop Album or Best Pop Vocal Album from 1995 through 2026. The album must be billed to that singer alone. Use a fuller name if needed.",
+  "pack": "music",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "Taylor Swift",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2024/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Madonna",
+      "aliases": [
+        "Madonna Louise Ciccone"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-album/1999/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Adele",
+      "aliases": [
+        "Adele Laurie Blue Adkins"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2017/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lady Gaga",
+      "aliases": [
+        "Stefani Germanotta",
+        "Stefani Joanne Angelina Germanotta"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2026/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ed Sheeran",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2018/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Céline Dion",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-album/1997/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Billie Eilish",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2020/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ariana Grande",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2019/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bruno Mars",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2014/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Justin Timberlake",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2004/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Harry Styles",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2023/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dua Lipa",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2021/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Olivia Rodrigo",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2022/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sam Smith",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2015/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sting",
+      "aliases": [
+        "Gordon Sumner",
+        "Gordon Matthew Sumner"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-album/2000/",
+      "tier": "rare"
+    },
+    {
+      "text": "Amy Winehouse",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2008/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sabrina Carpenter",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2025/",
+      "tier": "rare"
+    },
+    {
+      "text": "Kelly Clarkson",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2013/",
+      "tier": "rare"
+    },
+    {
+      "text": "Joni Mitchell (Turbulent Indigo)",
+      "aliases": [
+        "Roberta Joan Anderson"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-album/1996/",
+      "tier": "rare"
+    },
+    {
+      "text": "Norah Jones",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2003/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "John Mayer (Continuum)",
+      "aliases": [
+        "John Clayton Mayer"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2007/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "James Taylor",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-album/1998/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bonnie Raitt",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-pop-album/1995/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aimée Duffy",
+      "aliases": [
+        "Aimée Anne Duffy"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-pop-vocal-album/2009/",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "One answer per solo singer credited as the sole performing act on a winning album in the Recording Academy’s Best Pop Album category (1995–2000) or Best Pop Vocal Album category (2001–2026).",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 24
+}

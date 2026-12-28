@@ -1,7 +1,384 @@
 {
   "pack": "science",
-  "prompt": "Name a medical drug or medication.",
+  "prompt": "Name a drug on the FDA’s 2017 list of novel drug approvals. Use its original brand or ingredient name. For similar names, select the full suggestion.",
   "proposedAt": "2026-12-07T00:32:19+02:00",
   "flare": "approved idea",
-  "answers": []
+  "answers": [
+    {
+      "text": "Ozempic",
+      "aliases": [
+        "Semaglutide"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637",
+      "tier": "plankton"
+    },
+    {
+      "text": "Dupixent",
+      "aliases": [
+        "Dupilumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761055",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ocrevus",
+      "aliases": [
+        "Ocrelizumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761053",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Verzenio",
+      "aliases": [
+        "Abemaciclib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208716",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kisqali",
+      "aliases": [
+        "Ribociclib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209092",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mavyret",
+      "aliases": [
+        "Glecaprevir, pibrentasvir",
+        "Glecaprevir and pibrentasvir"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209394",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fasenra",
+      "aliases": [
+        "Benralizumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Imfinzi",
+      "aliases": [
+        "Durvalumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761069",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hemlibra",
+      "aliases": [
+        "Emicizumab-kxwh",
+        "Emicizumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761083",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tremfya",
+      "aliases": [
+        "Guselkumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761061",
+      "tier": "schooler"
+    },
+    {
+      "text": "Calquence",
+      "aliases": [
+        "Acalabrutinib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210259",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ingrezza",
+      "aliases": [
+        "Valbenazine"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209241",
+      "tier": "schooler"
+    },
+    {
+      "text": "Austedo",
+      "aliases": [
+        "Deutetrabenazine"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208082",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zejula",
+      "aliases": [
+        "Niraparib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208447",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kevzara",
+      "aliases": [
+        "Sarilumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761037",
+      "tier": "schooler"
+    },
+    {
+      "text": "Radicava",
+      "aliases": [
+        "Edaravone"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209176",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tymlos",
+      "aliases": [
+        "Abaloparatide"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208743",
+      "tier": "schooler"
+    },
+    {
+      "text": "Trulance",
+      "aliases": [
+        "Plecanatide"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208745",
+      "tier": "schooler"
+    },
+    {
+      "text": "Steglatro",
+      "aliases": [
+        "Ertugliflozin"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209803",
+      "tier": "schooler"
+    },
+    {
+      "text": "Benznidazole (2017 FDA approval)",
+      "aliases": [],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209570",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bavencio",
+      "aliases": [
+        "Avelumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761049",
+      "tier": "rare"
+    },
+    {
+      "text": "Emflaza",
+      "aliases": [
+        "Deflazacort"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208684",
+      "tier": "rare"
+    },
+    {
+      "text": "Besponsa",
+      "aliases": [
+        "Inotuzumab ozogamicin"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761040",
+      "tier": "rare"
+    },
+    {
+      "text": "Prevymis",
+      "aliases": [
+        "Letermovir"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209939",
+      "tier": "rare"
+    },
+    {
+      "text": "Alunbrig",
+      "aliases": [
+        "Brigatinib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208772",
+      "tier": "rare"
+    },
+    {
+      "text": "Xadago",
+      "aliases": [
+        "Safinamide (Xadago)"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207145",
+      "tier": "rare"
+    },
+    {
+      "text": "Rydapt",
+      "aliases": [
+        "Midostaurin"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207997",
+      "tier": "rare"
+    },
+    {
+      "text": "Nerlynx",
+      "aliases": [
+        "Neratinib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208051",
+      "tier": "rare"
+    },
+    {
+      "text": "Rhopressa",
+      "aliases": [
+        "Netarsudil"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208254",
+      "tier": "rare"
+    },
+    {
+      "text": "Baxdela",
+      "aliases": [
+        "Delafloxacin"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208610",
+      "tier": "rare"
+    },
+    {
+      "text": "Vosevi",
+      "aliases": [
+        "Sofosbuvir, velpatasvir, voxilaprevir",
+        "Sofosbuvir, velpatasvir and voxilaprevir"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209195",
+      "tier": "rare"
+    },
+    {
+      "text": "Siliq",
+      "aliases": [
+        "Brodalumab"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761032",
+      "tier": "rare"
+    },
+    {
+      "text": "Idhifa",
+      "aliases": [
+        "Enasidenib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209606",
+      "tier": "rare"
+    },
+    {
+      "text": "Vyzulta",
+      "aliases": [
+        "Latanoprostene bunod"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207795",
+      "tier": "rare"
+    },
+    {
+      "text": "Solosec",
+      "aliases": [
+        "Secnidazole"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209363",
+      "tier": "rare"
+    },
+    {
+      "text": "Brineura",
+      "aliases": [
+        "Cerliponase alfa"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761052",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Parsabiv",
+      "aliases": [
+        "Etelcalcetide"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208325",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Symproic",
+      "aliases": [
+        "Naldemedine"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208854",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Xermelo",
+      "aliases": [
+        "Telotristat ethyl"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208794",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Giapreza (Angiotensin II)",
+      "aliases": [
+        "Giapreza",
+        "Angiotensin 2 (Giapreza)",
+        "Angiotensin II (Giapreza)",
+        "Angiotensin II acetate (Giapreza)"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209360",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bevyxxa",
+      "aliases": [
+        "Betrixaban"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208383",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aliqopa",
+      "aliases": [
+        "Copanlisib"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209936",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vabomere",
+      "aliases": [
+        "Meropenem and vaborbactam"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209776",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Xepi",
+      "aliases": [
+        "Ozenoxacin"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208945",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Macrilen",
+      "aliases": [
+        "Macimorelin"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205598",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mepsevii",
+      "aliases": [
+        "Vestronidase alfa-vjbk",
+        "Vestronidase alfa"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761047",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 46,
+  "scope": "All 46 medicines in the FDA Center for Drug Evaluation and Research (CDER) novel approval catalog with an original approval in calendar year 2017. Each catalog entry scores once. The original U.S. brand and its listed active ingredient or complete ingredient combination share one answer. Later brands and reformulations, new uses of existing products, nonprescription approvals outside this catalog, vaccines approved by CBER, devices and supplements do not qualify."
 }

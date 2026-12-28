@@ -1,7 +1,248 @@
 {
-  "prompt": "Name a procedure you can get at the dentist",
+  "prompt": "Name an in-office dental procedure listed in the NHS’s main dental treatments guide or its Bands 1–3 examples.",
   "pack": "science",
   "flare": "remake (0 ans)",
-  "answers": [],
-  "limitedScopeAtLimit": true
+  "answers": [
+    {
+      "text": "Tooth filling",
+      "aliases": [
+        "Cavity filling",
+        "Filling",
+        "Dental filling (tooth restoration)"
+      ],
+      "source": "https://www.mouthhealthy.org/all-topics-a-z/dental-filling-options",
+      "tier": "plankton"
+    },
+    {
+      "text": "Dental check-up",
+      "aliases": [
+        "Dental checkup",
+        "Dental examination",
+        "Dental exam"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/what-happens-when-you-visit-the-dentist/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tooth extraction",
+      "aliases": [
+        "Dental extraction",
+        "Tooth removal",
+        "Wisdom tooth removal",
+        "Wisdom tooth extraction",
+        "Tooth pulling",
+        "Removing teeth"
+      ],
+      "source": "https://www.mouthhealthy.org/all-topics-a-z/extractions/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dental cleaning",
+      "aliases": [
+        "Teeth cleaning",
+        "Scale and polish",
+        "Professional teeth cleaning",
+        "Scaling",
+        "Dental scaling",
+        "Scaling and polishing"
+      ],
+      "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dental X-ray",
+      "aliases": [
+        "Dental radiograph",
+        "Dental radiography",
+        "X-rays"
+      ],
+      "source": "https://www.guysandstthomas.nhs.uk/health-information/dental-x-rays",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Root canal treatment",
+      "aliases": [
+        "Root canal",
+        "Root canal therapy",
+        "Endodontic treatment"
+      ],
+      "source": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Orthodontic treatment",
+      "aliases": [
+        "Teeth straightening",
+        "Braces fitting",
+        "Orthodontic braces fitting"
+      ],
+      "source": "https://www.nhs.uk/tests-and-treatments/braces/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Teeth whitening",
+      "aliases": [
+        "Tooth whitening",
+        "Dental bleaching",
+        "Laser teeth whitening",
+        "Power whitening"
+      ],
+      "source": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dental crown fitting",
+      "aliases": [
+        "Crown placement",
+        "Dental crown placement",
+        "Fitting a dental crown"
+      ],
+      "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Denture fitting",
+      "aliases": [
+        "Fitting dentures",
+        "False teeth fitting"
+      ],
+      "source": "https://www.nhs.uk/tests-and-treatments/dentures/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dental implant placement",
+      "aliases": [
+        "Dental implant fitting",
+        "Implant placement",
+        "Fitting a dental implant"
+      ],
+      "source": "https://www.guysandstthomas.nhs.uk/health-information/dental-implants",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dental bridge fitting",
+      "aliases": [
+        "Dental bridge placement",
+        "Fitting a dental bridge"
+      ],
+      "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+      "tier": "rare"
+    },
+    {
+      "text": "Dental veneer placement",
+      "aliases": [
+        "Dental veneer fitting",
+        "Veneer placement",
+        "Fitting dental veneers"
+      ],
+      "source": "https://www.mouthhealthy.org/all-topics-a-z/veneers/",
+      "tier": "rare"
+    },
+    {
+      "text": "Taking dental impressions",
+      "aliases": [
+        "Taking dental moulds",
+        "Dental impression taking"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+      "tier": "rare"
+    },
+    {
+      "text": "Fluoride application",
+      "aliases": [
+        "Topical fluoride treatment",
+        "Fluoride treatment",
+        "Fluoride varnish application",
+        "Applying fluoride to teeth",
+        "Putting fluoride on the surface of your teeth"
+      ],
+      "source": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-02037/en-us",
+      "tier": "rare"
+    },
+    {
+      "text": "Dental sealant application",
+      "aliases": [
+        "Dental fissure sealing",
+        "Fissure sealant placement",
+        "Pit and fissure sealing procedure"
+      ],
+      "source": "https://www.mouthhealthy.org/all-topics-a-z/sealants",
+      "tier": "rare"
+    },
+    {
+      "text": "Orthodontic appliance adjustment",
+      "aliases": [
+        "Braces adjustment",
+        "Tightening braces"
+      ],
+      "source": "https://www.nuh.nhs.uk/orthodontics-fixed-appliances",
+      "tier": "rare"
+    },
+    {
+      "text": "Denture adjustment",
+      "aliases": [
+        "Adjusting dentures"
+      ],
+      "source": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-01758/en-us",
+      "tier": "rare"
+    },
+    {
+      "text": "Dental inlay placement",
+      "aliases": [
+        "Inlay fitting",
+        "Fitting a dental inlay"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dental onlay placement",
+      "aliases": [
+        "Onlay fitting",
+        "Fitting a dental onlay"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Denture relining (lining replacement)",
+      "aliases": [
+        "Denture reline",
+        "Relining dentures"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Adding to a denture",
+      "aliases": [
+        "Adding a tooth to a denture",
+        "Adding a clasp to a denture",
+        "Denture addition"
+      ],
+      "source": "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-02039/en-us",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bite-raising appliance fitting",
+      "aliases": [
+        "Fitting a bite-raising appliance",
+        "Bite-raising appliance placement"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Denture rebasing (base replacement)",
+      "aliases": [
+        "Denture rebase",
+        "Rebasing dentures"
+      ],
+      "source": "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true,
+  "scope": "Use the NHS Dental treatments guide's treatment headings and the explicitly named Bands 1–3 examples in its dental treatment costs guide as of December 28, 2026. Name the examination, imaging, treatment, fitting, or adjustment performed in dental practice. The list includes private procedures from the main guide. Each procedure family scores once. Materials, devices on their own, conditions, unnamed treatment categories, home care, and urgent-only or hospital-only surgery are outside the scope.",
+  "totalDistinct": 24
 }

@@ -688,6 +688,21 @@
     "scope": "Domestic dog breeds documented by established pedigree registries worldwide. Covers all entries in the FCI definitive and provisional rosters checked, plus independently registered AKC, Royal Kennel Club and UKC breeds where applicable. Other local, developing and historical breeds are selectively represented. For overlapping registries, a single FCI breed number is one answer even when another registry splits its named varieties. When the FCI lists separate breed numbers, use the specific breed or coat name."
   },
   {
+    "file": "v11-vetted-004-musical-instrument.json",
+    "prompt": "Name a musical instrument.",
+    "pack": "music",
+    "totalDistinct": 378,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 51,
+      "schooler": 111,
+      "rare": 128,
+      "deepcut": 81,
+      "krillion": 2
+    },
+    "scope": "Name a documented playable instrument used to make music, from any region or period. Common family names and named pitch or period variants can share an answer. Distinct named instruments with different designs or traditions can count separately. Includes acoustic and electronic instruments. Instrument parts, equipment used only for playback, and ensembles are outside this scope. If several instruments share a name, use the qualified name shown in the suggestions."
+  },
+  {
     "file": "user-sub-band-formed-before-2000.json",
     "prompt": "Name a band that formed before 2000",
     "pack": "music",
@@ -1020,6 +1035,22 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-valley.json",
+    "prompt": "Name a valley from our worldwide selection. Canyons and gorges are excluded. Add a location when names are shared.",
+    "pack": "geography",
+    "totalDistinct": 182,
+    "tierCounts": {
+      "plankton": 4,
+      "tooclever": 25,
+      "schooler": 53,
+      "rare": 60,
+      "deepcut": 38,
+      "krillion": 2
+    },
+    "scope": "A representative worldwide selection of named physical valleys, glens, vales and rift valleys on Earth. Each distinct geographic feature scores once. Canyons, gorges, purely administrative or commercial regions, and fictional places are excluded. Give a location for shared names.",
+    "flare": "approved idea"
+  },
+  {
     "file": "remake-type-of-bread.json",
     "prompt": "Name a type of bread.",
     "pack": "food",
@@ -1175,6 +1206,22 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-tv-show-that-has-a-movie-based-on-it.json",
+    "prompt": "Name a show created for TV that was directly adapted or continued in a standalone film of at least 60 minutes. Any release format counts. For shared titles, select the TV version.",
+    "pack": "cinema",
+    "totalDistinct": 117,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 17,
+      "schooler": 35,
+      "rare": 40,
+      "deepcut": 22,
+      "krillion": 1
+    },
+    "scope": "Representative TV-origin series with a separately released film of at least 60 minutes through December 28, 2026. Theatrical, streaming, standalone TV and home-video films qualify. Direct adaptations, continuations and films based directly on original TV characters count. TV-commissioned pilots and newly filmed adaptations of TV sketches count. Independently released pre-TV shorts featuring the same screen identity, movie-first franchises, episode compilations and films that merely share an earlier source with the show are excluded. For shared names, select a qualified TV title such as The Office (BBC original) or use a supported alias such as Gundam 00.",
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "v11-vetted-006-ball-sport.json",
     "prompt": "Name an organized sport that uses a ball as its main object of play. Use the specific sport name if several sports share it.",
     "pack": "sports",
@@ -1188,6 +1235,22 @@
       "krillion": 2
     },
     "scope": "Representative roster of organized competitive ball sports and separately named rules codes. Ball-based hockey codes, bat-and-ball games, cue sports, pin bowling and bowls count, including organized adaptive sports and documented historical codes. Pin-bowling forms share the bowling entry. Lawn bowls, bocce, boccia and pétanque are distinct sports. Puck, ring and shuttlecock games, exercise equipment, pure distance throws and judged apparatus routines fall outside this scope."
+  },
+  {
+    "file": "auto-staged-name-a-ufc-or-mma-fighter.json",
+    "prompt": "Name a fighter who held an undisputed UFC divisional title through December 12, 2026. Use a distinguishing name or nickname if needed.",
+    "pack": "sports",
+    "totalDistinct": 111,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 19,
+      "schooler": 32,
+      "rare": 39,
+      "deepcut": 17,
+      "krillion": 1
+    },
+    "scope": "Includes official undisputed titleholders in all 12 men’s and women’s divisions, including the discontinued women’s featherweight division. An interim champion counts once recognized as undisputed. Tournament wins count when they awarded a divisional title. Interim-only, BMF-only, early non-divisional tournament and Superfight titles do not qualify.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "v11-vetted-008-pasta.json",
@@ -1352,6 +1415,22 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "remake-type-of-candy.json",
+    "prompt": "Name a type of hard candy.",
+    "pack": "food",
+    "totalDistinct": 69,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 10,
+      "schooler": 20,
+      "rare": 23,
+      "deepcut": 12,
+      "krillion": 2
+    },
+    "scope": "Name a recognized sugar-based candy normally served hard or brittle. Hard-boiled sweets, sugar-crystal candies, hard sugar-coated confections, and brittles count. Use a generic type or a traditional candy name. Chewy candies, brand names, standalone ingredients, and baked or frozen desserts are outside the scope.",
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "krillion-io-2026-12-27-07.json",
     "prompt": "Name a country with no repeated letters in its name",
     "pack": "geography",
@@ -1419,6 +1498,56 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-town-or-city-in-spain.json",
+    "prompt": "Name one of Spain’s 50 provincial capitals as listed by INE on January 1, 2026. Ceuta and Melilla do not count. Choose the full city if prompted.",
+    "pack": "geography",
+    "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 16,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "Each of Spain’s 50 provinces contributes its provincial-capital municipality in the January 1, 2026 INE population table. The Balearic and Canary Island provinces count. Ceuta and Melilla are autonomous cities outside the provincial roster. When a name opens a suggestion, select the full city label.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-board-game.json",
+    "prompt": "Name a tabletop game that won the main Spiel des Jahres award from 1979 through 2026. Use the full title or pick a suggestion if needed.",
+    "pack": "gaming",
+    "totalDistinct": 48,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 15,
+      "rare": 15,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "One answer per tabletop game listed as the main Spiel des Jahres winner from 1979 through 2026. Card, dice, tile and party games count. A verified translation or renamed edition of the same base game counts once. Expansions, distinct sequels, video game adaptations, nominees and separate award categories are outside the roster. If a title is shared, try its subtitle, designer, publisher, or the matching suggestion.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-medical-drug-or-medication-5492.json",
+    "prompt": "Name a drug on the FDA’s 2017 list of novel drug approvals. Use its original brand or ingredient name. For similar names, select the full suggestion.",
+    "pack": "science",
+    "totalDistinct": 46,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 6,
+      "schooler": 13,
+      "rare": 15,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "All 46 medicines in the FDA Center for Drug Evaluation and Research (CDER) novel approval catalog with an original approval in calendar year 2017. Each catalog entry scores once. The original U.S. brand and its listed active ingredient or complete ingredient combination share one answer. Later brands and reformulations, new uses of existing products, nonprescription approvals outside this catalog, vaccines approved by CBER, devices and supplements do not qualify.",
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-olympic-gold-medalist.json",
     "prompt": "Name an athlete who won Olympic gold in the individual 100 metres through Paris 2024.",
     "pack": "sports",
@@ -1482,6 +1611,23 @@
       "krillion": 1
     },
     "scope": "Use a current official title of state flower or state floral emblem in one of the 50 states. When the designation names a group, give the group's designated name. A separately designated species or cultivar has its own answer. Identical designations shared by states count once. Separate state wildflower, cultivated flower, rose, tree and territorial titles are outside this roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-type-of-pepper.json",
+    "prompt": "Name a species in the pepper genus Capsicum accepted by Kew’s Plants of the World Online as of December 28, 2026. Common pepper names count when they identify one species.",
+    "pack": "science",
+    "totalDistinct": 43,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 14,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "The 43 accepted species in Kew Plants of the World Online’s Capsicum genus roster as checked on December 28, 2026. Wild and cultivated species count. A common name or a named culinary type counts as its parent species when the identification is clear. Each species scores once. Hybrids, names shared by multiple species, prepared dishes and sauces, and plants outside Capsicum are excluded.",
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -1552,6 +1698,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "approved-electronic-music-artist-or-dj-0836.json",
+    "prompt": "Name a lead artist on a 1998–2026 Grammy winner for Best Dance Recording, now called Best Dance/Electronic Recording. Co-leads count. Artists billed after Featuring or With are guests.",
+    "pack": "music",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the Recording Academy’s lead artist credits for the winning tracks from 1998 through the completed 2026 awards, including when the category was called Best Dance Recording. Each co-headliner counts. A credit after “Featuring” or “With” is a guest credit for this question. Bands count under their billed name.",
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-024-bird.json",
     "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
     "pack": "science",
@@ -1602,6 +1765,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-pop-singer.json",
+    "prompt": "Name a solo singer whose album won the Grammy for Best Pop Album or Best Pop Vocal Album from 1995 through 2026. The album must be billed to that singer alone. Use a fuller name if needed.",
+    "pack": "music",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "One answer per solo singer credited as the sole performing act on a winning album in the Recording Academy’s Best Pop Album category (1995–2000) or Best Pop Vocal Album category (2001–2026).",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-pro-sports-team-that-has-won-its-league-champion.json",
     "prompt": "Name an NHL franchise that won the Stanley Cup from 1927 through 2026.",
     "pack": "sports",
@@ -1615,6 +1795,40 @@
       "krillion": 1
     },
     "scope": "The 24 franchises that won the NHL playoffs from the 1926–27 season through the 2025–26 season. Each franchise counts once under its current name or a verified former NHL name. Use “Original Ottawa Senators” or “St. Louis Eagles” for the franchise that won in 1927. No Cup was awarded in 2005.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-procedure-you-can-get-at-the-dentist.json",
+    "prompt": "Name an in-office dental procedure listed in the NHS’s main dental treatments guide or its Bands 1–3 examples.",
+    "pack": "science",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the NHS Dental treatments guide's treatment headings and the explicitly named Bands 1–3 examples in its dental treatment costs guide as of December 28, 2026. Name the examination, imaging, treatment, fitting, or adjustment performed in dental practice. The list includes private procedures from the main guide. Each procedure family scores once. Materials, devices on their own, conditions, unnamed treatment categories, home care, and urgent-only or hospital-only surgery are outside the scope.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-movie-with-a-one-word-title.json",
+    "prompt": "Name a movie with a one-word title as listed in the American Film Institute’s 2007 Top 100. Punctuation within a word counts. Select the correct version for shared titles.",
+    "pack": "cinema",
+    "totalDistinct": 20,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 5,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "All films whose English listing title has no spaces in the American Film Institute’s 100 Years…100 Movies 10th Anniversary Edition (2007). A trailing index article counts in its normal position. Hyphens and asterisks inside a listing title do not split it. AFI’s short labels Sunrise and Intolerance qualify. The year and filmmaker identify the film and are not part of its listing title.",
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
@@ -1653,6 +1867,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-town-or-city-in-france.json",
+    "prompt": "Name a city listed by INSEE as the prefectural seat of a French region on January 1, 2026. Overseas regions count.",
+    "pack": "geography",
+    "totalDistinct": 18,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 2,
+      "schooler": 5,
+      "rare": 5,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "All 18 commune-level regional prefectural seats (chefs-lieux) in INSEE’s Code officiel géographique for January 1, 2026. The roster includes 13 metropolitan regions and five overseas regions. Other overseas collectivities, former regional seats, municipal arrondissements and separate seats of regional councils do not qualify. Choose the full location if a city name opens a suggestion.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-famous-street-or-avenue.json",
     "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
     "pack": "geography",
@@ -1685,34 +1915,21 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "approved-electronic-music-artist-or-dj-0836.json",
-    "prompt": "Name an electronic music artist or DJ.",
-    "pack": "music",
-    "totalDistinct": 0,
+    "file": "remake-aircraft-model.json",
+    "prompt": "Name an original full-size airplane in the Smithsonian’s 2025 Pioneers of Flight exhibit.",
+    "pack": "history",
+    "totalDistinct": 7,
     "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
+      "plankton": 1,
+      "tooclever": 1,
+      "schooler": 2,
+      "rare": 1,
+      "deepcut": 1,
+      "krillion": 1
     },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-medical-drug-or-medication-5492.json",
-    "prompt": "Name a medical drug or medication.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
+    "scope": "All seven original full-size airplanes cataloged in the Barron Hilton Pioneers of Flight exhibition that opened July 28, 2025 at the National Air and Space Museum in Washington, DC. Each accession counts once. Full model and historical names identify the exhibit aircraft. Select the full label if suggested. Replicas, scale models, parts, gliders, balloons and spacecraft are excluded.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "approved-palace-8676.json",
@@ -1971,20 +2188,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-town-or-city-in-france.json",
-    "prompt": "Name a town or city in France.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-town-or-city-in-germany.json",
     "prompt": "Name a town or city in Germany.",
     "pack": "geography",
@@ -2002,34 +2205,6 @@
     "file": "auto-staged-name-a-town-or-city-in-italy.json",
     "prompt": "Name a town or city in Italy.",
     "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-town-or-city-in-spain.json",
-    "prompt": "Name a town or city in Spain.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-ufc-or-mma-fighter.json",
-    "prompt": "Name a UFC or MMA fighter.",
-    "pack": "sports",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2113,21 +2288,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-aircraft-model.json",
-    "prompt": "Name an aircraft model.",
-    "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
     "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
     "pack": "food-brands",
@@ -2146,21 +2306,6 @@
     "file": "remake-basketball-player-who-has-played-in-the-nba.json",
     "prompt": "Name a basketball player who has played in the NBA.",
     "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-board-game.json",
-    "prompt": "Name a board game.",
-    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2353,21 +2498,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-movie-with-a-one-word-title.json",
-    "prompt": "Name a movie with a one-word title.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-name-something-that-comes-in-pairs.json",
     "prompt": "Name something that comes in pairs",
     "pack": "general",
@@ -2456,37 +2586,6 @@
       "krillion": 0
     },
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-pop-singer.json",
-    "prompt": "Name a pop singer.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-procedure-you-can-get-at-the-dentist.json",
-    "prompt": "Name a procedure you can get at the dentist",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
   },
   {
     "file": "remake-programming-language-or-a-fictional-language.json",
@@ -2609,67 +2708,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-tv-show-that-has-a-movie-based-on-it.json",
-    "prompt": "Name a TV show that has a movie based on it",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-type-of-candy.json",
-    "prompt": "Name a type of candy.",
-    "pack": "food",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-type-of-pepper.json",
-    "prompt": "Name a type of pepper",
-    "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-valley.json",
-    "prompt": "Name a valley.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "remake-video-game-franchise.json",
     "prompt": "Name a video game franchise.",
     "pack": "gaming",
@@ -2683,20 +2721,6 @@
       "krillion": 0
     },
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "v11-vetted-004-musical-instrument.json",
-    "prompt": "Name a musical instrument.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
   },
   {
     "file": "v11-vetted-005-superhero.json",

@@ -1,7 +1,731 @@
 {
-  "prompt": "Name a UFC or MMA fighter.",
+  "prompt": "Name a fighter who held an undisputed UFC divisional title through December 12, 2026. Use a distinguishing name or nickname if needed.",
   "pack": "sports",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Includes official undisputed titleholders in all 12 men’s and women’s divisions, including the discontinued women’s featherweight division. An interim champion counts once recognized as undisputed. Tournament wins count when they awarded a divisional title. Interim-only, BMF-only, early non-divisional tournament and Superfight titles do not qualify.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 111,
+  "answers": [
+    {
+      "text": "Conor McGregor",
+      "aliases": [
+        "The Notorious Conor McGregor"
+      ],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "plankton"
+    },
+    {
+      "text": "Ronda Rousey",
+      "aliases": [
+        "Rowdy Ronda Rousey"
+      ],
+      "source": "https://www.ufc.com/news/ufc-womens-bantamweight-title-lineage-Rousey-Holm-Tate-Nunes-Pena",
+      "tier": "plankton"
+    },
+    {
+      "text": "Brock Lesnar",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "plankton"
+    },
+    {
+      "text": "Khabib Nurmagomedov",
+      "aliases": [
+        "Khabib"
+      ],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jon Jones (Bones)",
+      "aliases": [
+        "Jon \"Bones\" Jones",
+        "Jonathan Dwight Jones"
+      ],
+      "source": "https://www.ufc.com/news/ufc-reigning-heavyweight-champions-modern-era-lesnar-velasquez-miocic-ngannou-jones",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Georges St-Pierre",
+      "aliases": [
+        "GSP"
+      ],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Anderson Silva (The Spider)",
+      "aliases": [
+        "Anderson \"The Spider\" Silva",
+        "Anderson da Silva"
+      ],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chuck Liddell",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Amanda Nunes",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-bantamweight-title-lineage-Rousey-Holm-Tate-Nunes-Pena",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Israel Adesanya",
+      "aliases": [
+        "The Last Stylebender"
+      ],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Alex Pereira",
+      "aliases": [
+        "Poatan",
+        "Alex \"Poatan\" Pereira"
+      ],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Francis Ngannou",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-reigning-heavyweight-champions-modern-era-lesnar-velasquez-miocic-ngannou-jones",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Demetrious Johnson",
+      "aliases": [
+        "Mighty Mouse",
+        "Demetrious \"Mighty Mouse\" Johnson"
+      ],
+      "source": "https://www.ufc.com/news/ufc-flyweight-title-lineage-johnson-cejudo-figueiredo-moreno",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Daniel Cormier",
+      "aliases": [
+        "Daniel \"DC\" Cormier"
+      ],
+      "source": "https://www.ufc.com/news/ufc-reigning-heavyweight-champions-modern-era-lesnar-velasquez-miocic-ngannou-jones",
+      "tier": "tooclever"
+    },
+    {
+      "text": "José Aldo",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-featherweight-title-lineage-aldo-mcgregor-holloway-volkanovski",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zhang Weili",
+      "aliases": [
+        "Weili Zhang"
+      ],
+      "source": "https://www.ufc.com/news/ufc-strawweight-title-lineage-Esparza-Jedrzejczyk-Andrade-Zhang-Namajunas",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Randy Couture",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tito Ortiz",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Holly Holm",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-bantamweight-title-lineage-Rousey-Holm-Tate-Nunes-Pena",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Max Holloway",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-featherweight-title-lineage-aldo-mcgregor-holloway-volkanovski",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Charles Oliveira",
+      "aliases": [
+        "Charles \"Do Bronxs\" Oliveira"
+      ],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Islam Makhachev",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Alexander Volkanovski",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-featherweight-title-lineage-aldo-mcgregor-holloway-volkanovski",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kamaru Usman",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stipe Miočić",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-reigning-heavyweight-champions-modern-era-lesnar-velasquez-miocic-ngannou-jones",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ilia Topuria",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Henry Cejudo",
+      "aliases": [
+        "Henry \"Triple C\" Cejudo"
+      ],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khamzat Chimaev",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Justin Gaethje",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-freedom-250-results-highlights-interviews",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valentina Shevchenko",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-flyweight-title-lineage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sean Strickland",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-328-chimaev-vs-strickland-results-highlights-main-card-winners-interviews-newark",
+      "tier": "schooler"
+    },
+    {
+      "text": "Joshua Van",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Quinton Jackson",
+      "aliases": [
+        "Rampage Jackson",
+        "Quinton \"Rampage\" Jackson"
+      ],
+      "source": "https://www.ufc.com/news/blueprint-rampage-vs-machida",
+      "tier": "schooler"
+    },
+    {
+      "text": "Matt Hughes (Welterweight Champion)",
+      "aliases": [
+        "Matthew Allen Hughes"
+      ],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "schooler"
+    },
+    {
+      "text": "BJ Penn",
+      "aliases": [
+        "B.J. Penn"
+      ],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Michael Bisping",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "schooler"
+    },
+    {
+      "text": "Robert Whittaker",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vitor Belfort",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cain Velasquez",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maurício Rua",
+      "aliases": [
+        "Shogun Rua",
+        "Maurício \"Shogun\" Rua"
+      ],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lyoto Machida",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "schooler"
+    },
+    {
+      "text": "Frank Mir",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Forrest Griffin",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rose Namajunas",
+      "aliases": [
+        "Thug Rose",
+        "Thug Rose Namajunas"
+      ],
+      "source": "https://www.ufc.com/news/ufc-strawweight-title-lineage-Esparza-Jedrzejczyk-Andrade-Zhang-Namajunas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Joanna Jędrzejczyk",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-strawweight-title-lineage-Esparza-Jedrzejczyk-Andrade-Zhang-Namajunas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cris Cyborg",
+      "aliases": [
+        "Cristiane Justino"
+      ],
+      "source": "https://www.ufc.com/news/ufc-womens-featherweight-title-lineage-De-Randamie-Cyborg-Nunes",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miesha Tate",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-bantamweight-title-lineage-Rousey-Holm-Tate-Nunes-Pena",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kayla Harrison",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sean O'Malley",
+      "aliases": [
+        "Suga Sean O’Malley"
+      ],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dominick Cruz",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "schooler"
+    },
+    {
+      "text": "Frankie Edgar",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tom Aspinall",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "schooler"
+    },
+    {
+      "text": "Leon Edwards",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tyron Woodley",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mark Coleman",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Bas Rutten",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Josh Barnett",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Andrei Arlovski",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Junior dos Santos",
+      "aliases": [
+        "JDS"
+      ],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Fabrício Werdum",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-reigning-heavyweight-champions-modern-era-lesnar-velasquez-miocic-ngannou-jones",
+      "tier": "rare"
+    },
+    {
+      "text": "Ciryl Gane",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ciryl-gane-undisputed-and-ready-defend-polymarket-ufc-334",
+      "tier": "rare"
+    },
+    {
+      "text": "Frank Shamrock",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Rashad Evans",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Jan Błachowicz",
+      "aliases": [
+        "Jan Blachowicz"
+      ],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Glover Teixeira",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Jiří Procházka",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Jamahal Hill",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Magomed Ankalaev",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-light-heavyweight-title-lineage-jones-cormier-blachowicz-teixeira-prochazka",
+      "tier": "rare"
+    },
+    {
+      "text": "Rich Franklin",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "rare"
+    },
+    {
+      "text": "Chris Weidman",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "rare"
+    },
+    {
+      "text": "Luke Rockhold",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "rare"
+    },
+    {
+      "text": "Dricus du Plessis",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "rare"
+    },
+    {
+      "text": "Johny Hendricks",
+      "aliases": [
+        "Johnny Hendricks",
+        "Johny \"Bigg Rigg\" Hendricks"
+      ],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "rare"
+    },
+    {
+      "text": "Robbie Lawler",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "rare"
+    },
+    {
+      "text": "Belal Muhammad",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Jack Della Maddalena",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Benson Henderson",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "rare"
+    },
+    {
+      "text": "Anthony Pettis",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "rare"
+    },
+    {
+      "text": "Rafael dos Anjos",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "rare"
+    },
+    {
+      "text": "Eddie Alvarez",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "rare"
+    },
+    {
+      "text": "TJ Dillashaw",
+      "aliases": [
+        "T.J. Dillashaw"
+      ],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "rare"
+    },
+    {
+      "text": "Cody Garbrandt",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "rare"
+    },
+    {
+      "text": "Petr Yan",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "rare"
+    },
+    {
+      "text": "Aljamain Sterling",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "rare"
+    },
+    {
+      "text": "Merab Dvalishvili",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "rare"
+    },
+    {
+      "text": "Deiveson Figueiredo",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-flyweight-title-lineage-johnson-cejudo-figueiredo-moreno",
+      "tier": "rare"
+    },
+    {
+      "text": "Brandon Moreno",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-flyweight-title-lineage-johnson-cejudo-figueiredo-moreno",
+      "tier": "rare"
+    },
+    {
+      "text": "Alexandre Pantoja",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-flyweight-title-lineage-johnson-cejudo-figueiredo-moreno",
+      "tier": "rare"
+    },
+    {
+      "text": "Julianna Peña",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-bantamweight-title-lineage-Rousey-Holm-Tate-Nunes-Pena",
+      "tier": "rare"
+    },
+    {
+      "text": "Alexa Grasso",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-flyweight-title-lineage",
+      "tier": "rare"
+    },
+    {
+      "text": "Carla Esparza",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-strawweight-title-lineage-Esparza-Jedrzejczyk-Andrade-Zhang-Namajunas",
+      "tier": "rare"
+    },
+    {
+      "text": "Jéssica Andrade",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-strawweight-title-lineage-Esparza-Jedrzejczyk-Andrade-Zhang-Namajunas",
+      "tier": "rare"
+    },
+    {
+      "text": "Mackenzie Dern",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-2025-the-year-in-champions",
+      "tier": "rare"
+    },
+    {
+      "text": "Maurice Smith",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kevin Randleman",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ricco Rodriguez",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carlos Newton",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Murilo Bustamante",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Evan Tanner",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pat Miletich",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sean Sherk",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jens Pulver",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-lightweight-title-lineage-khabib-mcgregor-penn-poirier-oliveira",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Renan Barão",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-bantamweight-title-lineage-cruz-dillashaw-garbrandt-cejudo-yan-sterling",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Raquel Pennington",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-bantamweight-title-lineage-Rousey-Holm-Tate-Nunes-Pena",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Germaine de Randamie",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-featherweight-title-lineage-De-Randamie-Cyborg-Nunes",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Natália Silva",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-332-silva-vs-wang-results",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carlos Ulberg",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-327-results-prochazka-vs-ulberg-main-card-highlights-winners-interviews",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Matt Serra",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tim Sylvia",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nicco Montaño",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-womens-flyweight-title-lineage",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dave Menne",
+      "aliases": [],
+      "source": "https://www.ufc.com/news/ufc-middleweight-title-lineage-adesanya-whittaker-GSP-bisping-silva-history",
+      "tier": "krillion"
+    }
+  ]
 }

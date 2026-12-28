@@ -1,6 +1,804 @@
 {
-  "prompt": "Name a TV show that has a movie based on it",
+  "prompt": "Name a show created for TV that was directly adapted or continued in a standalone film of at least 60 minutes. Any release format counts. For shared titles, select the TV version.",
   "pack": "cinema",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "The Simpsons",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Simpsons_Movie",
+      "tier": "plankton"
+    },
+    {
+      "text": "SpongeBob SquarePants",
+      "aliases": [],
+      "source": "https://ir.paramount.com/news-releases/news-release-details/worlds-favorite-sponge-heads-our-world-first-time-ever-new-hit",
+      "tier": "plankton"
+    },
+    {
+      "text": "Star Trek: The Original Series",
+      "aliases": [
+        "Star Trek TOS"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Trek:_The_Motion_Picture",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mission: Impossible (original series)",
+      "aliases": [
+        "Mission: Impossible (Bruce Geller)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "South Park",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/South_Park:_Bigger,_Longer_&_Uncut",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Breaking Bad",
+      "aliases": [],
+      "source": "https://media.netflix.com/en/only-on-netflix/81078819",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Doctor Who (BBC original)",
+      "aliases": [
+        "Classic Doctor Who",
+        "Doctor Who (classic series)"
+      ],
+      "source": "https://www.bfi.org.uk/features/doctor-who-peter-cushing-dr-who-daleks-turns-50",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mr. Bean",
+      "aliases": [
+        "Mr Bean (Rowan Atkinson)"
+      ],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Downton Abbey",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Downton_Abbey_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The X-Files",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_X-Files_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Avatar: The Last Airbender (animated series)",
+      "aliases": [
+        "Avatar: The Last Airbender (Nickelodeon)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Last_Airbender_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Flintstones",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Flintstones_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Baywatch",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baywatch_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Scooby-Doo, Where Are You!",
+      "aliases": [
+        "Scooby-Doo (original series)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Scooby-Doo_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "PAW Patrol",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/PAW_Patrol:_The_Movie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hannah Montana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hannah_Montana:_The_Movie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Phineas and Ferb",
+      "aliases": [],
+      "source": "https://d23.com/a-to-z/phineas-and-ferb-the-movie-candace-against-the-universe/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Muppet Show",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Muppet_Movie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peaky Blinders",
+      "aliases": [],
+      "source": "https://media.netflix.com/en/only-on-netflix/81319485",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mighty Morphin Power Rangers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mighty_Morphin_Power_Rangers:_The_Movie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sesame Street",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sesame_Street_Presents:_Follow_That_Bird",
+      "tier": "schooler"
+    },
+    {
+      "text": "Saturday Night Live",
+      "aliases": [
+        "SNL"
+      ],
+      "source": "https://www.oscars.org/events/waynes-world",
+      "tier": "schooler"
+    },
+    {
+      "text": "Twin Peaks",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Twin_Peaks:_Fire_Walk_with_Me",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Fugitive (Roy Huggins series)",
+      "aliases": [
+        "The Fugitive (David Janssen)"
+      ],
+      "source": "https://catalog.afi.com/Film/67728-THE-FUGITIVE",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lost in Space (1965 TV series)",
+      "aliases": [
+        "Lost in Space (Irwin Allen)"
+      ],
+      "source": "https://catalog.afi.com/Film/61014-LOST-IN-SPACE",
+      "tier": "schooler"
+    },
+    {
+      "text": "Star Trek: The Next Generation",
+      "aliases": [
+        "Star Trek TNG"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Star_Trek_Generations",
+      "tier": "schooler"
+    },
+    {
+      "text": "The A-Team",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_A-Team_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Charlie’s Angels (original series)",
+      "aliases": [
+        "Charlie’s Angels (Farrah Fawcett)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Charlie%27s_Angels_(2000_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rugrats (original series)",
+      "aliases": [
+        "Rugrats (Nickelodeon original)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Rugrats_Movie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bob’s Burgers",
+      "aliases": [],
+      "source": "https://www.20thcenturystudios.com/movies/the-bobs-burgers-movie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miraculous: Tales of Ladybug & Cat Noir",
+      "aliases": [
+        "Miraculous Ladybug"
+      ],
+      "source": "https://miraculous.com/the-movie/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cowboy Bebop (anime)",
+      "aliases": [
+        "Cowboy Bebop (Sunrise anime)"
+      ],
+      "source": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=42",
+      "tier": "schooler"
+    },
+    {
+      "text": "Neon Genesis Evangelion",
+      "aliases": [],
+      "source": "https://gkids.com/2020/10/03/gkids-acquires-north-american-rights-to-neon-genesis-evangelion/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Firefly (Joss Whedon)",
+      "aliases": [
+        "Firefly (Nathan Fillion)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Serenity_(2005_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dora the Explorer",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dora_and_the_Lost_City_of_Gold",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jackass (MTV series)",
+      "aliases": [
+        "Jackass (TV series)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Jackass:_The_Movie",
+      "tier": "schooler"
+    },
+    {
+      "text": "21 Jump Street (TV series)",
+      "aliases": [
+        "21 Jump Street (Johnny Depp)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/21_Jump_Street_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Inbetweeners (British series)",
+      "aliases": [
+        "The Inbetweeners (E4 sitcom)"
+      ],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Office (BBC original)",
+      "aliases": [
+        "The Office (British series)",
+        "The Office (Ricky Gervais)"
+      ],
+      "source": "https://about.netflix.com/en/news/netflix-acquires-multiple-territories-for-ricky-gervaiss-upcoming-film-david-brent-life-on-the-road",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miami Vice",
+      "aliases": [],
+      "source": "https://www.uphe.com/movies/miami-vice",
+      "tier": "schooler"
+    },
+    {
+      "text": "Futurama",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Futurama:_Bender%27s_Big_Score",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kim Possible (animated series)",
+      "aliases": [
+        "Kim Possible (Disney Channel series)"
+      ],
+      "source": "https://d23.com/a-to-z/kim-possible-movie-disneys-so-the-drama-television/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Jetsons",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jetsons:_The_Movie",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Fall Guy (TV series)",
+      "aliases": [
+        "The Fall Guy (Lee Majors)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Fall_Guy_(2024_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Police Squad!",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/58980-THE-NAKED-GUN-FROM-THE-FILES-OF-POLICE-SQUAD?cxt=filmography",
+      "tier": "schooler"
+    },
+    {
+      "text": "Luther (BBC series)",
+      "aliases": [
+        "Luther (Idris Elba)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Luther:_The_Fallen_Sun",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Equalizer (original series)",
+      "aliases": [
+        "The Equalizer (Edward Woodward)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Equalizer_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "S.W.A.T. (original series)",
+      "aliases": [
+        "S.W.A.T. (Steve Forrest)"
+      ],
+      "source": "https://www.sonypictures.com/movies/swat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Starsky & Hutch",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Starsky_&_Hutch_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "CHiPs (TV series)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/CHiPs_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Get Smart (original series)",
+      "aliases": [
+        "Get Smart (Don Adams)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Get_Smart_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Twilight Zone (original series)",
+      "aliases": [
+        "The Twilight Zone (Rod Serling)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bewitched (TV series)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bewitched_(2005_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Beverly Hillbillies",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Beverly_Hillbillies_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Brady Bunch",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Brady_Bunch_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Dallas (original series)",
+      "aliases": [
+        "Dallas (Larry Hagman)"
+      ],
+      "source": "https://play.google.com/store/movies/details?id=D0264B596B37DD30MV",
+      "tier": "rare"
+    },
+    {
+      "text": "Knight Rider (original series)",
+      "aliases": [
+        "Knight Rider (David Hasselhoff)"
+      ],
+      "source": "https://develop.universalpicturesathome.com/tv/knight-rider-the-complete-series",
+      "tier": "rare"
+    },
+    {
+      "text": "Gilligan’s Island",
+      "aliases": [],
+      "source": "https://www.netflix.com/title/70023858",
+      "tier": "rare"
+    },
+    {
+      "text": "Saved by the Bell",
+      "aliases": [],
+      "source": "https://tubitv.com/movies/100042838/saved-by-the-bell-hawaiian-style",
+      "tier": "rare"
+    },
+    {
+      "text": "Hey Arnold!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hey_Arnold!:_The_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "The Wild Thornberrys",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wild_Thornberrys_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "The Munsters (original series)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Munster,_Go_Home!",
+      "tier": "rare"
+    },
+    {
+      "text": "Leave It to Beaver",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Leave_It_to_Beaver_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Rocky and Bullwinkle Show",
+      "aliases": [
+        "The Adventures of Rocky and Bullwinkle and Friends",
+        "Rocky and His Friends"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Adventures_of_Rocky_and_Bullwinkle_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Veronica Mars",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Veronica_Mars_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Steven Universe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Steven_Universe:_The_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Courage the Cowardly Dog",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Straight_Outta_Nowhere:_Scooby-Doo!_Meets_Courage_the_Cowardly_Dog",
+      "tier": "rare"
+    },
+    {
+      "text": "Ed, Edd n Eddy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ed,_Edd_n_Eddy%27s_Big_Picture_Show",
+      "tier": "rare"
+    },
+    {
+      "text": "Regular Show",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Regular_Show:_The_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Impractical Jokers (truTV original)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Impractical_Jokers:_The_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Aqua Teen Hunger Force",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Aqua_Teen_Hunger_Force_Colon_Movie_Film_for_Theaters",
+      "tier": "rare"
+    },
+    {
+      "text": "Monk (Tony Shalhoub)",
+      "aliases": [
+        "Monk (USA Network)"
+      ],
+      "source": "https://www.peacocktv.com/blog/trailer-mr-monks-last-case-a-monk-movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Psych (USA Network)",
+      "aliases": [
+        "Psych (Steve Franks)"
+      ],
+      "source": "https://www.usanetwork.com/usa-insider/psych-movies-what-to-know-where-to-watch",
+      "tier": "rare"
+    },
+    {
+      "text": "Entourage (HBO series)",
+      "aliases": [
+        "Entourage (Doug Ellin)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Entourage_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Absolutely Fabulous",
+      "aliases": [],
+      "source": "https://www.cinemaparadiso.co.uk/films/collections/what-to-watch/films-and-tv-by-topic/from-small-screen-to-silver-screen-films-based-on-tv",
+      "tier": "rare"
+    },
+    {
+      "text": "Dark Shadows (original ABC series)",
+      "aliases": [
+        "Dark Shadows (Jonathan Frid)"
+      ],
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/23988",
+      "tier": "rare"
+    },
+    {
+      "text": "Thunderbirds (Gerry Anderson series)",
+      "aliases": [
+        "Thunderbirds (Supermarionation)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Thunderbirds_Are_Go",
+      "tier": "rare"
+    },
+    {
+      "text": "Dad’s Army (original series)",
+      "aliases": [
+        "Dad’s Army (BBC series)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dad%27s_Army_(1971_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Monty Python’s Flying Circus",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/andnowforsomethingcompletelydifferent",
+      "tier": "rare"
+    },
+    {
+      "text": "Winx Club",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Winx_Club:_The_Secret_of_the_Lost_Kingdom",
+      "tier": "rare"
+    },
+    {
+      "text": "Totally Spies!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Totally_Spies!_The_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Oggy and the Cockroaches",
+      "aliases": [],
+      "source": "https://xilam.com/en/media/oggy-the-movie/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ultraman (original series)",
+      "aliases": [
+        "Ultraman (Tsuburaya TV original)"
+      ],
+      "source": "https://tf-ei.com/ultraman/shin/",
+      "tier": "rare"
+    },
+    {
+      "text": "Puella Magi Madoka Magica",
+      "aliases": [],
+      "source": "https://www.aniplex.co.jp/lineup/madoka-rebellion/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Super Dimension Fortress Macross",
+      "aliases": [
+        "Super Dimension Fortress Macross (TV series)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Macross:_Do_You_Remember_Love%3F",
+      "tier": "rare"
+    },
+    {
+      "text": "Mobile Suit Gundam SEED Destiny",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_SEED_Freedom",
+      "tier": "rare"
+    },
+    {
+      "text": "Mobile Suit Gundam 00 (2007 TV series)",
+      "aliases": [
+        "Gundam 00"
+      ],
+      "source": "https://jfdb.jp/en/title/2377",
+      "tier": "rare"
+    },
+    {
+      "text": "Psycho-Pass",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Psycho-Pass:_The_Movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Tiger & Bunny",
+      "aliases": [],
+      "source": "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=358",
+      "tier": "rare"
+    },
+    {
+      "text": "Pororo the Little Penguin",
+      "aliases": [],
+      "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20123681",
+      "tier": "rare"
+    },
+    {
+      "text": "Postman Pat",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/film/27484ef9-a005-5884-9ce6-e57a3c754de3/postman-pat-the-movie",
+      "tier": "rare"
+    },
+    {
+      "text": "Kath & Kim (Australian series)",
+      "aliases": [
+        "Kath & Kim (Gina Riley and Jane Turner)"
+      ],
+      "source": "https://www.screenaustralia.gov.au/screen-guide/kath-kimderella-30234/",
+      "tier": "rare"
+    },
+    {
+      "text": "Corner Gas",
+      "aliases": [],
+      "source": "https://www.bellmedia.ca/the-lede/press/fill-r-up-bell-media-and-telefilm-canada-announce-corner-gas-the-movie-coming-to-movie-theatres-followed-by-tv-and-dvd-this-holiday-season/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bayside Shakedown",
+      "aliases": [
+        "Odoru Daisōsasen"
+      ],
+      "source": "https://fujicreative.co.jp/forBuyers/movie/works-10517/",
+      "tier": "rare"
+    },
+    {
+      "text": "Code Blue (Fuji TV series)",
+      "aliases": [
+        "Code Blue (Tomohisa Yamashita)"
+      ],
+      "source": "https://www.fujitv.com/movie/code-blue-the-movie/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hero (Fuji TV series)",
+      "aliases": [
+        "Hero (Takuya Kimura)"
+      ],
+      "source": "https://fujicreative.co.jp/forBuyers/movie/hero2007-hero2007/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Doctor-X: Surgeon Michiko Daimon",
+      "aliases": [
+        "Doctor X (TV Asahi)"
+      ],
+      "source": "https://www.tv-asahicontents.com/en/program/doctorx_movie",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tamako Market",
+      "aliases": [],
+      "source": "https://jfdb.jp/en/title/4162",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shirobako",
+      "aliases": [],
+      "source": "https://www.pa-works.jp/works_en/shirobako-movie/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Spooks (BBC series)",
+      "aliases": [
+        "Spooks"
+      ],
+      "source": "https://www.investing.com/news/general-news/british-tv-spy-series-%27spooks%27-gets-silver-screen-makeover-340586",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Da Ali G Show",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ali_G_Indahouse",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Are You Being Served?",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Steptoe and Son",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "deepcut"
+    },
+    {
+      "text": "On the Buses",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Porridge (BBC original)",
+      "aliases": [
+        "Porridge (Ronnie Barker)"
+      ],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Till Death Us Do Part",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "deepcut"
+    },
+    {
+      "text": "George and Mildred",
+      "aliases": [],
+      "source": "https://www.cinemaparadiso.co.uk/films/collections/what-to-watch/films-and-tv-by-topic/from-small-screen-to-silver-screen-films-based-on-tv",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Man About the House",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/sight-and-sound/features/off-the-shelf-phoning-it-in",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bless This House (Sid James)",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/sight-and-sound/features/off-the-shelf-phoning-it-in",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Please Sir!",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/sight-and-sound/features/off-the-shelf-phoning-it-in",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Love Thy Neighbour (original ITV sitcom)",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/features/great-british-cinematic-sitcom",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Whatever Happened to the Likely Lads?",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Likely_Lads_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Growing Pains",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Growing_Pains_Movie",
+      "tier": "deepcut"
+    },
+    {
+      "text": "McHale’s Navy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/McHale%27s_Navy_(1964_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Housos",
+      "aliases": [],
+      "source": "https://www.screenaustralia.gov.au/screen-guide/housos-vs-authority-31427/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Degrassi High",
+      "aliases": [],
+      "source": "https://play.google.com/store/movies/details/School_s_Out?hl=en_CA&id=2992318EB80793DEMV",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nearest and Dearest (UK series)",
+      "aliases": [],
+      "source": "https://www.hammer-graveyard.org.uk/cinema-releases-1970s/nearest-dearest/",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Representative TV-origin series with a separately released film of at least 60 minutes through December 28, 2026. Theatrical, streaming, standalone TV and home-video films qualify. Direct adaptations, continuations and films based directly on original TV characters count. TV-commissioned pilots and newly filmed adaptations of TV sketches count. Independently released pre-TV shorts featuring the same screen identity, movie-first franchises, episode compilations and films that merely share an earlier source with the show are excluded. For shared names, select a qualified TV title such as The Office (BBC original) or use a supported alias such as Gundam 00.",
+  "totalDistinct": 117
 }

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T10:44:57Z",
+  "updatedAt": "2026-12-28T11:23:26Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T11:23:26Z",
+      "batchSize": 15,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T10:35:08Z",
       "batchSize": 15,
@@ -266,10 +273,10 @@
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 16,
+      "independentlyVerifiedChecking": 18,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 16,
-      "rawPopulatedChecking": 17,
+      "independentlyVerifiedTotal": 18,
+      "rawPopulatedChecking": 19,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -280,10 +287,10 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 7,
+      "independentlyVerifiedChecking": 8,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 7,
-      "rawPopulatedChecking": 9,
+      "independentlyVerifiedTotal": 8,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 0
     },
     "food-brands": {
@@ -294,10 +301,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 4,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 3,
+      "independentlyVerifiedTotal": 4,
+      "rawPopulatedChecking": 4,
       "rawPopulatedDev": 7
     },
     "general": {
@@ -308,38 +315,38 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 13,
+      "independentlyVerifiedChecking": 16,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 13,
-      "rawPopulatedChecking": 20,
+      "independentlyVerifiedTotal": 16,
+      "rawPopulatedChecking": 23,
       "rawPopulatedDev": 9
     },
     "history": {
-      "independentlyVerifiedChecking": 1,
-      "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 1,
-      "rawPopulatedChecking": 1,
-      "rawPopulatedDev": 3
-    },
-    "music": {
       "independentlyVerifiedChecking": 2,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 2,
-      "rawPopulatedChecking": 7,
+      "rawPopulatedChecking": 2,
+      "rawPopulatedDev": 3
+    },
+    "music": {
+      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 5,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 5
     },
     "science": {
-      "independentlyVerifiedChecking": 14,
+      "independentlyVerifiedChecking": 17,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 14,
-      "rawPopulatedChecking": 18,
+      "independentlyVerifiedTotal": 17,
+      "rawPopulatedChecking": 21,
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 9,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 9,
-      "rawPopulatedChecking": 11,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 12,
       "rawPopulatedDev": 3
     },
     "words": {
@@ -351,21 +358,21 @@
     }
   },
   "waveTotals": {
-    "wavesPublished": 4,
-    "latestWave": 4,
-    "latestBatch": 8,
+    "wavesPublished": 5,
+    "latestWave": 5,
+    "latestBatch": 9,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 70,
+    "independentlyVerifiedChecking": 85,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 70,
+    "independentlyVerifiedTotal": 85,
     "target": 1000,
-    "rawPopulatedChecking": 104,
+    "rawPopulatedChecking": 119,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 175,
-    "zeroAnswerStaging": 73,
-    "regularWavesPublished": 4,
+    "rawPopulatedTotal": 190,
+    "zeroAnswerStaging": 58,
+    "regularWavesPublished": 5,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -393,21 +400,75 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 4,
-      "batch": 8,
-      "rawCanonicalVerified": 1635,
-      "rawAliasesVerified": 915,
+      "wave": 5,
+      "batch": 9,
+      "rawCanonicalVerified": 1167,
+      "rawAliasesVerified": 852,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 9,
+      "scopeNotesUpdated": 14,
       "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
       "belowDevProdTechnicalMinimum": [
         {
-          "file": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
-          "answers": 12,
+          "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+          "answers": 18,
           "technicalMinimum": 21
+        },
+        {
+          "file": "staging/hourly-vetting/remake-aircraft-model.json",
+          "answers": 7,
+          "technicalMinimum": 21
+        },
+        {
+          "file": "staging/hourly-vetting/remake-movie-with-a-one-word-title.json",
+          "answers": 20,
+          "technicalMinimum": 21
+        }
+      ],
+      "protectedFactualFollowups": [
+        {
+          "questionsCompared": 3,
+          "canonical": {
+            "supported": 2029,
+            "rejected": 140,
+            "unresolved": 199
+          },
+          "aliases": {
+            "supported": 16,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "fullyQaCleared": 0
+        },
+        {
+          "questionsCompared": 3,
+          "canonical": {
+            "supported": 567,
+            "rejected": 223,
+            "unresolved": 363
+          },
+          "aliases": {
+            "supported": 1,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "fullyQaCleared": 0
+        },
+        {
+          "questionsCompared": 3,
+          "canonical": {
+            "supported": 797,
+            "rejected": 248,
+            "unresolved": 7158
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "fullyQaCleared": 0
         }
       ]
     },
@@ -513,14 +574,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 521,
-        "rejected": 1727,
-        "unresolved": 6721
+        "supported": 797,
+        "rejected": 248,
+        "unresolved": 7158
       },
       "aliases": {
-        "supported": 43,
+        "supported": 0,
         "rejected": 0,
-        "unresolved": 1
+        "unresolved": 0
       },
       "fullyQaCleared": 0
     },
@@ -528,17 +589,17 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 179,
+      "activeFlaggedQuestions": 181,
       "activeFlagsBySeverity": {
-        "MEDIUM": 110,
-        "HIGH": 66,
+        "MEDIUM": 109,
+        "HIGH": 69,
         "CRITICAL": 3
       },
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
-        "dev": 51,
-        "prod": 62
+        "dev": 52,
+        "prod": 63
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -566,6 +627,30 @@
           "severity": "HIGH",
           "previewPrompt": "Name a type of rock.",
           "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6"
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a historic battlefield.",
+          "reviewedBytesSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143"
+        },
+        {
+          "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a canyon or gorge.",
+          "reviewedBytesSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b"
+        },
+        {
+          "file": "source/questions/173-v11-expansion-173.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a houseplant.",
+          "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2"
+        },
+        {
+          "file": "source/questions/v11-vetted-154-car-model-like-honda-civic.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a car model (like Honda Civic)",
+          "reviewedBytesSha256": "8e6a5d981665792642467a327a7d5baf62bc617b1223f188ae55954742a94828"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -588,17 +673,54 @@
       "deployedPlanktonCap": 21,
       "ineligiblePlankton": 6,
       "activeSeverity": "HIGH"
-    }
+    },
+    "verifiedCheckingBelowDevProdTechnicalMinimum": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
+        "prompt": "Name one of the ten main types of cloud (WMO cloud genera)",
+        "answers": 10,
+        "technicalMinimum": 21
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+        "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
+        "answers": 12,
+        "technicalMinimum": 21
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+        "prompt": "Name a city listed by INSEE as the prefectural seat of a French region on January 1, 2026. Overseas regions count.",
+        "answers": 18,
+        "technicalMinimum": 21
+      },
+      {
+        "file": "staging/hourly-vetting/remake-aircraft-model.json",
+        "prompt": "Name an original full-size airplane in the Smithsonian’s 2025 Pioneers of Flight exhibit.",
+        "answers": 7,
+        "technicalMinimum": 21
+      },
+      {
+        "file": "staging/hourly-vetting/remake-insect.json",
+        "prompt": "Name a species or subspecies designated as a U.S. state insect or state bug as of December 28, 2026.",
+        "answers": 19,
+        "technicalMinimum": 21
+      },
+      {
+        "file": "staging/hourly-vetting/remake-movie-with-a-one-word-title.json",
+        "prompt": "Name a movie with a one-word title as listed in the American Film Institute’s 2007 Top 100. Punctuation within a word counts. Select the correct version for shared titles.",
+        "answers": 20,
+        "technicalMinimum": 21
+      }
+    ]
   },
   "activeBlockers": [
-    "Protected Australia town-or-city c4e033dc remains HIGH for six ineligible Plankton entities and a separate prompt overlap. Its 21 Plankton and four Krillion meet the applicable counts.",
-    "Protected Prod Day 10 eligibility flag remains open. Independent baseline follow-up found 235 ineligible non-person labels in the WWE wrestler question (SHA-256 8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003), including every Plankton row. Protected payloads are unchanged.",
-    "Gameplay holds for programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, and original PlayStation 0a870f58 reflect wrong answer ownership on real adjacent names.",
-    "Gameplay holds for NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98 reflect real adjacent players, teams or places receiving credit or ordinary intended qualifications failing.",
-    "Exoplanets 458b8fc6, AFI musical ballot 1b72a906, Simpsons dd234ff0, shrimp e2cd6fd6 and spy films 55f62a1f have outstanding exact scoring holds. Novel, Italy, Canada, mountain, south-of-equator, palace, dinosaur and sports-movie draft holds remain zero-answer.",
-    "Additional exact holds include salad 16195166 (real condiment names receive salad credit), valley fceb4cd0 (one outside physical scope and real owner errors), hard candy 686f1e70 (Chakki receives Chikki credit), and pop album cf9b3a02, other targeted exact corrections pending independent review. Star Wars, jazz and mountain range preflights left their empty drafts intact.",
-    "Targeted Staging repairs and baseline factual audits are tracked separately from independently verified Checking and Dev questions.",
-    "Protected Dev egg-laying animal roster needs owner review before promotion. 127 of 180 labels are confirmed outside scope, including three Plankton and the sole Krillion.",
-    "Protected Prod rock roster needs an owner scope decision. Geological review confirms 1,600 outside its scope, including every Plankton and Krillion. 6,664 labels remain unresolved."
+    "Protected Dev egg-laying animal roster needs owner review before promotion. Independent QA confirmed 127 of 180 labels are outside scope, including three Plankton and the sole Krillion.",
+    "Protected Prod rock roster needs an owner scope decision. Geological review confirms 1,600 outside its scope, including all 25 Plankton and four Krillion. 6,664 remain unresolved.",
+    "Protected Prod WWE has 235 confirmed ineligible non-individual labels, including all seven Plankton. The Australian town-or-city roster has six confirmed ineligible Plankton and a separate overlap. Its 21 Plankton and four Krillion fit the count bands.",
+    "Protected bay/gulf, boxing champion, blues musician and sausage questions have additional supported factual and tier findings in the protected factual audit. They remain outside the verified Checking and Dev totals.",
+    "Known gameplay holds include programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, original PlayStation 0a870f58, NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98.",
+    "Exoplanets 458b8fc6, the AFI musical ballot 1b72a906, Simpsons dd234ff0, shrimp e2cd6fd6 and spy films 55f62a1f have outstanding scoring holds. Salad 16195166 and breakfast ef499bd6 still award points to distinct food labels on concrete inputs.",
+    "The duplicate 1990s film and Tour de France drafts remain empty. The two card-game drafts are also held pending owner review of overlap. Novel, Italy, Canada, mountain, south-of-equator, palace, dinosaur, sports-movie, jazz, Star Wars and mountain-range holds remain separate.",
+    "Scoped Staging repairs, protected baseline reviews and active factory approvals are tracked independently."
   ]
 }

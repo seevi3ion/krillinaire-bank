@@ -1,6 +1,351 @@
 {
-  "prompt": "Name a board game.",
+  "prompt": "Name a tabletop game that won the main Spiel des Jahres award from 1979 through 2026. Use the full title or pick a suggestion if needed.",
   "pack": "gaming",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "One answer per tabletop game listed as the main Spiel des Jahres winner from 1979 through 2026. Card, dice, tile and party games count. A verified translation or renamed edition of the same base game counts once. Expansions, distinct sequels, video game adaptations, nominees and separate award categories are outside the roster. If a title is shared, try its subtitle, designer, publisher, or the matching suggestion.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 48,
+  "answers": [
+    {
+      "text": "Catan",
+      "aliases": [
+        "The Settlers of Catan",
+        "Die Siedler von Catan"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/die-siedler-von-catan/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Ticket to Ride",
+      "aliases": [
+        "Zug um Zug"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/zug-um-zug/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Carcassonne (Klaus-Jürgen Wrede)",
+      "aliases": [
+        "Carcassonne (Tile Game)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/carcassonne/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Codenames",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/codenames/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rummikub",
+      "aliases": [
+        "Original Rummikub"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/rummikub/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Azul",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/azul/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dixit (Libellud)",
+      "aliases": [
+        "Dixit (Jean-Louis Roubira)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/dixit/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dominion",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/dominion/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Scotland Yard (Ravensburger)",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/scotland-yard/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cascadia",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/cascadia/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Just One",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/just-one/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Camel Up",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/camel-up/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kingdomino",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/kingdomino/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Qwirkle",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/qwirkle/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hanabi",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/hanabi/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sky Team",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/sky-team/",
+      "tier": "schooler"
+    },
+    {
+      "text": "MicroMacro: Crime City (Original Game)",
+      "aliases": [
+        "Micro Macro Crime City (Original Game)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/micromacro-crime-city/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Der Palast von Alhambra",
+      "aliases": [
+        "Alhambra (Dirk Henn)",
+        "The Palace of Alhambra"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/der-palast-von-alhambra/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Colt Express",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/colt-express/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Enchanted Forest (Ravensburger)",
+      "aliases": [
+        "Sagaland"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/sagaland/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sherlock Holmes Criminal-Cabinet",
+      "aliases": [
+        "Sherlock Holmes: Consulting Detective – The Thames Murders & Other Cases",
+        "The Thames Murders & Other Cases"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/sherlock-holmes-criminal-cabinet/",
+      "tier": "schooler"
+    },
+    {
+      "text": "El Grande",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/el-grande/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hare & Tortoise (David Parlett)",
+      "aliases": [
+        "Hase und Igel",
+        "Hare and Tortoise (David Parlett)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/hase-und-igel/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bomb Busters",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/bomb-busters/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Café International",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/cafe-international/",
+      "tier": "rare"
+    },
+    {
+      "text": "Thurn und Taxis",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/thurn-und-taxis/",
+      "tier": "rare"
+    },
+    {
+      "text": "Tikal",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/tikal/",
+      "tier": "rare"
+    },
+    {
+      "text": "Dorfromantik: The Board Game",
+      "aliases": [
+        "Dorfromantik: Das Brettspiel"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/dorfromantik-the-board-game/",
+      "tier": "rare"
+    },
+    {
+      "text": "Dito! (JinxO)",
+      "aliases": [
+        "JinxO"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/dito-jinxo/",
+      "tier": "rare"
+    },
+    {
+      "text": "Zooloretto",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/zooloretto/",
+      "tier": "rare"
+    },
+    {
+      "text": "Keltis",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/keltis/",
+      "tier": "rare"
+    },
+    {
+      "text": "Kingdom Builder",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/kingdom-builder/",
+      "tier": "rare"
+    },
+    {
+      "text": "Manhattan (Andreas Seyfarth)",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/manhattan/",
+      "tier": "rare"
+    },
+    {
+      "text": "Niagara",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/niagara/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pictures",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/pictures/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bluff",
+      "aliases": [
+        "Call My Bluff",
+        "Doubter’s Dice",
+        "Liar's Dice (Richard Borg)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/bluff/",
+      "tier": "rare"
+    },
+    {
+      "text": "Torres",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/torres/",
+      "tier": "rare"
+    },
+    {
+      "text": "Mississippi Queen",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/6453/",
+      "tier": "rare"
+    },
+    {
+      "text": "Heimlich & Co.",
+      "aliases": [
+        "Under Cover (Wolfgang Kramer)",
+        "Detective & Co.",
+        "Top Secret Spies"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/heimlich-co/",
+      "tier": "rare"
+    },
+    {
+      "text": "Focus (Sid Sackson)",
+      "aliases": [
+        "Domination (Sid Sackson)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/focus/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dampfross",
+      "aliases": [
+        "Railway Rivals"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/dampfross/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Auf Achse",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/auf-achse/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barbarossa und die Rätselmeister",
+      "aliases": [
+        "Barbarossa (Klaus Teuber)"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/barbarossa-und-die-raetselmeister/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Adel verpflichtet",
+      "aliases": [
+        "Hoity Toity",
+        "By Hook or Crook",
+        "By Hook or by Crook",
+        "Fair Means or Foul"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/adel-verpflichtet/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Drunter & Drüber",
+      "aliases": [
+        "Drunter und Drüber",
+        "Wacky Wacky West"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/drunter-drueber/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Villa Paletti",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/villa-paletti/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elfenland",
+      "aliases": [],
+      "source": "https://www.spiel-des-jahres.de/en/games/elfenland/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Um Reifenbreite",
+      "aliases": [
+        "Homas Tour",
+        "Démarrage"
+      ],
+      "source": "https://www.spiel-des-jahres.de/en/games/um-reifenbreite/",
+      "tier": "krillion"
+    }
+  ]
 }

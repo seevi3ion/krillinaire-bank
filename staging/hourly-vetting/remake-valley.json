@@ -1,7 +1,1305 @@
 {
-  "prompt": "Name a valley.",
+  "prompt": "Name a valley from our worldwide selection. Canyons and gorges are excluded. Add a location when names are shared.",
   "pack": "geography",
   "flare": "approved idea",
-  "answers": [],
-  "limitedScopeAtLimit": true
+  "answers": [
+    {
+      "text": "Death Valley (California)",
+      "aliases": [
+        "Death Valley, USA",
+        "Valle de la Muerte, California"
+      ],
+      "source": "https://www.nps.gov/deva/learn/nature/naturalfeaturesandecosystems.htm",
+      "tier": "plankton"
+    },
+    {
+      "text": "Valley of the Kings",
+      "aliases": [],
+      "source": "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings",
+      "tier": "plankton"
+    },
+    {
+      "text": "Great Rift Valley",
+      "aliases": [],
+      "source": "https://education.nationalgeographic.org/resource/rift-valley/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Yosemite Valley",
+      "aliases": [],
+      "source": "https://www.nps.gov/yose/learn/nature/watersheds.htm",
+      "tier": "plankton"
+    },
+    {
+      "text": "Monument Valley",
+      "aliases": [
+        "Tsé Biiʼ Ndzisgaii"
+      ],
+      "source": "https://science.nasa.gov/earth/earth-observatory/monument-valley-an-icon-of-american-west-92242/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nile Valley",
+      "aliases": [
+        "Valley of the Nile"
+      ],
+      "source": "https://www.eeaa.gov.eg/Uploads/Project/Files/20221212094328644.pdf#page=8",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Loire Valley",
+      "aliases": [
+        "Val de Loire"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Loire_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Po Valley",
+      "aliases": [
+        "Pianura Padana",
+        "Val Padana"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Po_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Indus Valley",
+      "aliases": [
+        "Indus River Valley"
+      ],
+      "source": "https://www.khanacademy.org/humanities/oer-project-big-history/xc3079f0f2dd307e4%3Aagriculture-complex-societies/xc3079f0f2dd307e4%3Acomplex-societies-appear-5-3/a/article-indus-river-valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Valley of Mexico",
+      "aliases": [
+        "Valle de México",
+        "Basin of Mexico"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Valley_of_Mexico",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kashmir Valley",
+      "aliases": [
+        "Vale of Kashmir"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kashmir_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kathmandu Valley",
+      "aliases": [
+        "Nepal Valley"
+      ],
+      "source": "https://whc.unesco.org/en/list/121/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fergana Valley",
+      "aliases": [
+        "Ferghana Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fergana_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sacred Valley (Peru)",
+      "aliases": [
+        "Sacred Valley",
+        "Sacred Valley of the Incas",
+        "Valle Sagrado de los Incas",
+        "Urubamba Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sacred_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Valley of the Queens",
+      "aliases": [],
+      "source": "https://egymonuments.gov.eg/en/events/the-anniversary-of-the-discovery-of-queen-nefertari-s-tomb",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Napa Valley",
+      "aliases": [],
+      "source": "https://pubs.usgs.gov/publication/wsp1495",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Douro Valley (Portugal)",
+      "aliases": [
+        "Douro Valley"
+      ],
+      "source": "https://www.visitportugal.com/en/content/douro-valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shenandoah Valley (Virginia and West Virginia)",
+      "aliases": [
+        "Shenandoah Valley, Virginia",
+        "Shenandoah Valley, West Virginia"
+      ],
+      "source": "https://www.nps.gov/articles/000/shenandoah-valley-corridor.htm",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Central Valley (California)",
+      "aliases": [
+        "California Central Valley",
+        "Central Valley, California, USA"
+      ],
+      "source": "https://store.usgs.gov/assets/MOD/StoreFiles/PDF/CA_YosemiteValleyInYosemiteNP_2007_text_CMYK.pdf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chamonix Valley",
+      "aliases": [
+        "Chamonix-Mont-Blanc Valley"
+      ],
+      "source": "https://en.chamonix.com/chamonix-mont-blanc-valley/geography-and-climate",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lauterbrunnen Valley",
+      "aliases": [],
+      "source": "https://www.myswitzerland.com/en-us/experiences/route/valley-of-the-72-waterfalls-lauterbrunnen-stechelberg/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wadi Rum (Jordan)",
+      "aliases": [
+        "Wadi Rum",
+        "Valley of the Moon, Jordan"
+      ],
+      "source": "https://whc.unesco.org/en/list/1377/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Central Valley (Chile)",
+      "aliases": [
+        "Chilean Central Valley",
+        "Valle Central, Chile",
+        "Valle Longitudinal, Chile"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chilean_Central_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Central Valley (Costa Rica)",
+      "aliases": [
+        "Valle Central, Costa Rica",
+        "Costa Rican Central Valley"
+      ],
+      "source": "https://www.visitcostarica.com/climate/central-valley-weather-forecast",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Coachella Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coachella_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Val d'Orcia",
+      "aliases": [
+        "Orcia River Valley"
+      ],
+      "source": "https://www.getty.edu/vow/TGNFullDisplay?subjectid=7059164",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Beqaa Valley",
+      "aliases": [
+        "Bekaa Valley",
+        "Becaa Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Beqaa_Valley",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Thingvellir Rift Valley",
+      "aliases": [
+        "Þingvellir Rift Valley",
+        "Thingvellir Valley"
+      ],
+      "source": "https://whc.unesco.org/en/list/1152/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Val d'Aran",
+      "aliases": [
+        "Aran Valley, Spain",
+        "Vall d'Aran",
+        "Valle de Arán"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Val_d%27Aran",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jiuzhaigou Valley",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/637/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wachau",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/970/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dordogne Valley",
+      "aliases": [
+        "Vallée de la Dordogne"
+      ],
+      "source": "https://www.france.fr/en/destination/dordogne-valley/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Côa Valley",
+      "aliases": [
+        "Vale do Côa"
+      ],
+      "source": "https://whc.unesco.org/en/list/866/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wadi El Hitan",
+      "aliases": [
+        "Wadi Al-Hitan",
+        "Valley of the Whales"
+      ],
+      "source": "https://whc.unesco.org/en/list/1186/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lower Awash Valley",
+      "aliases": [
+        "Lower Valley of the Awash"
+      ],
+      "source": "https://whc.unesco.org/en/list/10/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lower Omo Valley",
+      "aliases": [
+        "Lower Valley of the Omo"
+      ],
+      "source": "https://whc.unesco.org/en/list/17/",
+      "tier": "schooler"
+    },
+    {
+      "text": "M'Zab Valley",
+      "aliases": [
+        "Vallée du M'Zab"
+      ],
+      "source": "https://whc.unesco.org/document/152946#page=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vézère Valley",
+      "aliases": [
+        "Vallée de la Vézère"
+      ],
+      "source": "https://whc.unesco.org/en/list/85/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Panjshir Valley",
+      "aliases": [
+        "Panjsher Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Panjshir_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Fernando Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/San_Fernando_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jordan Valley (Middle East)",
+      "aliases": [
+        "Jordan River Valley, Middle East",
+        "Jordan Valley, Jordan"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Jordan_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hula Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hula_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wadi El Natrun",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wadi_El_Natrun",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hunza Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hunza_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Swat Valley (Pakistan)",
+      "aliases": [
+        "Swat River Valley"
+      ],
+      "source": "https://www.doam.gov.pk/public/assets/assets/media/publications/20220519162901.pdf#page=160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Glen Coe (Scottish Highlands)",
+      "aliases": [
+        "Gleann Comhann"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Glen_Coe",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val Gardena",
+      "aliases": [
+        "Gröden"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Val_Gardena",
+      "tier": "schooler"
+    },
+    {
+      "text": "Puster Valley",
+      "aliases": [
+        "Pustertal",
+        "Val Pusteria"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Puster_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val di Fiemme",
+      "aliases": [
+        "Fiemme Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fiemme_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alay Valley",
+      "aliases": [
+        "Alai Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alay_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Venosta Valley",
+      "aliases": [
+        "Vinschgau",
+        "Val Venosta"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vinschgau",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zillertal",
+      "aliases": [
+        "Ziller Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zillertal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gudbrandsdalen",
+      "aliases": [
+        "Gudbrand Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gudbrandsdalen",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Joaquin Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/San_Joaquin_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Langtang Valley",
+      "aliases": [
+        "Lamtang Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Langtang",
+      "tier": "schooler"
+    },
+    {
+      "text": "Spiti Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spiti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hudson Valley",
+      "aliases": [
+        "Hudson River Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hudson_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jackson Hole",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jackson_Hole",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val Bregaglia",
+      "aliases": [
+        "Bergell"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Val_Bregaglia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val di Fassa",
+      "aliases": [
+        "Fassa Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fassa_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nubra Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nubra",
+      "tier": "schooler"
+    },
+    {
+      "text": "Owens Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Owens_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ötztal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/%C3%96tztal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chumbi Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chumbi_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Willamette Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Willamette_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sacramento Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sacramento_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valle de la Luna (San Pedro de Atacama)",
+      "aliases": [
+        "Valle de la Luna, Chile",
+        "Moon Valley, Chile"
+      ],
+      "source": "https://chile.travel/en/attractions/valle-de-la-luna-moon-valley/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val di Sole",
+      "aliases": [
+        "Sole Valley, Trentino"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Val_di_Sole",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wright Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wright_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val di Non",
+      "aliases": [
+        "Non Valley, Trentino"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Non_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valley of the Ten Peaks",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Valley_of_the_Ten_Peaks",
+      "tier": "schooler"
+    },
+    {
+      "text": "Santa Clara Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Santa_Clara_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Val d'Anniviers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Val_d%27Anniviers",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lötschental",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/L%C3%B6tschental",
+      "tier": "schooler"
+    },
+    {
+      "text": "Calchaquí Valley",
+      "aliases": [
+        "Valles Calchaquíes",
+        "Calchaquí Valleys"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Calchaqu%C3%AD_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bohinj Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bohinj",
+      "tier": "schooler"
+    },
+    {
+      "text": "Verzasca Valley",
+      "aliases": [
+        "Valle Verzasca"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Valle_Verzasca",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stubai Valley",
+      "aliases": [
+        "Stubaital"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Stubaital",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vipava Valley",
+      "aliases": [
+        "Vipavska dolina"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vipava_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Logar Valley (Slovenia)",
+      "aliases": [
+        "Logarska Dolina, Solčava"
+      ],
+      "source": "https://www.slovenia.info/en/places-to-go/attractions/logar-valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barossa Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barossa_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cocora Valley",
+      "aliases": [
+        "Valle de Cocora"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cocora_Valley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Salt Lake Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Salt_Lake_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Valle de Guadalupe (Baja California)",
+      "aliases": [
+        "Guadalupe Valley, Baja California"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+      "tier": "rare"
+    },
+    {
+      "text": "Jerte Valley",
+      "aliases": [
+        "Valle del Jerte"
+      ],
+      "source": "https://caminosnaturales.es/es/red-de-caminos-naturales/poi-detalle/ID.06.19.01.08/a0eb5617-4cb5-439b-bf01-ba2896029461",
+      "tier": "rare"
+    },
+    {
+      "text": "Kamikōchi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kamik%C5%8Dchi",
+      "tier": "rare"
+    },
+    {
+      "text": "Waipiʻo Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Waipi%CA%BBo_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Glen Affric",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Glen_Affric",
+      "tier": "rare"
+    },
+    {
+      "text": "Oaxaca Valley",
+      "aliases": [
+        "Valley of Oaxaca",
+        "Valles Centrales de Oaxaca"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Oaxaca_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Pitztal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pitztal",
+      "tier": "rare"
+    },
+    {
+      "text": "Romsdalen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Romsdalen",
+      "tier": "rare"
+    },
+    {
+      "text": "La Trobe Valley",
+      "aliases": [
+        "Latrobe Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Latrobe_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Taylor Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Taylor_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Annapolis Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Annapolis_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Brahmaputra Valley",
+      "aliases": [
+        "Assam Valley"
+      ],
+      "source": "https://waterresources.assam.gov.in/information-and-services/brahmaputra-river-system",
+      "tier": "rare"
+    },
+    {
+      "text": "San Luis Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Glen Nevis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Glen_Nevis",
+      "tier": "rare"
+    },
+    {
+      "text": "Glen Etive",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Glen_Etive",
+      "tier": "rare"
+    },
+    {
+      "text": "Wasdale",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wasdale",
+      "tier": "rare"
+    },
+    {
+      "text": "Kangra Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kangra_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Valley of Flowers (Uttarakhand)",
+      "aliases": [
+        "Valley of Flowers, India"
+      ],
+      "source": "https://whc.unesco.org/en/list/335/",
+      "tier": "rare"
+    },
+    {
+      "text": "Barak Valley",
+      "aliases": [],
+      "source": "https://www.sdmassam.nic.in/state_profile.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Borrowdale (Lake District)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Borrowdale",
+      "tier": "rare"
+    },
+    {
+      "text": "Aburrá Valley",
+      "aliases": [
+        "Valle de Aburrá"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aburr%C3%A1_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Vall de Núria",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vall_de_N%C3%BAria",
+      "tier": "rare"
+    },
+    {
+      "text": "Kangaroo Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kangaroo_Valley,_New_South_Wales",
+      "tier": "rare"
+    },
+    {
+      "text": "Lehigh Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lehigh_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Little Pamir",
+      "aliases": [
+        "Kichik Pamir"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Little_Pamir",
+      "tier": "rare"
+    },
+    {
+      "text": "Phobjikha Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Phobjikha_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Yarra Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yarra_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Victoria Valley (Antarctica)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Victoria_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Fraser Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fraser_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Wyoming Valley (Pennsylvania)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wyoming_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Panamint Valley",
+      "aliases": [],
+      "source": "https://www.nps.gov/deva/learn/nature/naturalfeaturesandecosystems.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Valley of the Gods (Utah)",
+      "aliases": [],
+      "source": "https://dev.blm.gov/programs/national-conservation-lands/utah/road-canyon-wsa",
+      "tier": "rare"
+    },
+    {
+      "text": "Toluca Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Toluca_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Mantaro Valley",
+      "aliases": [
+        "Jauja Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mantaro_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Wye Valley",
+      "aliases": [
+        "Dyffryn Gwy"
+      ],
+      "source": "https://www.wyevalley-nl.org.uk/",
+      "tier": "rare"
+    },
+    {
+      "text": "Glen Lyon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Glen_Lyon",
+      "tier": "rare"
+    },
+    {
+      "text": "Kullu Valley",
+      "aliases": [
+        "Valley of the Gods, Kullu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kullu_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Kabaw Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kabaw_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "East Rift Valley (Taiwan)",
+      "aliases": [
+        "Hualien–Taitung Valley",
+        "Huadong Valley",
+        "East Longitudinal Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Huadong_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Cumberland Valley (Pennsylvania and Maryland)",
+      "aliases": [
+        "Cumberland Valley, Pennsylvania",
+        "Cumberland Valley, Maryland"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cumberland_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Bow Valley (Alberta)",
+      "aliases": [],
+      "source": "https://www.parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/corridors",
+      "tier": "rare"
+    },
+    {
+      "text": "Santa Ynez Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Santa_Ynez_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Sula Valley",
+      "aliases": [
+        "Valley of Sula"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sula_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Parvati Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Parvati_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Iya Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Iya_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Naltar Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Naltar_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Kaghan Valley",
+      "aliases": [],
+      "source": "https://tourism.gov.pk/publications/Kaghan%20Booklet.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Suguta Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Suguta_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Cache Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cache_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Hayden Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hayden_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Rogue Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rogue_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Vale do Paraíba",
+      "aliases": [
+        "Paraíba Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Para%C3%ADba_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Vale of Clwyd",
+      "aliases": [
+        "Dyffryn Clwyd"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vale_of_Clwyd",
+      "tier": "rare"
+    },
+    {
+      "text": "Prahova Valley",
+      "aliases": [
+        "Valea Prahovei"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Prahova_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "ʻĪao Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Iao_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Champlain Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Champlain_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Paradise Valley (Montana)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Paradise_Valley_(Montana)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kiso Valley",
+      "aliases": [
+        "Kiso-dani"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kiso_Valley",
+      "tier": "rare"
+    },
+    {
+      "text": "Saline Valley",
+      "aliases": [],
+      "source": "https://www.nps.gov/deva/learn/nature/naturalfeaturesandecosystems.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Hope Valley (Derbyshire)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hope_Valley,_Derbyshire",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ourika Valley (Morocco)",
+      "aliases": [
+        "Ourika Valley, High Atlas"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ourika_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tamar Valley (Tasmania)",
+      "aliases": [
+        "Tamar Valley, Australia"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tamar_Valley,_Tasmania",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dzukou Valley",
+      "aliases": [
+        "Dzüko Valley",
+        "Dzukuo Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dzukou_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cowichan Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cowichan_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Eureka Valley (Inyo County)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Eureka_Valley_(Inyo_County)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Breede River Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Breede_River_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vale of York",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vale_of_York",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vale of Eden",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vale_of_Eden",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vale of Pickering",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vale_of_Pickering",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Flåmsdalen",
+      "aliases": [
+        "Flåm Valley"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fl%C3%A5msdalen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tsum Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tsum_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lockyer Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lockyer_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Swan Valley (Western Australia)",
+      "aliases": [
+        "Swan Valley, Perth"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Swan_Valley_(Western_Australia)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kalalau Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kalalau_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pioneer Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pioneer_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Derwent Valley (Derbyshire)",
+      "aliases": [
+        "Derbyshire Derwent Valley"
+      ],
+      "source": "https://whc.unesco.org/en/list/1030/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tamar Valley (Devon and Cornwall)",
+      "aliases": [
+        "Tamar Valley, England"
+      ],
+      "source": "https://www.tamarvalley-nl.org.uk/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Megalong Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Megalong_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Derwent Valley (Tasmania)",
+      "aliases": [
+        "Derwent Valley, Australia"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Derwent_Valley,_Tasmania",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Waimanu Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Waimanu_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bitterroot Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bitterroot_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Swan Valley (Manitoba)",
+      "aliases": [
+        "Swan River Valley, Manitoba"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Swan_River_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Teton Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Teton_Valley,_Idaho",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elqui Valley",
+      "aliases": [
+        "Valle del Elqui"
+      ],
+      "source": "https://www.sernatur.cl/wp-content/uploads/2023/12/Coquimbo_V1.pdf#page=21",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kerio Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kerio_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Luangwa Valley",
+      "aliases": [],
+      "source": "https://northluangwa.org/landscape/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lower Zambezi Valley",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/302/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Huon Valley (Tasmania)",
+      "aliases": [
+        "Huon Valley, Australia"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Huon_Valley",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hooker Valley",
+      "aliases": [],
+      "source": "https://www.doc.govt.nz/hooker-valley-track",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tasman Valley (Aoraki / Mount Cook)",
+      "aliases": [
+        "Tasman Valley, New Zealand"
+      ],
+      "source": "https://blog.doc.govt.nz/2019/12/27/doc-rangers-share-their-favourite-family-friendly-places-to-explore-during-the-holidays/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hollyford Valley",
+      "aliases": [],
+      "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/places-to-go/hollyford-valley-area/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Eglinton Valley",
+      "aliases": [],
+      "source": "https://www.doc.govt.nz/our-work/eglinton-valley/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lamar Valley (Yellowstone)",
+      "aliases": [
+        "Lamar River Valley"
+      ],
+      "source": "https://home.nps.gov/yell/learn/kidsyouth/places.htm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tehuacán-Cuicatlán Valley",
+      "aliases": [
+        "Valle de Tehuacán-Cuicatlán"
+      ],
+      "source": "https://whc.unesco.org/en/list/1534/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Valle de la Muerte (Chile)",
+      "aliases": [
+        "Death Valley, Chile",
+        "Valle de Marte, Chile",
+        "Valle de la Muerte, San Pedro de Atacama"
+      ],
+      "source": "https://www.lonelyplanet.com/points-of-interest/valle-de-la-muerte/1590660",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Drâa Valley (Morocco)",
+      "aliases": [
+        "Valley of the Drâa"
+      ],
+      "source": "https://www.visitmorocco.com/sites/default/files/atoms/files/Ouarzazate%20ENG.pdf#page=13",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lower Shire Valley",
+      "aliases": [],
+      "source": "https://agriculture.gov.mw/storage/documents/nc5ZldlR7zTmDJ2zLEz38yE7ftuz2YKR8IKmfOOV.pdf#page=31",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fautaua Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fautaua_Valley",
+      "tier": "krillion"
+    },
+    {
+      "text": "Barwick Valley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barwick_Valley",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "A representative worldwide selection of named physical valleys, glens, vales and rift valleys on Earth. Each distinct geographic feature scores once. Canyons, gorges, purely administrative or commercial regions, and fictional places are excluded. Give a location for shared names.",
+  "totalDistinct": 182,
+  "limitedScopeAtLimit": false
 }

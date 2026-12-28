@@ -1,1 +1,554 @@
-{"prompt":"Name a type of candy.","pack":"food","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a type of hard candy.",
+  "pack": "food",
+  "flare": "remake (0 ans)",
+  "scope": "Name a recognized sugar-based candy normally served hard or brittle. Hard-boiled sweets, sugar-crystal candies, hard sugar-coated confections, and brittles count. Use a generic type or a traditional candy name. Chewy candies, brand names, standalone ingredients, and baked or frozen desserts are outside the scope.",
+  "limitedScopeAtLimit": false,
+  "answers": [
+    {
+      "text": "Lollipop",
+      "aliases": [
+        "Lollypop"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lollipop",
+      "tier": "plankton",
+      "aliasSources": {
+        "Lollypop": "https://www.merriam-webster.com/dictionary/lollypop"
+      }
+    },
+    {
+      "text": "Candy cane",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Candy_cane",
+      "tier": "plankton"
+    },
+    {
+      "text": "Jawbreaker",
+      "aliases": [
+        "Gobstopper"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Gobstopper",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Gobstopper": "https://en.wikipedia.org/wiki/Gobstopper"
+      }
+    },
+    {
+      "text": "Rock candies",
+      "aliases": [
+        "Persian nabat"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rock_candy",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Persian nabat": "https://en.wikipedia.org/wiki/Rock_candy"
+      }
+    },
+    {
+      "text": "Peanut brittle",
+      "aliases": [],
+      "source": "https://archive.jamesbeard.org/recipes/classic-peanut-brittle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Candy apple",
+      "aliases": [
+        "Toffee apple"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Candy_apple",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Toffee apple": "https://en.wikipedia.org/wiki/Candy_apple"
+      }
+    },
+    {
+      "text": "Lemon drops",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lemon_drop_(candy)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Honeycomb toffee",
+      "aliases": [
+        "Honeycomb candy",
+        "Cinder toffee",
+        "Sponge toffee"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Honeycomb_toffee",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Honeycomb candy": "https://en.wikipedia.org/wiki/Honeycomb_toffee",
+        "Cinder toffee": "https://en.wikipedia.org/wiki/Honeycomb_toffee",
+        "Sponge toffee": "https://en.wikipedia.org/wiki/Honeycomb_toffee"
+      }
+    },
+    {
+      "text": "Butterscotch drops",
+      "aliases": [],
+      "source": "https://truetreatscandy.com/products/butterscotch-candies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Boiled fruit drops",
+      "aliases": [],
+      "source": "https://www.handycandy.co.uk/fruit-drops",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peppermint drops",
+      "aliases": [],
+      "source": "https://nuts.com/products/peppermint-drops",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Popping candy",
+      "aliases": [],
+      "source": "https://www.sciencefocus.com/science/how-does-popping-candy-work",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Brittle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Brittle_(food)",
+      "tier": "schooler"
+    },
+    {
+      "text": "English toffee",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Toffee",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ribbon candy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ribbon_candy",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barley sugar",
+      "aliases": [
+        "Barley sugar candy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Barley_sugar",
+      "tier": "schooler",
+      "aliasSources": {
+        "Barley sugar candy": "https://en.wikipedia.org/wiki/Barley_sugar"
+      }
+    },
+    {
+      "text": "Stick candy",
+      "aliases": [
+        "Candy stick",
+        "Barber pole candy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Stick_candy",
+      "tier": "schooler",
+      "aliasSources": {
+        "Candy stick": "https://en.wikipedia.org/wiki/Stick_candy",
+        "Barber pole candy": "https://en.wikipedia.org/wiki/Stick_candy"
+      }
+    },
+    {
+      "text": "Seaside rock",
+      "aliases": [
+        "Stick of rock",
+        "Blackpool rock"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rock_(confectionery)",
+      "tier": "schooler",
+      "aliasSources": {
+        "Stick of rock": "https://en.wikipedia.org/wiki/Rock_(confectionery)",
+        "Blackpool rock": "https://en.wikipedia.org/wiki/Rock_(confectionery)"
+      }
+    },
+    {
+      "text": "Pear drops",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pear_drop",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sherbet lemons",
+      "aliases": [
+        "Lemon sherbets"
+      ],
+      "source": "https://www.aquarterof.co.uk/products/sherbet-lemons",
+      "tier": "schooler",
+      "aliasSources": {
+        "Lemon sherbets": "https://www.keepitsweet.co.uk/lemon-sherbets"
+      }
+    },
+    {
+      "text": "Cinnamon hard candy",
+      "aliases": [],
+      "source": "https://www.food.com/recipe/cinnamon-hard-candy-317702",
+      "tier": "schooler"
+    },
+    {
+      "text": "Starlight mints",
+      "aliases": [],
+      "source": "https://gomho.com/product/starlight-mints/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mint humbugs",
+      "aliases": [
+        "Humbugs"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Humbug_(sweet)",
+      "tier": "schooler",
+      "aliasSources": {
+        "Humbugs": "https://en.wikipedia.org/wiki/Humbug_(sweet)"
+      }
+    },
+    {
+      "text": "Root beer barrels",
+      "aliases": [],
+      "source": "https://zandies.com/products/root-beer-barrels",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hard caramel candy",
+      "aliases": [],
+      "source": "https://grainfreetable.com/easy-five-ingredient-homemade-caramel-candy/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jordan almonds",
+      "aliases": [
+        "Sugared almonds",
+        "Almond comfits"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Drag%C3%A9e",
+      "tier": "schooler",
+      "aliasSources": {
+        "Sugared almonds": "https://en.wikipedia.org/wiki/Comfit",
+        "Almond comfits": "https://en.wikipedia.org/wiki/Comfit"
+      }
+    },
+    {
+      "text": "Tanghulu",
+      "aliases": [
+        "Tang hulu",
+        "Bingtang hulu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tanghulu",
+      "tier": "schooler",
+      "aliasSources": {
+        "Tang hulu": "https://en.wikipedia.org/wiki/Tanghulu",
+        "Bingtang hulu": "https://en.wikipedia.org/wiki/Tanghulu"
+      }
+    },
+    {
+      "text": "Dalgona candy",
+      "aliases": [
+        "Ppopgi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dalgona",
+      "tier": "schooler",
+      "aliasSources": {
+        "Ppopgi": "https://en.wikipedia.org/wiki/Dalgona"
+      }
+    },
+    {
+      "text": "Konpeitō",
+      "aliases": [
+        "Kompeitō",
+        "Konpeitou"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Konpeit%C5%8D",
+      "tier": "schooler",
+      "aliasSources": {
+        "Kompeitō": "https://en.wikipedia.org/wiki/Konpeit%C5%8D",
+        "Konpeitou": "https://www.kansai.meti.go.jp/2kokuji/glocal_PT/English/sheet/63_osaka_toka_e.pdf#page=1"
+      }
+    },
+    {
+      "text": "Aniseed balls",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Aniseed_ball",
+      "tier": "schooler"
+    },
+    {
+      "text": "Acid drops",
+      "aliases": [],
+      "source": "https://foodsofengland.uk/tags/class/sweets-and-toffee.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horehound candy",
+      "aliases": [],
+      "source": "https://blog.herbsociety.org/recipes/old-fashioned-horehound-hard-candy/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bonfire toffee",
+      "aliases": [
+        "Treacle toffee",
+        "Plot toffee"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bonfire_toffee",
+      "tier": "rare",
+      "aliasSources": {
+        "Treacle toffee": "https://en.wikipedia.org/wiki/Bonfire_toffee",
+        "Plot toffee": "https://en.wikipedia.org/wiki/Bonfire_toffee"
+      }
+    },
+    {
+      "text": "Rhubarb and custard sweets",
+      "aliases": [],
+      "source": "https://www.handycandy.co.uk/boiled-sweets",
+      "tier": "rare"
+    },
+    {
+      "text": "Chocolate limes",
+      "aliases": [],
+      "source": "https://www.saltirecandy.com/product/chocolate-limes/",
+      "tier": "rare"
+    },
+    {
+      "text": "Kola cubes",
+      "aliases": [
+        "Cola cubes"
+      ],
+      "source": "https://sweettreatsdirect.co.uk/product/kola-cubes/",
+      "tier": "rare",
+      "aliasSources": {
+        "Cola cubes": "https://sweettreatsdirect.co.uk/product/kola-cubes/"
+      }
+    },
+    {
+      "text": "Hard coffee candy",
+      "aliases": [],
+      "source": "https://www.auntiekcandy.com/collections/coffee-candy/products/balis-best-hard-arabica-coffee-candy",
+      "tier": "rare"
+    },
+    {
+      "text": "Stained glass candy",
+      "aliases": [],
+      "source": "https://www.cooks.com/recipe/i58yb0ec/stained-glass-candy.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Sesame brittle",
+      "aliases": [],
+      "source": "https://www.sbs.com.au/food/recipe/sesame-brittle/45l533n13",
+      "tier": "rare"
+    },
+    {
+      "text": "Chikki (peanut brittle)",
+      "aliases": [],
+      "source": "https://www.kviconline.gov.in/pmegp/pmegpweb/docs/commonprojectprofile/Chikki.pdf#page=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Turrón de Alicante",
+      "aliases": [],
+      "source": "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/turron-de-alicante-pgi_en",
+      "tier": "rare"
+    },
+    {
+      "text": "Polkagris",
+      "aliases": [
+        "Polkagrisar"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Polkagris",
+      "tier": "rare",
+      "aliasSources": {
+        "Polkagrisar": "https://en.wikipedia.org/wiki/Polkagris"
+      }
+    },
+    {
+      "text": "Bêtises de Cambrai",
+      "aliases": [
+        "Bêtise de Cambrai"
+      ],
+      "source": "https://en.wikipedia.org/wiki/B%C3%AAtise_de_Cambrai",
+      "tier": "rare",
+      "aliasSources": {
+        "Bêtise de Cambrai": "https://en.wikipedia.org/wiki/B%C3%AAtise_de_Cambrai"
+      }
+    },
+    {
+      "text": "Berlingots",
+      "aliases": [],
+      "source": "https://www.connexionfrance.com/magazine/berlingots-the-traditional-hard-sweets-still-made-by-hand/407898",
+      "tier": "rare"
+    },
+    {
+      "text": "Bergamote de Nancy",
+      "aliases": [],
+      "source": "https://www.destination-nancy.com/en/tourisme/decouvrir-nancy/gastronomie/nancy-passions-sucrees/bergamote-de-nancy/",
+      "tier": "rare"
+    },
+    {
+      "text": "Caramelos de violeta",
+      "aliases": [],
+      "source": "https://www.correos.es/es/es/particulares/filatelia/productos-filatelicos/sellos/espana/2026/violeta",
+      "tier": "rare"
+    },
+    {
+      "text": "Pink pralines",
+      "aliases": [
+        "Pralines roses"
+      ],
+      "source": "https://www.chocolats-pralus.com/en/products/pink-pralines",
+      "tier": "rare",
+      "aliasSources": {
+        "Pralines roses": "https://www.pralinesroses.fr/en/"
+      }
+    },
+    {
+      "text": "Akide candy",
+      "aliases": [
+        "Akide şekeri"
+      ],
+      "source": "https://www.cafererol.co.uk/blogs/sweet-stories/sekerci-cafer-erol-1807-traditional-turkish-akide-candy-with-expertise-and-flavor",
+      "tier": "rare",
+      "aliasSources": {
+        "Akide şekeri": "https://www.tasteatlas.com/hafiz-mustafa-1864-akide-sekeri"
+      }
+    },
+    {
+      "text": "Persian sohan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sohan_(confectionery)",
+      "tier": "rare"
+    },
+    {
+      "text": "Poolaki",
+      "aliases": [
+        "Pooleki"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Poolaki",
+      "tier": "rare",
+      "aliasSources": {
+        "Pooleki": "https://en.wikipedia.org/wiki/Poolaki"
+      }
+    },
+    {
+      "text": "Gozinaki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gozinaki",
+      "tier": "rare"
+    },
+    {
+      "text": "Pé de moleque",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/P%C3%A9_de_moleque",
+      "tier": "rare"
+    },
+    {
+      "text": "Palanqueta",
+      "aliases": [],
+      "source": "https://www.imss.gob.mx/sites/all/statics/pdf/cuadros-basicos/Grupo6-Azucares.pdf#page=67",
+      "tier": "rare"
+    },
+    {
+      "text": "Gajak",
+      "aliases": [],
+      "source": "https://niftem.ac.in/newsite/pmfme/wp-content/uploads/2022/08/gajakpackaging.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Rewri",
+      "aliases": [],
+      "source": "https://food.ndtv.com/news/watch-how-rewri-is-made-in-a-factory-from-scratch-12118132",
+      "tier": "rare"
+    },
+    {
+      "text": "Batasha",
+      "aliases": [
+        "Batasa"
+      ],
+      "source": "https://www.traditionalfoodofindia.com/batasha/",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Batasa": "https://pujabazaar.com/collections/sweets/products/nobg2146"
+      }
+    },
+    {
+      "text": "Chitose ame",
+      "aliases": [],
+      "source": "https://www.nippon.com/en/guide-to-japan/cs00046/chitose-ame-sweets-for-celebrating-children%E2%80%99s-growth.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bekko ame",
+      "aliases": [
+        "Bekkoame"
+      ],
+      "source": "https://japanese-products.blog/2022/12/01/bekkoame/",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Bekkoame": "https://japanese-products.blog/2022/12/01/bekkoame/"
+      }
+    },
+    {
+      "text": "Kumi-ame",
+      "aliases": [],
+      "source": "https://web-japan.org/niponica/niponica36/en/feature/feature07.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kuroame",
+      "aliases": [],
+      "source": "https://japanbite.com/pages/candy-craft",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chinese sugar painting candy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sugar_painting",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nkate cake",
+      "aliases": [],
+      "source": "https://spectator.com.gh/peanut-cake-nkate-cake/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jamaican peanut drops",
+      "aliases": [],
+      "source": "https://seasonedskilletblog.com/peanut-drops-recipe/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kẹo lạc",
+      "aliases": [],
+      "source": "https://govietnam.travel/en/food/che-lam-keo-lac-vinh-phuc/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kẹo gương",
+      "aliases": [],
+      "source": "https://quangngai.nssc.gov.vn/keo-guong-thu-xa-quang-ngai/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ampyang",
+      "aliases": [],
+      "source": "https://rri.co.id/semarang/kuliner/2587506/cita-rasa-manis-gurih-ampyang-kacang-tradisional",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rebuçados da Régua",
+      "aliases": [],
+      "source": "https://www.allaboutportugal.pt/pt/peso-da-regua/saberes-e-sabores/rebucados-da-regua",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kongen af Danmark",
+      "aliases": [],
+      "source": "https://www.gammelestrup.dk/diverse/bolsjer-kongen-af-danmark",
+      "tier": "krillion"
+    },
+    {
+      "text": "Violettes de Toulouse cristallisées",
+      "aliases": [],
+      "source": "https://www.lafermeauvillage.fr/violette-de-toulouse/113-violettes-cristallisees.html",
+      "tier": "krillion"
+    }
+  ]
+}

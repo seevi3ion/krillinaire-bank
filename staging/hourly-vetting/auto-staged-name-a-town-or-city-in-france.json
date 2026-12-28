@@ -1,7 +1,121 @@
 {
-  "prompt": "Name a town or city in France.",
+  "prompt": "Name a city listed by INSEE as the prefectural seat of a French region on January 1, 2026. Overseas regions count.",
   "pack": "geography",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All 18 commune-level regional prefectural seats (chefs-lieux) in INSEE’s Code officiel géographique for January 1, 2026. The roster includes 13 metropolitan regions and five overseas regions. Other overseas collectivities, former regional seats, municipal arrondissements and separate seats of regional councils do not qualify. Choose the full location if a city name opens a suggestion.",
+  "totalDistinct": 18,
+  "answers": [
+    {
+      "text": "Paris (Île-de-France prefecture)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/75056-paris",
+      "tier": "plankton"
+    },
+    {
+      "text": "Marseille",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/13055-marseille",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lyon",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/69123-lyon",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bordeaux (Gironde)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/33063-bordeaux",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strasbourg",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/67482-strasbourg",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toulouse (Haute-Garonne)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/31555-toulouse",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lille (Hauts-de-France prefecture)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/59350-lille",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nantes (Loire-Atlantique)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/44109-nantes",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dijon (Côte-d’Or)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/21231-dijon",
+      "tier": "rare"
+    },
+    {
+      "text": "Orléans (Loiret)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/45234-orleans",
+      "tier": "rare"
+    },
+    {
+      "text": "Rennes (Brittany prefecture)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/35238-rennes",
+      "tier": "rare"
+    },
+    {
+      "text": "Rouen (Normandy prefecture)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/76540-rouen",
+      "tier": "rare"
+    },
+    {
+      "text": "Ajaccio",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/2A004-ajaccio",
+      "tier": "rare"
+    },
+    {
+      "text": "Cayenne (French Guiana)",
+      "aliases": [
+        "Cayenne (Guyane)"
+      ],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97302-cayenne",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fort-de-France",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97209-fort-de-france",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saint-Denis (La Réunion)",
+      "aliases": [
+        "Saint-Denis (Réunion)"
+      ],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97411-saint-denis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Basse-Terre (Guadeloupe)",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97105-basse-terre",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mamoudzou",
+      "aliases": [],
+      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97611-mamoudzou",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

@@ -1,7 +1,344 @@
 {
-  "prompt": "Name a town or city in Spain.",
+  "prompt": "Name one of Spain’s 50 provincial capitals as listed by INE on January 1, 2026. Ceuta and Melilla do not count. Choose the full city if prompted.",
   "pack": "geography",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Each of Spain’s 50 provinces contributes its provincial-capital municipality in the January 1, 2026 INE population table. The Balearic and Canary Island provinces count. Ceuta and Melilla are autonomous cities outside the provincial roster. When a name opens a suggestion, select the full city label.",
+  "totalDistinct": 50,
+  "answers": [
+    {
+      "text": "Madrid",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "plankton"
+    },
+    {
+      "text": "Barcelona",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "plankton"
+    },
+    {
+      "text": "Sevilla",
+      "aliases": [
+        "Seville"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "València (Valencian Community)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Granada",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Málaga",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bilbao",
+      "aliases": [
+        "Bilbo"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Palma",
+      "aliases": [
+        "Palma de Mallorca"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zaragoza",
+      "aliases": [
+        "Saragossa"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "tooclever"
+    },
+    {
+      "text": "San Sebastián",
+      "aliases": [
+        "Donostia",
+        "Donostia-San Sebastián"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Córdoba",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toledo",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pamplona",
+      "aliases": [
+        "Iruña (Pamplona)",
+        "Iruñea (Pamplona)",
+        "Pamplona/Iruña"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alicante",
+      "aliases": [
+        "Alacant",
+        "Alacant/Alicante"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Salamanca (Castilla y León)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cádiz",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Las Palmas de Gran Canaria",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Murcia (Region of Murcia)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Santa Cruz de Tenerife",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Coruña",
+      "aliases": [
+        "La Coruña",
+        "Corunna"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Segovia",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Girona",
+      "aliases": [
+        "Gerona (Catalonia)"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valladolid",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Santander",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Oviedo",
+      "aliases": [
+        "Uviéu"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "León",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Tarragona",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Almería",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Vitoria-Gasteiz",
+      "aliases": [
+        "Vitoria (Álava)",
+        "Gasteiz"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Burgos",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Ávila",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Cáceres (Extremadura)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Cuenca",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Logroño",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Guadalajara",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Lugo",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Lleida",
+      "aliases": [
+        "Lérida (Lleida)"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Castelló de la Plana",
+      "aliases": [
+        "Castellón de la Plana",
+        "Castelló de la Plana/Castellón de la Plana"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Badajoz",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "rare"
+    },
+    {
+      "text": "Huelva (Andalusian provincial capital)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ourense",
+      "aliases": [
+        "Orense"
+      ],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pontevedra (Galician provincial capital)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jaén",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Albacete",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ciudad Real",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Huesca (Aragonese provincial capital)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zamora",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Palencia (Castilla y León)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Teruel",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Soria (provincial capital)",
+      "aliases": [],
+      "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

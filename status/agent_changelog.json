@@ -1,5 +1,544 @@
 [
   {
+    "timestamp": "2026-12-28T11:23:26Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a lead artist on a 1998–2026 Grammy winner for Best Dance Recording, now called Best Dance/Electronic Recording. Co-leads count. Artists billed after Featuring or With are guests.",
+        "pack": "music",
+        "before": 0,
+        "after": 30,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-electronic-music-artist-or-dj-0836.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "40a6c80b920781b4b5261b084200d94f6e806227cab9c7383520267b1969e2d5",
+          "reviewedGitBytesSha256": "40a6c80b920781b4b5261b084200d94f6e806227cab9c7383520267b1969e2d5",
+          "payloadFingerprint": "38b4c715fbee0d1cff8738513db1b7c6e956dbe9c43e995c38e9afeb82a04ab5",
+          "canonicalVerified": 30,
+          "aliasesVerified": 19,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent full 29-year Grammy award roster verifies 36 qualifying lead credits and 30 distinct musical acts. The award-credit rule is visible in the prompt. All 49 saved labels own correctly, 60 positives and 116 negatives pass. The qualified Daft Punk and Justice labels offer correct selectable routes for typical inputs and block direct credit for distinct artists. Both caps 2. Evidence SHA-256 76639707ea74d8594dcbcc4b0915db879728cfc323d3cf08d343249a4b720b05.",
+          "sources": [
+            "https://www.grammy.com/awards/categories/best-dance-recording/1998/",
+            "https://www.grammy.com/awards/categories/best-dance-electronic-recording/2026/",
+            "https://www.sonymusic.fr/artist/daft-punk/",
+            "https://www.edbangerrecords.com/pages/justice"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name an electronic music artist or DJ."
+      },
+      {
+        "prompt": "Name a type of hard candy.",
+        "pack": "food",
+        "before": 0,
+        "after": 69,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-type-of-candy.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "576a04eaa1e575dd9898654d0692923f7b4c9638e4a86efd50643403dd9d76ee",
+          "reviewedGitBytesSha256": "576a04eaa1e575dd9898654d0692923f7b4c9638e4a86efd50643403dd9d76ee",
+          "payloadFingerprint": "c4135398ec58d203878a3e614145e84730d23af49dbca42053787942fde679f5",
+          "canonicalVerified": 69,
+          "aliasesVerified": 31,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 10,
+            "schooler": 20,
+            "rare": 23,
+            "deepcut": 12,
+            "krillion": 2
+          },
+          "verification": "Independent scope and exact scoring clearance. The targeted Chikki label avoids direct credit for a distinct sweet or milling term. A selectable result accepts ordinary Chikki and fruit drops. Both caps 2; 100 stored labels reach the right owner and tier. Saved proof SHA-256 5c01f3e361afe820c100db296287a2221c3031d8203ef24202cde818a3cf055b.",
+          "sources": [
+            "https://pmfme.mofpi.gov.in/pmfme/newsletters/enewsgroundnut3.html",
+            "https://morena.nic.in/en/culinary-delight/gazak/",
+            "https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Regulations/NAFDAC-Sugar-Confectionery-Regulations-2025.pdf#page=8"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPrompt": "Name a type of candy."
+      },
+      {
+        "prompt": "Name a valley from our worldwide selection. Canyons and gorges are excluded. Add a location when names are shared.",
+        "pack": "geography",
+        "before": 0,
+        "after": 182,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-valley.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "07e09343b10a0f54caf380db5132608d47285ff30f350b8a0e549a7e89e7e2f0",
+          "reviewedGitBytesSha256": "07e09343b10a0f54caf380db5132608d47285ff30f350b8a0e549a7e89e7e2f0",
+          "payloadFingerprint": "1426823185fca42fa6b6a2bab2e7474c6a4b4d1a10f25a1292a25574ab9a1943",
+          "canonicalVerified": 182,
+          "aliasesVerified": 116,
+          "tierCounts": {
+            "plankton": 4,
+            "tooclever": 25,
+            "schooler": 53,
+            "rare": 60,
+            "deepcut": 38,
+            "krillion": 2
+          },
+          "verification": "Independent clearance of 182 physical valleys with qualified shared names and a clear canyon/gorge boundary. The final targeted edit restores the Flåm alias, separates both Valley of the Gods locations, and removes the Mallasa erosion site, preserving the Chile valley. All 298 saved labels and 126 actual controls pass; 229 distinct canyon/gorge guesses score zero. Nightly cap 5. Evidence SHA-256 f5b906e5630d7ed000b6b4679da349ce4602e23aef7451a70cb6295a8cd0b516.",
+          "sources": [
+            "https://www.visitnorway.com/listings/hike-or-bike-the-flam-valley/233683/",
+            "https://www.blm.gov/visit/valley-gods",
+            "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/manali/kullu.html",
+            "https://patrimonio.bienes.cl/patrimonio/area-que-senala-del-valle-de-la-luna/"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPrompt": "Name a valley."
+      },
+      {
+        "prompt": "Name a solo singer whose album won the Grammy for Best Pop Album or Best Pop Vocal Album from 1995 through 2026. The album must be billed to that singer alone. Use a fuller name if needed.",
+        "pack": "music",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-pop-singer.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "c666974ef5e646946bcc8997177796effee247f9eefa25a333d75eccbaa6934a",
+          "reviewedGitBytesSha256": "c666974ef5e646946bcc8997177796effee247f9eefa25a333d75eccbaa6934a",
+          "payloadFingerprint": "e3d4de28331d67059f718360fa718de8f786988812b2d1127735e0d417ab940f",
+          "canonicalVerified": 24,
+          "aliasesVerified": 9,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent Academy replay reconciles both album categories across 32 years to 28 sole solo winning credits and 24 distinct artists. 33 exact labels own correctly, 15 additional positives and 179 negatives pass. Album-qualified Joni Mitchell and John Mayer offer the right selectable score. Distinct named performers reject. Nightly common and ultra counts 1 each. Proof SHA-256 b868671fecac2059120b768083bcf0f15f1bb1886fb640b3b7a0a2e926efda41.",
+          "sources": [
+            "https://www.grammy.com/awards/categories/best-pop-album/",
+            "https://www.grammy.com/awards/categories/best-pop-vocal-album/",
+            "https://www.grammy.com/awards/categories/best-pop-album/1996/",
+            "https://www.grammy.com/awards/categories/best-pop-vocal-album/2007/"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a pop singer."
+      },
+      {
+        "prompt": "Name an in-office dental procedure listed in the NHS’s main dental treatments guide or its Bands 1–3 examples.",
+        "pack": "science",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-procedure-you-can-get-at-the-dentist.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "68f7030ea8c8c2f8665b820337e930fafbee68a0e252217f5bf1c488b1eba595",
+          "reviewedGitBytesSha256": "68f7030ea8c8c2f8665b820337e930fafbee68a0e252217f5bf1c488b1eba595",
+          "payloadFingerprint": "8355642b44b13bbf6c02c42caefc5f96ef7fb026451eb42d4f2075119ee79c5e",
+          "canonicalVerified": 24,
+          "aliasesVerified": 70,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent exact review of all 24 NHS procedure families and 70 aliases. 94 saved scoring keys, 47 baseline positives, 264 exclusions and the targeted suggestion flows pass. Updated treatment names accept documented procedure variants and correctly reject bare products and distinct procedures. Both household caps 1. Delta evidence SHA-256 74992c9bb9258eb9ccd0589b99028d1f9ca83265ab903cbf77627f3579596fab.",
+          "sources": [
+            "https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/",
+            "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+            "https://www.cqc.org.uk/location/1-210723445/reports"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a procedure you can get at the dentist"
+      },
+      {
+        "prompt": "Name an original full-size airplane in the Smithsonian’s 2025 Pioneers of Flight exhibit.",
+        "pack": "history",
+        "before": 0,
+        "after": 7,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-aircraft-model.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "bab05407fdbb410a5d7a0b6bf516e2fe1547aea32d0c8ebb7c1fc633f08064cc",
+          "reviewedGitBytesSha256": "bab05407fdbb410a5d7a0b6bf516e2fe1547aea32d0c8ebb7c1fc633f08064cc",
+          "payloadFingerprint": "35a867c23631f58c55d0bb7827b1a9242252ea19933b7b60607ff5a99c5af43e",
+          "canonicalVerified": 7,
+          "aliasesVerified": 25,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 1,
+            "schooler": 2,
+            "rare": 1,
+            "deepcut": 1,
+            "krillion": 1
+          },
+          "verification": "Independent complete seven-accession Smithsonian roster, 25 aliases and all 32 exact scoring labels verified. Documented nearby models and other registrations now reject, while the official exhibit aircraft have working direct or selectable routes. Both caps 1. Eligible for Checking only with seven answers, below the existing 21-answer Dev/Prod promotion minimum. Evidence SHA-256 fcb9154527e01198bae55b8af4b79562fcf8fee091789df3c0002857e2046179.",
+          "sources": [
+            "https://www.si.edu/newsdesk/factsheets/barron-hilton-pioneers-flight",
+            "https://sirismm.si.edu/EADpdfs/NASM.XXXX.0049.pdf#page=3",
+            "https://pioneersofflight.si.edu/content/lockheed-model-8-sirius-tingmissartoq-1",
+            "https://www.si.edu/object/nasm_A19850059000",
+            "https://www.airhistory.org.uk/gy/reg_N42.html"
+          ],
+          "reviewer": "krillionaire-13",
+          "promotionStatus": "Checking only under the existing 21-answer minimum"
+        },
+        "previousPack": "general",
+        "previousPrompt": "Name an aircraft model."
+      },
+      {
+        "prompt": "Name a fighter who held an undisputed UFC divisional title through December 12, 2026. Use a distinguishing name or nickname if needed.",
+        "pack": "sports",
+        "before": 0,
+        "after": 111,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-ufc-or-mma-fighter.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "1da4578687f16c011322d0b86088a33e523d8dd91bec820ce6317f74d05049d3",
+          "reviewedGitBytesSha256": "1da4578687f16c011322d0b86088a33e523d8dd91bec820ce6317f74d05049d3",
+          "payloadFingerprint": "8ad1afba75fbdb8db02c61e1b0dcc987d6a91a81149d1c42d5a0cca0e7f22a24",
+          "canonicalVerified": 111,
+          "aliasesVerified": 32,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 19,
+            "schooler": 32,
+            "rare": 39,
+            "deepcut": 17,
+            "krillion": 1
+          },
+          "verification": "Independent review of 147 official undisputed divisional reigns across 12 divisions and 111 distinct titleholders. Official IDs, all saved aliases and 143 runtime keys verified. 25 entry positives, 310 pinned exclusions and 178 focused real names return intended results. Nightly household cap 3. Closed date scope excludes interim-only and nondivision awards. Evidence SHA-256 c52acea86666ed86b4c4a16b9a6addb2b647f7b27dfeb10214da4a95782f5124.",
+          "sources": [
+            "https://www.ufc.com/news/15-ufc-heavyweight-champions",
+            "https://www.ufc.com/news/ufc-welterweight-title-lineage",
+            "https://www.ufc.com/news/ufc-womens-featherweight-title-lineage-De-Randamie-Cyborg-Nunes",
+            "https://www.ufc.com/news/ciryl-gane-undisputed-and-ready-defend-polymarket-ufc-334"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a UFC or MMA fighter."
+      },
+      {
+        "prompt": "Name a city listed by INSEE as the prefectural seat of a French region on January 1, 2026. Overseas regions count.",
+        "pack": "geography",
+        "before": 0,
+        "after": 18,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "ea79e12dee9fc1c833193d8149722c3b859ced3ca07716f52bbbc5b980284c40",
+          "reviewedGitBytesSha256": "ea79e12dee9fc1c833193d8149722c3b859ced3ca07716f52bbbc5b980284c40",
+          "payloadFingerprint": "80ee42efe87545259104880f3685f9fabac09c081278cf5ecaf5eba70987b12f",
+          "canonicalVerified": 18,
+          "aliasesVerified": 2,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 2,
+            "schooler": 5,
+            "rare": 5,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent INSEE official region-to-commune crosswalk confirms 13 metropolitan and five overseas prefectural seats, different from council seats and the distinct published open city scope. All 20 saved keys own correctly; 103,767 distinct registry-derived inputs yielded no wrong credit. Six unqualified names score directly and 12 offer the right first selectable route. Both rarity limits pass. Checking only below the current 21-answer promotion minimum. Evidence SHA-256 bb795a6d769083f917342c8da3df54215a7a632a772736f35ba3cf8b72736e88.",
+          "sources": [
+            "https://www.insee.fr/fr/information/8740222",
+            "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033553530",
+            "https://www.normandie.fr/les-hotels-de-region"
+          ],
+          "reviewer": "krillionaire-11",
+          "promotionStatus": "Checking only under the existing 21-answer minimum"
+        },
+        "previousPrompt": "Name a town or city in France."
+      },
+      {
+        "prompt": "Name a show created for TV that was directly adapted or continued in a standalone film of at least 60 minutes. Any release format counts. For shared titles, select the TV version.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 117,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-tv-show-that-has-a-movie-based-on-it.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "1ae1e721b1b62ccb992f8279da48d492497a21fa8d748d586886d01b030a12cf",
+          "reviewedGitBytesSha256": "1ae1e721b1b62ccb992f8279da48d492497a21fa8d748d586886d01b030a12cf",
+          "payloadFingerprint": "31aef1caf302c9ee835f8f1159c1cf15c5b6ae6f52b1d64bd43d46dd6af29c79",
+          "canonicalVerified": 117,
+          "aliasesVerified": 48,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 17,
+            "schooler": 35,
+            "rare": 40,
+            "deepcut": 22,
+            "krillion": 1
+          },
+          "verification": "Independent source and scoring review verifies 117 TV-origin series with released direct features of at least 60 minutes. The visible scope addresses TV-first continuity and qualified title versions. 165 saved keys, 228 exclusions, 21 direct entries and 12 suggestion fixtures pass. Distinct Gundam series reject and the 2007 series has correct exact and selectable routes. Both caps 3; household 2. Evidence SHA-256 104f8f23f617b4f44816fefbef0d9b6ff427d4fe976213156a8ec40d6ce34d62.",
+          "sources": [
+            "https://www.sunrise-inc.co.jp/work/detail.php?cid=296",
+            "https://catalog.afi.com/Film/61014-LOST-IN-SPACE",
+            "https://thewaltdisneycompany.com/news/phineas-and-ferb-season-5/",
+            "https://catalog.afi.com/Film/23988-HOUSE-OF-DARK-SHADOWS?cxt=filmography",
+            "https://www.disneyplus.com/browse/entity-72c2fac4-ea82-4af6-8d2b-ee387dd8962c"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a TV show that has a movie based on it"
+      },
+      {
+        "prompt": "Name a musical instrument.",
+        "pack": "music",
+        "before": 0,
+        "after": 378,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-004-musical-instrument.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "223cfde39548636c70719ee7c9924341c7a59a24c659a7a8c6a07b9d3610ba16",
+          "reviewedGitBytesSha256": "223cfde39548636c70719ee7c9924341c7a59a24c659a7a8c6a07b9d3610ba16",
+          "payloadFingerprint": "259ad0f677ad06de322918f3e380a3010a2127afe0ebf6d552c3d2e3cd18a5ba",
+          "canonicalVerified": 378,
+          "aliasesVerified": 337,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 51,
+            "schooler": 111,
+            "rare": 128,
+            "deepcut": 81,
+            "krillion": 2
+          },
+          "verification": "Independent museum-catalog reconstruction and targeted delta clearance cover 378 distinct instruments and 337 source-supported aliases. All 715 saved keys score their correct owners and tiers. Real Clavinet, Clarinet and qualified gaita, gaida, rubab and rebab identities score separately. Shared terms use qualified suggestions, and distinct organ and related flute or bagpipe names reject. Both caps 5. Delta evidence SHA-256 28062c36b08dadadf486f6c4f7b6e7d9c0adb317a6110cd3eb6be731316c0788.",
+          "sources": [
+            "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/626",
+            "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/1539",
+            "https://www.metmuseum.org/art/collection/search/504148",
+            "https://nmc.emuseum.com/objects/248/hohner-clavinet-i",
+            "https://tesauros.cultura.gob.es/tesauros/bienesculturales/1185960.html",
+            "https://wmic.net/bagpipe-djura-gaida-bulgarian/"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a tabletop game that won the main Spiel des Jahres award from 1979 through 2026. Use the full title or pick a suggestion if needed.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 48,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-board-game.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "f14f5912b2ae802260f43bd3399363b191961d6c7bb6fef38a37f011f63c6a90",
+          "reviewedGitBytesSha256": "f14f5912b2ae802260f43bd3399363b191961d6c7bb6fef38a37f011f63c6a90",
+          "payloadFingerprint": "4a3daae23c3203f412144d435929f4c506cdaa74a2a075c00761b855d6735350",
+          "canonicalVerified": 48,
+          "aliasesVerified": 33,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 15,
+            "rare": 15,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent reconciliation of all 48 main Spiel des Jahres award years and official German/English records, with 33 verified award-title aliases. All 81 saved keys score correct owners and tiers, 207 author-supplied controls and 114 additional mixed cases show zero wrong direct credit. Correct qualified selections and named analog formats are visible. Both caps pass. Evidence SHA-256 5349cb4fa49d7e891abd21ef83186fd676738ff28784f4cf8dce3b03a2e21b0c.",
+          "sources": [
+            "https://www.spiel-des-jahres.de/en/nomcat/spiel-des-jahres-en/",
+            "https://www.spiel-des-jahres.de/preiskat/spiel-des-jahres/",
+            "https://www.spiel-des-jahres.de/en/faq/",
+            "https://www.spiel-des-jahres.de/en/dito-is-spiel-des-jahres-2026/"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a board game."
+      },
+      {
+        "prompt": "Name a species in the pepper genus Capsicum accepted by Kew’s Plants of the World Online as of December 28, 2026. Common pepper names count when they identify one species.",
+        "pack": "science",
+        "before": 0,
+        "after": 43,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-type-of-pepper.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "291b482c710b05fa239c906efae14e2e289968922d9a5f666ae2eb95563479f3",
+          "reviewedGitBytesSha256": "291b482c710b05fa239c906efae14e2e289968922d9a5f666ae2eb95563479f3",
+          "payloadFingerprint": "48687d5fb302d8c465e035b37fa28b4c379aa3b6fbbd6e20dca7efe3a275572e",
+          "canonicalVerified": 43,
+          "aliasesVerified": 33,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 14,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Complete 43-species dated Kew POWO Capsicum roster and 33 source-backed aliases. All 76 saved inputs own correctly. Scope-consistent Greek/Tuscan pepperoncini names score the correct species, ambiguous pepper names and distinct plant groups no longer receive direct credit. Exact differential independently verified; both caps 2. Evidence SHA-256 5abc840a8badfd5ab8a3a7c06c7eb7b0d15cb911fced3159586307d077943d97.",
+          "sources": [
+            "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006872-2",
+            "https://extension.oregonstate.edu/pub/ec-1227",
+            "https://www.neseed.com/products/pepperoncini-greek-golden-pepper-seeds",
+            "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=621"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPack": "general",
+        "previousPrompt": "Name a type of pepper"
+      },
+      {
+        "prompt": "Name one of Spain’s 50 provincial capitals as listed by INE on January 1, 2026. Ceuta and Melilla do not count. Choose the full city if prompted.",
+        "pack": "geography",
+        "before": 0,
+        "after": 50,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-spain.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "d53a4d841bad765af249fe0702f7682d876f7373dbce8e9aaadd7556e7dae44a",
+          "reviewedGitBytesSha256": "d53a4d841bad765af249fe0702f7682d876f7373dbce8e9aaadd7556e7dae44a",
+          "payloadFingerprint": "408be8b05141dca990845d68c70c1159dd782eae9404e712d8eb9694b07075e1",
+          "canonicalVerified": 50,
+          "aliasesVerified": 21,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 16,
+            "deepcut": 10,
+            "krillion": 1
+          },
+          "verification": "Independent INE and IGN reconciliation verifies all 50 official provincial capitals on the stated date with distinct autonomous cities excluded. 71 unique saved scoring keys, correct joint or individual Castelló and Castellón legal forms, 127 unchanged targeted controls and 17,980 independent noncapital registry probes with no wrong answers. Household Madrid and Barcelona meet cap 2. Evidence SHA-256 d830605d6c7d4699e4cc7caafae55ca6c28fe2bbb50c2a9223f426a77b7d1235.",
+          "sources": [
+            "https://www.ine.es/jaxiT3/Tabla.htm?t=73025",
+            "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-934"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a town or city in Spain."
+      },
+      {
+        "prompt": "Name a movie with a one-word title as listed in the American Film Institute’s 2007 Top 100. Punctuation within a word counts. Select the correct version for shared titles.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 20,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-movie-with-a-one-word-title.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "e1c284910f5ab504e1b154020ca890cbf3843dc0559b8b20464e752d0494562e",
+          "reviewedGitBytesSha256": "e1c284910f5ab504e1b154020ca890cbf3843dc0559b8b20464e752d0494562e",
+          "payloadFingerprint": "7e385447bfc345a8eae49a7b0b7be97cd5fc814a6f4f6c795ba5a84f2b55bc2d",
+          "canonicalVerified": 20,
+          "aliasesVerified": 24,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 5,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independently classified all 100 entries of the 2007 AFI list and verified the exact 20 printed one-word titles and 24 alias identities. 44 stored keys, all 20 ordinary titles via direct or selectable entry, and 80 excluded AFI titles pass. No wrong direct credit from 253 writer negatives and 180 independent mixed cases. Both caps met. Checking only below the existing 21-answer promotion minimum. Evidence SHA-256 ac2d2c4e25f1ad9afc442c5bce41a14aeb5449ed37eeb04ddf70e7bb372d8ea5.",
+          "sources": [
+            "https://prdaficalmjediwestussa.blob.core.windows.net/images/2019/08/100MoviesANNIVERSARY.pdf",
+            "https://catalog.afi.com/Film/12490-SUNRISE-ASONGOFTWOHUMANS",
+            "https://catalog.afi.com/Film/16253-INTOLERANCE",
+            "https://catalog.afi.com/Film/27175-CASABLANCA"
+          ],
+          "reviewer": "krillionaire-11",
+          "promotionStatus": "Checking only under the existing 21-answer minimum"
+        },
+        "previousPrompt": "Name a movie with a one-word title."
+      },
+      {
+        "prompt": "Name a drug on the FDA’s 2017 list of novel drug approvals. Use its original brand or ingredient name. For similar names, select the full suggestion.",
+        "pack": "science",
+        "before": 0,
+        "after": 46,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-medical-drug-or-medication-5492.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "5f9b89da06c2f9b85c4f25eb66b28baaa0e6bb951598856de9cd22e04ca7aa58",
+          "reviewedGitBytesSha256": "5f9b89da06c2f9b85c4f25eb66b28baaa0e6bb951598856de9cd22e04ca7aa58",
+          "payloadFingerprint": "e9213496b98cfb27e9576eae3b6c619b9e06f3a08f31ff64d42fa1e181c506d1",
+          "canonicalVerified": 46,
+          "aliasesVerified": 52,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 6,
+            "schooler": 13,
+            "rare": 15,
+            "deepcut": 10,
+            "krillion": 1
+          },
+          "verification": "Independent FDA workbook, annual list and original application crosswalk verify 46 CDER approvals and 49 applications from 2017, with 52 source-backed aliases. All 98 saved scoring keys and all 91 official ingredient or brand routes pass. Ordinary Angiotensin II has the correct qualified selectable answer and distinct names earn no direct wrong credit. Both caps pass. Delta evidence SHA-256 0a6f727b867f06a4e9d82b9027a6d6eed37b95897c4d524d6be0ad978e962022.",
+          "sources": [
+            "https://www.fda.gov/drugs/drug-approvals-and-databases/compilation-cder-new-molecular-entity-nme-drug-and-new-biologic-approvals",
+            "https://open.fda.gov/apis/drug/drugsfda/",
+            "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/209360Orig1s000Approv.pdf",
+            "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c265d69a-3efe-4107-9a9e-e6fd3d531c48"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a medical drug or medication."
+      }
+    ],
+    "wave": 5,
+    "batch": 9,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 119,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": [],
+    "ownerFacingFlagUpdates": [
+      {
+        "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a historic battlefield.",
+        "reviewedBytesSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143"
+      },
+      {
+        "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a canyon or gorge.",
+        "reviewedBytesSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b"
+      },
+      {
+        "file": "source/questions/173-v11-expansion-173.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a houseplant.",
+        "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2"
+      },
+      {
+        "file": "source/questions/v11-vetted-154-car-model-like-honda-civic.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a car model (like Honda Civic)",
+        "reviewedBytesSha256": "8e6a5d981665792642467a327a7d5baf62bc617b1223f188ae55954742a94828"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T10:44:57Z",
     "type": "ownerQaFlagMetadata",
     "processed": 0,

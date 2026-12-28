@@ -4781,15 +4781,25 @@
       "stage": "dev",
       "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
       "prompt": "Name a historic battlefield.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
-        "RANKING"
+        "RANKING",
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "krillion contains 1 of 344; expected 2–3."
+        "krillion contains 1 of 344; expected 2–3.",
+        "155 of 344 labels are confirmed outside the historic battlefield scope. The source-backed review supports 128 and leaves 61 unresolved. The rejected endpoints include tombs and memorials, the Amsterdam wreck and a broad heritage category.",
+        "All five Plankton and the sole Krillion are ineligible. The stored one Krillion is also below the two-to-three count band."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "sampleBadAnswers": [
+        "Grant's Tomb",
+        "Amsterdam",
+        "Hamilton Grange National Memorial",
+        "Washington Monument",
+        "Federal Hall",
+        "Native American Heritage Sites"
+      ],
+      "recommendedAction": "Hold promotion for owner review. Build the roster from documented combat grounds, then reassess familiarity and the rare tail.",
       "findings": [
         {
           "category": "RANKING",
@@ -4797,8 +4807,65 @@
           "issue": "krillion contains 1 of 344; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "155 of 344 labels are confirmed outside the historic battlefield scope. The source-backed review supports 128 and leaves 61 unresolved. The rejected endpoints include tombs and memorials, the Amsterdam wreck and a broad heritage category.",
+          "action": "Hold promotion for owner review. Build the roster from documented combat grounds, then reassess familiarity and the rare tail.",
+          "samples": [
+            "Grant's Tomb",
+            "Amsterdam",
+            "Hamilton Grange National Memorial",
+            "Washington Monument",
+            "Federal Hall",
+            "Native American Heritage Sites"
+          ],
+          "sources": [
+            "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
+            "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
+            "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "All five Plankton and the sole Krillion are ineligible. The stored one Krillion is also below the two-to-three count band.",
+          "action": "Hold promotion for owner review. Build the roster from documented combat grounds, then reassess familiarity and the rare tail.",
+          "samples": [
+            "Grant's Tomb",
+            "Amsterdam",
+            "Hamilton Grange National Memorial",
+            "Washington Monument",
+            "Federal Hall",
+            "Native American Heritage Sites"
+          ],
+          "sources": [
+            "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
+            "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
+            "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
+          ]
         }
-      ]
+      ],
+      "sources": [
+        "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
+        "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
+        "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 128,
+          "rejected": 155,
+          "unresolved": 61
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143",
+        "decisionLedgerSha256": "a406890b662317984a11d8d081b29a2b3d570460423a668bfe6e6bd3f01f71b7"
+      }
     },
     {
       "stage": "dev",
@@ -6768,7 +6835,8 @@
         "All 8604 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "plankton contains 1032 of 8604; expected 10–50.",
         "Middle-tier mix is materially off target: tooclever 25% vs ~14%.",
-        "Equivalent prompts."
+        "Equivalent prompts.",
+        "Manufacturer documentation confirms distinct models in all four punctuation-normalization collisions: Saab 9-3 and Saab 93, Saab 95 and Saab 9-5, BMW 315 and BMW 3/15, and BMW 320 and BMW 3/20. Each pair needs distinct scoring identities."
       ],
       "sampleBadAnswers": [
         "Saab 9-3 / Saab 93",
@@ -6820,10 +6888,30 @@
           "relatedFiles": [
             "staging/hourly-vetting/remake-car-model.json"
           ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Manufacturer documentation confirms distinct models in all four punctuation-normalization collisions: Saab 9-3 and Saab 93, Saab 95 and Saab 9-5, BMW 315 and BMW 3/15, and BMW 320 and BMW 3/20. Each pair needs distinct scoring identities.",
+          "action": "Preserve each model identity in any authorized scoring repair.",
+          "samples": [
+            "Saab 9-3 / Saab 93",
+            "Saab 95 / Saab 9-5",
+            "BMW 315 / BMW 3/15",
+            "BMW 320 / BMW 3/20"
+          ],
+          "sources": [
+            "https://saabcarmuseum.se/en/saabs-historia/",
+            "https://www.bmwgroup-classic.com/en/models/bmw-classics.html"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/remake-car-model.json"
+      ],
+      "sources": [
+        "https://saabcarmuseum.se/en/saabs-historia/",
+        "https://www.bmwgroup-classic.com/en/models/bmw-classics.html"
       ]
     },
     {
@@ -8208,6 +8296,167 @@
           "rejected": 0,
           "unresolved": 0
         }
+      }
+    },
+    {
+      "stage": "dev",
+      "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+      "prompt": "Name a canyon or gorge.",
+      "severity": "HIGH",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "63 of 229 labels are confirmed outside the canyon or gorge scope. The review supports 108 named landforms and leaves 58 unresolved. Parks and archaeological sites need the name of an actual qualifying landform.",
+        "Four of six Plankton name parks or a cultural site. The stored six Plankton and one Krillion meet the count bands."
+      ],
+      "sampleBadAnswers": [
+        "Chetro Ketl",
+        "Chaco Culture National Historical Park",
+        "Zion National Park",
+        "Canyonlands National Park"
+      ],
+      "recommendedAction": "Hold promotion for owner review. Verify the actual canyon or gorge identities before rebuilding the priority tiers.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "63 of 229 labels are confirmed outside the canyon or gorge scope. The review supports 108 named landforms and leaves 58 unresolved. Parks and archaeological sites need the name of an actual qualifying landform.",
+          "action": "Hold promotion for owner review. Verify the actual canyon or gorge identities before rebuilding the priority tiers.",
+          "samples": [
+            "Chetro Ketl",
+            "Chaco Culture National Historical Park",
+            "Zion National Park",
+            "Canyonlands National Park"
+          ],
+          "sources": [
+            "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
+            "https://www.nps.gov/places/chetro-ketl.htm",
+            "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
+            "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Four of six Plankton name parks or a cultural site. The stored six Plankton and one Krillion meet the count bands.",
+          "action": "Hold promotion for owner review. Verify the actual canyon or gorge identities before rebuilding the priority tiers.",
+          "samples": [
+            "Chetro Ketl",
+            "Chaco Culture National Historical Park",
+            "Zion National Park",
+            "Canyonlands National Park"
+          ],
+          "sources": [
+            "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
+            "https://www.nps.gov/places/chetro-ketl.htm",
+            "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
+            "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
+          ]
+        }
+      ],
+      "sources": [
+        "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
+        "https://www.nps.gov/places/chetro-ketl.htm",
+        "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
+        "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 108,
+          "rejected": 63,
+          "unresolved": 58
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b",
+        "decisionLedgerSha256": "88092587ab879806161528f80d0d2c5f8a70538d3cbc9d95644767cf1e25e7e0"
+      }
+    },
+    {
+      "stage": "prod",
+      "file": "source/questions/173-v11-expansion-173.json",
+      "prompt": "Name a houseplant.",
+      "severity": "HIGH",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "Six of 267 labels are confirmed outside the houseplant scope. The review supports 103 indoor plant types and leaves 158 unresolved. The rejected labels include a category name, propagule, municipality, facility, historic enthusiasm and cultivation method.",
+        "The generic Houseplant label occupies a Plankton slot and Passive hydroponics is the sole Krillion. Both are ineligible. The count bands are met."
+      ],
+      "sampleBadAnswers": [
+        "Houseplant",
+        "Keiki",
+        "Marechal Floriano",
+        "Orchidarium",
+        "Orchidelirium",
+        "Passive hydroponics"
+      ],
+      "recommendedAction": "Request owner review of the active answer pool and tiers before any authorized changes. Verify specific plants and their documented indoor cultivation.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Six of 267 labels are confirmed outside the houseplant scope. The review supports 103 indoor plant types and leaves 158 unresolved. The rejected labels include a category name, propagule, municipality, facility, historic enthusiasm and cultivation method.",
+          "action": "Request owner review of the active answer pool and tiers before any authorized changes. Verify specific plants and their documented indoor cultivation.",
+          "samples": [
+            "Houseplant",
+            "Keiki",
+            "Marechal Floriano",
+            "Orchidarium",
+            "Orchidelirium",
+            "Passive hydroponics"
+          ],
+          "sources": [
+            "https://plants.ces.ncsu.edu/find_a_plant/?plant_type__id=24",
+            "https://www.rhs.org.uk/plants/types/houseplants",
+            "https://extension.okstate.edu/fact-sheets/hydroponics"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The generic Houseplant label occupies a Plankton slot and Passive hydroponics is the sole Krillion. Both are ineligible. The count bands are met.",
+          "action": "Request owner review of the active answer pool and tiers before any authorized changes. Verify specific plants and their documented indoor cultivation.",
+          "samples": [
+            "Houseplant",
+            "Keiki",
+            "Marechal Floriano",
+            "Orchidarium",
+            "Orchidelirium",
+            "Passive hydroponics"
+          ],
+          "sources": [
+            "https://plants.ces.ncsu.edu/find_a_plant/?plant_type__id=24",
+            "https://www.rhs.org.uk/plants/types/houseplants",
+            "https://extension.okstate.edu/fact-sheets/hydroponics"
+          ]
+        }
+      ],
+      "sources": [
+        "https://plants.ces.ncsu.edu/find_a_plant/?plant_type__id=24",
+        "https://www.rhs.org.uk/plants/types/houseplants",
+        "https://extension.okstate.edu/fact-sheets/hydroponics"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 103,
+          "rejected": 6,
+          "unresolved": 158
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2",
+        "decisionLedgerSha256": "1f8eb6804c4905d5babf79a0a75ae04cfb28e72e62a58e8e1957520af52e8968"
       }
     }
   ],
@@ -22877,6 +23126,299 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "fec0b1a74b631d239a8deb894e6bd5bdbdca3428",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 2029,
+          "rejected": 140,
+          "unresolved": 199
+        },
+        "aliases": {
+          "supported": 16,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/301-idea-301.json",
+          "stage": "dev",
+          "prompt": "Name a bay or gulf.",
+          "reviewedBytesSha256": "6e363deaf00819de6df5f36f5dd48dd6dd02d79ceb6d696614a0e9bf1ddda498",
+          "decisionLedgerSha256": "1286286b01562bf02ea26071c600e9372a357f8f541662f1b4b8395120705c7a",
+          "note": "Jurisdiction and feature-type crosswalks identify 45 named eligible bays or gulfs, 104 rejected and 94 unresolved. Four Plankton roads or islands and the sole Krillion Rikord Island are outside scope. Tier counts 6/1 fit. Keep the separate protected sea/gulf/bay prompt overlap visible.",
+          "sources": [
+            "https://cartowfs.nationalmap.gov/arcgis/rest/services/geonames/FeatureServer/4",
+            "https://www.marineregions.org/gazetteer.php?p=webservices",
+            "https://floridadep.gov/sites/default/files/eastbay-river-marine-fecaltmdl_701A.pdf",
+            "https://coast.noaa.gov/nerrs/reserves/weeks-bay.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 45,
+            "rejected": 104,
+            "unresolved": 94
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-puzzle-video-game.json",
+          "stage": "dev",
+          "prompt": "Name a puzzle video game.",
+          "reviewedBytesSha256": "142e0d89769d72cfc2848fd9bd36571a4ce875b2453bab60e33b6070f274946c",
+          "decisionLedgerSha256": "b55d1c8b1f44731e379a8652a042d5887c0c8bdef9d953db3890828cd251d87b",
+          "note": "214 distinct puzzle game releases and both aliases supported. Ten puzzle hybrids or bundled engines remain unresolved on main classification. All six household names supported; one of two Krillion has distinct factual evidence and the other is unresolved. Both tier counts meet the applicable bands.",
+          "sources": [
+            "https://www.taito.co.jp/en/mob/topics/15072",
+            "https://www.mobygames.com/game/35025/catrap/releases/gameboy/",
+            "https://www.newgrounds.com/portal/view/615863",
+            "https://www.zillions-of-games.com/ZOG.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 214,
+            "rejected": 0,
+            "unresolved": 10
+          },
+          "aliases": {
+            "supported": 2,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-183-boxing-world-champion.json",
+          "stage": "prod",
+          "prompt": "Name a boxing world champion.",
+          "reviewedBytesSha256": "07b017e32098b06d76fc7db6d1e2ebd19feb0cdc2c366fe02728e4b098325490",
+          "decisionLedgerSha256": "b9181b6931ee260a50ed5ffb17bf1f81ecda878dfbd8378b810ea9e2026355c1",
+          "note": "1,770 supported boxer titleholder records, 36 out-of-scope reign or annotation entries, and 95 held. Thirty-five semantic duplicate groups create 37 surplus entries. Distinguish senior designations, interim elevation and secondary belts. 189 Plankton and four Krillion exceed the applicable 18/3 maxima; two malformed Plankton and all four supported Krillion identities were confirmed. The documented Emmanuel Pacquiao alias also names his son, requiring precise scoring scope.",
+          "sources": [
+            "https://openboxing.org/data/",
+            "https://www.wbaboxing.com/current-wba-champions/",
+            "https://www.wbaboxing.com/boxing-news/ogleidis-la-nina-suarez-declared-featherweight-champion",
+            "https://www.iba.sport/?p=56329"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 1770,
+            "rejected": 36,
+            "unresolved": 95
+          },
+          "aliases": {
+            "supported": 14,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "fec0b1a74b631d239a8deb894e6bd5bdbdca3428",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 567,
+          "rejected": 223,
+          "unresolved": 363
+        },
+        "aliases": {
+          "supported": 1,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/v11-vetted-165-blues-musician.json",
+          "stage": "dev",
+          "prompt": "Name a blues musician.",
+          "reviewedBytesSha256": "d65a809737e80b1f1dd3da03b74271b13da9eb8eb0180b6c3e5059fb89609c9d",
+          "decisionLedgerSha256": "f222ca3b19a68c24ff1fa7dd26ca7e83f698cc4bdfec0392ecd439156e634bc9",
+          "note": "68 individual blues performers supported, 43 named releases or nonindividual acts rejected and 268 unverified for individual blues performance. All five Plankton are recordings, while both Krillion identities are supported individual crossovers. Tier counts fit the applicable bands. Hold for sourced musician roster and rank review.",
+          "sources": [
+            "https://www.blues.org/blues-hall-of-fame-inductions",
+            "https://ukblues.org/finalists-2026/",
+            "https://www.bear-family.com/ward-robert-rhythm-of-the-people-cd.html",
+            "https://www.allmusic.com/album/return-of-a-legend-mw0000214898"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 68,
+            "rejected": 43,
+            "unresolved": 268
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-racing-video-game.json",
+          "stage": "dev",
+          "prompt": "Name a racing video game.",
+          "reviewedBytesSha256": "e93c972a9e76686219b31c62a38f904ccf91761e702262e2f89db5002207cf48",
+          "decisionLedgerSha256": "602743198aafa61be85311cf5cc86f0c6abe2c907668fe5e4b19598a3ea84328",
+          "note": "337 released racing titles and the North American Wipeout XL alias supported. Three exact hybrid snowboarding games remain unresolved under the broad racing scope. Five Plankton and both Krillion factual identities supported and their tier counts fit. Full scoring and rank clearance remains open.",
+          "sources": [
+            "https://www.gran-turismo.com/us/products/gtpsp/",
+            "https://www.ubisoft.com/en-ca/games/pod-gold-edition",
+            "https://www.mobygames.com/game/3134/wipeout-xl/releases/",
+            "https://www.vectorunit.com/riptide-gp-renegade",
+            "https://www.nintendo.com/en-gb/Games/Nintendo-GameCube/1080-Avalanche-267686.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 337,
+            "rejected": 0,
+            "unresolved": 3
+          },
+          "aliases": {
+            "supported": 1,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-178-type-of-sausage.json",
+          "stage": "dev",
+          "prompt": "Name a type of sausage.",
+          "reviewedBytesSha256": "de700836cfb7cbfe6e2991596b637d4f373590cc39d9edc46d228902c292f837",
+          "decisionLedgerSha256": "c3c01cedaf93f232ee5a479b31e92391694810e68a3677cc35c1d19f96e632eb",
+          "note": "162 documented sausage types, 180 excluded and 92 unresolved. Four of the first five labels include a contest, company, index and brand. One Krillion is an unrelated TV episode. Official PGI treats Nürnberger Bratwürste and Nürnberger Rostbratwürste as one product recorded in two live canonical rows. Preserve the separate legacy pack issue, factual review and owner-approved cleanup requirement.",
+          "sources": [
+            "https://webgate.ec.europa.eu/eambrosia-api/",
+            "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32013R0973",
+            "https://ask.fsis.usda.gov/article/What-are-some-different-types-of-sausages",
+            "https://www.macquariedictionary.com.au/australian-word-map/?region=The+Riverina&word=devon1",
+            "https://www.northiceland.is/en/food-accommodation/taste-north-iceland/meat"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 162,
+            "rejected": 180,
+            "unresolved": 92
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "fec0b1a74b631d239a8deb894e6bd5bdbdca3428",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 797,
+          "rejected": 248,
+          "unresolved": 7158
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/approved-canal-4522.json",
+          "stage": "dev",
+          "prompt": "Name a canal.",
+          "reviewedBytesSha256": "06fcaaaeb8e1b506ccac1deb2ec869e499a835eff50eaf9a7e47fc95cfbb7be1",
+          "decisionLedgerSha256": "87e1f7ec843299e7b009e27e9deb42a4ed04dfcf541480ba82c740899bcb99fd",
+          "note": "52 named canals verified, 225 definite off-scope labels and 1,501 unresolved. Twelve of 18 Plankton and all four Krillion are ineligible. The four Krillion exceed the applicable three limit. Vessel Narrowboat and the book Narrow Boat collide. U.S. registry coverage leaves many other jurisdictions unresolved.",
+          "sources": [
+            "https://canalrivertrust.org.uk/canals-and-rivers",
+            "https://whc.unesco.org/en/list/412",
+            "https://pancanal.com/en/history-of-the-panama-canal/",
+            "https://www.nps.gov/articles/cocanal.htm",
+            "https://obnb.uk/p10725687-narrow-boat"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 52,
+            "rejected": 225,
+            "unresolved": 1501
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/912-expand-12.json",
+          "stage": "dev",
+          "prompt": "Name a railway station.",
+          "reviewedBytesSha256": "9245b53ed2a9dd3f1cfc82648ee52fc3fad1deda285dd9d97ebb545f18dfcb28",
+          "decisionLedgerSha256": "332799456994cf39a8cee95c211697cb07988d6706dd9f2192c0b9dffd99fb43",
+          "note": "612 named railway, metro or light-rail stations verified, 23 definite rejects and 1,743 unresolved. Video game The Exit 8 and platform screen doors are ineligible Plankton labels. A Penn Central legal case is in Krillion. Both count bands fit; wider jurisdictions and practical rank remain open.",
+          "sources": [
+            "https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage/table-1410-passenger-entries-and-exits-and-interchanges-by-station-1/",
+            "https://ressources.data.sncf.com/explore/dataset/liste-des-gares/",
+            "https://api.tfl.gov.uk/StopPoint/Mode/tube",
+            "https://playism.com/en/game/the-exit-8/",
+            "https://supreme.justia.com/cases/federal/us/438/104/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 612,
+            "rejected": 23,
+            "unresolved": 1743
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-158-watch-brand.json",
+          "stage": "prod",
+          "prompt": "Name a watch brand",
+          "reviewedBytesSha256": "2cc9ab0661c021e863e2642deb0331d8c6a8c0720cf5956555799b27d56ffede",
+          "decisionLedgerSha256": "7762ce6636f7b387a34fc787425aebcaf5d7c84733997b4331a08f06d7350032",
+          "note": "133 brand labels supported by trade, manufacturer and specialist historical sources, including verified branded smartwatches. 3,914 remain unresolved. All 12 Plankton and three of four Krillion are supported. Counts fit both bands. beatXP and Beat XP denote one brand and collide. The legacy pack flag remains separate.",
+          "sources": [
+            "https://www.watchesandwonders.com/en/geneva-2026/brands",
+            "https://www.timetowatches.com/brands/",
+            "https://www.beatxp.com/",
+            "https://www.amchpr.com/4-shijiazhuang.html",
+            "https://chinesewatchwiki.net/Zhufeng"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 133,
+            "rejected": 0,
+            "unresolved": 3914
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -23435,17 +23977,17 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 179,
+    "activeFlaggedQuestions": 181,
     "activeFlagsBySeverity": {
-      "MEDIUM": 110,
-      "HIGH": 66,
+      "MEDIUM": 109,
+      "HIGH": 69,
       "CRITICAL": 3
     },
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
-      "dev": 51,
-      "prod": 62
+      "dev": 52,
+      "prod": 63
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -23473,6 +24015,30 @@
         "severity": "HIGH",
         "previewPrompt": "Name a type of rock.",
         "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a historic battlefield.",
+        "reviewedBytesSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143"
+      },
+      {
+        "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a canyon or gorge.",
+        "reviewedBytesSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b"
+      },
+      {
+        "file": "source/questions/173-v11-expansion-173.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a houseplant.",
+        "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2"
+      },
+      {
+        "file": "source/questions/v11-vetted-154-car-model-like-honda-civic.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a car model (like Honda Civic)",
+        "reviewedBytesSha256": "8e6a5d981665792642467a327a7d5baf62bc617b1223f188ae55954742a94828"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
