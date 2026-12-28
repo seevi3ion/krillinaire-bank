@@ -6821,7 +6821,7 @@
       ],
       "issues": [
         "Six Plankton answers denote people or a newspaper under the Australian town-or-city prompt. The broader review supported 1,425 settlements, rejected 230 labels and retained 5,371 unresolved.",
-        "The pool contains 21 Plankton and four Krillion answers. The applicable limits are 18 and three.",
+        "Confirmed ineligible names occupy six Plankton rows. The 7,026-answer pool has 21 Plankton and four Krillion, inside bank ranges of 10–50 and 3–4. The deployed Plankton cap is 21.",
         "The three-country prompt contains both the Canadian draft and the published Australian question."
       ],
       "sampleBadAnswers": [
@@ -6832,13 +6832,13 @@
         "Chris Minns",
         "Elizabeth Farrelly"
       ],
-      "recommendedAction": "Review settlement eligibility and jurisdiction with the owner, then rerank to the applicable caps. Resolve the separate overlap with the three-country prompt. Rerank the sourced eligible pool to the applicable tier caps after owner review. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Review settlement eligibility and jurisdiction with the owner. Resolve the separate overlap with the three-country prompt. Review the eligible settlement roster before assigning household tiers. Choose the canonical question with the owner or document distinct eligible answer sets.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
           "severity": "HIGH",
           "issue": "Six Plankton answers denote people or a newspaper under the Australian town-or-city prompt. The broader review supported 1,425 settlements, rejected 230 labels and retained 5,371 unresolved.",
-          "action": "Review settlement eligibility and jurisdiction with the owner, then rerank to the applicable caps. Resolve the separate overlap with the three-country prompt.",
+          "action": "Review settlement eligibility and jurisdiction with the owner. Resolve the separate overlap with the three-country prompt.",
           "samples": [
             "Tony Stewart",
             "The Daily Telegraph",
@@ -6857,8 +6857,8 @@
         {
           "category": "RANKING",
           "severity": "HIGH",
-          "issue": "The pool contains 21 Plankton and four Krillion answers. The applicable limits are 18 and three.",
-          "action": "Rerank the sourced eligible pool to the applicable tier caps after owner review.",
+          "issue": "Confirmed ineligible names occupy six Plankton rows. The 7,026-answer pool has 21 Plankton and four Krillion, inside bank ranges of 10–50 and 3–4. The deployed Plankton cap is 21.",
+          "action": "Review the eligible settlement roster before assigning household tiers.",
           "samples": []
         },
         {
@@ -22425,7 +22425,7 @@
           "prompt": "Name a town or city in Australia.",
           "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd",
           "decisionLedgerSha256": "2fee841b8e18011d5431043c51337b4a515ce3c5680a9a61ad9c841ecf247398",
-          "note": "Six specifically identified people or newspaper names occupy Plankton. The broader review confirmed 230 rejected names and held 5,371 unresolved, including unmatched and partially documented place labels. Plankton 21 and Krillion 4 exceed caps of 18 and 3. Cross-stage prompt overlap remains open.",
+          "note": "Six specifically identified people or newspaper names occupy Plankton. The broader review confirmed 230 rejected names and held 5,371 unresolved. The observed 21 Plankton and four Krillion satisfy the applicable bank ranges, with a deployed Plankton cap of 21. The six ineligible household answers and the cross-stage prompt overlap remain open.",
           "sources": [
             "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0",
             "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=108",
@@ -22437,6 +22437,124 @@
             "supported": 1425,
             "rejected": 230,
             "unresolved": 5371
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "reviewLiveReference": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
+      "liveReference": "f4f735fa8c522a890afa85c13e6c621a775e2d4d",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 4,
+        "canonical": {
+          "supported": 640,
+          "rejected": 76,
+          "unresolved": 1547
+        },
+        "aliases": {
+          "supported": 16,
+          "rejected": 0,
+          "unresolved": 12
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/v11-vetted-195-body-part-in-the-human-digestive-system.json",
+          "stage": "prod",
+          "prompt": "Name a body part in the human digestive system",
+          "reviewedBytesSha256": "d4b6fb68dd907e6a8bca9c2a28eef8715218407cb68cd23185ab84d8a3c16cb6",
+          "decisionLedgerSha256": "cea5cde316fefec5257e28aafab3af7929d95b63848d03cdc1e4a88fcdc82143",
+          "note": "Seven names describe laryngeal or other nearby structures outside the stated digestive scope. Generic cells and some microscopic or borderline structures remain unresolved. Four Krillion exceeds the applicable cap of three.",
+          "sources": [
+            "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-3.pdf",
+            "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 318,
+            "rejected": 7,
+            "unresolved": 928
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/remake-historical-person-depicted-on-a-banknote.json",
+          "stage": "prod",
+          "prompt": "Name a historical person depicted on a banknote.",
+          "reviewedBytesSha256": "64740ba7a9863ab7d419990355d6e0dbc3bb9921a08e5ee86307af8517934e25",
+          "decisionLedgerSha256": "6d12ad275ec65d3c468a93713a259e7c900d80524014ac4f7206ac315de2b0f1",
+          "note": "Confirmed people on issued currency using issuer or official collections. The remaining labels require identification of actual printed portraits or scenes, including Declaration signers in U.S. vignettes.",
+          "sources": [
+            "https://www.bep.gov/currency/circulating-currency/2-note",
+            "https://www.bankofengland.co.uk/banknotes/withdrawn-banknotes",
+            "https://www.bot.or.th/en/our-roles/banknotes/History-and-Series-of-Banknote-And-Commemorative/banknotes-series/banknote-series17.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 111,
+            "rejected": 0,
+            "unresolved": 403
+          },
+          "aliases": {
+            "supported": 16,
+            "rejected": 0,
+            "unresolved": 12
+          }
+        },
+        {
+          "file": "source/questions/173-v11-expansion-173.json",
+          "stage": "prod",
+          "prompt": "Name a houseplant.",
+          "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2",
+          "decisionLedgerSha256": "1f8eb6804c4905d5babf79a0a75ae04cfb28e72e62a58e8e1957520af52e8968",
+          "note": "Six labels are category echoes, cultivation terms, buildings, places or other non-plants. They include Plankton Houseplant and the sole Krillion Passive hydroponics. The remaining unverified plant labels need indoor-cultivation evidence.",
+          "sources": [
+            "https://plants.ces.ncsu.edu/find_a_plant/?plant_type__id=24",
+            "https://www.rhs.org.uk/plants/types/houseplants",
+            "https://extension.okstate.edu/fact-sheets/hydroponics"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 103,
+            "rejected": 6,
+            "unresolved": 158
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+          "stage": "dev",
+          "prompt": "Name a canyon or gorge.",
+          "reviewedBytesSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b",
+          "decisionLedgerSha256": "88092587ab879806161528f80d0d2c5f8a70538d3cbc9d95644767cf1e25e7e0",
+          "note": "Named canyons, ravines and gorges qualify. Four Plankton entries name parks or cultural sites rather than the requested landform. Jurisdiction and homonym checks remain open for 58 labels.",
+          "sources": [
+            "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
+            "https://www.nps.gov/places/chetro-ketl.htm",
+            "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
+            "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 108,
+            "rejected": 63,
+            "unresolved": 58
           },
           "aliases": {
             "supported": 0,

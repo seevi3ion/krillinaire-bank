@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T09:48:14Z",
+  "updatedAt": "2026-12-28T10:10:59Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -499,14 +499,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 4,
       "canonical": {
-        "supported": 2912,
-        "rejected": 233,
-        "unresolved": 6168
+        "supported": 640,
+        "rejected": 76,
+        "unresolved": 1547
       },
       "aliases": {
-        "supported": 78,
-        "rejected": 30,
-        "unresolved": 6
+        "supported": 16,
+        "rejected": 0,
+        "unresolved": 12
       },
       "fullyQaCleared": 0
     },
@@ -543,10 +543,29 @@
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
+    },
+    "latestOwnerQaBandCorrection": {
+      "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
+      "prompt": "Name a town or city in Australia.",
+      "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd",
+      "answerCount": 7026,
+      "plankton": 21,
+      "krillion": 4,
+      "bankPlanktonRange": [
+        10,
+        50
+      ],
+      "bankKrillionRange": [
+        3,
+        4
+      ],
+      "deployedPlanktonCap": 21,
+      "ineligiblePlankton": 6,
+      "activeSeverity": "HIGH"
     }
   },
   "activeBlockers": [
-    "Protected Australia town-or-city payload c4e033dc is flagged HIGH for six confirmed people or newspaper names among Plankton and observed tier cap overruns. Its cross-stage prompt overlap remains open.",
+    "Protected Australia town-or-city payload c4e033dc is flagged HIGH for six confirmed people or newspaper names among Plankton. Stored tier counts meet the applicable bands. Its cross-stage prompt overlap remains open.",
     "Protected Prod Day 10 eligibility flag remains open. Independent baseline follow-up found 235 ineligible non-person labels in the WWE wrestler question (SHA-256 8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003), including every Plankton row. Protected payloads are unchanged.",
     "Gameplay holds for programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, and original PlayStation 0a870f58 reflect wrong answer ownership on real adjacent names.",
     "Gameplay holds for NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98 reflect real adjacent players, teams or places receiving credit or ordinary intended qualifications failing.",

@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-28T10:10:59Z",
+    "type": "ownerQaTierBandCorrection",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "correction": {
+      "file": "source/questions/v11-vetted-157-town-or-city-in-australia.json",
+      "prompt": "Name a town or city in Australia.",
+      "reviewedBytesSha256": "c4e033dc6dbafcc2d44f281ea80876678295102f2d379ca38217027f6618c8bd",
+      "answerCount": 7026,
+      "plankton": 21,
+      "krillion": 4,
+      "bankPlanktonRange": [
+        10,
+        50
+      ],
+      "bankKrillionRange": [
+        3,
+        4
+      ],
+      "deployedPlanktonCap": 21,
+      "ineligiblePlankton": 6,
+      "activeSeverity": "HIGH"
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 4,
+      "canonical": {
+        "supported": 640,
+        "rejected": 76,
+        "unresolved": 1547
+      },
+      "aliases": {
+        "supported": 16,
+        "rejected": 0,
+        "unresolved": 12
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-28T09:48:14Z",
     "type": "ownerQaFlagMetadata",
     "processed": 0,
