@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T12:24:18Z",
+  "updatedAt": "2026-12-28T12:40:41Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -519,16 +519,16 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 6,
+      "questionsCompared": 3,
       "canonical": {
-        "supported": 8520,
-        "rejected": 490,
-        "unresolved": 2412
+        "supported": 308,
+        "rejected": 211,
+        "unresolved": 1084
       },
       "aliases": {
-        "supported": 42,
+        "supported": 0,
         "rejected": 0,
-        "unresolved": 2
+        "unresolved": 0
       },
       "fullyQaCleared": 0
     },
@@ -622,6 +622,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a music festival.",
           "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e"
+        },
+        {
+          "file": "source/questions/v11-vetted-167-virus.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a virus.",
+          "reviewedBytesSha256": "b312609d4a41141bfce9c66cbb3647c25672904755ce6d40364daa71972f9685"
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something a chat app lets you do to a message before or after it’s sent",
+          "reviewedBytesSha256": "d8df0ef6ede635dd76f539965a4343b9eba44181289d558369907795c326e59f"
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a TV channel for kids",
+          "reviewedBytesSha256": "f2e1857e0e5e2bdc15c29011105d7c1a7e09a5a9b0cee09bd77084b37f01ded0"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

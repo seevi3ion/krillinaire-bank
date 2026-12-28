@@ -4696,12 +4696,13 @@
       ],
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 839 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 839 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "One actual normalized key collision between unqualified Teletoon and France’s Télétoon+ at indices 44 and 238. Canadian TELETOON+ is a separate streaming service. 152 supported, three out of scope, 684 held pending market, historical channel, and service-format rules. Counts fit; one of eight Plankton and two of three Krillion remain unresolved."
       ],
       "sampleBadAnswers": [
         "Teletoon / Télétoon+"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Disambiguate the channels by market and service and confirm the rule for former channels before promotion.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -4718,7 +4719,28 @@
           "issue": "All 839 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "One actual normalized key collision between unqualified Teletoon and France’s Télétoon+ at indices 44 and 238. Canadian TELETOON+ is a separate streaming service. 152 supported, three out of scope, 684 held pending market, historical channel, and service-format rules. Counts fit; one of eight Plankton and two of three Krillion remain unresolved.",
+          "action": "Disambiguate the channels by market and service and confirm the rule for former channels before promotion.",
+          "samples": [],
+          "sources": [
+            "https://mavise.obs.coe.int/advanced-search-api?service_type=0&genre=3",
+            "https://boutique.canalplus.com/experience-canal-plus/chaines/teletoon-plus/",
+            "https://www.teletoonplus.ca/",
+            "https://web.crtc.gc.ca/eng/archive/2025/2025-327.htm",
+            "https://www.abc.net.au/about/media-centre/press-releases/introducing-abc-family-and-abc-entertains/103901298"
+          ]
         }
+      ],
+      "sources": [
+        "https://mavise.obs.coe.int/advanced-search-api?service_type=0&genre=3",
+        "https://boutique.canalplus.com/experience-canal-plus/chaines/teletoon-plus/",
+        "https://www.teletoonplus.ca/",
+        "https://web.crtc.gc.ca/eng/archive/2025/2025-327.htm",
+        "https://www.abc.net.au/about/media-centre/press-releases/introducing-abc-family-and-abc-entertains/103901298"
       ]
     },
     {
@@ -5079,10 +5101,11 @@
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 394 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 394 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "129 actions on a draft or sent message confirmed in public product documentation. Five unrelated system or conversation actions rejected, including one of two Krillion. Edit and delete modes require scope decisions before consolidating variants. No normalized-key collision and no persisted answer-specific URLs."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify each action against first-party documentation and define how edit, delete and unsend variants score.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5104,7 +5127,26 @@
           "issue": "All 394 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "129 actions on a draft or sent message confirmed in public product documentation. Five unrelated system or conversation actions rejected, including one of two Krillion. Edit and delete modes require scope decisions before consolidating variants. No normalized-key collision and no persisted answer-specific URLs.",
+          "action": "Verify each action against first-party documentation and define how edit, delete and unsend variants score.",
+          "samples": [],
+          "sources": [
+            "https://support.apple.com/en-us/104970",
+            "https://support.apple.com/en-gb/105069",
+            "https://core.telegram.org/bots/inline",
+            "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
+          ]
         }
+      ],
+      "sources": [
+        "https://support.apple.com/en-us/104970",
+        "https://support.apple.com/en-gb/105069",
+        "https://core.telegram.org/bots/inline",
+        "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
       ]
     },
     {
@@ -7299,14 +7341,15 @@
       "issues": [
         "krillion contains 1 of 370; expected 2–3.",
         "At least two specialist viruses occupy plankton, including the first two alphabetically listed entries. The file lacks persisted evidence that they are household answers.",
-        "A timeline page is in the virus list. A timeline of an Omicron variant is a document about the virus rather than a named virus."
+        "A timeline page is in the virus list. A timeline of an Omicron variant is a document about the virus rather than a named virus.",
+        "Name and taxonomy metadata review. Above-species groups, unrelated titles and a timeline are among 203 confirmed out-of-scope labels. Some legacy synonyms refer to one named identity and proposed subtype scope is unresolved. Five Plankton includes one reject and two unresolved; the sole Krillion is rejected and below the applicable count band."
       ],
       "sampleBadAnswers": [
         "Abaca bract mosaic virus",
         "Abalone shriveling syndrome-associated virus",
         "Timeline of the SARS-CoV-2 Omicron variant"
       ],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full order and assign plankton only to globally recognizable, valid virus names. Review the canonical pool against an authoritative taxonomy and reconcile disease and variant names.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the full order and assign plankton only to globally recognizable, valid virus names. Review the canonical pool against an authoritative taxonomy and reconcile disease and variant names. Rebuild the named-virus pool using authoritative identity records and clarify subtype and historic names before re-ranking.",
       "findings": [
         {
           "category": "RANKING",
@@ -7336,10 +7379,25 @@
           "sources": [
             "https://ictv.global/taxonomy"
           ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Name and taxonomy metadata review. Above-species groups, unrelated titles and a timeline are among 203 confirmed out-of-scope labels. Some legacy synonyms refer to one named identity and proposed subtype scope is unresolved. Five Plankton includes one reject and two unresolved; the sole Krillion is rejected and below the applicable count band.",
+          "action": "Rebuild the named-virus pool using authoritative identity records and clarify subtype and historic names before re-ranking.",
+          "samples": [],
+          "sources": [
+            "https://ictv.global/msl",
+            "https://ictv.global/vmr",
+            "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=491893"
+          ]
         }
       ],
       "sources": [
-        "https://ictv.global/taxonomy"
+        "https://ictv.global/taxonomy",
+        "https://ictv.global/msl",
+        "https://ictv.global/vmr",
+        "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=491893"
       ]
     },
     {
@@ -24140,6 +24198,102 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "c4a24c8f85fe1a2427df033380dacaa027e3fb97",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 308,
+          "rejected": 211,
+          "unresolved": 1084
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/v11-vetted-167-virus.json",
+          "stage": "prod",
+          "prompt": "Name a virus.",
+          "reviewedBytesSha256": "b312609d4a41141bfce9c66cbb3647c25672904755ce6d40364daa71972f9685",
+          "decisionLedgerSha256": "4caccbc2279c1cebc87e36ccfa74af4bbc76a15f6fa92b81f664649fb681e678",
+          "note": "Name and taxonomy metadata review. Above-species groups, unrelated titles and a timeline are among 203 confirmed out-of-scope labels. Some legacy synonyms refer to one named identity and proposed subtype scope is unresolved. Five Plankton includes one reject and two unresolved; the sole Krillion is rejected and below the applicable count band.",
+          "sources": [
+            "https://ictv.global/msl",
+            "https://ictv.global/vmr",
+            "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=491893"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 27,
+            "rejected": 203,
+            "unresolved": 140
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "stage": "dev",
+          "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+          "reviewedBytesSha256": "d8df0ef6ede635dd76f539965a4343b9eba44181289d558369907795c326e59f",
+          "decisionLedgerSha256": "c8fb2d1fd27f8e063fbe8fedb9895ddad8f87801f091b20057f229c1a877fd22",
+          "note": "129 actions on a draft or sent message confirmed in public product documentation. Five unrelated system or conversation actions rejected, including one of two Krillion. Edit and delete modes require scope decisions before consolidating variants. No normalized-key collision and no persisted answer-specific URLs.",
+          "sources": [
+            "https://support.apple.com/en-us/104970",
+            "https://support.apple.com/en-gb/105069",
+            "https://core.telegram.org/bots/inline",
+            "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 129,
+            "rejected": 5,
+            "unresolved": 260
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+          "stage": "dev",
+          "prompt": "Name a TV channel for kids",
+          "reviewedBytesSha256": "f2e1857e0e5e2bdc15c29011105d7c1a7e09a5a9b0cee09bd77084b37f01ded0",
+          "decisionLedgerSha256": "c631e670606ebbd2855d50e0d0fc532c1d1f6546d06bb47b51c90ba03592c66c",
+          "note": "One actual normalized key collision between unqualified Teletoon and France’s Télétoon+ at indices 44 and 238. Canadian TELETOON+ is a separate streaming service. 152 supported, three out of scope, 684 held pending market, historical channel, and service-format rules. Counts fit; one of eight Plankton and two of three Krillion remain unresolved.",
+          "sources": [
+            "https://mavise.obs.coe.int/advanced-search-api?service_type=0&genre=3",
+            "https://boutique.canalplus.com/experience-canal-plus/chaines/teletoon-plus/",
+            "https://www.teletoonplus.ca/",
+            "https://web.crtc.gc.ca/eng/archive/2025/2025-327.htm",
+            "https://www.abc.net.au/about/media-centre/press-releases/introducing-abc-family-and-abc-entertains/103901298"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 152,
+            "rejected": 3,
+            "unresolved": 684
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -24784,6 +24938,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a music festival.",
         "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e"
+      },
+      {
+        "file": "source/questions/v11-vetted-167-virus.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a virus.",
+        "reviewedBytesSha256": "b312609d4a41141bfce9c66cbb3647c25672904755ce6d40364daa71972f9685"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something a chat app lets you do to a message before or after it’s sent",
+        "reviewedBytesSha256": "d8df0ef6ede635dd76f539965a4343b9eba44181289d558369907795c326e59f"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a TV channel for kids",
+        "reviewedBytesSha256": "f2e1857e0e5e2bdc15c29011105d7c1a7e09a5a9b0cee09bd77084b37f01ded0"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
