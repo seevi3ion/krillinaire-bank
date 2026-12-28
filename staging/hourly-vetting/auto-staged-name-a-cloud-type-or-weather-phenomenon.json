@@ -1,7 +1,99 @@
 {
-  "prompt": "Name a cloud type or weather phenomenon.",
+  "prompt": "Name one of the ten main types of cloud (WMO cloud genera)",
   "pack": "science",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All ten cloud genera in the WMO International Cloud Atlas.",
+  "totalDistinct": 10,
+  "answers": [
+    {
+      "text": "Cumulus",
+      "aliases": [
+        "Cumulus cloud",
+        "Cu"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cirrus",
+      "aliases": [
+        "Cirrus cloud",
+        "Ci"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Stratus",
+      "aliases": [
+        "Stratus cloud",
+        "St"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cumulonimbus",
+      "aliases": [
+        "Cumulonimbus cloud",
+        "Cb"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stratocumulus",
+      "aliases": [
+        "Stratocumulus cloud",
+        "Sc"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Nimbostratus",
+      "aliases": [
+        "Nimbostratus cloud",
+        "Ns"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Altocumulus",
+      "aliases": [
+        "Altocumulus cloud",
+        "Ac"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Altostratus",
+      "aliases": [
+        "Altostratus cloud",
+        "As"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cirrostratus",
+      "aliases": [
+        "Cirrostratus cloud",
+        "Cs"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cirrocumulus",
+      "aliases": [
+        "Cirrocumulus cloud",
+        "Cc"
+      ],
+      "source": "https://cloudatlas.wmo.int/en/principles-of-cloud-classification-genera.html",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

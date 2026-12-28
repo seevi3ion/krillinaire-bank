@@ -1,13 +1,20 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T03:52:07Z",
+  "updatedAt": "2026-12-28T04:25:25Z",
   "devCount": 71,
-  "prodDay": 8,
-  "prodDateKey": "2026-12-26",
+  "prodDay": 10,
+  "prodDateKey": "2026-12-28",
   "archiveDays": [],
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T04:25:25Z",
+      "batchSize": 5,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-26T12:44:50Z",
       "batchSize": 7,
@@ -136,7 +143,7 @@
       "newUnapprovedIdeasAdded": 7
     }
   ],
-  "unapprovedIdeasCount": 226,
+  "unapprovedIdeasCount": 211,
   "stagedForVettingCount": 170,
   "packCounts": {
     "cinema": {
@@ -168,10 +175,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 1,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 0,
+      "independentlyVerifiedTotal": 1,
+      "rawPopulatedChecking": 1,
       "rawPopulatedDev": 7
     },
     "general": {
@@ -182,10 +189,10 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 1,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 4,
+      "independentlyVerifiedTotal": 1,
+      "rawPopulatedChecking": 5,
       "rawPopulatedDev": 9
     },
     "history": {
@@ -203,10 +210,10 @@
       "rawPopulatedDev": 5
     },
     "science": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 1,
+      "independentlyVerifiedTotal": 3,
+      "rawPopulatedChecking": 4,
       "rawPopulatedDev": 9
     },
     "sports": {
@@ -225,15 +232,20 @@
     }
   },
   "waveTotals": {
-    "wavesPublished": 0,
-    "independentlyVerifiedChecking": 0,
+    "wavesPublished": 1,
+    "latestWave": 1,
+    "latestBatch": 1,
+    "latestWaveVerified": 5,
+    "firstWaveTargetMin": 20,
+    "firstWaveTargetMax": 40,
+    "independentlyVerifiedChecking": 5,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 0,
+    "independentlyVerifiedTotal": 5,
     "target": 1000,
-    "rawPopulatedChecking": 27,
+    "rawPopulatedChecking": 32,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 98,
-    "zeroAnswerStaging": 143
+    "rawPopulatedTotal": 103,
+    "zeroAnswerStaging": 138
   },
   "qaSummary": {
     "baselineStatus": "completed",
@@ -251,11 +263,27 @@
     "baselineCanonicalSupported": 841,
     "baselineCanonicalContradicted": 6,
     "baselineAliasesSupported": 3,
-    "baselineIndependentlyVerifiedPopulated": 0
+    "baselineIndependentlyVerifiedPopulated": 0,
+    "latestWave": {
+      "wave": 1,
+      "batch": 1,
+      "rawCanonicalVerified": 2401,
+      "rawAliasesVerified": 3733,
+      "questionsVerified": 5,
+      "canonicalOrAliasContradictionsInPublishedBatch": 0,
+      "dedupeRemovals": 0,
+      "scopeNotesUpdated": 5,
+      "redundantIdeasReconciled": 1
+    },
+    "followupSourceAudit": {
+      "questionsFullyVerified": 0,
+      "sourceBaseline": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "note": "Auditor's later factual checks replace earlier coverage for the same rows and are not additive to baseline totals."
+    }
   },
   "activeBlockers": [
-    "Wave 1 writer drafts are awaiting independent coverage, scope, alias and rarity review.",
-    "The baseline sweep identified unresolved answer coverage and rank issues. No baseline question currently meets the full verification gate.",
-    "The baseline recorded one Critical Day 10 Prod answer-validity issue. Prod remediation is outside this publishing scope."
+    "Wave 1 remains open. Other candidates are awaiting full evidence comparison, alias or rank remediation.",
+    "NFL membership and aliases cleared, with familiarity ranking under revision. NHL candidate held after two team names were found in its player list.",
+    "The baseline audit recorded a Critical Day 10 Prod answer-validity issue and outstanding legacy factual coverage. Prod and Dev payload remediation remain outside this publishing scope."
   ]
 }

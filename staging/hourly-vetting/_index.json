@@ -51,6 +51,23 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "approved-town-or-city-in-japan-5416.json",
+    "prompt": "Name a municipality in Japan designated as a city or town.",
+    "pack": "geography",
+    "totalDistinct": 1535,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 214,
+      "schooler": 458,
+      "rare": 518,
+      "deepcut": 335,
+      "krillion": 3
+    },
+    "scope": "Name a municipality in Japan designated as a city or town.",
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-23-06.json",
     "prompt": "Name a word for someone in a particular age group (like toddler)",
     "pack": "words",
@@ -255,6 +272,23 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "approved-primate-species-9956.json",
+    "prompt": "Name a living primate species.",
+    "pack": "science",
+    "totalDistinct": 510,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 70,
+      "schooler": 151,
+      "rare": 171,
+      "deepcut": 110,
+      "krillion": 3
+    },
+    "scope": "Name a living primate species.",
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "user-sub-band-formed-before-2000.json",
     "prompt": "Name a band that formed before 2000",
     "pack": "music",
@@ -269,6 +303,22 @@
     },
     "scope": "Musical bands and groups formed in 1999 or earlier",
     "flare": "submitted by elirobmce14"
+  },
+  {
+    "file": "auto-staged-name-a-pokemon-ability.json",
+    "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
+    "pack": "gaming",
+    "totalDistinct": 306,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 42,
+      "schooler": 89,
+      "rare": 101,
+      "deepcut": 66,
+      "krillion": 3
+    },
+    "scope": "All distinct English names of officially used Abilities across the main-series games through Pokémon Scarlet and Violet v3.0.0, including The Indigo Disk and the Mochi Mayhem epilogue. Identity follows the displayed Ability name. As One and Embody Aspect each accept their official form variants under one answer.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "user-sub-famous-female-chef.json",
@@ -436,6 +486,23 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "approved-wild-cat-species-1234.json",
+    "prompt": "Name a living wild cat species on the IUCN Cat Specialist Group’s 40-species checklist.",
+    "pack": "science",
+    "totalDistinct": 40,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 5,
+      "schooler": 11,
+      "rare": 12,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "All 40 living wild felid species on the IUCN SSC Cat Specialist Group checklist.",
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-16-02.json",
     "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
     "pack": "geography",
@@ -451,6 +518,22 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
+    "prompt": "Name one of the ten main types of cloud (WMO cloud genera)",
+    "pack": "science",
+    "totalDistinct": 10,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 1,
+      "schooler": 2,
+      "rare": 3,
+      "deepcut": 2,
+      "krillion": 1
+    },
+    "scope": "All ten cloud genera in the WMO International Cloud Atlas.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "approved-electronic-music-artist-or-dj-0836.json",
@@ -543,21 +626,6 @@
     "flare": "approved idea"
   },
   {
-    "file": "approved-primate-species-9956.json",
-    "prompt": "Name a primate species.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
     "file": "approved-square-or-plaza-5795.json",
     "prompt": "Name a square or plaza.",
     "pack": "geography",
@@ -605,21 +673,6 @@
   {
     "file": "approved-town-or-city-in-india-9323.json",
     "prompt": "Name a town or city in India.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-town-or-city-in-japan-5416.json",
-    "prompt": "Name a town or city in Japan.",
     "pack": "geography",
     "totalDistinct": 0,
     "tierCounts": {
@@ -691,21 +744,6 @@
       "krillion": 0
     },
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "approved-wild-cat-species-1234.json",
-    "prompt": "Name a wild cat species.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
   },
   {
     "file": "approved-zoo-or-aquarium-7077.json",
@@ -796,20 +834,6 @@
     "file": "auto-staged-name-a-cathedral-or-basilica.json",
     "prompt": "Name a cathedral or basilica.",
     "pack": "history",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
-    "prompt": "Name a cloud type or weather phenomenon.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1020,20 +1044,6 @@
     "file": "auto-staged-name-a-playstation-4-game.json",
     "prompt": "Name a PlayStation 4 game.",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-pokemon-ability.json",
-    "prompt": "Name a Pokemon ability.",
-    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

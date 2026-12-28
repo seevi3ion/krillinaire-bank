@@ -1,5 +1,181 @@
 [
   {
+    "timestamp": "2026-12-28T04:25:25Z",
+    "processed": 5,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name one of the ten main types of cloud (WMO cloud genera)",
+        "pack": "science",
+        "before": 0,
+        "after": 10,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
+        "previousPrompt": "Name a cloud type or weather phenomenon.",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "1922ee2ef03ac803134b43d7d212146bf2b3ab5dc8c054f0cac57c617c58419f",
+          "payloadFingerprint": "645f66213c094169afb7b04cd05413105648243248b0ec6e0d31a7809bd06193",
+          "canonicalVerified": 10,
+          "aliasesVerified": 20,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 1,
+            "schooler": 2,
+            "rare": 3,
+            "deepcut": 2,
+            "krillion": 1
+          },
+          "verification": "Exact WMO comparison for ten genera and official abbreviations, plus unambiguous genus-plus-cloud variants. Introductory Met Office prominence supports Cumulus as sole plankton.",
+          "sources": [
+            "https://cloudatlas.wmo.int/en/clouds-genera.html",
+            "https://cloudatlas.wmo.int/en/abbr-and-symbols-of-clouds-table-genera-species.html",
+            "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/what-are-clouds"
+          ]
+        }
+      },
+      {
+        "prompt": "Name a living wild cat species on the IUCN Cat Specialist Group’s 40-species checklist.",
+        "pack": "science",
+        "before": 0,
+        "after": 40,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-wild-cat-species-1234.json",
+        "previousPrompt": "Name a wild cat species.",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "3a60e8ad2b1ee2ba540ce0f5b99432cd3c9ac996c176beb58a02ce69068286d7",
+          "payloadFingerprint": "802d93922b328e0360e78f2d7b5e614667f7389790dbf38329a086729256f3ef",
+          "canonicalVerified": 40,
+          "aliasesVerified": 71,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 5,
+            "schooler": 11,
+            "rare": 12,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "All 40 IUCN CatSG portrait identities matched. All 71 aliases checked across portraits and cited secondary references, including two exact alias omissions resolved before intake. Three familiar species lead and the geographically restricted bay cat is krillion. Checklist boundary is explicit.",
+          "sources": [
+            "https://www.catsg.org/cats/livingspecies",
+            "https://www.catsg.org/classification",
+            "https://www.avespress.com/uploads/downloads/263/file/ZB_7_1_PDFA.pdf#page=55"
+          ]
+        }
+      },
+      {
+        "prompt": "Name a living primate species.",
+        "pack": "science",
+        "before": 0,
+        "after": 510,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-primate-species-9956.json",
+        "previousPrompt": "Name a primate species.",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "4a9b51c7badfe61d8cb88a7309411f0c564a877ad6ffb4baffeb28aeb8c0b1df",
+          "payloadFingerprint": "7f53baf25e70b92ddd2622c2b12218d5e10034b486009dfd0f8cfc79a09afb30",
+          "canonicalVerified": 510,
+          "aliasesVerified": 531,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 70,
+            "schooler": 151,
+            "rare": 171,
+            "deepcut": 110,
+            "krillion": 3
+          },
+          "verification": "Exact equality against 510 living ASM MDD v2.5 primate IDs using publisher-checksummed CSV. 510 canonical names and 523 aliases matched the table directly; eight aliases confirmed against supplemental sources or direct plural forms. Five recognizable species supported by editorial familiarity and actual English Wikimedia readership proxies.",
+          "sources": [
+            "https://zenodo.org/records/21654811",
+            "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-japanese-macaque/",
+            "https://www.fws.gov/species/mantled-howler-alouatta-palliata",
+            "https://ponderosa-zoo.co.uk/common-marmoset/",
+            "https://meshb.nlm.nih.gov/record/ui?ui=D008252"
+          ]
+        }
+      },
+      {
+        "prompt": "Name a municipality in Japan designated as a city or town.",
+        "pack": "geography",
+        "before": 0,
+        "after": 1535,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-town-or-city-in-japan-5416.json",
+        "previousPrompt": "Name a town or city in Japan.",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "8c8c89b38e43ac731eddb1e8dc6979cf8a208078162ca2142010a4721d782340",
+          "payloadFingerprint": "bd17258b275e2d91b712261ab75189ac4cc3f2e57dada1568de5edb40684c8be",
+          "canonicalVerified": 1535,
+          "aliasesVerified": 3104,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 214,
+            "schooler": 458,
+            "rare": 518,
+            "deepcut": 335,
+            "krillion": 3
+          },
+          "verification": "Independent MIC workbook comparison matched 792 cities and 743 towns exactly. All English names and 3,104 aliases checked against native spelling and reading, public city/town registers, nine qualified individual articles and the official Yusuhara variant. Tokyo Metropolis and special wards are distinct administrative classes and excluded in the revised prompt. Seven recognizable cities lead, supported by Wikimedia readership and population proxies.",
+          "sources": [
+            "https://www.soumu.go.jp/main_content/000925835.xlsx",
+            "https://www.e-stat.go.jp/municipalities/number-of-municipalities",
+            "https://en.wikipedia.org/wiki/List_of_cities_in_Japan",
+            "https://en.wikipedia.org/wiki/List_of_towns_in_Japan",
+            "https://geoshape.ex.nii.ac.jp/ka/resource/39405.html",
+            "https://www.english.metro.tokyo.lg.jp/w/000-101-008006"
+          ]
+        }
+      },
+      {
+        "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 306,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-pokemon-ability.json",
+        "previousPrompt": "Name a Pokemon ability.",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "f8eee2e374c73a7511ca97d5924029460c726c36148c82e86f021d0ae7cd5ff2",
+          "payloadFingerprint": "2f660e59c1b5a671f18f543d871e554f4fb92cc89d644ce0f1504be771f2be00",
+          "canonicalVerified": 306,
+          "aliasesVerified": 7,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 42,
+            "schooler": 89,
+            "rare": 101,
+            "deepcut": 66,
+            "krillion": 3
+          },
+          "verification": "Exact English Ability identity set through Scarlet/Violet DLC matched PokéAPI IDs 1–307 and Pokémon Database: 306 distinct displayed names. All seven aliases supported. Corrected current display name Lightning Rod and retained the documented historical Lightningrod spelling. Starter, commonly possessed and competitive Abilities support the familiarity head.",
+          "sources": [
+            "https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/ability_names.csv",
+            "https://pokemondb.net/ability",
+            "https://bulbapedia.bulbagarden.net/wiki/Generation_IX",
+            "https://bulbapedia.bulbagarden.net/wiki/Lightning_Rod_(Ability)",
+            "https://bulbapedia.bulbagarden.net/wiki/As_One_(Ability)",
+            "https://bulbapedia.bulbagarden.net/wiki/Embody_Aspect_(Ability)"
+          ]
+        },
+        "previousPack": "cinema"
+      }
+    ],
+    "wave": 1,
+    "batch": 1,
+    "independentlyVerified": 5,
+    "dedupeRemovals": 0,
+    "rawPopulatedChecking": 32,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": [
+      "Name a Pokémon ability."
+    ]
+  },
+  {
     "timestamp": "2026-12-28T03:52:07Z",
     "processed": 1,
     "autoPushedDev": 0,

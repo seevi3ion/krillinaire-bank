@@ -1,7 +1,514 @@
 {
   "pack": "science",
-  "prompt": "Name a wild cat species.",
+  "prompt": "Name a living wild cat species on the IUCN Cat Specialist Group’s 40-species checklist.",
   "proposedAt": "2026-12-07T00:32:19+02:00",
   "flare": "approved idea",
-  "answers": []
+  "scope": "All 40 living wild felid species on the IUCN SSC Cat Specialist Group checklist.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 40,
+  "source": "https://www.catsg.org/cats/livingspecies",
+  "answers": [
+    {
+      "text": "Tiger",
+      "aliases": [
+        "Panthera tigris"
+      ],
+      "source": "https://www.catsg.org/living-species-tiger",
+      "tier": "plankton",
+      "aliasSources": {
+        "Panthera tigris": "https://www.catsg.org/living-species-tiger"
+      }
+    },
+    {
+      "text": "Lion",
+      "aliases": [
+        "Panthera leo"
+      ],
+      "source": "https://www.catsg.org/living-species-lions",
+      "tier": "plankton",
+      "aliasSources": {
+        "Panthera leo": "https://www.catsg.org/living-species-lions"
+      }
+    },
+    {
+      "text": "Cheetah",
+      "aliases": [
+        "Acinonyx jubatus"
+      ],
+      "source": "https://www.catsg.org/living-species-cheetah",
+      "tier": "plankton",
+      "aliasSources": {
+        "Acinonyx jubatus": "https://www.catsg.org/living-species-cheetah"
+      }
+    },
+    {
+      "text": "Leopard",
+      "aliases": [
+        "Panthera pardus"
+      ],
+      "source": "https://www.catsg.org/living-species-leopard",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Panthera pardus": "https://www.catsg.org/living-species-leopard"
+      }
+    },
+    {
+      "text": "Jaguar",
+      "aliases": [
+        "Panthera onca"
+      ],
+      "source": "https://www.catsg.org/living-species-jaguar",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Panthera onca": "https://www.catsg.org/living-species-jaguar"
+      }
+    },
+    {
+      "text": "Cougar",
+      "aliases": [
+        "Puma concolor",
+        "Mountain lion",
+        "Puma",
+        "Catamount"
+      ],
+      "source": "https://www.catsg.org/living-species-puma",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Puma concolor": "https://www.catsg.org/living-species-puma",
+        "Mountain lion": "https://www.nps.gov/brca/learn/nature/mountainlion.htm",
+        "Puma": "https://www.nps.gov/brca/learn/nature/mountainlion.htm",
+        "Catamount": "https://www.nps.gov/brca/learn/nature/mountainlion.htm"
+      }
+    },
+    {
+      "text": "Snow leopard",
+      "aliases": [
+        "Panthera uncia",
+        "Uncia uncia",
+        "Ounce"
+      ],
+      "source": "https://www.catsg.org/living-species-snowleopard",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Panthera uncia": "https://www.catsg.org/living-species-snowleopard",
+        "Uncia uncia": "https://www.ahdictionary.com/word/search.html?id=S5562900",
+        "Ounce": "https://tiergarten.nuernberg.de/en/discover/tiere-a-z/tier/snow-leopard"
+      }
+    },
+    {
+      "text": "Bobcat",
+      "aliases": [
+        "Lynx rufus",
+        "Red lynx"
+      ],
+      "source": "https://www.catsg.org/living-species-bobcat",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Lynx rufus": "https://www.catsg.org/living-species-bobcat",
+        "Red lynx": "https://home.nps.gov/jeca/learn/nature/bobcat-lynx-rufus.htm"
+      }
+    },
+    {
+      "text": "Ocelot",
+      "aliases": [
+        "Leopardus pardalis"
+      ],
+      "source": "https://www.catsg.org/living-species-ocelot",
+      "tier": "schooler",
+      "aliasSources": {
+        "Leopardus pardalis": "https://www.catsg.org/living-species-ocelot"
+      }
+    },
+    {
+      "text": "Eurasian lynx",
+      "aliases": [
+        "Lynx lynx"
+      ],
+      "source": "https://www.catsg.org/living-species-eurasianlynx",
+      "tier": "schooler",
+      "aliasSources": {
+        "Lynx lynx": "https://www.catsg.org/living-species-eurasianlynx"
+      }
+    },
+    {
+      "text": "Canada lynx",
+      "aliases": [
+        "Lynx canadensis",
+        "Canadian lynx"
+      ],
+      "source": "https://www.catsg.org/living-species-canadalynx",
+      "tier": "schooler",
+      "aliasSources": {
+        "Lynx canadensis": "https://www.catsg.org/living-species-canadalynx",
+        "Canadian lynx": "https://research.fs.usda.gov/feis/species-reviews/lyca"
+      }
+    },
+    {
+      "text": "Serval",
+      "aliases": [
+        "Leptailurus serval"
+      ],
+      "source": "https://www.catsg.org/living-species-serval",
+      "tier": "schooler",
+      "aliasSources": {
+        "Leptailurus serval": "https://www.catsg.org/living-species-serval"
+      }
+    },
+    {
+      "text": "Caracal",
+      "aliases": [
+        "Caracal caracal"
+      ],
+      "source": "https://www.catsg.org/living-species-caracal",
+      "tier": "schooler",
+      "aliasSources": {
+        "Caracal caracal": "https://www.catsg.org/living-species-caracal"
+      }
+    },
+    {
+      "text": "Iberian lynx",
+      "aliases": [
+        "Lynx pardinus",
+        "Spanish lynx"
+      ],
+      "source": "https://www.catsg.org/living-species-iberianlynx",
+      "tier": "schooler",
+      "aliasSources": {
+        "Lynx pardinus": "https://www.catsg.org/living-species-iberianlynx",
+        "Spanish lynx": "https://ecos.fws.gov/docs/recovery_plan/20241122_Final_RP_Canada_Lynx_v9_AMMsigned.pdf#page=8"
+      }
+    },
+    {
+      "text": "Pallas's cat",
+      "aliases": [
+        "Otocolobus manul",
+        "Manul"
+      ],
+      "source": "https://www.catsg.org/living-species-pallasscat",
+      "tier": "schooler",
+      "aliasSources": {
+        "Otocolobus manul": "https://www.catsg.org/living-species-pallasscat",
+        "Manul": "https://www.rzss.org.uk/pallass-cat"
+      }
+    },
+    {
+      "text": "Clouded leopard",
+      "aliases": [
+        "Neofelis nebulosa",
+        "Mainland clouded leopard"
+      ],
+      "source": "https://www.catsg.org/living-species-cloudedleopard",
+      "tier": "schooler",
+      "aliasSources": {
+        "Neofelis nebulosa": "https://www.catsg.org/living-species-cloudedleopard",
+        "Mainland clouded leopard": "https://www.catsg.org/living-species-cloudedleopard"
+      }
+    },
+    {
+      "text": "Sand cat",
+      "aliases": [
+        "Felis margarita",
+        "Sand dune cat"
+      ],
+      "source": "https://www.catsg.org/living-species-sandcat",
+      "tier": "schooler",
+      "aliasSources": {
+        "Felis margarita": "https://www.catsg.org/living-species-sandcat",
+        "Sand dune cat": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149465/"
+      }
+    },
+    {
+      "text": "Black-footed cat",
+      "aliases": [
+        "Felis nigripes",
+        "Small-spotted cat"
+      ],
+      "source": "https://www.catsg.org/living-species-blackfootedcat",
+      "tier": "schooler",
+      "aliasSources": {
+        "Felis nigripes": "https://www.catsg.org/living-species-blackfootedcat",
+        "Small-spotted cat": "https://en.wikipedia.org/wiki/Black-footed_cat"
+      }
+    },
+    {
+      "text": "European wildcat",
+      "aliases": [
+        "Felis silvestris"
+      ],
+      "source": "https://www.catsg.org/living-species-europeanwildcat",
+      "tier": "schooler",
+      "aliasSources": {
+        "Felis silvestris": "https://www.catsg.org/living-species-europeanwildcat"
+      }
+    },
+    {
+      "text": "African wildcat",
+      "aliases": [
+        "Felis lybica",
+        "Afro-Asiatic wildcat"
+      ],
+      "source": "https://www.catsg.org/living-species-africanwildcat",
+      "tier": "rare",
+      "aliasSources": {
+        "Felis lybica": "https://www.catsg.org/living-species-africanwildcat",
+        "Afro-Asiatic wildcat": "https://www.catsg.org/living-species-africanwildcat"
+      }
+    },
+    {
+      "text": "Fishing cat",
+      "aliases": [
+        "Prionailurus viverrinus"
+      ],
+      "source": "https://www.catsg.org/living-species-fishingcat",
+      "tier": "rare",
+      "aliasSources": {
+        "Prionailurus viverrinus": "https://www.catsg.org/living-species-fishingcat"
+      }
+    },
+    {
+      "text": "Leopard cat",
+      "aliases": [
+        "Prionailurus bengalensis",
+        "Mainland leopard cat"
+      ],
+      "source": "https://www.catsg.org/living-species-leopardcat",
+      "tier": "rare",
+      "aliasSources": {
+        "Prionailurus bengalensis": "https://www.catsg.org/living-species-leopardcat",
+        "Mainland leopard cat": "https://www.catsg.org/living-species-leopardcat"
+      }
+    },
+    {
+      "text": "Jaguarundi",
+      "aliases": [
+        "Herpailurus yagouaroundi",
+        "Puma yagouaroundi",
+        "Eyra"
+      ],
+      "source": "https://www.catsg.org/living-species-jaguarundi",
+      "tier": "rare",
+      "aliasSources": {
+        "Herpailurus yagouaroundi": "https://www.catsg.org/living-species-jaguarundi",
+        "Puma yagouaroundi": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1608482",
+        "Eyra": "https://en.wikipedia.org/wiki/Jaguarundi#Etymology"
+      }
+    },
+    {
+      "text": "Jungle cat",
+      "aliases": [
+        "Felis chaus",
+        "Reed cat",
+        "Swamp cat"
+      ],
+      "source": "https://www.catsg.org/living-species-junglecat",
+      "tier": "rare",
+      "aliasSources": {
+        "Felis chaus": "https://www.catsg.org/living-species-junglecat",
+        "Reed cat": "https://www.catsg.org/_files/ugd/7a07e2_b51d5a2bc65547d5be0aaf8f8c27b5f4.pdf#page=2",
+        "Swamp cat": "https://www.catsg.org/_files/ugd/7a07e2_b51d5a2bc65547d5be0aaf8f8c27b5f4.pdf#page=2"
+      }
+    },
+    {
+      "text": "Margay",
+      "aliases": [
+        "Leopardus wiedii"
+      ],
+      "source": "https://www.catsg.org/living-species-margay",
+      "tier": "rare",
+      "aliasSources": {
+        "Leopardus wiedii": "https://www.catsg.org/living-species-margay"
+      }
+    },
+    {
+      "text": "Andean mountain cat",
+      "aliases": [
+        "Leopardus jacobita",
+        "Andean cat"
+      ],
+      "source": "https://www.catsg.org/living-species-andeanmountaincat",
+      "tier": "rare",
+      "aliasSources": {
+        "Leopardus jacobita": "https://www.catsg.org/living-species-andeanmountaincat",
+        "Andean cat": "https://www.catsg.org/living-species-andeanmountaincat"
+      }
+    },
+    {
+      "text": "Sunda clouded leopard",
+      "aliases": [
+        "Neofelis diardi",
+        "Diard's clouded leopard"
+      ],
+      "source": "https://www.catsg.org/living-species-sundacloudedleopard",
+      "tier": "rare",
+      "aliasSources": {
+        "Neofelis diardi": "https://www.catsg.org/living-species-sundacloudedleopard",
+        "Diard's clouded leopard": "https://academic.oup.com/jmammal/article-abstract/89/6/1435/910049"
+      }
+    },
+    {
+      "text": "Rusty-spotted cat",
+      "aliases": [
+        "Prionailurus rubiginosus"
+      ],
+      "source": "https://www.catsg.org/living-species-rustyspottedcat",
+      "tier": "rare",
+      "aliasSources": {
+        "Prionailurus rubiginosus": "https://www.catsg.org/living-species-rustyspottedcat"
+      }
+    },
+    {
+      "text": "Asian golden cat",
+      "aliases": [
+        "Catopuma temminckii",
+        "Temminck's cat",
+        "Asiatic golden cat"
+      ],
+      "source": "https://www.catsg.org/living-species-asiangoldencat",
+      "tier": "rare",
+      "aliasSources": {
+        "Catopuma temminckii": "https://www.catsg.org/living-species-asiangoldencat",
+        "Temminck's cat": "https://eazawebsite-prod.s3.nl-ams.scw.cloud/uploads/2018_Asiatic_golden_cat_Best_Practice_Guidelines_Approved_dab78cbf44.pdf#page=7",
+        "Asiatic golden cat": "https://eazawebsite-prod.s3.nl-ams.scw.cloud/uploads/2018_Asiatic_golden_cat_Best_Practice_Guidelines_Approved_dab78cbf44.pdf#page=7"
+      }
+    },
+    {
+      "text": "Geoffroy's cat",
+      "aliases": [
+        "Leopardus geoffroyi"
+      ],
+      "source": "https://www.catsg.org/living-species-geoffroyscat",
+      "tier": "rare",
+      "aliasSources": {
+        "Leopardus geoffroyi": "https://www.catsg.org/living-species-geoffroyscat"
+      }
+    },
+    {
+      "text": "Chinese mountain cat",
+      "aliases": [
+        "Felis bieti",
+        "Chinese desert cat",
+        "Chinese steppe cat"
+      ],
+      "source": "https://www.catsg.org/living-species-chinesemountaincat",
+      "tier": "rare",
+      "aliasSources": {
+        "Felis bieti": "https://www.catsg.org/living-species-chinesemountaincat",
+        "Chinese desert cat": "https://www.catsg.org/living-species-chinesemountaincat",
+        "Chinese steppe cat": "https://en.wikipedia.org/wiki/Chinese_mountain_cat"
+      }
+    },
+    {
+      "text": "Pampas cat",
+      "aliases": [
+        "Leopardus colocola",
+        "Colocolo"
+      ],
+      "source": "https://www.catsg.org/living-species-pampascat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Leopardus colocola": "https://www.catsg.org/living-species-pampascat",
+        "Colocolo": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=1229764&source=to_print"
+      }
+    },
+    {
+      "text": "African golden cat",
+      "aliases": [
+        "Caracal aurata",
+        "Profelis aurata"
+      ],
+      "source": "https://www.catsg.org/living-species-africangoldencat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Caracal aurata": "https://www.catsg.org/living-species-africangoldencat",
+        "Profelis aurata": "https://cites.application.developpement-durable.gouv.fr/viewtaxon.do?id=4209"
+      }
+    },
+    {
+      "text": "Northern tiger cat",
+      "aliases": [
+        "Leopardus tigrinus",
+        "Northern oncilla"
+      ],
+      "source": "https://www.catsg.org/living-species-northerntigercat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Leopardus tigrinus": "https://www.catsg.org/living-species-northerntigercat",
+        "Northern oncilla": "https://www.avespress.com/uploads/downloads/263/file/ZB_7_1_PDFA.pdf#page=55"
+      }
+    },
+    {
+      "text": "Kodkod",
+      "aliases": [
+        "Leopardus guigna",
+        "Guiña"
+      ],
+      "source": "https://www.catsg.org/living-species-kodkod",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Leopardus guigna": "https://www.catsg.org/living-species-kodkod",
+        "Guiña": "https://www.catsg.org/living-species-kodkod"
+      }
+    },
+    {
+      "text": "Flat-headed cat",
+      "aliases": [
+        "Prionailurus planiceps"
+      ],
+      "source": "https://www.catsg.org/living-species-flatheadedcat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Prionailurus planiceps": "https://www.catsg.org/living-species-flatheadedcat"
+      }
+    },
+    {
+      "text": "Marbled cat",
+      "aliases": [
+        "Pardofelis marmorata"
+      ],
+      "source": "https://www.catsg.org/living-species-marbledcat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Pardofelis marmorata": "https://www.catsg.org/living-species-marbledcat"
+      }
+    },
+    {
+      "text": "Southern tiger cat",
+      "aliases": [
+        "Leopardus guttulus",
+        "Southern oncilla"
+      ],
+      "source": "https://www.catsg.org/living-species-southerntigercat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Leopardus guttulus": "https://www.catsg.org/living-species-southerntigercat",
+        "Southern oncilla": "https://www.avespress.com/uploads/downloads/263/file/ZB_7_1_PDFA.pdf#page=55"
+      }
+    },
+    {
+      "text": "Sunda leopard cat",
+      "aliases": [
+        "Prionailurus javanensis"
+      ],
+      "source": "https://www.catsg.org/living-species-sundaleopardcat",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Prionailurus javanensis": "https://www.catsg.org/living-species-sundaleopardcat"
+      }
+    },
+    {
+      "text": "Bornean bay cat",
+      "aliases": [
+        "Catopuma badia",
+        "Bay cat",
+        "Borneo bay cat"
+      ],
+      "source": "https://www.catsg.org/living-species-baycat",
+      "tier": "krillion",
+      "aliasSources": {
+        "Catopuma badia": "https://www.catsg.org/living-species-baycat",
+        "Bay cat": "https://www.esabii.biodic.go.jp/database/mammal/carnivora/pardofelis_badia.html",
+        "Borneo bay cat": "https://www.esabii.biodic.go.jp/database/mammal/carnivora/pardofelis_badia.html"
+      }
+    }
+  ]
 }
