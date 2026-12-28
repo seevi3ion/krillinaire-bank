@@ -1,5 +1,561 @@
 [
   {
+    "timestamp": "2026-12-28T12:55:30Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 5,
+    "items": [
+      {
+        "prompt": "Name a film first released from 1990 through 1999 that was selected for the U.S. National Film Registry by the December 2026 announcement. Select the right film if a title is shared.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 67,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "d0f85e8f7f412504fe80ec75701c3a3b21888cc441580e163789c194e312c98c",
+          "reviewedGitBytesSha256": "d0f85e8f7f412504fe80ec75701c3a3b21888cc441580e163789c194e312c98c",
+          "payloadFingerprint": "510760d4fc2ec9f60d3950e1822c4955c095973c2ab538a5d75e3353c72f4465",
+          "canonicalVerified": 67,
+          "aliasesVerified": 7,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 9,
+            "schooler": 19,
+            "rare": 22,
+            "deepcut": 14,
+            "krillion": 1
+          },
+          "verification": "Independent National Film Registry 950-row comparator verified 67 first released in 1990-1999, including 35 through 2017 and 32 later. Evidence 94ecdf21ba21a8b4fabe7d3fbe90cc85e1fdab9d16f366175e4316a5c2264d5d. All 74 exact, 73 first choices, 272 author and 201 independent probes passed. Authorized canonical remake. Duplicate auto-staged-name-a-1990s-movie.json remains its 0-answer baseline.",
+          "sources": [
+            "https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/",
+            "https://www.loc.gov/item/93514314/",
+            "https://iffr.com/en/iffr/2001/films/the-ground"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a movie released in the 1990s."
+      },
+      {
+        "prompt": "Name a song that won the Grammy for Song of the Year from 1959 through 2026. For shared titles, choose the correct artist’s song.",
+        "pack": "music",
+        "before": 0,
+        "after": 69,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-grammy-winning-song.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "ff48e9cb852f739447328b9ec662d190b165724b882c6395ab07c23e9271c887",
+          "reviewedGitBytesSha256": "ff48e9cb852f739447328b9ec662d190b165724b882c6395ab07c23e9271c887",
+          "payloadFingerprint": "42e3d3651a48551783807bb2d382c42c53d065db344f7596d5a5a76267b7da54",
+          "canonicalVerified": 69,
+          "aliasesVerified": 21,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 9,
+            "schooler": 20,
+            "rare": 22,
+            "deepcut": 15,
+            "krillion": 1
+          },
+          "verification": "Exact independent source and text-title review; 69 winning compositions over 68 Academy years, 21 documented alias labels. Proof ea1e2d7f68ad3cc83eb153f3f4045363f0fe8fe39891b0530faa86a91ad3bcd3 and matcher 450ab8cbece84a9a7fb8a0c427e572cbd7dd5dbc6de20f76e15ea37af3311a5a. 90 saved exact keys, all 69 official title routes, 397 negatives and 1,030 independent comparisons. The distinct Dixon title misses and the Streisand song remains an explicit correct selection.",
+          "sources": [
+            "https://www.grammy.com/awards/categories/song-of-the-year/",
+            "https://www.grammy.com/awards/20th-annual-grammy-awards/",
+            "https://www.grammy.com/awards/categories/song-of-the-year/1975/",
+            "https://www.grammy.com/songs/somewhere-out-there-from-an-american-tail/"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a Grammy-winning song.",
+          "pack": "music",
+          "proposedAt": "2026-12-07T00:32:19+02:00"
+        },
+        "previousPrompt": "Name a Grammy-winning song."
+      },
+      {
+        "prompt": "Name a partnership card game from Pagat’s main four-player index (December 2026) playable by two teams of two with one full French-suited 52-card deck and no jokers. Choose the matching suggestion if needed.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 66,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "9e0f416f76a50e17722201459f5250fb61b63ff3f8ed8edcd0d4bb6b11c91cee",
+          "reviewedGitBytesSha256": "9e0f416f76a50e17722201459f5250fb61b63ff3f8ed8edcd0d4bb6b11c91cee",
+          "payloadFingerprint": "c4582e705dee8bfaa90aa07aaa2f0ac065e3468894e58076d1398a78c0081f08",
+          "canonicalVerified": 66,
+          "aliasesVerified": 47,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 19,
+            "rare": 22,
+            "deepcut": 13,
+            "krillion": 2
+          },
+          "verification": "Official chosen standard-deck canonical draft. Pagat scope 76 leads, four documented exclusions, 72 eligible index listings, 66 same-game scoring identities, 47 supported aliases. Evidence a7e3ce14fb180eb184441e9fb0250ce8a6b16d927f61fb7fff23b855e11d2c95 and matcher delta 211286b42c7cbac1dd61f9844c59354faed0bfe71a76fdc6f3f0b64484c7aedb. All 113 exact keys, 72 official routes and 36 additional positives passed, 950 exclusions retained. All tested 54-card/two-joker forms miss. Broad card-game duplicate is still exact empty on d03ba2c.",
+          "sources": [
+            "https://www.pagat.com/number/4_players.html",
+            "https://www.pagat.com/auctionwhist/bidwhist.html#52",
+            "https://www.pagat.com/allfours/allfours.html",
+            "https://www.pagat.com/auctionwhist/bridge.html"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a game you can play with a standard deck of cards"
+      },
+      {
+        "prompt": "Name a coffee shop chain.",
+        "pack": "brands",
+        "before": 0,
+        "after": 102,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-coffee-shop-chain.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "528be5307d066c1a2d12df63294c5ef43e30775b18b37da78e45000a86881931",
+          "reviewedGitBytesSha256": "528be5307d066c1a2d12df63294c5ef43e30775b18b37da78e45000a86881931",
+          "payloadFingerprint": "e939ff5ea71c2b7fc3cd82b41b20202c8242b5dabb564e2a5d83cf78ba35cc2a",
+          "canonicalVerified": 102,
+          "aliasesVerified": 10,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 14,
+            "schooler": 31,
+            "rare": 35,
+            "deepcut": 19,
+            "krillion": 1
+          },
+          "verification": "Independent exact proof 3f2182c799e93cd5f887e1d33aebe353982359f54443d80c7d90d4b1ccfd4ddc and ledger deb69f48092d2f56b4292cccd9f03e24c73250dc1a774bf0fa039427799e34cf. Verified 102 storefront identities and 10 aliases across 106 URLs. 112 exact keys, 105 predecessor routes, 52 ordinary routes, 164 exclusions, 137 drinks, 25 focused positives and 39 real near controls check. No current separate second McCafé location established. Joe, Fore and nearby brands keep distinct scoring. Original Idea date retained in metadata.",
+          "sources": [
+            "https://joecoffeecompany.com/pages/our-story",
+            "https://waynescoffee.se/om-oss",
+            "https://seattlesbest.com.ph/google-maps/",
+            "https://www.hollys.co.kr/store/korea/korStore.do",
+            "https://www.wearemanner.com/",
+            "https://www.coffeebeanery.com/pages/store-locator"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a coffee shop chain.",
+          "pack": "food-brands",
+          "proposedAt": "2026-12-07T00:32:19+02:00"
+        },
+        "previousPack": "food-brands"
+      },
+      {
+        "prompt": "Name an archaeological site on Mexico’s Yucatán Peninsula listed in the Ministry of Culture’s December 28, 2026 directory. Choose the full site if prompted.",
+        "pack": "history",
+        "before": 0,
+        "after": 54,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-archaeological-site.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "5594ffaf91f2453bf6546726388443e24f5457d08189fc3b47cae937f67a9619",
+          "reviewedGitBytesSha256": "5594ffaf91f2453bf6546726388443e24f5457d08189fc3b47cae937f67a9619",
+          "payloadFingerprint": "72c7d617f9e68d8bcc3f5bd74b22dc508245f6880d109f61814e1dc755a85a4d",
+          "canonicalVerified": 54,
+          "aliasesVerified": 20,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 16,
+            "rare": 17,
+            "deepcut": 11,
+            "krillion": 1
+          },
+          "verification": "Independent exact 195 registry row CSV/JSON match, 53 regional records and 54 named physical sites after the documented Tulum/Tankah split. Registry digest 33f0898e9c071f7598fb463500291427bce06919faecae33db1f60dd9e952636. All 54/20 fact-supported for the pinned snapshot, 74 exact scoring keys, 128 ordinary choices and 19 legitimate disambiguations. 994 directory exclusions, 130 targeted and 31 additional probes returned no direct false credit.",
+          "sources": [
+            "https://sic.cultura.gob.mx/datos.php?table=zona_arqueologica",
+            "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=96",
+            "https://datos.inah.gob.mx/taxonomy/term/62067",
+            "https://lugares.inah.gob.mx/en/node/4399"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "ideaOrigin": {
+          "prompt": "Name an archaeological site.",
+          "pack": "history",
+          "proposedAt": "2026-12-13T06:01:28+02:00"
+        },
+        "previousPrompt": "Name an archaeological site."
+      },
+      {
+        "prompt": "Name a UN member state whose listed English name starts and ends with a vowel.",
+        "pack": "geography",
+        "before": 19,
+        "after": 20,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "949836325cb2f13fd553790b9fa6e9b532f17a60d0d7032ff4869a01b23def82",
+          "reviewedGitBytesSha256": "949836325cb2f13fd553790b9fa6e9b532f17a60d0d7032ff4869a01b23def82",
+          "payloadFingerprint": "7358fc39120113ea548dbb25586771fd3ea2815f2907023484d2d3a33e0ef697",
+          "canonicalVerified": 20,
+          "aliasesVerified": 0,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 6,
+            "deepcut": 3,
+            "krillion": 1
+          },
+          "verification": "Independent join of 193 official UN English headings with 20 eligible names and M49 alpha-3 disambiguators. Proof 44fc92359513b321f56e70c41772272fc38b5d993fa3b41c070c63809830501e and replay 96b718a725e7d6e0879d666361481b9432b21c5f48f6a628d6ff6a360c5b2445. Correct owner for 20 exact and 20 ordinary selection forms. 386 author negative and 228 code-bound excluded cases produced no wrong direct credit. Complete roster of 20 remains Checking only under the 21 technical minimum.",
+          "sources": [
+            "https://www.un.org/en/about-us/member-states",
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states/united-republic-of-tanzania"
+          ],
+          "reviewer": "krillionaire-11",
+          "promotionStatus": "Checking only under the existing 21-answer minimum"
+        },
+        "previousPrompt": "Name a country that starts and ends with a vowel (Y doesn't count)"
+      },
+      {
+        "prompt": "Name a UN member state whose English name on the UN’s member list has no repeated letters. Ignore case, spaces, punctuation and accents.",
+        "pack": "geography",
+        "before": 57,
+        "after": 49,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-07.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "c50619e7d1b6381f82eae1572f3a805d4514a50186eb0289f190ca9d7c3d2f95",
+          "reviewedGitBytesSha256": "c50619e7d1b6381f82eae1572f3a805d4514a50186eb0289f190ca9d7c3d2f95",
+          "payloadFingerprint": "cf20b5fe68f555c982d05d00ede6f15980dae21bb1c735e1b3effe68adb769db",
+          "canonicalVerified": 49,
+          "aliasesVerified": 1,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 15,
+            "deepcut": 10,
+            "krillion": 1
+          },
+          "verification": "Exact independent 193-heading census confirms all 49 official UN English names with unique normalized letters and one same-owner Viet Nam alias. Scope-only clarification proof cb63f1a04b039bebff5970bda172dfc288f5724130dc9e6f116d5996b89345ea. All 50 stored score keys, 57 positive and 52 suggestion routes pass plus 279 negatives, including all 144 excluded official headlines. Minor spelling corrections return same-country owners.",
+          "sources": [
+            "https://www.un.org/about-us/member-states",
+            "https://assets.publishing.service.gov.uk/media/6a3a740deaee00074150f25f/Vietnam_Toponymic_Factfile.pdf#page=1"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a country with no repeated letters in its name"
+      },
+      {
+        "prompt": "Name a book that won the Pulitzer Prize for Fiction from 1948 through 2026.",
+        "pack": "words",
+        "before": 0,
+        "after": 73,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-pulitzer-prize-winning-book.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "2323b1d5b71076cfb815de9c10a5974a34cf8fcb493e2d1440003b25dfcbf917",
+          "reviewedGitBytesSha256": "2323b1d5b71076cfb815de9c10a5974a34cf8fcb493e2d1440003b25dfcbf917",
+          "payloadFingerprint": "b21dd17dca3ef9e6067d8f58e901b8e90f356f48d2f08741e162b3b4328f0ea6",
+          "canonicalVerified": 73,
+          "aliasesVerified": 26,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 10,
+            "schooler": 22,
+            "rare": 24,
+            "deepcut": 14,
+            "krillion": 1
+          },
+          "verification": "Independently extracted all 73 Fiction winners across 72 awarded years, compared the exact three displays and original 1962 The Reivers: A Reminiscence alias. All 99 stored scores, 97 prior selectable routes and 291 finalist probes checked. The reviewer verified official sources and replay independently when the writer's private successor ledger was unavailable. Original Idea timestamp carried in changelog.",
+          "sources": [
+            "https://www.pulitzer.org/prize-winners-by-category/219",
+            "https://www.themorgan.org/printed-books/372445",
+            "https://bestsellers.lib.virginia.edu/submissions/59.html"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a Pulitzer Prize-winning book.",
+          "pack": "words",
+          "proposedAt": "2026-12-07T00:32:19+02:00"
+        },
+        "previousPrompt": "Name a Pulitzer Prize-winning book."
+      },
+      {
+        "prompt": "Name a UN member state with resident wild bears on the IUCN bear specialists’ range lists (December 2026). Count territories under their member state.",
+        "pack": "geography",
+        "before": 73,
+        "after": 62,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/krillion-io-2026-12-28-01.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "01160dfda8db1862dfb551f53e27900a586b6ab468c35fccfbf45fe6d7884f1a",
+          "reviewedGitBytesSha256": "01160dfda8db1862dfb551f53e27900a586b6ab468c35fccfbf45fe6d7884f1a",
+          "payloadFingerprint": "ff952936ff0b7935aa54f3b7f12a04e90b248ddffd231d36f536abfe5889c395",
+          "canonicalVerified": 62,
+          "aliasesVerified": 29,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 18,
+            "rare": 20,
+            "deepcut": 12,
+            "krillion": 2
+          },
+          "verification": "Independent eight IUCN specialist-group resident-range lists joined to all 193 UN members, yielding exactly 62. All 91 stored labels and 62 official-name routes verified, 131 excluded members and 11 removed imports score zero. Greenland counts for Denmark and Svalbard for Norway. Lithuania has newer field evidence but is vagrant in the defining pinned list. Oman gives zero and can visibly suggest Romania via substring.",
+          "sources": [
+            "https://www.globalbearconservation.org/About/leadership_page/72",
+            "https://www.globalbearconservation.org/About/leadership_page/66",
+            "https://www.globalbearconservation.org/Species/species_cls/12",
+            "https://www.iucn-pbsg.org/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a country where bears live in the wild"
+      },
+      {
+        "prompt": "Name a sculpture by Auguste Rodin from the Musée Rodin’s online Artworks selection as listed on December 28, 2026. Select the Rodin work when a title is shared.",
+        "pack": "words",
+        "before": 0,
+        "after": 44,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-sculpture.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "c0e6f0145b069a52a9fb7fc26b00ec791786715d3c4788a21d027350c23fcc5c",
+          "reviewedGitBytesSha256": "c0e6f0145b069a52a9fb7fc26b00ec791786715d3c4788a21d027350c23fcc5c",
+          "payloadFingerprint": "d96eaae7eb686f871d713eec7b39b594b1a4ba212e0c33c5e565281fa5723c63",
+          "canonicalVerified": 44,
+          "aliasesVerified": 80,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 14,
+            "rare": 13,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent reconciliation of 58 museum cards, 10 other artists and four same-design overlaps yields 44 Rodin works. All 124 stored labels and 96 bilingual catalogue routes passed. The sole corrected tier moves the coiled-snake assemblage to Deepcut and retains the Becque assemblage as the sole Krillion. Evidence e1b5beff5260422cdfcd338a30f7e2bf93968bca5aea4a3234bae3d9817256f3.",
+          "sources": [
+            "https://www.musee-rodin.fr/en/musee/collections/oeuvres?domaine%5B1%5D=1",
+            "https://www.musee-rodin.fr/en/musee/collections/oeuvres/assemblage-female-torso-head-woman-chignon-and-coiled-snake",
+            "https://www.musee-rodin.fr/musee/collections/oeuvres/buste-de-henry-becque"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a famous sculpture.",
+          "pack": "words",
+          "proposedAt": "2026-12-07T00:32:19+02:00"
+        },
+        "previousPrompt": "Name a famous sculpture."
+      },
+      {
+        "prompt": "Name a UN member country with a continental mainland coast on an ocean or a naturally connected sea. Choose the full name if prompted.",
+        "pack": "geography",
+        "before": 105,
+        "after": 104,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "f99a756803818e8d7dbbe2c9be44ac6ecbe4ad467b960994722d012bba119ca2",
+          "reviewedGitBytesSha256": "f99a756803818e8d7dbbe2c9be44ac6ecbe4ad467b960994722d012bba119ca2",
+          "payloadFingerprint": "2502cb1c755008b474a8057d1b2ca09c1a87700dccea1d186c2129ab5c7d65da",
+          "canonicalVerified": 104,
+          "aliasesVerified": 36,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 14,
+            "schooler": 30,
+            "rare": 34,
+            "deepcut": 22,
+            "krillion": 1
+          },
+          "verification": "Independent UN and Natural Earth national and home map-unit marine joins reconcile all 104 countries and 36 aliases. Exact one-row canonical/alias swap exposes the full PRC choice. 140 exact, 150 ordinary and 479 negative direct cases passed. Bare ROC scores zero and can suggest visibly distinct Morocco via substring.",
+          "sources": [
+            "https://www.un.org/en/about-us/member-states",
+            "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/",
+            "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPrompt": "Name a country that has a coastline and isn’t an island nation"
+      },
+      {
+        "prompt": "Name a dish traditionally prepared for a festival or holiday other than Christmas.",
+        "pack": "food",
+        "before": 241,
+        "after": 100,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/user-sub-festival-food.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "dd884516f12b16908dd54f528a9b7d68aecfcf52ce286a99a21e32cfac7dd49c",
+          "reviewedGitBytesSha256": "dd884516f12b16908dd54f528a9b7d68aecfcf52ce286a99a21e32cfac7dd49c",
+          "payloadFingerprint": "a7aaf7bdf86abaadf44fc8766355bca90c6bf8075c4f2e7dea3eea7876a51710",
+          "canonicalVerified": 100,
+          "aliasesVerified": 23,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 14,
+            "schooler": 30,
+            "rare": 34,
+            "deepcut": 19,
+            "krillion": 1
+          },
+          "verification": "Open representative set covers 52 observances and 44 regional/community labels. Independent exact delta resolves the regional Canjica ambiguity by clearly distinguishing the sweet whole-kernel dish from Curau. All 123 stored entries, 338 controls, and probes across 6,169 Christmas labels passed. Some cited pages were inaccessible to the reviewer, who used pinned receipts and alternative evidence. Pumpkin pie and matzo ball soup remain ordinary scope gaps.",
+          "sources": [
+            "https://festival.si.edu/blog/recipes-for-brazilian-festa-junina-amala-canjica",
+            "https://www3.sp.senac.br/hotsites/blogs/revistacontextos/wp-content/uploads/2020/03/contextos-8-1.pdf#page=40",
+            "https://agenciabrasil.ebc.com.br/en/cultura/noticia/2017-06/traditional-june-festivals-celebrate-bountiful-harvests-brazil"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a food that is usually eaten during a festival"
+      },
+      {
+        "prompt": "Name a woman who won a James Beard Outstanding Chef, Emerging Chef, or regional Best Chef award from 2022 through 2026.",
+        "pack": "food",
+        "before": 256,
+        "after": 22,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "4191c4de86a4c47b15e3d8e1426f025c3f43718fe971c3843ec3d1cf8108bd3e",
+          "reviewedGitBytesSha256": "4191c4de86a4c47b15e3d8e1426f025c3f43718fe971c3843ec3d1cf8108bd3e",
+          "payloadFingerprint": "5ca1a07b9d7d1bdea0436ae7e3d25184d2c362d1a0e86f5a8dc87adab8e8f242",
+          "canonicalVerified": 22,
+          "aliasesVerified": 9,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent 70-slot extraction from five Foundation awards pages expands three joint awards to 73 individuals. All 22 included chefs and nine aliases verified with professional records and Foundation credits. Released scorer checked 31 exact, 22 Foundation name routes, 115 fixture exclusions and 51 outside award winners. Some optional restaurant-qualified forms lack routes. The prior Coco Reinarhz exclusion and submitter carry.",
+          "sources": [
+            "https://archive.jamesbeard.org/index.php/blog/the-2022-james-beard-award-winners",
+            "https://www.jamesbeard.org/stories/the-2023-james-beard-award-winners",
+            "https://archive.jamesbeard.org/blog/the-2024-james-beard-award-winners",
+            "https://web.jamesbeard.org/stories/the-2025-james-beard-award-winners",
+            "https://www.jamesbeard.org/stories/james-beard-award-winners-2026"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a famous female chef"
+      },
+      {
+        "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
+        "pack": "geography",
+        "before": 100,
+        "after": 100,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "c2466170b9f6af429b5dabc88301ee983329b8f645e90d26e9209166cd17fb34",
+          "reviewedGitBytesSha256": "c2466170b9f6af429b5dabc88301ee983329b8f645e90d26e9209166cd17fb34",
+          "payloadFingerprint": "d989f0db24f38f46f1c9243fcb65670e60b4853bb98848f0cd7e3463114b31af",
+          "canonicalVerified": 100,
+          "aliasesVerified": 42,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 13,
+            "schooler": 29,
+            "rare": 34,
+            "deepcut": 21,
+            "krillion": 1
+          },
+          "verification": "Independent F18, F19 and ranked UN CSV agree on the 100 July 2025 urban centres. Jeddah is 100th; Kuwait City is 101st. One qualifier separates Hefei in Anhui from Hebei. All 142 direct key owners, 155 ordinary routes and 171 near/cutoff controls passed, with original roster relative rank and tiers retained. Bare province and country inputs earn zero with visibly qualified city options.",
+          "sources": [
+            "https://population.un.org/wup/downloads/?tab=Cities",
+            "https://english.ahmu.edu.cn/5317/list.htm",
+            "https://english.www.gov.cn/policies/latestreleases/202312/13/content_WS6579828fc6d0868f4e8e2200.html"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name one of the world’s 100 most populous cities (by the UN)"
+      },
+      {
+        "prompt": "Name a drug on the FDA’s U.S. prescription-to-OTC switch list (2001–2026). Give the active ingredient or full combination. Select the full suggestion for similar names.",
+        "pack": "science",
+        "before": 100,
+        "after": 28,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "6c0770a3e2a502699805e2a56746f1d2058dd30acf82b1d76a9e764f476697f5",
+          "reviewedGitBytesSha256": "6c0770a3e2a502699805e2a56746f1d2058dd30acf82b1d76a9e764f476697f5",
+          "payloadFingerprint": "163b628ae5152a896963fade49426d7e688c006ebf7fafc3b3b9dbdd6922e823",
+          "canonicalVerified": 28,
+          "aliasesVerified": 61,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 8,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent historical FDA list extraction joins 43 switch records to 28 ingredient identities and 61 sourced aliases. Four direct approvals and all independent actual prescription-label probes are excluded. All 89 stored keys, 37 practical routes and 2,979 prior exclusions passed. The matcher can still score a deliberately contradictory string pairing the excluded NS brand suffix with the eligible TD formulation. Historical product identity metadata only.",
+          "sources": [
+            "https://www.fda.gov/drugs/over-the-counter-otc-nonprescription-drugs/prescription-nonprescription-switch-list",
+            "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020385s012lbl.pdf#page=1",
+            "https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPrompt": "Name a type of non-prescription drug"
+      }
+    ],
+    "wave": 7,
+    "batch": 11,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 141,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": [
+      "Name a coffee shop chain."
+    ],
+    "canonicalScopeSelections": [
+      {
+        "canonical": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "protectedDuplicate": "staging/hourly-vetting/v11-vetted-030-card-game.json",
+        "base": "027e70b5cf42a334c5b30dd6365b80eb96da4642",
+        "approvedBy": "krillionaire-1",
+        "writer": "krillionaire-9",
+        "decision": "Select the standard French-suited deck draft as the sole canonical authoring path. Keep the broader empty card-game duplicate unchanged pending a distinct scope.",
+        "recordOnPublish": true,
+        "canonicalReviewedSha256": "9e0f416f76a50e17722201459f5250fb61b63ff3f8ed8edcd0d4bb6b11c91cee",
+        "duplicateGitSha256": "811d482198499bd0a97369aeed92c611f4c04a1834c4d0eac38a8fd363021a5e"
+      },
+      {
+        "canonical": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+        "protectedDuplicate": "staging/hourly-vetting/auto-staged-name-a-1990s-movie.json",
+        "base": "027e70b5cf42a334c5b30dd6365b80eb96da4642",
+        "approvedBy": "krillionaire-1",
+        "writer": "krillionaire-8",
+        "decision": "Select the existing 1990s remake as the sole canonical authoring path. Keep the duplicate empty and unchanged.",
+        "recordOnPublish": true,
+        "canonicalReviewedSha256": "d0f85e8f7f412504fe80ec75701c3a3b21888cc441580e163789c194e312c98c",
+        "duplicateGitSha256": "c33578dc30d85b8b1bd5975c70c449ee043eaa7211f9c41e4f0b92bacfab3c4b"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T12:40:41Z",
     "type": "Protected factual review and owner flags",
     "processed": 0,

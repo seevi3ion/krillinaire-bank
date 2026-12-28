@@ -1,677 +1,269 @@
 {
   "id": "user-sub-non-prescription-drug",
-  "prompt": "Name a type of non-prescription drug",
+  "prompt": "Name a drug on the FDA’s U.S. prescription-to-OTC switch list (2001–2026). Give the active ingredient or full combination. Select the full suggestion for similar names.",
   "pack": "science",
-  "scope": "Over-the-counter (OTC) non-prescription medications and active ingredients",
+  "scope": "The FDA’s U.S. Prescription to Nonprescription Switch List as checked December 28, 2026. Each distinct active ingredient or full fixed combination from a listed true switch scores once. Distinct named esters remain separate. Repeated brands and switch records for the same ingredient share one answer. Supported exact U.S. product names also score. This is a historical FDA roster, which includes discontinued products. The FDA’s explicitly footnoted non-switch approvals, unlisted products and monograph-only drugs are outside this roster.",
   "submittedBy": "seevi3ion",
   "flare": "submitted by seevi3ion",
-  "totalDistinct": 100,
+  "totalDistinct": 28,
   "answers": [
     {
-      "text": "Ibuprofen",
-      "tier": "plankton",
-      "aliases": [
-        "Advil",
-        "Motrin",
-        "Nurofen"
-      ]
-    },
-    {
-      "text": "Acetaminophen",
-      "tier": "plankton",
-      "aliases": [
-        "Paracetamol",
-        "Tylenol",
-        "Panadol",
-        "Acamol"
-      ]
-    },
-    {
-      "text": "Aspirin",
-      "tier": "tooclever",
-      "aliases": [
-        "Acetylsalicylic acid",
-        "Bayer"
-      ]
-    },
-    {
-      "text": "Naproxen",
-      "tier": "tooclever",
-      "aliases": [
-        "Aleve",
-        "Naprosyn"
-      ]
-    },
-    {
-      "text": "Diphenhydramine",
-      "tier": "tooclever",
-      "aliases": []
-    },
-    {
       "text": "Loratadine",
+      "tier": "plankton",
+      "aliases": [
+        "Claritin",
+        "Claritin RediTabs",
+        "Claritin Hives Relief"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019658"
+    },
+    {
+      "text": "Cetirizine hydrochloride",
       "tier": "tooclever",
       "aliases": [
-        "Claritin"
-      ]
+        "Cetirizine",
+        "Zyrtec Allergy",
+        "Children’s Zyrtec Allergy",
+        "Zyrtec Hives Relief"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019835"
     },
     {
-      "text": "Cetirizine",
+      "text": "Naloxone hydrochloride",
       "tier": "tooclever",
       "aliases": [
-        "Zyrtec"
-      ]
+        "Naloxone",
+        "Narcan Nasal Spray",
+        "Rextovy"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208411"
     },
     {
-      "text": "Fexofenadine",
+      "text": "Levonorgestrel",
       "tier": "tooclever",
       "aliases": [
-        "Allegra"
-      ]
+        "Plan B"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021045"
     },
     {
-      "text": "Dextromethorphan",
+      "text": "Nicotine",
       "tier": "tooclever",
       "aliases": [
-        "Robitussin Long-Acting CoughGels",
-        "DXM",
-        "Delsym"
-      ]
+        "Nicotrol TD (nicotine transdermal system)"
+      ],
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2012/021330Orig1s013.pdf#page=232"
     },
     {
-      "text": "Guaifenesin",
-      "tier": "tooclever",
-      "aliases": [
-        "Mucinex"
-      ]
-    },
-    {
-      "text": "Pseudoephedrine",
-      "tier": "tooclever",
-      "aliases": [
-        "Sudafed"
-      ]
-    },
-    {
-      "text": "Phenylephrine",
-      "tier": "tooclever",
-      "aliases": [
-        "Sudafed PE"
-      ]
-    },
-    {
-      "text": "Oxymetazoline",
-      "tier": "tooclever",
-      "aliases": [
-        "Afrin"
-      ]
-    },
-    {
-      "text": "Omeprazole",
-      "tier": "tooclever",
-      "aliases": [
-        "Prilosec"
-      ]
-    },
-    {
-      "text": "Famotidine",
-      "tier": "tooclever",
-      "aliases": [
-        "Pepcid"
-      ]
-    },
-    {
-      "text": "Calcium Carbonate",
+      "text": "Fexofenadine hydrochloride",
       "tier": "schooler",
       "aliases": [
-        "Tums"
-      ]
+        "Fexofenadine",
+        "Allegra Allergy",
+        "Allegra Hives",
+        "Children’s Allegra Allergy"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020872"
     },
     {
-      "text": "Bismuth Subsalicylate",
+      "text": "Polyethylene glycol 3350 (MiraLAX)",
       "tier": "schooler",
       "aliases": [
-        "Pepto-Bismol",
-        "Pepto Bismol"
-      ]
+        "MiraLAX",
+        "PEG 3350 (MiraLAX)"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022015"
     },
     {
-      "text": "Loperamide",
+      "text": "Diclofenac sodium",
       "tier": "schooler",
       "aliases": [
-        "Imodium"
-      ]
+        "Voltaren Arthritis Pain"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022122"
     },
     {
-      "text": "Melatonin",
-      "tier": "schooler"
-    },
-    {
-      "text": "Hydrocortisone",
+      "text": "Fluticasone propionate",
       "tier": "schooler",
       "aliases": [
-        "Cortizone"
-      ]
-    },
-    {
-      "text": "Doxylamine",
-      "tier": "schooler",
-      "aliases": [
-        "Unisom SleepTabs"
-      ]
-    },
-    {
-      "text": "Chlorpheniramine",
-      "tier": "schooler",
-      "aliases": [
-        "Chlor-Trimeton"
-      ]
-    },
-    {
-      "text": "Esomeprazole",
-      "tier": "schooler",
-      "aliases": [
-        "Nexium"
-      ]
-    },
-    {
-      "text": "Lansoprazole",
-      "tier": "schooler",
-      "aliases": [
-        "Prevacid"
-      ]
-    },
-    {
-      "text": "Ranitidine",
-      "tier": "schooler",
-      "aliases": [
-        "Zantac"
-      ]
-    },
-    {
-      "text": "Magnesium Hydroxide",
-      "tier": "schooler",
-      "aliases": [
-        "Milk of Magnesia"
-      ]
-    },
-    {
-      "text": "Simethicone",
-      "tier": "schooler",
-      "aliases": [
-        "Gas-X"
-      ]
-    },
-    {
-      "text": "Polyethylene Glycol",
-      "tier": "schooler",
-      "aliases": [
-        "MiraLAX"
-      ]
-    },
-    {
-      "text": "Docusate Sodium",
-      "tier": "schooler",
-      "aliases": [
-        "Colace"
-      ]
-    },
-    {
-      "text": "Senna",
-      "tier": "schooler",
-      "aliases": [
-        "Senokot",
-        "Ex-Lax"
-      ]
-    },
-    {
-      "text": "Bisacodyl",
-      "tier": "schooler",
-      "aliases": [
-        "Dulcolax"
-      ]
-    },
-    {
-      "text": "Psyllium",
-      "tier": "schooler",
-      "aliases": [
-        "Metamucil"
-      ]
-    },
-    {
-      "text": "Meclizine",
-      "tier": "schooler",
-      "aliases": [
-        "Dramamine Less Drowsy",
-        "Bonine"
-      ]
-    },
-    {
-      "text": "Dimenhydrinate",
-      "tier": "schooler",
-      "aliases": [
-        "Dramamine"
-      ]
-    },
-    {
-      "text": "Benzocaine",
-      "tier": "schooler",
-      "aliases": [
-        "Orajel"
-      ]
-    },
-    {
-      "text": "Lidocaine",
-      "tier": "schooler",
-      "aliases": [
-        "Aspercreme"
-      ]
-    },
-    {
-      "text": "Menthol",
-      "tier": "schooler",
-      "aliases": [
-        "Icy Hot",
-        "Vicks"
-      ]
-    },
-    {
-      "text": "Capsaicin",
-      "tier": "schooler"
-    },
-    {
-      "text": "Clotrimazole",
-      "tier": "schooler",
-      "aliases": [
-        "Lotrimin",
-        "Canesten"
-      ]
-    },
-    {
-      "text": "Miconazole",
-      "tier": "schooler",
-      "aliases": [
-        "Monistat"
-      ]
+        "Flonase Allergy Relief"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205434"
     },
     {
       "text": "Terbinafine",
       "tier": "schooler",
       "aliases": [
-        "Lamisil"
-      ]
-    },
-    {
-      "text": "Tolnaftate",
-      "tier": "schooler",
-      "aliases": [
-        "Tinactin"
-      ]
-    },
-    {
-      "text": "Bacitracin",
-      "tier": "schooler",
-      "aliases": [
-        "Neosporin"
-      ]
-    },
-    {
-      "text": "Neomycin",
-      "tier": "schooler"
-    },
-    {
-      "text": "Polymyxin B",
-      "tier": "rare"
-    },
-    {
-      "text": "Benzoyl Peroxide",
-      "tier": "rare"
-    },
-    {
-      "text": "Salicylic Acid",
-      "tier": "rare"
+        "Lamisil Derm Gel"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021958"
     },
     {
       "text": "Adapalene",
-      "tier": "rare",
+      "tier": "schooler",
       "aliases": [
-        "Differin"
-      ]
+        "Differin Gel"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020380"
     },
     {
-      "text": "Minoxidil",
-      "tier": "rare",
+      "text": "Ivermectin",
+      "tier": "schooler",
       "aliases": [
-        "Rogaine"
-      ]
+        "Sklice",
+        "Sklice lotion"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202736"
     },
     {
-      "text": "Nicotine Gum",
-      "tier": "rare",
+      "text": "Loratadine and pseudoephedrine sulfate",
+      "tier": "schooler",
       "aliases": [
-        "Nicorette",
-        "Nicotine Patch"
-      ]
+        "Loratadine and pseudoephedrine",
+        "Loratadine pseudoephedrine",
+        "Loratadine pseudoephedrine sulfate",
+        "Claritin-D",
+        "Claritin-D 24 Hour"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=019670"
     },
     {
-      "text": "Fluticasone",
+      "text": "Levocetirizine dihydrochloride",
       "tier": "rare",
       "aliases": [
-        "Flonase"
-      ]
-    },
-    {
-      "text": "Triamcinolone",
-      "tier": "rare",
-      "aliases": [
-        "Nasacort"
-      ]
+        "Levocetirizine",
+        "Xyzal Allergy 24HR"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209089"
     },
     {
       "text": "Budesonide",
       "tier": "rare",
       "aliases": [
-        "Rhinocort"
-      ]
+        "Rhinocort Allergy",
+        "Rhinocort Allergy Spray"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020746"
     },
     {
-      "text": "Azelastine",
+      "text": "Fluticasone furoate",
       "tier": "rare",
       "aliases": [
-        "Astepro"
-      ]
+        "Flonase Sensimist Allergy Relief"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022051"
     },
     {
-      "text": "Cromolyn Sodium",
+      "text": "Triamcinolone acetonide",
       "tier": "rare",
       "aliases": [
-        "NasalCrom"
-      ]
+        "Nasacort Allergy 24HR",
+        "Nasacort Allergy 24 Hour"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020468"
     },
     {
-      "text": "Ketotifen",
+      "text": "Mometasone furoate",
       "tier": "rare",
       "aliases": [
+        "Nasonex 24HR Allergy"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215712"
+    },
+    {
+      "text": "Azelastine hydrochloride",
+      "tier": "rare",
+      "aliases": [
+        "Azelastine",
+        "Astepro Allergy",
+        "Children’s Astepro Allergy"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213872"
+    },
+    {
+      "text": "Norgestrel",
+      "tier": "rare",
+      "aliases": [
+        "Opill"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=017031"
+    },
+    {
+      "text": "Cetirizine and pseudoephedrine",
+      "tier": "rare",
+      "aliases": [
+        "Cetirizine hydrochloride and pseudoephedrine hydrochloride",
+        "Cetirizine hydrochloride pseudoephedrine hydrochloride",
+        "Cetirizine pseudoephedrine",
+        "Zyrtec-D 12 Hour (cetirizine and pseudoephedrine)"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021150"
+    },
+    {
+      "text": "Fexofenadine and pseudoephedrine",
+      "tier": "deepcut",
+      "aliases": [
+        "Fexofenadine hydrochloride and pseudoephedrine hydrochloride",
+        "Fexofenadine hydrochloride pseudoephedrine hydrochloride",
+        "Fexofenadine pseudoephedrine",
+        "Allegra-D 12 Hour Allergy and Congestion (fexofenadine and pseudoephedrine)",
+        "Allegra-D 24 Hour Allergy and Congestion (fexofenadine and pseudoephedrine)"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020786"
+    },
+    {
+      "text": "Adapalene and benzoyl peroxide",
+      "tier": "deepcut",
+      "aliases": [
+        "Adapalene benzoyl peroxide",
+        "Differin Epiduo Acne Gel"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220736"
+    },
+    {
+      "text": "Oxybutynin",
+      "tier": "deepcut",
+      "aliases": [
+        "Oxytrol for Women"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202211"
+    },
+    {
+      "text": "Olopatadine hydrochloride",
+      "tier": "deepcut",
+      "aliases": [
+        "Olopatadine",
+        "Pataday Once Daily Relief",
+        "Pataday Twice Daily Relief"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206276"
+    },
+    {
+      "text": "Ketotifen fumarate",
+      "tier": "deepcut",
+      "aliases": [
+        "Ketotifen",
         "Zaditor"
-      ]
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021066"
     },
     {
-      "text": "Naphazoline",
-      "tier": "rare",
-      "aliases": [
-        "Clear Eyes"
-      ]
-    },
-    {
-      "text": "Tetrahydrozoline",
-      "tier": "rare",
-      "aliases": [
-        "Visine"
-      ]
-    },
-    {
-      "text": "Diclofenac Gel",
-      "tier": "rare",
-      "aliases": [
-        "Voltaren"
-      ]
-    },
-    {
-      "text": "Levonorgestrel",
-      "tier": "rare",
-      "aliases": [
-        "Plan B"
-      ]
-    },
-    {
-      "text": "Naloxone",
-      "tier": "rare",
-      "aliases": [
-        "Narcan"
-      ]
-    },
-    {
-      "text": "Docosanol",
-      "tier": "rare",
-      "aliases": [
-        "Abreva"
-      ]
-    },
-    {
-      "text": "Permethrin",
-      "tier": "rare",
-      "aliases": [
-        "Nix"
-      ]
-    },
-    {
-      "text": "Pyrantel Pamoate",
-      "tier": "rare",
-      "aliases": [
-        "Reese's Pinworm"
-      ]
-    },
-    {
-      "text": "Cimetidine",
-      "tier": "rare",
-      "aliases": [
-        "Tagamet"
-      ]
-    },
-    {
-      "text": "Alginic Acid",
-      "tier": "rare",
-      "aliases": [
-        "Gaviscon"
-      ]
-    },
-    {
-      "text": "Zinc Oxide",
-      "tier": "rare",
-      "aliases": [
-        "Desitin"
-      ]
-    },
-    {
-      "text": "Calamine",
-      "tier": "rare",
-      "aliases": [
-        "Calamine Lotion"
-      ]
-    },
-    {
-      "text": "Povidone-Iodine",
-      "tier": "rare",
-      "aliases": [
-        "Betadine"
-      ]
-    },
-    {
-      "text": "Chlorhexidine",
-      "tier": "rare",
-      "aliases": [
-        "Hibiclens"
-      ]
-    },
-    {
-      "text": "Hydrogen Peroxide",
-      "tier": "rare"
-    },
-    {
-      "text": "Methyl Salicylate",
-      "tier": "rare",
-      "aliases": [
-        "Bengay"
-      ]
-    },
-    {
-      "text": "Camphor",
-      "tier": "rare"
-    },
-    {
-      "text": "Brompheniramine",
-      "tier": "rare",
-      "aliases": [
-        "Dimetapp"
-      ]
-    },
-    {
-      "text": "Triprolidine",
-      "tier": "rare",
-      "aliases": [
-        "Actifed"
-      ]
-    },
-    {
-      "text": "Levocetirizine",
-      "tier": "rare",
-      "aliases": [
-        "Xyzal"
-      ]
-    },
-    {
-      "text": "Ketoconazole Shampoo",
-      "tier": "rare",
-      "aliases": [
-        "Nizoral"
-      ]
-    },
-    {
-      "text": "Selenium Sulfide",
-      "tier": "rare",
-      "aliases": [
-        "Selsun Blue"
-      ]
-    },
-    {
-      "text": "Coal Tar",
+      "text": "Butenafine hydrochloride",
       "tier": "deepcut",
       "aliases": [
-        "Neutrogena T/Gel"
-      ]
-    },
-    {
-      "text": "Pramoxine",
-      "tier": "deepcut",
-      "aliases": [
-        "Sarna"
-      ]
-    },
-    {
-      "text": "Phenazopyridine",
-      "tier": "deepcut",
-      "aliases": [
-        "AZO"
-      ]
-    },
-    {
-      "text": "Epinephrine Inhaler",
-      "tier": "deepcut",
-      "aliases": [
-        "Primatene Mist"
-      ]
-    },
-    {
-      "text": "Orlistat",
-      "tier": "deepcut",
-      "aliases": [
-        "Alli"
-      ]
-    },
-    {
-      "text": "Ferrous Sulfate",
-      "tier": "deepcut",
-      "aliases": [
-        "Iron Supplement"
-      ]
-    },
-    {
-      "text": "Activated Charcoal",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Witch Hazel",
-      "tier": "deepcut",
-      "aliases": [
-        "Tucks"
-      ]
-    },
-    {
-      "text": "Undecylenic Acid",
-      "tier": "deepcut",
-      "aliases": [
-        "Desenex"
-      ]
-    },
-    {
-      "text": "Butenafine",
-      "tier": "deepcut",
-      "aliases": [
+        "Butenafine",
         "Lotrimin Ultra"
-      ]
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021307"
     },
     {
-      "text": "Oxiconazole",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ciclopirox",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Carbamide Peroxide",
-      "tier": "deepcut",
+      "text": "Alcaftadine",
+      "tier": "krillion",
       "aliases": [
-        "Debrox"
-      ]
-    },
-    {
-      "text": "Dexpanthenol",
-      "tier": "deepcut",
-      "aliases": [
-        "Bepanthen"
-      ]
-    },
-    {
-      "text": "Urea Cream",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Pramocaine",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sodium Bicarbonate",
-      "tier": "deepcut",
-      "aliases": [
-        "Alka-Seltzer"
-      ]
-    },
-    {
-      "text": "Aluminum Hydroxide",
-      "tier": "deepcut",
-      "aliases": [
-        "Maalox",
-        "Mylanta"
-      ]
-    },
-    {
-      "text": "Sennosides",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Glycerin Suppository",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sodium Phosphate Enema",
-      "tier": "deepcut",
-      "aliases": [
-        "Fleet"
-      ]
-    },
-    {
-      "text": "Racepinephrine",
-      "tier": "krillion"
+        "Lastacaft"
+      ],
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022134"
     }
-  ]
+  ],
+  "limitedScopeAtLimit": true
 }

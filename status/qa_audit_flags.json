@@ -24959,5 +24959,29 @@
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
-  }
+  },
+  "canonicalScopeSelections": [
+    {
+      "canonical": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+      "protectedDuplicate": "staging/hourly-vetting/v11-vetted-030-card-game.json",
+      "base": "027e70b5cf42a334c5b30dd6365b80eb96da4642",
+      "approvedBy": "krillionaire-1",
+      "writer": "krillionaire-9",
+      "decision": "Select the standard French-suited deck draft as the sole canonical authoring path. Keep the broader empty card-game duplicate unchanged pending a distinct scope.",
+      "recordOnPublish": true,
+      "canonicalReviewedSha256": "9e0f416f76a50e17722201459f5250fb61b63ff3f8ed8edcd0d4bb6b11c91cee",
+      "duplicateGitSha256": "811d482198499bd0a97369aeed92c611f4c04a1834c4d0eac38a8fd363021a5e"
+    },
+    {
+      "canonical": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+      "protectedDuplicate": "staging/hourly-vetting/auto-staged-name-a-1990s-movie.json",
+      "base": "027e70b5cf42a334c5b30dd6365b80eb96da4642",
+      "approvedBy": "krillionaire-1",
+      "writer": "krillionaire-8",
+      "decision": "Select the existing 1990s remake as the sole canonical authoring path. Keep the duplicate empty and unchanged.",
+      "recordOnPublish": true,
+      "canonicalReviewedSha256": "d0f85e8f7f412504fe80ec75701c3a3b21888cc441580e163789c194e312c98c",
+      "duplicateGitSha256": "c33578dc30d85b8b1bd5975c70c449ee043eaa7211f9c41e4f0b92bacfab3c4b"
+    }
+  ]
 }

@@ -1,0 +1,672 @@
+{
+  "prompt": "Name a coffee shop chain.",
+  "pack": "brands",
+  "scope": "Name a brand that operates at least two permanent, staffed coffee-shop locations under the same name as of December 28, 2026. Dedicated cafés and staffed drive-through coffee shops count. Coffee must be a core part of the format. Packaged brands without coffee shops, ordinary restaurant counters, kiosk-only networks, unattended machines, parent companies, and single-site cafés are excluded. This is a representative worldwide selection. Use a qualified name for brands that share a name.",
+  "limitedScopeAtLimit": false,
+  "totalDistinct": 102,
+  "source": "https://www.worldcoffeeportal.com/content/files/2025/10/Project-Caf---USA-2026.pdf#page=1",
+  "answers": [
+    {
+      "text": "Starbucks Coffee (Seattle-founded chain)",
+      "source": "https://www.worldcoffeeportal.com/content/files/2025/10/Project-Caf---USA-2026.pdf#page=1",
+      "aliases": [],
+      "tier": "plankton"
+    },
+    {
+      "text": "Dunkin’",
+      "source": "https://stories.inspirebrands.com/dunkin-through-the-decades-celebrating-75-years-of-keeping-america-running/",
+      "aliases": [
+        "Dunkin’ Donuts (original name)"
+      ],
+      "tier": "plankton",
+      "aliasSources": {
+        "Dunkin’ Donuts (original name)": "https://news.dunkindonuts.com/blog/were-making-it-official-dunkin-rolls-out-new-branding"
+      }
+    },
+    {
+      "text": "Costa Coffee",
+      "source": "https://www.costa.co.uk/press/press-releases/costa-coffee-next-decade-long-partnership-extension",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tim Hortons (Canadian-founded coffee chain)",
+      "source": "https://www.rbi.com/English/brands/",
+      "aliases": [
+        "Tims (Tim Hortons coffee shops)"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Tims (Tim Hortons coffee shops)": "https://news.timhortons.com/en/articles/is-tim-hortons-canadian-is-tim-hortons-coffee-made-in-canada-are-tim-hortons-products-made-in-canada-answering-your-questions-about-tims"
+      }
+    },
+    {
+      "text": "The Coffee Bean & Tea Leaf",
+      "source": "https://www.coffeebean.com/store-locator",
+      "aliases": [
+        "Coffee Bean and Tea Leaf"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Coffee Bean and Tea Leaf": "https://www.coffeebean.com/pages/locations"
+      }
+    },
+    {
+      "text": "Caffè Nero",
+      "source": "https://www.caffenero.com/uk/store-locator",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peet’s Coffee (Berkeley-founded chain)",
+      "source": "https://www.peets.com/pages/store-locator",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dutch Bros Coffee",
+      "source": "https://www.dutchbros.com/locations",
+      "aliases": [
+        "Dutch Bros"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Dutch Bros": "https://www.dutchbros.com/locations"
+      }
+    },
+    {
+      "text": "Luckin Coffee",
+      "source": "https://www.worldcoffeeportal.com/content/files/2025/12/Project-Caf---East-Asia-2026.pdf#page=1",
+      "aliases": [
+        "Luckin"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Luckin": "https://www.worldcoffeeportal.com/content/files/2025/12/Project-Caf---East-Asia-2026.pdf#page=1"
+      }
+    },
+    {
+      "text": "Caribou Coffee",
+      "source": "https://www.worldcoffeeportal.com/interview/people-crave-convenience-now-more-than-ever-caribou-coffees-matthew-walls/",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blue Bottle Coffee",
+      "source": "https://bluebottlecoffee.com/us/eng/cafes",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Seattle’s Best Coffee (Philippine cafés)",
+      "source": "https://seattlesbest.com.ph/google-maps/",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gloria Jean’s Coffees",
+      "source": "https://gloriajeanscoffees.nz/pages/store-locator",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "% Arabica (Kyoto-based café chain)",
+      "source": "https://arabica.com/locations",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Juan Valdez Café",
+      "source": "https://www.worldcoffeeportal.com/news/juan-valdez-to-ramp-up-latin-america-expansion-after-reaching-new-growth-milestone/",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Café Coffee Day",
+      "source": "https://www.worldcoffeeportal.com/content/files/2025/09/Project-Caf---India-2025.pdf#page=1",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Coffee Club (Australian-founded chain)",
+      "source": "https://thecoffeeclub.co.nz/about-the-coffee-club/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tully’s Coffee (Japan cafés)",
+      "source": "https://www.tullys.co.jp/company/pressrelease/2026/12/2026_kakakukaitei.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Doutor Coffee Shop",
+      "source": "https://www.doutor.co.jp/dcs/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Second Cup Coffee Co. (Canadian cafés)",
+      "source": "https://secondcup.com/en/locations/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café Amazon (Thai café chain)",
+      "source": "https://www.cafe-amazon.com/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Scooter’s Coffee",
+      "source": "https://www.scooterscoffee.com/locations",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "7 Brew",
+      "source": "https://7brew.com/locations/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cotti Coffee",
+      "source": "https://www.worldcoffeeportal.com/news/chinas-cotti-coffee-reaches-10-000-stores-with-doha-outlet/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Manner Coffee (Shanghai-founded chain)",
+      "source": "https://www.wearemanner.com/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Espresso House",
+      "source": "https://espressohouse.com/en/find-us",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "BIGGBY COFFEE",
+      "source": "https://biggby.com/locations/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Komeda’s Coffee",
+      "source": "https://www.komeda.co.jp/shop/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Jamaica Blue",
+      "source": "https://www.jamaicablue.co.nz/store-locations/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Highlands Coffee",
+      "source": "https://www.highlandscoffee.com.vn/vn/he-thong-cua-hang.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kopi Kenangan",
+      "source": "https://kenanganglobal.com/id/",
+      "aliases": [
+        "Kenangan Coffee"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Kenangan Coffee": "https://www.businesstimes.com.sg/international/asean/indonesian-coffee-chain-kopi-kenangan-turns-its-first-profitable-year-group-level"
+      }
+    },
+    {
+      "text": "Ediya Coffee",
+      "source": "https://ediya.com/contents/find_store.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Philz Coffee",
+      "source": "https://www.worldcoffeeportal.com/news/philz-coffee-set-to-be-acquired-by-private-equity-firm-for-145m-sources-say/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "La Colombe Coffee Roasters",
+      "source": "https://www.lacolombe.com/pages/cafes",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Black Sheep Coffee",
+      "source": "https://leavetheherdbehind.com/pages/locations",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Coffee Fellows",
+      "source": "https://www.coffee-fellows.com/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café Kitsuné",
+      "source": "https://www.wallpaper.com/travel/cafe-kitsune-covent-garden-opening",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "ZUS Coffee",
+      "source": "https://zuscoffee.com/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Intelligentsia Coffee",
+      "source": "https://www.intelligentsia.com/pages/locations",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Stumptown Coffee Roasters",
+      "source": "https://www.stumptowncoffee.com/pages/locations",
+      "aliases": [
+        "Stumptown Coffee"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Stumptown Coffee": "https://www.stumptowncoffee.com/pages/locations"
+      }
+    },
+    {
+      "text": "A Twosome Place",
+      "source": "https://www.twosomeplace.com/about",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "HOLLYS Coffee (Korean café chain)",
+      "source": "https://m.kgfnb.com/triple/common/ceo.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mega MGC Coffee",
+      "source": "https://www.mega-mgccoffee.com/store/find/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Blue Tokai Coffee Roasters",
+      "source": "https://bluetokaicoffee.com/pages/our-cafes",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Hoshino Coffee",
+      "source": "https://www.hoshinocoffee.com/shop.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Coffee Island",
+      "source": "https://www.coffeeisland.gr/en/stores",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Mikel Coffee Company",
+      "source": "https://www.worldcoffeeportal.com/interview/we-have-the-experience-to-thrive-in-every-country-mikel-coffee-cmo-stelios-papakostas/",
+      "aliases": [
+        "Mikel Coffee"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Mikel Coffee": "https://www.worldcoffeeportal.com/interview/we-have-the-experience-to-thrive-in-every-country-mikel-coffee-cmo-stelios-papakostas/"
+      }
+    },
+    {
+      "text": "PJ’s Coffee of New Orleans",
+      "source": "https://locations.pjscoffee.com/",
+      "aliases": [
+        "PJ’s Coffee"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "PJ’s Coffee": "https://locations.pjscoffee.com/"
+      }
+    },
+    {
+      "text": "The Human Bean",
+      "source": "https://thehumanbean.com/blogs/stores",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Zarraffa’s Coffee",
+      "source": "https://zarraffas.com/our-story",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bo’s Coffee (Philippine café chain)",
+      "source": "https://www.boscoffee.com/pages/store-locator",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Columbus Café & Co (French chain)",
+      "source": "https://www.columbuscafe.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Barista Coffee (India-founded chain)",
+      "source": "https://www.worldcoffeeportal.com/content/files/2025/09/Project-Caf---India-2025.pdf#page=1",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Java House (East African chain)",
+      "source": "https://www.worldcoffeeportal.com/news/kenyas-java-house-reaches-100-store-milestone/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "vida e caffè",
+      "source": "https://vidaecaffe.com/our-stores/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Columbus Coffee (New Zealand chain)",
+      "source": "https://www.columbuscoffee.co.nz/find-a-store",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cielito Querido Café",
+      "source": "https://www.cielitoqueridocafe.com.mx/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Café Martínez",
+      "source": "https://www.worldcoffeeportal.com/news/argentinas-cafe-martinez-outlines-bold-growth-ambitions-in-south-america/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "The Coffee (Brazilian chain)",
+      "source": "https://franquia.thecoffee.jp/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Café Cultura (Brazilian chain)",
+      "source": "https://cafeculturabrasil.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cộng Cà Phê",
+      "source": "https://international.congcaphe.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Pacific Coffee",
+      "source": "https://www.pacificcoffee.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cama Café (Taiwanese chain)",
+      "source": "https://www.camacafe.com/Store",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Compose Coffee",
+      "source": "https://www.jollibeegroup.com/news/jollibee-groups-compose-coffee-opens-first-store-in-the-philippines/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Paik’s Coffee (Korean café chain)",
+      "source": "https://paikdabang.com/store/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Fore Coffee (Indonesian chain)",
+      "source": "https://fore.coffee/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Lucky Cup (Mixue Group coffee chain)",
+      "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0423/2026042301901.pdf#page=19",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Tanamera Coffee",
+      "source": "https://tanameracoffee.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Phúc Long Coffee & Tea",
+      "source": "https://www.masangroup.com/news/masan-news/phuc-long-sets-revenue-record-since-joining-masan-group/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Katinat",
+      "source": "https://www.vcci.com.vn/news/chan-dung-ba-chu-katinat-phe-la-nam-co-phan-chi-phoi-hai-chuoi-do-uong-tung-la-co-dong-lon-vietcap",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Third Wave Coffee (Indian chain)",
+      "source": "https://stores.thirdwavecoffeeroasters.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Nothing Before Coffee",
+      "source": "https://www.nothingbeforecoffee.com/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ueshima Coffee House",
+      "source": "https://www.ueshima-coffee-ten.jp/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Excelsior Caffé",
+      "source": "https://www.doutor.co.jp/exc/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sarutahiko Coffee",
+      "source": "https://sarutahiko.co/en/shop/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Saint Marc Café",
+      "source": "https://www.saint-marc-hd.com/saintmarccafe/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "COFFEE#1",
+      "source": "https://www.coffee1.co.uk/locations/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Waynes (formerly Wayne’s Coffee)",
+      "source": "https://waynescoffee.com/story",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Coffee Beanery (U.S. café chain)",
+      "source": "https://www.coffeebeanery.com/pages/store-locator",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Esquires Coffee",
+      "source": "https://esquirescoffee.co.uk/our-stores/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Café Joyeux",
+      "source": "https://www.cafejoyeux.com/en/content/24-our-solidarity-coffee-shops",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Five Elephant Coffee",
+      "source": "https://www.fiveelephant.com/pages/shops",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "ViCAFE",
+      "source": "https://vicafe.ch/pages/espresso-bars",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Black Rock Coffee Bar",
+      "source": "https://www.worldcoffeeportal.com/news/has-black-rock-coffee-bar-appeased-investor-unrest/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blank Street Coffee",
+      "source": "https://www.blankstreet.com/locations",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dunn Brothers Coffee",
+      "source": "https://dunnbrothers.com/locations/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gregorys Coffee",
+      "source": "https://www.gregoryscoffee.com/locations",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Colectivo Coffee",
+      "source": "https://colectivo.com/pages/cafes",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Joe Coffee Company",
+      "source": "https://joecoffeecompany.com/locations/",
+      "aliases": [
+        "Joe Coffee (New York chain)"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Joe Coffee (New York chain)": "https://joecoffeecompany.com/pages/our-story"
+      }
+    },
+    {
+      "text": "The Coffee Academïcs",
+      "source": "https://www.theacademicsgroup.com/pages/locations",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Verve Coffee Roasters",
+      "source": "https://www.vervecoffee.com/pages/locations",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blenz Coffee (Canadian café chain)",
+      "source": "https://blenz.com/locations/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bridgehead Coffee",
+      "source": "https://bridgehead.gorgias.help/en-US",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mojo Coffee (New Zealand chain)",
+      "source": "https://mojo.coffee/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coffee Supreme",
+      "source": "https://coffeesupreme.com/blogs/locations",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barn’s Coffee (Saudi chain)",
+      "source": "https://barns.com.sa/en",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "dr.CAFE Coffee",
+      "source": "https://drcafe.com/en-sa",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Half Million (Saudi café chain)",
+      "source": "https://www.halfm.sa/en-US/branches?country=1&region=3",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bootlegger Coffee Company",
+      "source": "https://www.bootlegger.coffee/pages/our-story",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Seattle Coffee Company (South African chain)",
+      "source": "https://www.seattlecoffeecompany.co.za/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Artcaffé Coffee & Bakery",
+      "source": "https://www.artcaffe.co.ke/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Puku Puku Café",
+      "source": "https://pukupuku.pe/",
+      "aliases": [],
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "prompt": "Name a book that won the Pulitzer Prize for Fiction from 1948 through 2026.",
+  "pack": "words",
+  "scope": "Use the award year and the winning book title. Joint winners count separately. Novels and story collections qualify. Choose the book with the matching author when titles overlap. The earlier Novel category and books listed only as finalists are outside this scope.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 73,
+  "answers": [
+    {
+      "text": "To Kill a Mockingbird",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/harper-lee",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Old Man and the Sea",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/ernest-hemingway",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Color Purple",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/alice-walker",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Beloved (Toni Morrison)",
+      "aliases": [
+        "Beloved by Toni Morrison"
+      ],
+      "source": "https://www.pulitzer.org/winners/toni-morrison",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Road (Cormac McCarthy)",
+      "aliases": [
+        "The Road by Cormac McCarthy"
+      ],
+      "source": "https://www.pulitzer.org/winners/cormac-mccarthy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Underground Railroad (Colson Whitehead)",
+      "aliases": [
+        "The Underground Railroad by Colson Whitehead"
+      ],
+      "source": "https://www.pulitzer.org/winners/colson-whitehead",
+      "tier": "tooclever"
+    },
+    {
+      "text": "All the Light We Cannot See",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/anthony-doerr",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Goldfinch",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/donna-tartt",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lonesome Dove",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/larry-mcmurtry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Demon Copperhead",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/barbara-kingsolver",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Caine Mutiny",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/herman-wouk",
+      "tier": "tooclever"
+    },
+    {
+      "text": "James (Percival Everett)",
+      "aliases": [
+        "James by Percival Everett"
+      ],
+      "source": "https://www.pulitzer.org/node/percival-everett-0",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Sympathizer",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/viet-thanh-nguyen",
+      "tier": "schooler"
+    },
+    {
+      "text": "Interpreter of Maladies",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/jhumpa-lahiri",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Amazing Adventures of Kavalier & Clay",
+      "aliases": [
+        "The Amazing Adventures of Kavalier and Clay"
+      ],
+      "source": "https://www.pulitzer.org/winners/michael-chabon",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Hours (Michael Cunningham)",
+      "aliases": [
+        "The Hours by Michael Cunningham"
+      ],
+      "source": "https://www.pulitzer.org/winners/michael-cunningham",
+      "tier": "schooler"
+    },
+    {
+      "text": "American Pastoral",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/philip-roth",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Shipping News",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/e-annie-proulx",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Nickel Boys (Colson Whitehead)",
+      "aliases": [
+        "The Nickel Boys by Colson Whitehead"
+      ],
+      "source": "https://www.pulitzer.org/winners/colson-whitehead-0",
+      "tier": "schooler"
+    },
+    {
+      "text": "Trust (Hernan Diaz)",
+      "aliases": [
+        "Trust by Hernan Diaz"
+      ],
+      "source": "https://www.pulitzer.org/winners/hernan-diaz",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Overstory",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/richard-powers",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Night Watchman (Louise Erdrich)",
+      "aliases": [
+        "The Night Watchman by Louise Erdrich"
+      ],
+      "source": "https://www.pulitzer.org/winners/louise-erdrich",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Confederacy of Dunces",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/john-kennedy-toole",
+      "tier": "schooler"
+    },
+    {
+      "text": "Middlesex",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/jeffrey-eugenides",
+      "tier": "schooler"
+    },
+    {
+      "text": "March (Geraldine Brooks)",
+      "aliases": [
+        "March by Geraldine Brooks"
+      ],
+      "source": "https://www.pulitzer.org/winners/geraldine-brooks",
+      "tier": "schooler"
+    },
+    {
+      "text": "Olive Kitteridge",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/elizabeth-strout",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Thousand Acres",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/jane-smiley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gilead",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/marilynne-robinson",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Killer Angels",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/michael-shaara",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Stories of John Cheever",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/john-cheever",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Brief Wondrous Life of Oscar Wao",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/junot-diaz",
+      "tier": "schooler"
+    },
+    {
+      "text": "Advise and Consent (Allen Drury)",
+      "aliases": [
+        "Advise & Consent (Allen Drury)",
+        "Advise and Consent by Allen Drury"
+      ],
+      "source": "https://www.pulitzer.org/winners/allen-drury",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Visit from the Goon Squad",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/jennifer-egan",
+      "tier": "schooler"
+    },
+    {
+      "text": "Less (Andrew Sean Greer)",
+      "aliases": [
+        "Less by Andrew Sean Greer"
+      ],
+      "source": "https://www.pulitzer.org/winners/andrew-sean-greer",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Mambo Kings Play Songs of Love",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/oscar-hijuelos",
+      "tier": "rare"
+    },
+    {
+      "text": "Andersonville",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/mackinlay-kantor",
+      "tier": "rare"
+    },
+    {
+      "text": "Tales of the South Pacific",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/james-michener",
+      "tier": "rare"
+    },
+    {
+      "text": "The Fixer (Bernard Malamud)",
+      "aliases": [
+        "The Fixer by Bernard Malamud"
+      ],
+      "source": "https://www.pulitzer.org/winners/bernard-malamud",
+      "tier": "rare"
+    },
+    {
+      "text": "The Stone Diaries (Carol Shields)",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/carol-shields",
+      "tier": "rare"
+    },
+    {
+      "text": "Humboldt's Gift",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/saul-bellow",
+      "tier": "rare"
+    },
+    {
+      "text": "Tinkers",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/paul-harding",
+      "tier": "rare"
+    },
+    {
+      "text": "Empire Falls",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/richard-russo",
+      "tier": "rare"
+    },
+    {
+      "text": "The Known World",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/edward-p-jones",
+      "tier": "rare"
+    },
+    {
+      "text": "The Orphan Master's Son",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/adam-johnson",
+      "tier": "rare"
+    },
+    {
+      "text": "Night Watch (Jayne Anne Phillips)",
+      "aliases": [
+        "Night Watch by Jayne Anne Phillips"
+      ],
+      "source": "https://www.pulitzer.org/winners/jayne-anne-phillips",
+      "tier": "rare"
+    },
+    {
+      "text": "Angel Down",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/daniel-kraus",
+      "tier": "rare"
+    },
+    {
+      "text": "The Netanyahus: An Account of a Minor and Ultimately Even Negligible Episode in the History of a Very Famous Family",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/joshua-cohen",
+      "tier": "rare"
+    },
+    {
+      "text": "The Travels of Jaimie McPheeters",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/robert-lewis-taylor",
+      "tier": "rare"
+    },
+    {
+      "text": "Rabbit at Rest",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/john-updike-0",
+      "tier": "rare"
+    },
+    {
+      "text": "Rabbit Is Rich",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/john-updike",
+      "tier": "rare"
+    },
+    {
+      "text": "The Executioner's Song",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/norman-mailer-0",
+      "tier": "rare"
+    },
+    {
+      "text": "House Made of Dawn",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/n-scott-momaday",
+      "tier": "rare"
+    },
+    {
+      "text": "A Death in the Family (James Agee)",
+      "aliases": [
+        "A Death In The Family by James Agee"
+      ],
+      "source": "https://www.pulitzer.org/winners/james-agee",
+      "tier": "rare"
+    },
+    {
+      "text": "The Reivers (William Faulkner)",
+      "aliases": [
+        "The Reivers: A Reminiscence"
+      ],
+      "source": "https://www.pulitzer.org/winners/william-faulkner-0",
+      "tier": "rare"
+    },
+    {
+      "text": "The Collected Stories of Katherine Anne Porter",
+      "aliases": [
+        "Collected Stories (Katherine Anne Porter)",
+        "Collected Stories by Katherine Anne Porter"
+      ],
+      "source": "https://www.pulitzer.org/winners/katherine-anne-porter",
+      "tier": "rare"
+    },
+    {
+      "text": "A Good Scent from a Strange Mountain",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/robert-olen-butler",
+      "tier": "rare"
+    },
+    {
+      "text": "The Confessions of Nat Turner (William Styron)",
+      "aliases": [
+        "The Confessions of Nat Turner by William Styron"
+      ],
+      "source": "https://www.pulitzer.org/winners/william-styron",
+      "tier": "rare"
+    },
+    {
+      "text": "Independence Day (Richard Ford)",
+      "aliases": [
+        "Independence Day by Richard Ford"
+      ],
+      "source": "https://www.pulitzer.org/winners/richard-ford",
+      "tier": "rare"
+    },
+    {
+      "text": "Angle of Repose",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/wallace-stegner",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Optimist's Daughter",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/eudora-welty",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ironweed",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/william-kennedy",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Breathing Lessons",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/anne-tyler",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Martin Dressler: The Tale of an American Dreamer",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/steven-millhauser",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Foreign Affairs (Alison Lurie)",
+      "aliases": [
+        "Foreign Affairs by Alison Lurie"
+      ],
+      "source": "https://www.pulitzer.org/winners/alison-lurie",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elbow Room",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/james-alan-mcpherson",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Keepers of the House",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/shirley-ann-grau",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Collected Stories of Jean Stafford",
+      "aliases": [
+        "Collected Stories (Jean Stafford)",
+        "Collected Stories by Jean Stafford"
+      ],
+      "source": "https://www.pulitzer.org/winners/jean-stafford",
+      "tier": "deepcut"
+    },
+    {
+      "text": "A Summons to Memphis",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/peter-taylor",
+      "tier": "deepcut"
+    },
+    {
+      "text": "A Fable (William Faulkner)",
+      "aliases": [
+        "A Fable by William Faulkner"
+      ],
+      "source": "https://www.pulitzer.org/winners/william-faulkner",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Town (Conrad Richter)",
+      "aliases": [
+        "The Town by Conrad Richter"
+      ],
+      "source": "https://www.pulitzer.org/winners/conrad-richter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Way West (A. B. Guthrie Jr.)",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/b-guthrie",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Edge of Sadness",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/edwin-oconnor",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Guard of Honor",
+      "aliases": [],
+      "source": "https://www.pulitzer.org/winners/james-gould-cozzens",
+      "tier": "krillion"
+    }
+  ]
+}

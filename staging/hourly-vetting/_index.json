@@ -783,22 +783,6 @@
     "flare": "approved idea"
   },
   {
-    "file": "user-sub-famous-female-chef.json",
-    "prompt": "Name a famous female chef",
-    "pack": "food",
-    "totalDistinct": 256,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 35,
-      "schooler": 74,
-      "rare": 86,
-      "deepcut": 54,
-      "krillion": 1
-    },
-    "scope": "Well-known female chefs, restaurateurs, pastry chefs, and culinary authors",
-    "flare": "submitted by Paul Hale"
-  },
-  {
     "file": "auto-staged-name-a-studio-ghibli-character.json",
     "prompt": "Name a Studio Ghibli character.",
     "pack": "cinema",
@@ -812,22 +796,6 @@
       "krillion": 2
     },
     "scope": "Named on-screen characters in released Studio Ghibli films and shorts and in credited Studio Ghibli television collaborations, including Ronja, the Robber’s Daughter. Fictionalized screen portrayals of real people qualify. Includes Nausicaä of the Valley of the Wind as listed in Studio Ghibli’s official film catalog."
-  },
-  {
-    "file": "user-sub-festival-food.json",
-    "prompt": "Name a food that is usually eaten during a festival",
-    "pack": "food",
-    "totalDistinct": 241,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 32,
-      "schooler": 70,
-      "rare": 82,
-      "deepcut": 50,
-      "krillion": 1
-    },
-    "scope": "Traditional holiday, cultural, and street-festival foods around the world",
-    "flare": "submitted by hatsumi san"
   },
   {
     "file": "auto-staged-name-a-kaiju-or-giant-monster-movie.json",
@@ -1316,23 +1284,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "krillion-io-2026-12-23-03.json",
-    "prompt": "Name a country that has a coastline and isn’t an island nation",
-    "pack": "geography",
-    "totalDistinct": 105,
-    "tierCounts": {
-      "plankton": 3,
-      "tooclever": 14,
-      "schooler": 30,
-      "rare": 35,
-      "deepcut": 22,
-      "krillion": 1
-    },
-    "scope": "krillion.io 2026-12-23",
-    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
-    "flare": "from krillion.io"
-  },
-  {
     "file": "auto-staged-name-an-xbox-360-game.json",
     "prompt": "Name an Xbox 360 game from Xbox One’s November 12, 2015 backward-compatibility launch list. Select the listed edition.",
     "pack": "gaming",
@@ -1349,24 +1300,41 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-type-of-non-prescription-drug.json",
-    "prompt": "Name a type of non-prescription drug",
-    "pack": "science",
-    "totalDistinct": 100,
+    "file": "krillion-io-2026-12-23-03.json",
+    "prompt": "Name a UN member country with a continental mainland coast on an ocean or a naturally connected sea. Choose the full name if prompted.",
+    "pack": "geography",
+    "totalDistinct": 104,
     "tierCounts": {
-      "plankton": 2,
-      "tooclever": 13,
-      "schooler": 29,
+      "plankton": 3,
+      "tooclever": 14,
+      "schooler": 30,
       "rare": 34,
-      "deepcut": 21,
+      "deepcut": 22,
       "krillion": 1
     },
-    "scope": "Over-the-counter (OTC) non-prescription medications and active ingredients",
-    "flare": "submitted by seevi3ion"
+    "scope": "Use the 193 UN members on December 28, 2026, and Natural Earth v5.1.1. A qualifying country has an ocean or naturally ocean-connected sea coast in its home territory on the continental mainland of Africa, Asia, Europe, North America, South America or Australia. Count peninsulas and mainland exclaves belonging to the home territory. Islands and archipelagos remain separate even when bridged or divided between countries. The Caspian Sea, inland lakes, river-only access and separately coded overseas territories do not qualify. The Australian continent counts as mainland. Use the mapped home-country boundary without making any determination about disputed sovereignty. The United Kingdom’s overseas territory of Gibraltar does not count toward UK eligibility. Original import: krillion.io 2026-12-23.",
+    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-coffee-shop-chain.json",
+    "prompt": "Name a coffee shop chain.",
+    "pack": "brands",
+    "totalDistinct": 102,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 14,
+      "schooler": 31,
+      "rare": 35,
+      "deepcut": 19,
+      "krillion": 1
+    },
+    "scope": "Name a brand that operates at least two permanent, staffed coffee-shop locations under the same name as of December 28, 2026. Dedicated cafés and staffed drive-through coffee shops count. Coffee must be a core part of the format. Packaged brands without coffee shops, ordinary restaurant counters, kiosk-only networks, unattended machines, parent companies, and single-site cafés are excluded. This is a representative worldwide selection. Use a qualified name for brands that share a name."
   },
   {
     "file": "krillion-io-2026-12-22-07.json",
-    "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+    "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
     "pack": "geography",
     "totalDistinct": 100,
     "tierCounts": {
@@ -1377,9 +1345,26 @@
       "deepcut": 21,
       "krillion": 1
     },
-    "scope": "krillion.io 2026-12-22",
+    "scope": "United Nations DESA Population Division, World Urbanization Prospects: The 2025 Revision, Table F18. Use the July 1, 2025 estimates and ranks 1–100. The Degree of Urbanization defines urban centres from contiguous, densely populated 1 km² grid cells using thresholds of at least 1,500 inhabitants per km² and at least 50,000 inhabitants in the urban centre. The rankings use those urban centres rather than municipal limits or metropolitan areas. Type a listed city name and select the relevant urban centre when a name is shared.",
     "updatedAt": "2026-12-22T05:46:53.355772+00:00",
-    "flare": "from krillion.io"
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "user-sub-festival-food.json",
+    "prompt": "Name a dish traditionally prepared for a festival or holiday other than Christmas.",
+    "pack": "food",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 14,
+      "schooler": 30,
+      "rare": 34,
+      "deepcut": 19,
+      "krillion": 1
+    },
+    "scope": "A named prepared dish, bread, pastry or sweet with a documented tradition at an identified recurring festival or holiday other than Christmas. Regional versions count when they are distinct preparations. General dish categories, standalone ingredients, drinks, brand-name products and foods merely sold at fairs are outside the scope. This is a representative worldwide set.",
+    "flare": "submitted by hatsumi san"
   },
   {
     "file": "remake-non-alcoholic-drink.json",
@@ -1478,21 +1463,36 @@
     "scope": "Named villains and accomplices who knowingly take part in an on-screen criminal or hostile plot in the original 85 episodes, including the episodes aired as The Adventures of Batman & Robin. Use a distinguishing name when different characters share an identity label."
   },
   {
-    "file": "krillion-io-2026-12-28-01.json",
-    "prompt": "Name a country where bears live in the wild",
-    "pack": "geography",
+    "file": "auto-staged-name-a-pulitzer-prize-winning-book.json",
+    "prompt": "Name a book that won the Pulitzer Prize for Fiction from 1948 through 2026.",
+    "pack": "words",
     "totalDistinct": 73,
     "tierCounts": {
       "plankton": 2,
+      "tooclever": 10,
+      "schooler": 22,
+      "rare": 24,
+      "deepcut": 14,
+      "krillion": 1
+    },
+    "scope": "Use the award year and the winning book title. Joint winners count separately. Novels and story collections qualify. Choose the book with the matching author when titles overlap. The earlier Novel category and books listed only as finalists are outside this scope.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-grammy-winning-song.json",
+    "prompt": "Name a song that won the Grammy for Song of the Year from 1959 through 2026. For shared titles, choose the correct artist’s song.",
+    "pack": "music",
+    "totalDistinct": 69,
+    "tierCounts": {
+      "plankton": 2,
       "tooclever": 9,
-      "schooler": 21,
-      "rare": 25,
+      "schooler": 20,
+      "rare": 22,
       "deepcut": 15,
       "krillion": 1
     },
-    "scope": "krillion.io 2026-12-28",
-    "updatedAt": "2026-12-28T07:18:17.854318+00:00",
-    "flare": "from krillion.io"
+    "scope": "One answer per composition awarded Song of the Year by the Recording Academy from the first Grammy Awards in 1959 through the 68th Grammy Awards in 2026, inclusive. Years follow the Recording Academy’s award labels. Both 1978 winners count. Artist and version labels identify the winning composition. A separately titled reworking, a different song with the same title, a nominee, or a winner only in another Grammy category is outside the roster.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "remake-type-of-candy.json",
@@ -1511,6 +1511,58 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "remake-movie-released-in-the-1990s.json",
+    "prompt": "Name a film first released from 1990 through 1999 that was selected for the U.S. National Film Registry by the December 2026 announcement. Select the right film if a title is shared.",
+    "pack": "cinema",
+    "totalDistinct": 67,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 9,
+      "schooler": 19,
+      "rare": 22,
+      "deepcut": 14,
+      "krillion": 1
+    },
+    "scope": "All qualifying Library of Congress National Film Registry selections through the December 9, 2026 announcement, first publicly released from January 1, 1990 through December 31, 1999 inclusive. Each original work counts once. This includes listed standalone features, documentaries, shorts and experimental films. A later rerelease does not reset the first-release year. Remakes, sequels, series and distinct works with shared titles qualify only through their own in-scope Registry listing. Use the original film title, then select its distinguishing film or filmmaker if the title is shared.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+    "prompt": "Name a partnership card game from Pagat’s main four-player index (December 2026) playable by two teams of two with one full French-suited 52-card deck and no jokers. Choose the matching suggestion if needed.",
+    "pack": "gaming",
+    "totalDistinct": 66,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 19,
+      "rare": 22,
+      "deepcut": 13,
+      "krillion": 2
+    },
+    "scope": "Pagat’s main Games for Four Players list dated 23 December 2026. The list must show a 52-card option. A documented mode must start with one full 52-card pack of clubs, diamonds, hearts and spades with ranks ace, 2–10, jack, queen and king, no jokers, and four participants in two fixed partnerships. Ordinary scoring supplies are allowed. Separately indexed variants with distinct playing rules can count separately. Alternative names, local forms of All Fours and the Rubber and Chicago scoring formats of Contract Bridge count together.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-28-01.json",
+    "prompt": "Name a UN member state with resident wild bears on the IUCN bear specialists’ range lists (December 2026). Count territories under their member state.",
+    "pack": "geography",
+    "totalDistinct": 62,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 18,
+      "rare": 20,
+      "deepcut": 12,
+      "krillion": 2
+    },
+    "scope": "Range lists checked December 28, 2026 for all eight living species in the bear family Ursidae. Use the IUCN Bear Specialist Group’s published resident or established country ranges and the Polar Bear Specialist Group’s five recognized range states. Score each of the 193 UN member states once. Greenland’s polar bears count for the Kingdom of Denmark, and Svalbard counts for Norway. Captive bears, former range, vagrants, and presence that the cited lists do not confirm as established are outside this roster. This remains the krillion.io 2026-12-28 question.",
+    "updatedAt": "2026-12-28T07:18:17.854318+00:00",
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-booker-prize-winning-novel.json",
     "prompt": "Name a book that won the main annual Booker Prize for Fiction (1969–2026). Select by author if needed.",
     "pack": "words",
@@ -1526,23 +1578,6 @@
     "scope": "Use the 58 completed annual Booker Prize for Fiction editions from 1969 through 2026, including the Man Booker naming period and both joint winners in 1974, 1992 and 2019. Count each awarded publication once. In a Free State is the original award-winning volume. International Booker winners, the retrospective Lost Man Booker, the Children’s Booker, anniversary contests and books that were only longlisted or shortlisted do not add entries.",
     "flare": "auto-staged",
     "limitedScopeAtLimit": true
-  },
-  {
-    "file": "krillion-io-2026-12-27-07.json",
-    "prompt": "Name a country with no repeated letters in its name",
-    "pack": "geography",
-    "totalDistinct": 57,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 7,
-      "schooler": 16,
-      "rare": 20,
-      "deepcut": 11,
-      "krillion": 1
-    },
-    "scope": "krillion.io 2026-12-27",
-    "updatedAt": "2026-12-27T06:24:42.186978+00:00",
-    "flare": "from krillion.io"
   },
   {
     "file": "remake-name-something-that-comes-in-pairs.json",
@@ -1575,6 +1610,22 @@
     },
     "scope": "One answer per distinct retail model in Apple's U.S. Identify your iPhone model guide, published December 3, 2026 and captured December 28, 2026. Storage, colors, carriers and regional device numbers are variants. Use the full model label and specify the generation or release year for iPhone SE. The original iPhone is the 2007 first-generation model.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-archaeological-site.json",
+    "prompt": "Name an archaeological site on Mexico’s Yucatán Peninsula listed in the Ministry of Culture’s December 28, 2026 directory. Choose the full site if prompted.",
+    "pack": "history",
+    "totalDistinct": 54,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 16,
+      "rare": 17,
+      "deepcut": 11,
+      "krillion": 1
+    },
+    "scope": "Use the December 28, 2026 archaeological-site directory of Mexico’s Cultural Information System (SIC) for Campeche, Quintana Roo and Yucatán. Each physical site named in that register scores once. Two separately documented sites share the Tulum–Tankah registry entry and score individually. Modern towns, museums, parks and individual monuments fall outside the roster.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1641,6 +1692,24 @@
     },
     "scope": "Use Nintendo’s 42 base-roster racers and the eight racers added by the completed Booster Course Pass through Wave 6 (version 3.0.0, November 2023). Every separately listed racer counts once, including the separate baby, metal, cat and Tanooki entries. Inkling Girl and Inkling Boy, and the boy and girl Villagers, remain separate choices even when grouped on the selection screen. Gold Mario shares Metal Mario’s entry, and Champion’s Tunic Link shares Link’s. Each Mii uses the same Mii entry regardless of body size or suit. Use the main roster name for color swaps and other costumes that share an entry. Racers from other games, item and scenery characters, and kart parts are outside the roster.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-27-07.json",
+    "prompt": "Name a UN member state whose English name on the UN’s member list has no repeated letters. Ignore case, spaces, punctuation and accents.",
+    "pack": "geography",
+    "totalDistinct": 49,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 15,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "Use the English display names in the UN member-state list as displayed on December 28, 2026. Count the whole name, including letters in parentheses. Treat accented letters as their base A–Z letters. Spacing, punctuation and case do not affect the letter count. The game may correct minor spelling differences in submitted guesses.",
+    "updatedAt": "2026-12-27T06:24:42.186978+00:00",
+    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -1726,6 +1795,22 @@
     },
     "scope": "Use the Academy of Interactive Arts & Sciences role-playing award nominees at the 2018–2026 ceremonies, including the winners. Count each named finalist once. Separately nominated expansions, remakes and expanded game releases qualify. The jointly nominated Pokémon Sword and Pokémon Shield versions share one answer. Use the specific release title and choose its suggestion for similar names.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-famous-sculpture.json",
+    "prompt": "Name a sculpture by Auguste Rodin from the Musée Rodin’s online Artworks selection as listed on December 28, 2026. Select the Rodin work when a title is shared.",
+    "pack": "words",
+    "totalDistinct": 44,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 14,
+      "rare": 13,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use the Musée Rodin’s English Artworks selection with the Sculptures filter on December 28, 2026. Separately listed models, studies and named groups qualify. Casts and enlargements of the same design count together. Other artists’ works are excluded. Type the work’s title and select the Rodin entry when a name is shared.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1960,6 +2045,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-type-of-non-prescription-drug.json",
+    "prompt": "Name a drug on the FDA’s U.S. prescription-to-OTC switch list (2001–2026). Give the active ingredient or full combination. Select the full suggestion for similar names.",
+    "pack": "science",
+    "totalDistinct": 28,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 8,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "The FDA’s U.S. Prescription to Nonprescription Switch List as checked December 28, 2026. Each distinct active ingredient or full fixed combination from a listed true switch scores once. Distinct named esters remain separate. Repeated brands and switch records for the same ingredient share one answer. Supported exact U.S. product names also score. This is a historical FDA roster, which includes discontinued products. The FDA’s explicitly footnoted non-switch approvals, unlisted products and monograph-only drugs are outside this roster.",
+    "flare": "submitted by seevi3ion",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-024-bird.json",
     "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
     "pack": "science",
@@ -2061,6 +2163,41 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "user-sub-famous-female-chef.json",
+    "prompt": "Name a woman who won a James Beard Outstanding Chef, Emerging Chef, or regional Best Chef award from 2022 through 2026.",
+    "pack": "food",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the Foundation’s award year and the individual chef’s name. Joint winners count individually. The named national and regional chef awards qualify. The separate pastry, restaurant, media, and lifetime awards are outside this scope. When a name is shared, select the chef by her restaurant.",
+    "flare": "submitted by Paul Hale",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-16-02.json",
+    "prompt": "Name a UN member state whose listed English name starts and ends with a vowel.",
+    "pack": "geography",
+    "totalDistinct": 20,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 6,
+      "deepcut": 3,
+      "krillion": 1
+    },
+    "scope": "Use the English country names in the UN Member States directory on December 28, 2026. Count A, E, I, O and U as vowels. Select the matching country when you type its listed name. The three-letter code shown after the name is separate from the vowel test.",
+    "updatedAt": "2026-12-17T03:00:08.834244+00:00",
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-movie-with-a-one-word-title.json",
     "prompt": "Name a movie with a one-word title as listed in the American Film Institute’s 2007 Top 100. Punctuation within a word counts. Select the correct version for shared titles.",
     "pack": "cinema",
@@ -2076,23 +2213,6 @@
     "scope": "All films whose English listing title has no spaces in the American Film Institute’s 100 Years…100 Movies 10th Anniversary Edition (2007). A trailing index article counts in its normal position. Hyphens and asterisks inside a listing title do not split it. AFI’s short labels Sunrise and Intolerance qualify. The year and filmmaker identify the film and are not part of its listing title.",
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
-  },
-  {
-    "file": "krillion-io-2026-12-16-02.json",
-    "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
-    "pack": "geography",
-    "totalDistinct": 19,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 3,
-      "schooler": 8,
-      "rare": 4,
-      "deepcut": 2,
-      "krillion": 1
-    },
-    "scope": "krillion.io 2026-12-16",
-    "updatedAt": "2026-12-17T03:00:08.834244+00:00",
-    "flare": "from krillion.io"
   },
   {
     "file": "remake-insect.json",
@@ -2582,21 +2702,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-game-you-can-play-with-a-standard-deck-of-cards.json",
-    "prompt": "Name a game you can play with a standard deck of cards",
-    "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-jazz-musician.json",
     "prompt": "Name a jazz musician.",
     "pack": "music",
@@ -2645,21 +2750,6 @@
     "file": "remake-mountain.json",
     "prompt": "Name a mountain.",
     "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-movie-released-in-the-1990s.json",
-    "prompt": "Name a movie released in the 1990s.",
-    "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

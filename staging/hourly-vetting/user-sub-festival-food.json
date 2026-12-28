@@ -1,1172 +1,724 @@
 {
   "id": "user-sub-festival-food",
-  "prompt": "Name a food that is usually eaten during a festival",
+  "prompt": "Name a dish traditionally prepared for a festival or holiday other than Christmas.",
   "pack": "food",
-  "scope": "Traditional holiday, cultural, and street-festival foods around the world",
+  "scope": "A named prepared dish, bread, pastry or sweet with a documented tradition at an identified recurring festival or holiday other than Christmas. Regional versions count when they are distinct preparations. General dish categories, standalone ingredients, drinks, brand-name products and foods merely sold at fairs are outside the scope. This is a representative worldwide set.",
   "submittedBy": "hatsumi san",
   "flare": "submitted by hatsumi san",
-  "totalDistinct": 241,
+  "totalDistinct": 100,
   "answers": [
     {
-      "text": "Turkey",
-      "tier": "plankton",
-      "aliases": [
-        "Roast Turkey"
-      ]
-    },
-    {
       "text": "Mooncake",
-      "tier": "plankton",
       "aliases": [
-        "Moon Cake",
-        "Yuebing"
-      ]
-    },
-    {
-      "text": "Cotton Candy",
+        "Yuebing",
+        "Moon Cake"
+      ],
+      "source": "https://llc.uncg.edu/the-2023-uncg-asian-autumn-festival/",
       "tier": "plankton",
-      "aliases": [
-        "Candy Floss"
-      ]
+      "aliasSources": {
+        "Yuebing": "https://llc.uncg.edu/the-2023-uncg-asian-autumn-festival/",
+        "Moon Cake": "https://blogs.baruch.cuny.edu/midautumnfestival/?page_id=21"
+      }
     },
     {
-      "text": "Funnel Cake",
-      "tier": "plankton"
-    },
-    {
-      "text": "Corn Dog",
+      "text": "Hot cross buns",
+      "aliases": [],
+      "source": "https://www.english-heritage.org.uk/siteassets/home/easter/5-things-you-might-not-know-about-easter/english-heritage_hot-cross-bun-and-simnel-cake-recipe-cards.pdf",
       "tier": "plankton"
     },
     {
       "text": "Latkes",
-      "tier": "plankton",
       "aliases": [
-        "Potato Latkes",
-        "Latke"
-      ]
-    },
-    {
-      "text": "Sufganiyot",
+        "Hanukkah potato latkes"
+      ],
+      "source": "https://www.jmberlin.de/en/8-times-hanukkah",
       "tier": "tooclever",
-      "aliases": [
-        "Jelly Donut",
-        "Sufganiyah"
-      ]
+      "aliasSources": {
+        "Hanukkah potato latkes": "https://folklife.si.edu/magazine/foodways-holidays-lights-family-latkes-hanukkah-recipe"
+      }
     },
     {
-      "text": "Tamales",
+      "text": "Mardi Gras king cake",
+      "aliases": [
+        "New Orleans king cake"
+      ],
+      "source": "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/king-cakes/",
       "tier": "tooclever",
-      "aliases": [
-        "Tamale"
-      ]
+      "aliasSources": {
+        "New Orleans king cake": "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/king-cakes/"
+      }
     },
     {
-      "text": "Dumplings",
-      "tier": "tooclever",
-      "aliases": [
-        "Jiaozi"
-      ]
-    },
-    {
-      "text": "Churros",
-      "tier": "tooclever",
-      "aliases": [
-        "Churro"
-      ]
-    },
-    {
-      "text": "Gingerbread",
-      "tier": "tooclever",
-      "aliases": [
-        "Gingerbread Cookies"
-      ]
-    },
-    {
-      "text": "Pumpkin Pie",
+      "text": "Shrove Tuesday pancakes",
+      "aliases": [],
+      "source": "https://www.english-heritage.org.uk/pancakes-shrove-tuesday",
       "tier": "tooclever"
     },
     {
-      "text": "Candy Apple",
-      "tier": "tooclever",
+      "text": "Thanksgiving roast turkey",
+      "aliases": [],
+      "source": "https://plimoth.org/explore/event-venues-and-dining/fall-harvest-dinners",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pan de muerto",
       "aliases": [
-        "Caramel Apple",
-        "Toffee Apple"
-      ]
-    },
-    {
-      "text": "Pretzel",
+        "Bread of the dead"
+      ],
+      "source": "https://www.smithsonianmag.com/travel/mexicos-bread-of-the-dead-kneads-together-indigenous-and-catholic-traditions-180989773/",
       "tier": "tooclever",
-      "aliases": [
-        "Soft Pretzel"
-      ]
+      "aliasSources": {
+        "Bread of the dead": "https://www.smithsonianmag.com/travel/mexicos-bread-of-the-dead-kneads-together-indigenous-and-catholic-traditions-180989773/"
+      }
     },
     {
-      "text": "Hot Dog",
+      "text": "Jiaozi",
+      "aliases": [],
+      "source": "https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=1800",
       "tier": "tooclever"
     },
     {
-      "text": "Popcorn",
-      "tier": "tooclever",
-      "aliases": []
-    },
-    {
-      "text": "Takoyaki",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Mochi",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Panettone",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Yule Log",
-      "tier": "tooclever",
-      "aliases": [
-        "Buche de Noel",
-        "Bûche de Noël"
-      ]
-    },
-    {
-      "text": "Fruitcake",
+      "text": "Zongzi",
+      "aliases": [],
+      "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240329/fb61b6252cbf45748ede3c44d7f5affa.html",
       "tier": "tooclever"
     },
     {
       "text": "Matzah",
-      "tier": "tooclever",
       "aliases": [
-        "Matzo",
-        "Matzoh"
-      ]
+        "Matzo"
+      ],
+      "source": "https://kolekcje.polin.pl/en/seder-plate",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Matzo": "https://teachingiowahistory.org/objects/2018-014-005"
+      }
     },
     {
-      "text": "Challah",
-      "tier": "tooclever"
+      "text": "Nian gao",
+      "aliases": [
+        "Nin gou"
+      ],
+      "source": "https://en.chinaculture.org/2020springfestival/2020-01/17/content_1474360.htm",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Nin gou": "https://www.discoverhongkong.com/eng/food-and-drink/traditional-dishes-to-eat-during-chinese-new-year.html"
+      }
     },
     {
       "text": "Hamantaschen",
-      "tier": "tooclever",
-      "aliases": [
-        "Oznei Haman"
-      ]
-    },
-    {
-      "text": "King Cake",
-      "tier": "tooclever",
-      "aliases": [
-        "Galette des Rois"
-      ]
-    },
-    {
-      "text": "Hot Cross Buns",
+      "aliases": [],
+      "source": "https://reformjudaism.org/learning/answers-jewish-questions/why-do-we-eat-hamantaschen-purim",
       "tier": "tooclever"
-    },
-    {
-      "text": "Mince Pie",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Christmas Pudding",
-      "tier": "tooclever",
-      "aliases": [
-        "Plum Pudding"
-      ]
-    },
-    {
-      "text": "Stollen",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Paczki",
-      "tier": "tooclever",
-      "aliases": [
-        "Pączki"
-      ]
-    },
-    {
-      "text": "Gulab Jamun",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Ladoo",
-      "tier": "tooclever",
-      "aliases": [
-        "Laddu"
-      ]
-    },
-    {
-      "text": "Jalebi",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Barfi",
-      "tier": "tooclever",
-      "aliases": [
-        "Burfi"
-      ]
-    },
-    {
-      "text": "Samosa",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Biryani",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Baklava",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Maamoul",
-      "tier": "tooclever",
-      "aliases": [
-        "Ma'amoul"
-      ]
-    },
-    {
-      "text": "Dates",
-      "tier": "schooler"
     },
     {
       "text": "Ketupat",
-      "tier": "schooler"
+      "aliases": [],
+      "source": "https://www.indonesia.travel/us/en/travel-ideas/gastronomy/inspirasi-8-kuliner-indonesia-dengan-bahan-dasar-beras-khas-hari-raya",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sufganiyot",
+      "aliases": [
+        "Sufganiot"
+      ],
+      "source": "https://apnews.com/article/0a9811a1e9c8e21f1cdd2e2d6a23b348",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Sufganiot": "https://www.jmberlin.de/en/8-times-hanukkah"
+      }
     },
     {
       "text": "Rendang",
-      "tier": "schooler"
+      "aliases": [],
+      "source": "https://www.indonesia.travel/id/en/travel-ideas/culture/reason-s-why-indonesia-is-the-best-place-for-you-to-go-during-ramadan-and-eid-holiday",
+      "tier": "tooclever"
     },
     {
-      "text": "Zongzi",
-      "tier": "schooler"
-    },
-    {
-      "text": "Nian Gao",
-      "tier": "schooler",
-      "aliases": [
-        "Niangao"
-      ]
+      "text": "Pączki",
+      "aliases": [],
+      "source": "https://ethnomuseum.pl/paczki-i-tlusty-czwartek/",
+      "tier": "tooclever"
     },
     {
       "text": "Tangyuan",
+      "aliases": [],
+      "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240329/fb61b6252cbf45748ede3c44d7f5affa.html",
       "tier": "schooler"
     },
     {
-      "text": "Spring Rolls",
+      "text": "Modak",
+      "aliases": [],
+      "source": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Semla",
+      "aliases": [
+        "Semlor"
+      ],
+      "source": "https://visitsweden.com/what-to-do/food-drink/swedish-kitchen/swedish-semla/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Semlor": "https://visitsweden.com/what-to-do/food-drink/swedish-kitchen/swedish-semla/"
+      }
+    },
+    {
+      "text": "Oliebollen",
+      "aliases": [],
+      "source": "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/dutch-winter-foods-to-eat-in-amsterdam",
+      "tier": "schooler"
+    },
+    {
+      "text": "Charoset",
+      "aliases": [],
+      "source": "https://kolekcje.polin.pl/en/seder-plate",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chirashizushi",
+      "aliases": [],
+      "source": "https://www.nippon.com/en/articles/-/19471",
       "tier": "schooler"
     },
     {
       "text": "Tteokguk",
+      "aliases": [],
+      "source": "https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=4084&headwordCd=70&headwordGroupCd=27&pageIndex=1",
       "tier": "schooler"
     },
     {
       "text": "Songpyeon",
+      "aliases": [],
+      "source": "https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=4084&headwordCd=70&headwordGroupCd=27&pageIndex=1",
       "tier": "schooler"
     },
     {
-      "text": "Osechi",
-      "tier": "schooler",
+      "text": "Yusheng",
       "aliases": [
-        "Osechi Ryori"
-      ]
-    },
-    {
-      "text": "Toshikoshi Soba",
-      "tier": "schooler"
-    },
-    {
-      "text": "Yakisoba",
-      "tier": "schooler"
-    },
-    {
-      "text": "Okonomiyaki",
-      "tier": "schooler"
-    },
-    {
-      "text": "Taiyaki",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kakigori",
-      "tier": "schooler"
-    },
-    {
-      "text": "Dango",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pan de Muerto",
-      "tier": "schooler"
-    },
-    {
-      "text": "Rosca de Reyes",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pozole",
-      "tier": "schooler"
-    },
-    {
-      "text": "Turron",
+        "Yu sheng"
+      ],
+      "source": "https://festivefever.singaporeccc.org.sg/chinese-new-year/archival/2023/about/",
       "tier": "schooler",
-      "aliases": [
-        "Turrón"
-      ]
+      "aliasSources": {
+        "Yu sheng": "https://festivefever.singaporeccc.org.sg/chinese-new-year/archival/2023/about/"
+      }
     },
     {
-      "text": "Twelve Grapes",
+      "text": "Sakkarai pongal",
+      "aliases": [],
+      "source": "https://www.ricetoday.irri.org/sakkarai-pongal/",
       "tier": "schooler"
     },
     {
-      "text": "Banh Chung",
-      "tier": "schooler",
-      "aliases": [
-        "Bánh Chưng"
-      ]
-    },
-    {
-      "text": "Banh Tet",
-      "tier": "schooler",
-      "aliases": [
-        "Bánh Tét"
-      ]
-    },
-    {
-      "text": "Lechon",
-      "tier": "schooler",
-      "aliases": [
-        "Lechón"
-      ]
-    },
-    {
-      "text": "Bibingka",
+      "text": "Sheer khurma",
+      "aliases": [],
+      "source": "https://www.ndtv.com/india-news/eid-al-fitr-2017-sheer-khurma-sheer-korma-a-recipe-with-the-goodness-of-dates-khajoor-1717114",
       "tier": "schooler"
     },
     {
-      "text": "Puto Bumbong",
+      "text": "Gujiya",
+      "aliases": [],
+      "source": "https://nchm.nic.in/sites/default/files/2022-11/Indian_Food_Heritage.pdf#page=202",
       "tier": "schooler"
     },
     {
-      "text": "Pavlova",
+      "text": "Calavera de azúcar",
+      "aliases": [],
+      "source": "https://www.si.edu/object/modeled-sugar-candy-skull-calavera-de-azucar%3Anmnhanthropology_8453990",
       "tier": "schooler"
     },
     {
-      "text": "Haggis",
-      "tier": "schooler"
-    },
-    {
-      "text": "Barmbrack",
+      "text": "Ma'amoul",
+      "aliases": [],
+      "source": "https://www.mecc.org/mecc/2025/4/19/easter-and-holy-week-in-jerusalem-2025",
       "tier": "schooler"
     },
     {
       "text": "Colcannon",
+      "aliases": [],
+      "source": "https://www.ireland.com/en-gb/magazine/food-and-drink/halloween-recipes/",
       "tier": "schooler"
     },
     {
-      "text": "Oliebollen",
+      "text": "Barmbrack",
+      "aliases": [],
+      "source": "https://www.ireland.com/en-gb/magazine/food-and-drink/halloween-recipes/",
       "tier": "schooler"
     },
     {
-      "text": "Pepernoten",
-      "tier": "schooler"
-    },
-    {
-      "text": "Speculaas",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kransekake",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lutefisk",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lussekatter",
-      "tier": "schooler",
+      "text": "Colomba pasquale",
       "aliases": [
-        "Saffron Buns"
-      ]
-    },
-    {
-      "text": "Julbord",
-      "tier": "schooler"
-    },
-    {
-      "text": "Risalamande",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lebkuchen",
-      "tier": "schooler"
-    },
-    {
-      "text": "Bratwurst",
-      "tier": "schooler"
-    },
-    {
-      "text": "Currywurst",
-      "tier": "schooler"
-    },
-    {
-      "text": "Schweinshaxe",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kaiserschmarrn",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pierogi",
-      "tier": "schooler"
-    },
-    {
-      "text": "Barszcz",
+        "Colomba di Pasqua"
+      ],
+      "source": "https://www.italia.it/en/italy/things-to-do/italian-easter-food-desserts-and-typical-dishes",
       "tier": "schooler",
-      "aliases": [
-        "Borscht"
-      ]
+      "aliasSources": {
+        "Colomba di Pasqua": "https://www.tuscanynowandmore.com/discover-italy/best-food-italy/conversation-fratelli-di-rigacci"
+      }
     },
     {
-      "text": "Kutya",
+      "text": "Simnel cake",
+      "aliases": [],
+      "source": "https://www.english-heritage.org.uk/siteassets/home/easter/5-things-you-might-not-know-about-easter/english-heritage_hot-cross-bun-and-simnel-cake-recipe-cards.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Anzac biscuits",
+      "aliases": [],
+      "source": "https://www.awm.gov.au/articles/blog/anzac-biscuits",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bánh chưng",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bánh tét",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Żurek (Polish Easter rye soup)",
+      "aliases": [],
+      "source": "https://welcome.mug.edu.pl/87201.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hoppin' John",
+      "aliases": [],
+      "source": "https://cornellbotanicgardens.org/lucky-peas-for-the-new-year",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chiles en nogada",
+      "aliases": [
+        "Chile en nogada"
+      ],
+      "source": "https://www.gob.mx/agricultura/articulos/ricos-y-tradicionales-chiles-en-nogada",
       "tier": "schooler",
+      "aliasSources": {
+        "Chile en nogada": "https://www.gob.mx/agricultura/articulos/ricos-y-tradicionales-chiles-en-nogada"
+      }
+    },
+    {
+      "text": "Bak kwa",
+      "aliases": [],
+      "source": "https://festivefever.singaporeccc.org.sg/chinese-new-year/archival/2023/about/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pineapple tarts",
+      "aliases": [],
+      "source": "https://festivefever.singaporeccc.org.sg/chinese-new-year/archival/2023/about/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toshikoshi soba",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/j/shokusan/gaisyoku/attach/pdf/inbound29-1.pdf#page=39",
+      "tier": "schooler"
+    },
+    {
+      "text": "Doro wat",
+      "aliases": [],
+      "source": "https://www.ap.org/news-highlights/spotlights/2026/ethiopian-orthodox-christians-in-washington-mark-easter-with-prayer-joyful-family-celebrations/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ozoni",
       "aliases": [
-        "Kutia"
-      ]
+        "Zoni"
+      ],
+      "source": "https://business.jnto.go.jp/en/blog/unique-mochi-dishes-from-around-japan/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Zoni": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6111/index.html"
+      }
     },
     {
-      "text": "Paska",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kulich",
-      "tier": "schooler"
-    },
-    {
-      "text": "Blini",
-      "tier": "schooler"
-    },
-    {
-      "text": "Vasilopita",
-      "tier": "schooler"
-    },
-    {
-      "text": "Melomakarona",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kourabiedes",
+      "text": "Ehomaki",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/3655/index.html",
       "tier": "schooler"
     },
     {
       "text": "Tsoureki",
-      "tier": "schooler"
-    },
-    {
-      "text": "Magiritsa",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pandoro",
-      "tier": "schooler"
-    },
-    {
-      "text": "Colomba di Pasqua",
-      "tier": "schooler"
-    },
-    {
-      "text": "Struffoli",
-      "tier": "schooler"
-    },
-    {
-      "text": "Panforte",
-      "tier": "schooler"
-    },
-    {
-      "text": "Zeppole",
-      "tier": "schooler"
-    },
-    {
-      "text": "Chiacchiere",
-      "tier": "schooler"
-    },
-    {
-      "text": "Bolo Rei",
-      "tier": "schooler"
-    },
-    {
-      "text": "Rabanadas",
-      "tier": "schooler"
-    },
-    {
-      "text": "Beignets",
-      "tier": "schooler",
-      "aliases": [
-        "Beignet"
-      ]
-    },
-    {
-      "text": "Turkey Leg",
-      "tier": "schooler",
-      "aliases": [
-        "Smoked Turkey Leg"
-      ]
-    },
-    {
-      "text": "Deep-Fried Oreo",
-      "tier": "schooler",
-      "aliases": [
-        "Fried Oreos"
-      ]
-    },
-    {
-      "text": "Elote",
-      "tier": "schooler",
-      "aliases": [
-        "Mexican Street Corn"
-      ]
-    },
-    {
-      "text": "Empanada",
-      "tier": "schooler",
-      "aliases": [
-        "Empanadas"
-      ]
-    },
-    {
-      "text": "Arepa",
-      "tier": "schooler",
-      "aliases": [
-        "Arepas"
-      ]
-    },
-    {
-      "text": "Hallaca",
-      "tier": "schooler"
-    },
-    {
-      "text": "Buñuelos",
-      "tier": "schooler",
-      "aliases": [
-        "Bunuelos"
-      ]
-    },
-    {
-      "text": "Natilla",
+      "aliases": [],
+      "source": "https://www.visitgreece.gr/en/inspirations/easter-in-greece",
       "tier": "rare"
     },
     {
-      "text": "Chiles en Nogada",
-      "tier": "rare"
-    },
-    {
-      "text": "Modak",
-      "tier": "rare"
-    },
-    {
-      "text": "Gujiya",
-      "tier": "rare"
-    },
-    {
-      "text": "Puran Poli",
-      "tier": "rare"
-    },
-    {
-      "text": "Payasam",
+      "text": "Vasilopita",
+      "aliases": [
+        "St. Basil's cake"
+      ],
+      "source": "https://www.visitgreece.gr/en/experiences/gastronomy/traditional-cuisine/st-basils-cake",
       "tier": "rare",
-      "aliases": [
-        "Kheer"
-      ]
+      "aliasSources": {
+        "St. Basil's cake": "https://www.visitgreece.gr/en/experiences/gastronomy/traditional-cuisine/st-basils-cake"
+      }
     },
     {
-      "text": "Pongal",
+      "text": "Besan laddoo",
+      "aliases": [],
+      "source": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/diwali",
+      "tier": "rare"
+    },
+    {
+      "text": "Karanji",
+      "aliases": [],
+      "source": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/diwali",
+      "tier": "rare"
+    },
+    {
+      "text": "Puran poli",
+      "aliases": [],
+      "source": "https://maharashtra.gov.in/Site/upload/WhatsNew/UGC_Satpati_SIA.pdf#page=40",
+      "tier": "rare"
+    },
+    {
+      "text": "Kahk al-Eid",
+      "aliases": [
+        "Kahk"
+      ],
+      "source": "https://english.ahram.org.eg/NewsContent/50/1208/543552/AlAhram-Weekly/Features/Traditions-and-trends-of-kahk-AlEid.aspx",
       "tier": "rare",
-      "aliases": [
-        "Sakkarai Pongal"
-      ]
+      "aliasSources": {
+        "Kahk": "https://english.ahram.org.eg/NewsContent/50/1208/543552/AlAhram-Weekly/Features/Traditions-and-trends-of-kahk-AlEid.aspx"
+      }
     },
     {
-      "text": "Ghewar",
-      "tier": "rare"
-    },
-    {
-      "text": "Rasgulla",
-      "tier": "rare"
-    },
-    {
-      "text": "Sandesh",
-      "tier": "rare"
-    },
-    {
-      "text": "Sheer Khurma",
-      "tier": "rare"
-    },
-    {
-      "text": "Haleem",
-      "tier": "rare"
-    },
-    {
-      "text": "Knafeh",
-      "tier": "rare",
-      "aliases": [
-        "Kunafa",
-        "Kanafeh"
-      ]
-    },
-    {
-      "text": "Qatayef",
-      "tier": "rare"
-    },
-    {
-      "text": "Kahk",
-      "tier": "rare"
-    },
-    {
-      "text": "Aseeda",
-      "tier": "rare"
-    },
-    {
-      "text": "Doro Wat",
-      "tier": "rare"
-    },
-    {
-      "text": "Injera",
-      "tier": "rare"
-    },
-    {
-      "text": "Jollof Rice",
-      "tier": "rare"
-    },
-    {
-      "text": "Suya",
-      "tier": "rare"
-    },
-    {
-      "text": "Bobotie",
-      "tier": "rare"
-    },
-    {
-      "text": "Malva Pudding",
-      "tier": "rare"
-    },
-    {
-      "text": "Charoset",
-      "tier": "rare"
-    },
-    {
-      "text": "Gefilte Fish",
-      "tier": "rare"
-    },
-    {
-      "text": "Matzah Ball Soup",
-      "tier": "rare"
-    },
-    {
-      "text": "Blintzes",
-      "tier": "rare",
-      "aliases": [
-        "Cheese Blintzes"
-      ]
-    },
-    {
-      "text": "Kugel",
-      "tier": "rare"
-    },
-    {
-      "text": "Sfenj",
-      "tier": "rare"
-    },
-    {
-      "text": "Moufleta",
-      "tier": "rare",
-      "aliases": [
-        "Mofletta"
-      ]
-    },
-    {
-      "text": "Koshary",
-      "tier": "rare"
-    },
-    {
-      "text": "Feseekh",
-      "tier": "rare"
-    },
-    {
-      "text": "Sabzi Polo",
+      "text": "Sabzi polo ba mahi",
+      "aliases": [],
+      "source": "https://folklife.si.edu/magazine/nowruz-traditions",
       "tier": "rare"
     },
     {
       "text": "Samanu",
+      "aliases": [],
+      "source": "https://folklife.si.edu/magazine/nowruz-traditions",
       "tier": "rare"
     },
     {
-      "text": "Ash Reshteh",
+      "text": "Fanesca",
+      "aliases": [],
+      "source": "https://turismo.quito.gob.ec/la-fanesca-tradicion-gastronomica-en-ecuador/",
       "tier": "rare"
     },
     {
-      "text": "Sholeh Zard",
+      "text": "Cocada (Brazilian coconut sweet)",
+      "aliases": [],
+      "source": "https://www.visitbrasil.com/blog/o-que-comer-no-sao-joao-no-brasil-pratos-doces-e-bebidas-tipicas-das-festas-juninas/",
       "tier": "rare"
     },
     {
-      "text": "Kleicha",
+      "text": "Pamonha",
+      "aliases": [],
+      "source": "https://www.visitbrasil.com/blog/o-que-comer-no-sao-joao-no-brasil-pratos-doces-e-bebidas-tipicas-das-festas-juninas/",
       "tier": "rare"
     },
     {
-      "text": "Lokma",
-      "tier": "rare"
-    },
-    {
-      "text": "Ashure",
-      "tier": "rare",
+      "text": "Mungunzá doce",
       "aliases": [
-        "Noah's Pudding"
-      ]
-    },
-    {
-      "text": "Kürtőskalács",
+        "Canjica (sweet whole-kernel corn)"
+      ],
+      "source": "https://festival.si.edu/blog/recipes-for-brazilian-festa-junina-amala-canjica",
       "tier": "rare",
-      "aliases": [
-        "Chimney Cake"
-      ]
+      "aliasSources": {
+        "Canjica (sweet whole-kernel corn)": "https://www3.sp.senac.br/hotsites/blogs/revistacontextos/wp-content/uploads/2020/03/contextos-8-1.pdf#page=40"
+      }
     },
     {
-      "text": "Bejgli",
-      "tier": "rare"
-    },
-    {
-      "text": "Cozonac",
-      "tier": "rare"
-    },
-    {
-      "text": "Mămăligă",
-      "tier": "rare"
-    },
-    {
-      "text": "Trdelník",
-      "tier": "rare",
-      "aliases": [
-        "Trdelnik"
-      ]
-    },
-    {
-      "text": "Vánočka",
-      "tier": "rare",
-      "aliases": [
-        "Vanocka"
-      ]
-    },
-    {
-      "text": "Cukroví",
-      "tier": "rare"
-    },
-    {
-      "text": "Mazurek",
-      "tier": "rare"
-    },
-    {
-      "text": "Makowiec",
-      "tier": "rare"
-    },
-    {
-      "text": "Kūčiukai",
-      "tier": "rare"
-    },
-    {
-      "text": "Šakotis",
-      "tier": "rare"
-    },
-    {
-      "text": "Piparkūkas",
-      "tier": "rare"
-    },
-    {
-      "text": "Verivorst",
-      "tier": "rare"
-    },
-    {
-      "text": "Joulutorttu",
+      "text": "Paçoca (peanut sweet)",
+      "aliases": [],
+      "source": "https://www.visitbrasil.com/blog/o-que-comer-no-sao-joao-no-brasil-pratos-doces-e-bebidas-tipicas-das-festas-juninas/",
       "tier": "rare"
     },
     {
       "text": "Mämmi",
-      "tier": "rare",
+      "aliases": [],
+      "source": "https://finland.fi/life-society/cuisine-gets-cute-ugly-easter-finland/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pastiera napoletana",
       "aliases": [
-        "Mammi"
-      ]
-    },
-    {
-      "text": "Runeberg Torte",
-      "tier": "rare"
-    },
-    {
-      "text": "Laskiaispulla",
+        "Neapolitan pastiera"
+      ],
+      "source": "https://www.italia.it/en/italy/things-to-do/italian-easter-food-desserts-and-typical-dishes",
       "tier": "rare",
+      "aliasSources": {
+        "Neapolitan pastiera": "https://www.italia.it/en/italy/things-to-do/italian-easter-food-desserts-and-typical-dishes"
+      }
+    },
+    {
+      "text": "Torta pasqualina",
+      "aliases": [],
+      "source": "https://www.italia.it/en/italy/things-to-do/italian-easter-food-desserts-and-typical-dishes",
+      "tier": "rare"
+    },
+    {
+      "text": "Casatiello",
       "aliases": [
-        "Semla"
-      ]
-    },
-    {
-      "text": "Smörgåstårta",
-      "tier": "rare"
-    },
-    {
-      "text": "Pinnekjøtt",
-      "tier": "rare"
-    },
-    {
-      "text": "Ribbe",
-      "tier": "rare"
-    },
-    {
-      "text": "Æbleskiver",
+        "Neapolitan casatiello"
+      ],
+      "source": "https://www.italia.it/en/italy/things-to-do/italian-easter-food-desserts-and-typical-dishes",
       "tier": "rare",
-      "aliases": [
-        "Aebleskiver"
-      ]
+      "aliasSources": {
+        "Neapolitan casatiello": "https://www.italia.it/en/italy/things-to-do/italian-easter-food-desserts-and-typical-dishes"
+      }
     },
     {
-      "text": "Laufabrauð",
+      "text": "Kashiwa mochi",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4985/index.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Laba congee",
+      "aliases": [
+        "Laba porridge"
+      ],
+      "source": "https://english.shanghai.gov.cn/en-KeyDatesAndCustoms/20260121/40537f99ca41422596f638f4da75ba94.html",
       "tier": "rare",
-      "aliases": [
-        "Leaf Bread"
-      ]
+      "aliasSources": {
+        "Laba porridge": "https://www.sipac.gov.cn/szgyyqenglish/202212szdrmsjcnr/202301/7ea0bf6dee45468b81df5c6f8272414e.shtml"
+      }
     },
     {
-      "text": "Þorramatur",
+      "text": "Qingtuan",
+      "aliases": [],
+      "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240329/fb61b6252cbf45748ede3c44d7f5affa.html",
       "tier": "rare"
     },
     {
-      "text": "Hakarl",
+      "text": "Thịt kho hột vịt",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/",
+      "tier": "rare"
+    },
+    {
+      "text": "Xôi gấc",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/",
+      "tier": "rare"
+    },
+    {
+      "text": "Opor ayam",
+      "aliases": [],
+      "source": "https://www.indonesia.travel/id/en/travel-ideas/culture/reason-s-why-indonesia-is-the-best-place-for-you-to-go-during-ramadan-and-eid-holiday",
+      "tier": "rare"
+    },
+    {
+      "text": "Lemang",
+      "aliases": [],
+      "source": "https://www.indonesia.travel/us/en/travel-ideas/gastronomy/inspirasi-8-kuliner-indonesia-dengan-bahan-dasar-beras-khas-hari-raya",
+      "tier": "rare"
+    },
+    {
+      "text": "Erissery",
+      "aliases": [],
+      "source": "https://www.keralatourism.org/onam/ona-sadya/sadya",
+      "tier": "rare"
+    },
+    {
+      "text": "Palada pradhaman",
+      "aliases": [],
+      "source": "https://www.keralatourism.org/kerala-article/2021/payasam-onam-sadya/1106",
+      "tier": "rare"
+    },
+    {
+      "text": "Olan",
+      "aliases": [],
+      "source": "https://www.keralatourism.org/onam/ona-sadya/sadya",
+      "tier": "rare"
+    },
+    {
+      "text": "Chivda",
+      "aliases": [],
+      "source": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/diwali",
+      "tier": "rare"
+    },
+    {
+      "text": "Thekua",
+      "aliases": [],
+      "source": "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/sweet/thekua",
+      "tier": "rare"
+    },
+    {
+      "text": "Kiribath",
+      "aliases": [],
+      "source": "https://onur.gov.lk/wp-content/uploads/2025/03/CM-25234-Sanhidiya-book-Englishwb-.pdf#page=33",
+      "tier": "rare"
+    },
+    {
+      "text": "Kokis (Sri Lankan New Year sweet)",
+      "aliases": [],
+      "source": "https://onur.gov.lk/wp-content/uploads/2025/03/CM-25234-Sanhidiya-book-Englishwb-.pdf#page=33",
+      "tier": "rare"
+    },
+    {
+      "text": "Kevum",
+      "aliases": [],
+      "source": "https://onur.gov.lk/wp-content/uploads/2025/03/CM-25234-Sanhidiya-book-Englishwb-.pdf#page=33",
+      "tier": "rare"
+    },
+    {
+      "text": "Mageiritsa",
+      "aliases": [
+        "Magiritsa"
+      ],
+      "source": "https://www.visitgreece.gr/en/inspirations/easter-in-greece",
       "tier": "rare",
-      "aliases": [
-        "Hákarl"
-      ]
+      "aliasSources": {
+        "Magiritsa": "https://cityofgastronomy.thessaloniki.gr/en/magiritsa-easter-stew-from-thessaloniki-by-sotiris-evangelou/"
+      }
     },
     {
-      "text": "Simnel Cake",
+      "text": "Mazurek",
+      "aliases": [],
+      "source": "https://welcome.mug.edu.pl/87201.html",
       "tier": "rare"
     },
     {
-      "text": "Parkin",
-      "tier": "rare"
-    },
-    {
-      "text": "Toffee",
-      "tier": "rare",
-      "aliases": [
-        "Bonfire Toffee"
-      ]
-    },
-    {
-      "text": "Bara Brith",
-      "tier": "rare"
-    },
-    {
-      "text": "Black Bun",
-      "tier": "rare"
-    },
-    {
-      "text": "Clootie Dumpling",
-      "tier": "rare"
-    },
-    {
-      "text": "Tourtière",
-      "tier": "rare",
-      "aliases": [
-        "Tourtiere"
-      ]
-    },
-    {
-      "text": "Bûche",
-      "tier": "rare"
-    },
-    {
-      "text": "Nanaimo Bar",
-      "tier": "rare"
-    },
-    {
-      "text": "Hangi",
-      "tier": "rare",
-      "aliases": [
-        "Hāngī"
-      ]
-    },
-    {
-      "text": "Damper",
-      "tier": "rare"
-    },
-    {
-      "text": "Lamington",
-      "tier": "rare"
-    },
-    {
-      "text": "Anzac Biscuit",
-      "tier": "rare"
-    },
-    {
-      "text": "Kuih",
-      "tier": "rare"
-    },
-    {
-      "text": "Nasi Tumpeng",
-      "tier": "rare",
-      "aliases": [
-        "Tumpeng"
-      ]
-    },
-    {
-      "text": "Opor Ayam",
-      "tier": "rare"
-    },
-    {
-      "text": "Kue Nastar",
-      "tier": "rare",
-      "aliases": [
-        "Nastar"
-      ]
-    },
-    {
-      "text": "Kue Lapis",
-      "tier": "rare"
-    },
-    {
-      "text": "Yu Sheng",
-      "tier": "rare",
-      "aliases": [
-        "Yusheng"
-      ]
-    },
-    {
-      "text": "Bak Kwa",
-      "tier": "rare"
-    },
-    {
-      "text": "Pineapple Tart",
+      "text": "Castagnole",
+      "aliases": [],
+      "source": "https://www.italia.it/en/italy/things-to-do/carnival-typical-dishes-basilicata-campania-marche",
       "tier": "deepcut"
     },
     {
-      "text": "Khao Niao Mamuang",
+      "text": "Chiacchiere",
+      "aliases": [],
+      "source": "https://www.italia.it/en/lombardy/milan/things-to-do/ambrosian-carnival-dates-programme",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mazanec",
+      "aliases": [],
+      "source": "https://czechcentres.gov.cz/en/blog/2021/04/ceske-velikonoce-tradice-a-recepty",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Velikonoční beránek",
+      "aliases": [
+        "Easter lamb cake"
+      ],
+      "source": "https://czechcentres.gov.cz/en/blog/2021/04/ceske-velikonoce-tradice-a-recepty",
       "tier": "deepcut",
-      "aliases": [
-        "Mango Sticky Rice"
-      ]
+      "aliasSources": {
+        "Easter lamb cake": "https://czechcentres.gov.cz/en/blog/2021/04/ceske-velikonoce-tradice-a-recepty"
+      }
     },
     {
-      "text": "Khanom Chin",
+      "text": "Runeberg torte",
+      "aliases": [],
+      "source": "https://www.myhelsinki.fi/visit/eat-and-drink/7-best-runeberg-tortes/",
       "tier": "deepcut"
     },
     {
-      "text": "Khao Tom Mat",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Num Ansom",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Mứt Tết",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Thịt Kho Tàu",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Xôi Gấc",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Jeon",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Japchae",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Galbijjim",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Yakgwa",
+      "text": "Jordgubbstårta",
+      "aliases": [],
+      "source": "https://visitsweden.com/what-to-do/food-drink/recipes/classic-strawberry-and-cream-cake-aka-jordgubbstarta-recipe/",
       "tier": "deepcut"
     },
     {
       "text": "Patjuk",
+      "aliases": [],
+      "source": "https://www.korea.net/NewsFocus/Culture/view?articleId=131449",
       "tier": "deepcut"
     },
     {
-      "text": "Ozoni",
-      "tier": "deepcut",
+      "text": "Ogokbap",
+      "aliases": [],
+      "source": "https://www.korea.net/NewsFocus/Culture/view?articleId=155106",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moyakgwa",
       "aliases": [
-        "Ozōni"
-      ]
-    },
-    {
-      "text": "Chirashizushi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Kashiwa Mochi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sakura Mochi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Chimaki",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Inarizushi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Castella",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ring-o-Ame",
+        "Gaeseong yakgwa"
+      ],
+      "source": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=239519",
       "tier": "deepcut",
+      "aliasSources": {
+        "Gaeseong yakgwa": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=239519"
+      }
+    },
+    {
+      "text": "Hinaarare",
       "aliases": [
-        "Ringo Ame"
-      ]
-    },
-    {
-      "text": "Choco Banana",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ikayaki",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Baby Castella",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sata Andagi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Tanghulu",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Fa Gao",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Turnip Cake",
+        "Hina arare"
+      ],
+      "source": "https://www.nippon.com/en/articles/-/19471",
       "tier": "deepcut",
-      "aliases": [
-        "Lo Bak Go"
-      ]
+      "aliasSources": {
+        "Hina arare": "https://www.nippon.com/en/articles/-/19471"
+      }
     },
     {
-      "text": "Eight Treasure Rice",
+      "text": "Hishimochi",
+      "aliases": [],
+      "source": "https://www.nippon.com/en/articles/-/19471",
       "tier": "deepcut"
     },
     {
-      "text": "Laba Congee",
+      "text": "Nanakusa-gayu",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/data/publish/attach/pdf/index-20.pdf#page=13",
       "tier": "deepcut"
     },
     {
-      "text": "Qingming Guo",
-      "tier": "deepcut",
-      "aliases": [
-        "Qingtuan"
-      ]
-    },
-    {
-      "text": "Kulfi",
+      "text": "Beko mochi",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4348/index.html",
       "tier": "deepcut"
     },
     {
-      "text": "Thandai",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Malpua",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Pitha",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Chhena Poda",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Unniyappam",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Holige",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Tilgul",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Undhiyu",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Fafda Jalebi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sohan Papdi",
-      "tier": "deepcut",
-      "aliases": [
-        "Soan Papdi"
-      ]
-    },
-    {
-      "text": "Kaju Katli",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Mysore Pak",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sel Roti",
+      "text": "Củ kiệu",
+      "aliases": [],
+      "source": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/",
       "tier": "deepcut"
     },
     {
       "text": "Yomari",
+      "aliases": [],
+      "source": "https://www.visitbudhanilkantha.com/public/festivals-events/yomari-punhi",
       "tier": "deepcut"
     },
     {
-      "text": "Kavum",
-      "tier": "deepcut",
-      "aliases": [
-        "Kevum"
-      ]
-    },
-    {
-      "text": "Kokis",
+      "text": "Curau",
+      "aliases": [],
+      "source": "https://www.visitbrasil.com/blog/o-que-comer-no-sao-joao-no-brasil-pratos-doces-e-bebidas-tipicas-das-festas-juninas/",
       "tier": "deepcut"
     },
     {
-      "text": "Kiribath",
+      "text": "Guaguas de pan",
+      "aliases": [],
+      "source": "https://quitoinforma.quito.gob.ec/2026/10/31/tradicion-y-memoria-dos-formas-de-vivir-el-dia-de-los-difuntos-en-quito/",
       "tier": "deepcut"
     },
     {
-      "text": "Aluwa",
+      "text": "Shekerbura",
+      "aliases": [],
+      "source": "https://www.azernews.az/culture/255884.html",
       "tier": "deepcut"
     },
     {
-      "text": "Panchamrit",
+      "text": "Goghal",
+      "aliases": [],
+      "source": "https://azerbaijan.travel/azerbaijan-dishes-national-geographic-food-festival",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kpokpoi",
+      "aliases": [],
+      "source": "https://visitghana.com/homowo-festival/",
       "tier": "krillion"
     }
-  ]
+  ],
+  "limitedScopeAtLimit": false
 }

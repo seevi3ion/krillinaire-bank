@@ -1,0 +1,373 @@
+{
+  "prompt": "Name an archaeological site on Mexico’s Yucatán Peninsula listed in the Ministry of Culture’s December 28, 2026 directory. Choose the full site if prompted.",
+  "scope": "Use the December 28, 2026 archaeological-site directory of Mexico’s Cultural Information System (SIC) for Campeche, Quintana Roo and Yucatán. Each physical site named in that register scores once. Two separately documented sites share the Tulum–Tankah registry entry and score individually. Modern towns, museums, parks and individual monuments fall outside the roster.",
+  "pack": "history",
+  "proposedAt": "2026-12-13T06:01:28+02:00",
+  "source": "https://sic.cultura.gob.mx/datos.php?table=zona_arqueologica",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 54,
+  "answers": [
+    {
+      "text": "Chichén Itzá (Yucatán archaeological site)",
+      "aliases": [
+        "Zona Arqueológica de Chichén Itzá (Yucatán)"
+      ],
+      "source": "https://lugares.inah.gob.mx/es/node/6131",
+      "tier": "plankton"
+    },
+    {
+      "text": "Tulum (Quintana Roo archaeological site)",
+      "aliases": [
+        "Zamá (Quintana Roo archaeological site)",
+        "Zona Arqueológica de Tulum (Quintana Roo)"
+      ],
+      "source": "https://lugares.inah.gob.mx/es/node/4361",
+      "tier": "plankton"
+    },
+    {
+      "text": "Uxmal (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=120",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cobá (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=221",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Calakmul (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-calakmul",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ek' Balam (Yucatán archaeological site)",
+      "aliases": [
+        "Ekbalam (Yucatán archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=129",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mayapán (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=131",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dzibilchaltún (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=133",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chacchoben (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=174",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Edzná (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=9",
+      "tier": "schooler"
+    },
+    {
+      "text": "Xcaret (Quintana Roo archaeological site)",
+      "aliases": [
+        "Polé (Quintana Roo archaeological site)"
+      ],
+      "source": "https://lugares.inah.gob.mx/es/node/4362",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Gervasio (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=95",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kohunlich (Quintana Roo archaeological site)",
+      "aliases": [
+        "Zona Arqueológica de Kohunlich (Quintana Roo archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=92",
+      "tier": "schooler"
+    },
+    {
+      "text": "Muyil (Quintana Roo archaeological site)",
+      "aliases": [
+        "Chunyaxché (Quintana Roo archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=94",
+      "tier": "schooler"
+    },
+    {
+      "text": "El Rey (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://lugares.inah.gob.mx/es/node/4404",
+      "tier": "schooler"
+    },
+    {
+      "text": "Xel Há (Quintana Roo archaeological site)",
+      "aliases": [
+        "Xelhá (Quintana Roo archaeological site)"
+      ],
+      "source": "https://www.inah.gob.mx/zonas/zona-arqueologica-xelha",
+      "tier": "schooler"
+    },
+    {
+      "text": "Izamal (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=127",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kabah (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=128",
+      "tier": "schooler"
+    },
+    {
+      "text": "Labná (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=123",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sayil (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=136",
+      "tier": "schooler"
+    },
+    {
+      "text": "Loltún (Yucatán archaeological site)",
+      "aliases": [
+        "Grutas de Loltún (Yucatán archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=125",
+      "tier": "schooler"
+    },
+    {
+      "text": "Balamcanché (Yucatán archaeological site)",
+      "aliases": [
+        "Grutas de Balamcanché (Yucatán archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=132",
+      "tier": "schooler"
+    },
+    {
+      "text": "El Meco (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=90",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Miguelito (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-san-miguelito",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ichkabal (Quintana Roo archaeological site)",
+      "aliases": [
+        "Ichkabal Archaeological Zone (Quintana Roo archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=204",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dzibanché (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://lugares.inah.gob.mx/es/node/4398",
+      "tier": "rare"
+    },
+    {
+      "text": "Kinichná (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://lugares.inah.gob.mx/es/node/4399",
+      "tier": "rare"
+    },
+    {
+      "text": "Becán (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Xpuhil (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=14",
+      "tier": "rare"
+    },
+    {
+      "text": "Chicanná (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=6",
+      "tier": "rare"
+    },
+    {
+      "text": "Playacar (Quintana Roo archaeological site)",
+      "aliases": [
+        "Playa del Carmen (Playacar) (Quintana Roo archaeological site)",
+        "Xamanhá (Quintana Roo archaeological site)"
+      ],
+      "source": "https://www.inah.gob.mx/zonas/zona-arqueologica-playa-del-carmen",
+      "tier": "rare"
+    },
+    {
+      "text": "Caracol–Punta Sur (Cozumel archaeological site)",
+      "aliases": [
+        "Caracol–Punta Sur (Quintana Roo archaeological site)"
+      ],
+      "source": "https://www.inah.gob.mx/zonas/zona-arqueologica-caracol-punta-sur",
+      "tier": "rare"
+    },
+    {
+      "text": "Balamkú (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Oxtankah (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=93",
+      "tier": "rare"
+    },
+    {
+      "text": "Aké (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=126",
+      "tier": "rare"
+    },
+    {
+      "text": "Acanceh (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=121",
+      "tier": "rare"
+    },
+    {
+      "text": "Xcambó (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=215",
+      "tier": "rare"
+    },
+    {
+      "text": "Oxkintok (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=124",
+      "tier": "rare"
+    },
+    {
+      "text": "Xlapak (Yucatán archaeological site)",
+      "aliases": [
+        "Xlapac (Yucatán archaeological site)"
+      ],
+      "source": "https://lugares.inah.gob.mx/es/node/4485",
+      "tier": "rare"
+    },
+    {
+      "text": "Tankah (Quintana Roo archaeological site)",
+      "aliases": [
+        "Tancah (Quintana Roo archaeological site)"
+      ],
+      "source": "https://datos.inah.gob.mx/taxonomy/term/62067",
+      "tier": "rare"
+    },
+    {
+      "text": "Chacmultún (Yucatán archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=122",
+      "tier": "rare"
+    },
+    {
+      "text": "Santa Rosa Xtampak (Campeche archaeological site)",
+      "aliases": [
+        "Xtampak (Campeche archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=10",
+      "tier": "rare"
+    },
+    {
+      "text": "Hormiguero (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=12",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hochob (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=11",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dzibilnocac (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "El Tigre (Campeche archaeological site)",
+      "aliases": [
+        "Itzamkanac (Campeche archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=144",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Xcalumkín (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=13",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chunhuhub (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=7",
+      "tier": "deepcut"
+    },
+    {
+      "text": "El Tabasqueño (Campeche archaeological site)",
+      "aliases": [
+        "Tabasqueño (Campeche archaeological site)"
+      ],
+      "source": "https://lugares.inah.gob.mx/es/node/4459",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chakanbakan (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=184",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Calica (Quintana Roo archaeological site)",
+      "aliases": [],
+      "source": "https://inah.gob.mx/zonas/zona-arqueologica-de-calica",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kankí (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=146",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nadzca'an (Campeche archaeological site)",
+      "aliases": [],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=145",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Toh Cok (Campeche archaeological site)",
+      "aliases": [
+        "Tohcok (Campeche archaeological site)"
+      ],
+      "source": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=147",
+      "tier": "krillion"
+    }
+  ]
+}

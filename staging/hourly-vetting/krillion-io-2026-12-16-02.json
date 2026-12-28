@@ -1,1 +1,138 @@
-{"prompt":"Name a country that starts and ends with a vowel (Y doesn't count)","pack":"geography","themeId":"geography","scope":"krillion.io 2026-12-16","flare":"from krillion.io","needsCategoryReview":true,"source":"https://krillion.io/api/answer-popularity?date=2026-12-16","sourceAuthoringId":"krillion-io-2026-12-16-p2","dayNumber":154,"totalDistinct":19,"createdAt":"2026-12-17T03:00:08.834244+00:00","updatedAt":"2026-12-17T03:00:08.834244+00:00","fetchedAt":"2026-12-17T03:00:08.834244+00:00","answers":[{"text":"Antigua and Barbuda","aliases":[],"popularity":814763,"source":"https://krillion.io","tier":"plankton"},{"text":"Albania","aliases":[],"popularity":545060,"source":"https://krillion.io","tier":"tooclever"},{"text":"United States of America","aliases":["USA"],"popularity":516082,"source":"https://krillion.io","tier":"tooclever"},{"text":"Armenia","aliases":[],"popularity":509653,"source":"https://krillion.io","tier":"tooclever"},{"text":"Angola","aliases":[],"popularity":409661,"source":"https://krillion.io","tier":"schooler"},{"text":"Uganda","aliases":[],"popularity":399109,"source":"https://krillion.io","tier":"schooler"},{"text":"Ethiopia","aliases":[],"popularity":371279,"source":"https://krillion.io","tier":"schooler"},{"text":"Argentina","aliases":[],"popularity":362349,"source":"https://krillion.io","tier":"schooler"},{"text":"Australia","aliases":[],"popularity":358235,"source":"https://krillion.io","tier":"schooler"},{"text":"Andorra","aliases":[],"popularity":337815,"source":"https://krillion.io","tier":"schooler"},{"text":"Austria","aliases":[],"popularity":336932,"source":"https://krillion.io","tier":"schooler"},{"text":"Algeria","aliases":[],"popularity":306955,"source":"https://krillion.io","tier":"schooler"},{"text":"Eritrea","aliases":[],"popularity":306861,"source":"https://krillion.io","tier":"rare"},{"text":"India","aliases":[],"popularity":265565,"source":"https://krillion.io","tier":"rare"},{"text":"Estonia","aliases":[],"popularity":219955,"source":"https://krillion.io","tier":"rare"},{"text":"Eswatini","aliases":[],"popularity":206508,"source":"https://krillion.io","tier":"rare"},{"text":"Indonesia","aliases":[],"popularity":198366,"source":"https://krillion.io","tier":"deepcut"},{"text":"Equatorial Guinea","aliases":[],"popularity":184281,"source":"https://krillion.io","tier":"deepcut"},{"text":"Ukraine","aliases":[],"popularity":98689,"source":"https://krillion.io","tier":"krillion"}]}
+{
+  "prompt": "Name a UN member state whose listed English name starts and ends with a vowel.",
+  "pack": "geography",
+  "themeId": "geography",
+  "scope": "Use the English country names in the UN Member States directory on December 28, 2026. Count A, E, I, O and U as vowels. Select the matching country when you type its listed name. The three-letter code shown after the name is separate from the vowel test.",
+  "flare": "from krillion.io",
+  "needsCategoryReview": true,
+  "source": "https://krillion.io/api/answer-popularity?date=2026-12-16",
+  "sourceAuthoringId": "krillion-io-2026-12-16-p2",
+  "dayNumber": 154,
+  "totalDistinct": 20,
+  "createdAt": "2026-12-17T03:00:08.834244+00:00",
+  "updatedAt": "2026-12-17T03:00:08.834244+00:00",
+  "fetchedAt": "2026-12-17T03:00:08.834244+00:00",
+  "answers": [
+    {
+      "text": "Australia (AUS)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Australia",
+      "tier": "plankton"
+    },
+    {
+      "text": "United States of America (USA)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoU:~:text=United%20States%20of%20America",
+      "tier": "tooclever"
+    },
+    {
+      "text": "India (IND)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoI:~:text=India",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Argentina (ARG)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Argentina",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Indonesia (IDN)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states/indonesia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Austria (AUT)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Austria",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ukraine (UKR)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states/ukraine",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ethiopia (ETH)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoE:~:text=Ethiopia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Algeria (DZA)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Algeria",
+      "tier": "schooler"
+    },
+    {
+      "text": "Uganda (UGA)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoU:~:text=Uganda",
+      "tier": "schooler"
+    },
+    {
+      "text": "Albania (ALB)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Albania",
+      "tier": "rare"
+    },
+    {
+      "text": "Angola (AGO)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Angola",
+      "tier": "rare"
+    },
+    {
+      "text": "Armenia (ARM)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Armenia",
+      "tier": "rare"
+    },
+    {
+      "text": "Estonia (EST)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoE:~:text=Estonia",
+      "tier": "rare"
+    },
+    {
+      "text": "Andorra (AND)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Andorra",
+      "tier": "rare"
+    },
+    {
+      "text": "Eritrea (ERI)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoE:~:text=Eritrea",
+      "tier": "rare"
+    },
+    {
+      "text": "Eswatini (SWZ)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states/eswatini",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Equatorial Guinea (GNQ)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoE:~:text=Equatorial%20Guinea",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Antigua and Barbuda (ATG)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states#gotoA:~:text=Antigua%20and%20Barbuda",
+      "tier": "deepcut"
+    },
+    {
+      "text": "United Republic of Tanzania (TZA)",
+      "aliases": [],
+      "source": "https://www.un.org/en/about-us/member-states/united-republic-of-tanzania",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
+}

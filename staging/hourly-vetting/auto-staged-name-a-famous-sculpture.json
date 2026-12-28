@@ -1,0 +1,396 @@
+{
+  "prompt": "Name a sculpture by Auguste Rodin from the Musée Rodin’s online Artworks selection as listed on December 28, 2026. Select the Rodin work when a title is shared.",
+  "pack": "words",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the Musée Rodin’s English Artworks selection with the Sculptures filter on December 28, 2026. Separately listed models, studies and named groups qualify. Casts and enlargements of the same design count together. Other artists’ works are excluded. Type the work’s title and select the Rodin entry when a name is shared.",
+  "totalDistinct": 44,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "The Thinker (Rodin)",
+      "aliases": [
+        "Le Penseur",
+        "Rodin The Thinker",
+        "Le Penseur (Rodin)",
+        "The Poet (Rodin’s Thinker)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Kiss (Rodin)",
+      "aliases": [
+        "Le Baiser (Rodin)",
+        "Rodin The Kiss",
+        "The Kiss, large model",
+        "Le Baiser, grand modèle",
+        "Francesca de Rimini (Rodin’s Kiss)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/kiss",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Gates of Hell",
+      "aliases": [
+        "La Porte de l'Enfer",
+        "Gates of Hell (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/gates-hell",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Monument to The Burghers of Calais",
+      "aliases": [
+        "Monument des Bourgeois de Calais",
+        "The Burghers of Calais",
+        "Monument aux Bourgeois de Calais"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/monument-burghers-calais-0",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Age of Bronze",
+      "aliases": [
+        "L'Âge d'Airain",
+        "The Awakening Man",
+        "The Vanquished One"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/age-bronze",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Monument to Balzac",
+      "aliases": [
+        "Le Monument à Balzac",
+        "Monument à Balzac"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/monument-balzac",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Walking Man (Rodin)",
+      "aliases": [
+        "L’Homme qui marche (Rodin)",
+        "First Impression (Rodin’s Walking Man)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/walking-man",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Cathedral (Rodin)",
+      "aliases": [
+        "La Cathédrale (Rodin)",
+        "The Ark of the Covenant (Rodin’s Cathedral)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/cathedral",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Three Shades",
+      "aliases": [
+        "Les Trois Ombres",
+        "Three Shades (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/three-shades",
+      "tier": "schooler"
+    },
+    {
+      "text": "Danaïd",
+      "aliases": [
+        "La Danaïde"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/danaid",
+      "tier": "schooler"
+    },
+    {
+      "text": "Adam (Rodin’s standing figure)",
+      "aliases": [],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/adam",
+      "tier": "schooler"
+    },
+    {
+      "text": "Meditation (The Inner Voice)",
+      "aliases": [
+        "La Voix intérieure",
+        "The Inner Voice",
+        "Meditation or The Inner voice"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/meditation-or-inner-voice",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ugolino and His Children (Rodin)",
+      "aliases": [
+        "Ugolin et ses enfants (Rodin)",
+        "Ugolino and His Sons (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/ugolino-and-his-children",
+      "tier": "schooler"
+    },
+    {
+      "text": "She Who Was the Helmet Maker's Once-Beautiful Wife",
+      "aliases": [
+        "Celle qui fut la belle Heaulmière",
+        "The Old Courtesan"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/she-who-was-helmet-makers-once-beautiful-wife",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iris, messenger of the gods",
+      "aliases": [
+        "Iris, messagère des Dieux",
+        "Flying Figure (Rodin’s Iris)",
+        "Eternal Tunnel"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/iris-messenger-gods",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Prodigal Son (Rodin)",
+      "aliases": [
+        "L’Enfant prodigue (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/prodigal-son",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Fallen Caryatid Carrying Her Stone (large model)",
+      "aliases": [
+        "Cariatide à la pierre",
+        "The Fallen Caryatid Carrying Her Stone",
+        "Fallen Caryatid with Stone"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/fallen-caryatid-carrying-her-stone-large-model",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Defense or The Call to Arms, large model",
+      "aliases": [
+        "La Défense ou l’Appel aux armes, grand modèle",
+        "The Call to Arms",
+        "The Defense (Rodin’s large model)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/defense-or-call-arms-large-model",
+      "tier": "schooler"
+    },
+    {
+      "text": "Christ and the Magdalen (Rodin)",
+      "aliases": [
+        "Le Christ et la Madeleine"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/christ-and-magdalen",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Martyr (Rodin’s reclining figure)",
+      "aliases": [
+        "La Martyre (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/martyr",
+      "tier": "schooler"
+    },
+    {
+      "text": "Despair",
+      "aliases": [
+        "Le Désespoir (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/despair",
+      "tier": "schooler"
+    },
+    {
+      "text": "I Am Beautiful",
+      "aliases": [
+        "Je suis belle",
+        "Carnal Love (Rodin)",
+        "The Abduction (Rodin’s I Am Beautiful)",
+        "The Cat (Rodin’s I Am Beautiful)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/i-am-beautiful",
+      "tier": "schooler"
+    },
+    {
+      "text": "Model for the Monument to Victor Hugo, with Meditation and the Tragic Muse",
+      "aliases": [
+        "Maquette pour le monument à Victor Hugo, avec la Méditation et la Muse tragique"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/model-monument-victor-hugo-meditation-and-tragic-muse",
+      "tier": "rare"
+    },
+    {
+      "text": "Pierre de Wissant, Monumental",
+      "aliases": [],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/pierre-de-wissant-monumental",
+      "tier": "rare"
+    },
+    {
+      "text": "Study for Balzac’s Dressing Gown",
+      "aliases": [
+        "Étude de robe de chambre pour Balzac"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/study-balzacs-dressing-gown",
+      "tier": "rare"
+    },
+    {
+      "text": "The Tempest (Rodin’s marble)",
+      "aliases": [
+        "La Tempête (Rodin)",
+        "The Tempest, The Terror-Stricken or The Marathon Runner",
+        "The Terror-Stricken (Rodin)",
+        "The Marathon Runner (Rodin)",
+        "La Tempête, L'Épouvante ou Le Coureur de Marathon"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/tempest-terror-stricken-or-marathon-runner",
+      "tier": "rare"
+    },
+    {
+      "text": "Draped Muse from the Monument to Whistler, large model",
+      "aliases": [
+        "La Muse Whistler drapée, grand modèle"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/draped-muse-monument-whistler-large-model",
+      "tier": "rare"
+    },
+    {
+      "text": "Monument to Puvis de Chavannes",
+      "aliases": [
+        "Monument à Puvis de Chavannes"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/monument-puvis-de-chavannes",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurora (Rodin’s marble)",
+      "aliases": [
+        "L’Aurore (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/aurora",
+      "tier": "rare"
+    },
+    {
+      "text": "Despairing Youth",
+      "aliases": [
+        "Adolescent désespéré"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/despairing-youth",
+      "tier": "rare"
+    },
+    {
+      "text": "Dance Movements C and D",
+      "aliases": [
+        "Mouvements de danse C et D"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/dance-movements-c-and-d",
+      "tier": "rare"
+    },
+    {
+      "text": "The Tower of Labour",
+      "aliases": [
+        "La Tour du travail"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/tower-labour",
+      "tier": "rare"
+    },
+    {
+      "text": "Torso of Adèle",
+      "aliases": [
+        "Torse d'Adèle"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/torso-adele",
+      "tier": "rare"
+    },
+    {
+      "text": "Last Vision",
+      "aliases": [
+        "Dernière Vision, L'Etoile du matin ou Avant le naufrage",
+        "Last Vision, Star of the Morning or Before the Shipwreck",
+        "Star of the Morning",
+        "Before the Shipwreck",
+        "The Last Vision (Rodin)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/last-vision-star-morning-or-shipwreck",
+      "tier": "rare"
+    },
+    {
+      "text": "Torso of a young woman with arched back",
+      "aliases": [
+        "Torse de jeune femme cambrée"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/torso-young-woman-arched-back",
+      "tier": "rare"
+    },
+    {
+      "text": "Dried-up springs",
+      "aliases": [
+        "Les sources taries",
+        "Two Old Women (Rodin’s relief)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/dried-springs",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Small Bust of Helene von Nostitz with a Full Chignon",
+      "aliases": [
+        "Petit buste de Madame de Nostitz avec chignon non tronqué"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/small-bust-helene-von-nostitz-full-chignon",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bust of a young woman with roses in her hair",
+      "aliases": [
+        "Buste de jeune femme aux roses dans les cheveux"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/bust-young-woman-roses-her-hair",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Assemblage: Nude Female Figure in an ancient bowl",
+      "aliases": [
+        "Assemblage : Nu féminin dans une coupe antique"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/assemblage-nude-female-figure-ancient-bowl",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Assemblage: Mask of Camille Claudel and left hand of Pierre de Wissant",
+      "aliases": [
+        "Assemblage : Masque de Camille Claudel et main de Pierre de Wissant"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/assemblage-mask-camille-claudel-and-left-hand-pierre-de-wissant",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Abattis",
+      "aliases": [
+        "Rodin’s Abattis"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/abattis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bas-relief, Mask of a Weeping Woman and Centaurs",
+      "aliases": [
+        "Bas-relief Masque de la pleureuse et centaures"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/bas-relief-mask-weeping-woman-and-centaurs",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Assemblage: Female Torso with the Head of a Woman with a Chignon and Coiled Snake",
+      "aliases": [
+        "Assemblage : torse féminin à tête de femme au chignon et serpent lové"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/assemblage-female-torso-head-woman-chignon-and-coiled-snake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Head of Henry Becque on neck of the Shade",
+      "aliases": [
+        "Buste de Henry Becque (assemblage sur le cou de l’Ombre)"
+      ],
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/head-henry-becque-neck-shade",
+      "tier": "krillion"
+    }
+  ]
+}

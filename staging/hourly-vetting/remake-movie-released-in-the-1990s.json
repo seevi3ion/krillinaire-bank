@@ -1,6 +1,425 @@
 {
-  "prompt": "Name a movie released in the 1990s.",
+  "prompt": "Name a film first released from 1990 through 1999 that was selected for the U.S. National Film Registry by the December 2026 announcement. Select the right film if a title is shared.",
   "pack": "cinema",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "All qualifying Library of Congress National Film Registry selections through the December 9, 2026 announcement, first publicly released from January 1, 1990 through December 31, 1999 inclusive. Each original work counts once. This includes listed standalone features, documentaries, shorts and experimental films. A later rerelease does not reset the first-release year. Remakes, sequels, series and distinct works with shared titles qualify only through their own in-scope Registry listing. Use the original film title, then select its distinguishing film or filmmaker if the title is shared.",
+  "totalDistinct": 67,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Titanic (James Cameron film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "plankton"
+    },
+    {
+      "text": "Jurassic Park (Spielberg’s 1993 film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/item/prn-18-144/library-of-congress-national-film-registry-turns-30/2018-12-12/",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Lion King (Allers and Minkoff animation)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Toy Story (Pixar’s first feature)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Home Alone (Kevin in Chicago, 1990)",
+      "aliases": [],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Forrest Gump",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Matrix (Wachowskis’ 1999 film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aladdin (Robin Williams animation)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Beauty and the Beast (Trousdale and Wise animation)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Schindler's List",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pulp Fiction",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Shawshank Redemption",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "schooler"
+    },
+    {
+      "text": "Terminator 2: Judgment Day",
+      "aliases": [
+        "T2: Judgment Day"
+      ],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Silence of the Lambs",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Saving Private Ryan",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "schooler"
+    },
+    {
+      "text": "Goodfellas",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Groundhog Day",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "schooler"
+    },
+    {
+      "text": "Edward Scissorhands",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Truman Show",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/54d2521d-cc42-4987-9c75-4a08d2d901e1",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Big Lebowski (Coen brothers film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Nightmare Before Christmas",
+      "aliases": [],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Clueless (Amy Heckerling’s 1995 film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/54d2521d-cc42-4987-9c75-4a08d2d901e1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Apollo 13 (Ron Howard film)",
+      "aliases": [],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Blair Witch Project (1999 original film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fargo (1996 Coen film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dances With Wolves",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Unforgiven (Clint Eastwood film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thelma & Louise",
+      "aliases": [
+        "Thelma and Louise"
+      ],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "A League of Their Own (Penny Marshall film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boyz n the Hood",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Philadelphia (Jonathan Demme film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/54d2521d-cc42-4987-9c75-4a08d2d901e1",
+      "tier": "rare"
+    },
+    {
+      "text": "Malcolm X (1992 Spike Lee film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "rare"
+    },
+    {
+      "text": "Before Sunrise",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/54d2521d-cc42-4987-9c75-4a08d2d901e1",
+      "tier": "rare"
+    },
+    {
+      "text": "Selena (Gregory Nava film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2022.pdf#page=24",
+      "tier": "rare"
+    },
+    {
+      "text": "L.A. Confidential",
+      "aliases": [
+        "LA Confidential"
+      ],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "rare"
+    },
+    {
+      "text": "Clerks (Kevin Smith’s 1994 film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2020.pdf#page=26",
+      "tier": "rare"
+    },
+    {
+      "text": "Election (Alexander Payne film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
+      "tier": "rare"
+    },
+    {
+      "text": "Rushmore",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "rare"
+    },
+    {
+      "text": "The Age of Innocence (1993 Scorsese film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
+      "tier": "rare"
+    },
+    {
+      "text": "House Party (Reginald Hudlin film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/25-eclectic-films-chosen-for-national-film-registry/s/8c41f7a1-b9d9-4f9e-b252-4795b73a4aaf",
+      "tier": "rare"
+    },
+    {
+      "text": "El Mariachi",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "rare"
+    },
+    {
+      "text": "Hoop Dreams",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "rare"
+    },
+    {
+      "text": "My Own Private Idaho",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/25-films-named-to-national-film-registry-for-preservation/s/55d5285d-916f-4105-b7d4-7fc3ba8664e3",
+      "tier": "rare"
+    },
+    {
+      "text": "Boys Don’t Cry (Kimberly Peirce film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2020.pdf#page=26",
+      "tier": "rare"
+    },
+    {
+      "text": "Paris Is Burning",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "rare"
+    },
+    {
+      "text": "The Joy Luck Club",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2021.pdf#page=26",
+      "tier": "rare"
+    },
+    {
+      "text": "When We Were Kings",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2",
+      "tier": "rare"
+    },
+    {
+      "text": "Buena Vista Social Club",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2021.pdf#page=26",
+      "tier": "rare"
+    },
+    {
+      "text": "The Wedding Banquet (Ang Lee film)",
+      "aliases": [],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Watermelon Woman",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2022.pdf#page=24",
+      "tier": "rare"
+    },
+    {
+      "text": "Smoke Signals (Chris Eyre film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/item/prn-18-144/library-of-congress-national-film-registry-turns-30/2018-12-12/",
+      "tier": "rare"
+    },
+    {
+      "text": "Eve's Bayou",
+      "aliases": [],
+      "source": "https://www.loc.gov/item/prn-18-144/library-of-congress-national-film-registry-turns-30/2018-12-12/",
+      "tier": "rare"
+    },
+    {
+      "text": "Daughters of the Dust",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "deepcut"
+    },
+    {
+      "text": "To Sleep with Anger",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "deepcut"
+    },
+    {
+      "text": "American Me (Edward James Olmos film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/25-films-named-to-national-film-registry-for-preservation/s/55d5285d-916f-4105-b7d4-7fc3ba8664e3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mi Familia (My Family, Gregory Nava film)",
+      "aliases": [
+        "Mi Familia",
+        "My Family (Gregory Nava film)"
+      ],
+      "source": "https://newsroom.loc.gov/news/25-films-named-to-national-film-registry-for-preservation/s/55d5285d-916f-4105-b7d4-7fc3ba8664e3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Slacker (Richard Linklater film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "deepcut"
+    },
+    {
+      "text": "4 Little Girls (Spike Lee documentary)",
+      "aliases": [
+        "Four Little Girls"
+      ],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Devil Never Sleeps",
+      "aliases": [
+        "El diablo nunca duerme"
+      ],
+      "source": "https://www.loc.gov/static/portals/about/reports-and-budgets/documents/annual-reports/fy2021.pdf#page=26",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maya Lin: A Strong Clear Vision",
+      "aliases": [],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "One Survivor Remembers",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Compensation (Zeinabu irene Davis film)",
+      "aliases": [],
+      "source": "https://newsroom.loc.gov/news/25-films-named-to-national-film-registry-for-preservation/s/55d5285d-916f-4105-b7d4-7fc3ba8664e3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queen of Diamonds (Nina Menkes film)",
+      "aliases": [],
+      "source": "https://blogs.loc.gov/loc/2023/12/home-alone-watch-the-2023-national-film-registry/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sink or Swim (Su Friedrich film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=19",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scratch and Crow",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Study of a River",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Red Book (Janie Geiser film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/Registry-Titles-by-release-date.pdf#page=20",
+      "tier": "krillion"
+    }
+  ]
 }

@@ -1,1101 +1,160 @@
 {
   "id": "user-sub-famous-female-chef",
-  "prompt": "Name a famous female chef",
+  "prompt": "Name a woman who won a James Beard Outstanding Chef, Emerging Chef, or regional Best Chef award from 2022 through 2026.",
   "pack": "food",
-  "scope": "Well-known female chefs, restaurateurs, pastry chefs, and culinary authors",
+  "scope": "Use the Foundation’s award year and the individual chef’s name. Joint winners count individually. The named national and regional chef awards qualify. The separate pastry, restaurant, media, and lifetime awards are outside this scope. When a name is shared, select the chef by her restaurant.",
   "submittedBy": "Paul Hale",
   "flare": "submitted by Paul Hale",
-  "totalDistinct": 256,
+  "totalDistinct": 22,
   "answers": [
     {
-      "text": "Julia Child",
+      "text": "Chutatip “Nok” Suntaranon",
+      "aliases": [
+        "Chutatip Suntaranon",
+        "Nok Suntaranon"
+      ],
+      "source": "https://web.jamesbeard.org/stories/kalaya-chef-nok-suntaranon-outstanding-restaurant-winner-2026",
       "tier": "plankton"
-    },
-    {
-      "text": "Martha Stewart",
-      "tier": "plankton"
-    },
-    {
-      "text": "Rachael Ray",
-      "tier": "plankton"
-    },
-    {
-      "text": "Ina Garten",
-      "tier": "plankton",
-      "aliases": [
-        "Barefoot Contessa"
-      ]
-    },
-    {
-      "text": "Nigella Lawson",
-      "tier": "plankton"
-    },
-    {
-      "text": "Mary Berry",
-      "tier": "plankton"
-    },
-    {
-      "text": "Giada De Laurentiis",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Paula Deen",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Anne Burrell",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Cat Cora",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Alex Guarnaschelli",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Maneet Chauhan",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Stephanie Izard",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Dominique Crenn",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Alice Waters",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Samin Nosrat",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Christina Tosi",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Claire Saffitz",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Padma Lakshmi",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Ree Drummond",
-      "tier": "tooclever",
-      "aliases": [
-        "The Pioneer Woman"
-      ]
-    },
-    {
-      "text": "Lidia Bastianich",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Carla Hall",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Antonia Lofaso",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Brooke Williamson",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Kristen Kish",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Mei Lin",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Tiffany Derry",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Tiffani Faison",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Kelsey Barnard Clark",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Melissa King",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Nadia G",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Nadiya Hussain",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Prue Leith",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Delia Smith",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Monica Galetti",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Clare Smyth",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Angela Hartnett",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Hélène Darroze",
-      "tier": "tooclever",
-      "aliases": [
-        "Helene Darroze"
-      ]
-    },
-    {
-      "text": "Anne-Sophie Pic",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Elena Arzak",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Carme Ruscalleda",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Nadia Santini",
-      "tier": "schooler"
-    },
-    {
-      "text": "Cristina Bowerman",
-      "tier": "schooler"
-    },
-    {
-      "text": "Antonia Klugmann",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ana Roš",
-      "tier": "schooler",
-      "aliases": [
-        "Ana Ros"
-      ]
-    },
-    {
-      "text": "Leonor Espinosa",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pía León",
-      "tier": "schooler",
-      "aliases": [
-        "Pia Leon"
-      ]
-    },
-    {
-      "text": "Elena Reygadas",
-      "tier": "schooler"
-    },
-    {
-      "text": "Daniela Soto-Innes",
-      "tier": "schooler"
-    },
-    {
-      "text": "Gabriela Cámara",
-      "tier": "schooler",
-      "aliases": [
-        "Gabriela Camara"
-      ]
-    },
-    {
-      "text": "Pati Jinich",
-      "tier": "schooler"
-    },
-    {
-      "text": "Narda Lepes",
-      "tier": "schooler"
-    },
-    {
-      "text": "Helena Rizzo",
-      "tier": "schooler"
-    },
-    {
-      "text": "Manu Buffara",
-      "tier": "schooler"
-    },
-    {
-      "text": "Janaína Torres",
-      "tier": "schooler",
-      "aliases": [
-        "Janaina Torres"
-      ]
-    },
-    {
-      "text": "Garima Arora",
-      "tier": "schooler"
-    },
-    {
-      "text": "Asma Khan",
-      "tier": "schooler"
-    },
-    {
-      "text": "Madhur Jaffrey",
-      "tier": "schooler"
-    },
-    {
-      "text": "Anjum Anand",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ritu Dalmia",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pooja Dhingra",
-      "tier": "schooler"
-    },
-    {
-      "text": "Vicky Lau",
-      "tier": "schooler"
-    },
-    {
-      "text": "May Chow",
-      "tier": "schooler"
-    },
-    {
-      "text": "DeAille Tam",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lanshu Chen",
-      "tier": "schooler"
-    },
-    {
-      "text": "Natsuko Shoji",
-      "tier": "schooler"
-    },
-    {
-      "text": "Bee Satongun",
-      "tier": "schooler"
-    },
-    {
-      "text": "Pichaya Soontornyanakij",
-      "tier": "schooler",
-      "aliases": [
-        "Chef Pam"
-      ]
-    },
-    {
-      "text": "Bo Songvisava",
-      "tier": "schooler"
-    },
-    {
-      "text": "Cho Hee-sook",
-      "tier": "schooler"
-    },
-    {
-      "text": "Jeong Kwan",
-      "tier": "schooler"
-    },
-    {
-      "text": "Maangchi",
-      "tier": "schooler",
-      "aliases": [
-        "Emily Kim"
-      ]
-    },
-    {
-      "text": "Esther Choi",
-      "tier": "schooler"
-    },
-    {
-      "text": "Judy Joo",
-      "tier": "schooler"
-    },
-    {
-      "text": "Shirley Chung",
-      "tier": "schooler"
-    },
-    {
-      "text": "Nini Nguyen",
-      "tier": "schooler"
-    },
-    {
-      "text": "Margarita Forés",
-      "tier": "schooler",
-      "aliases": [
-        "Margarita Fores"
-      ]
-    },
-    {
-      "text": "Johanne Siy",
-      "tier": "schooler"
-    },
-    {
-      "text": "Cristeta Comerford",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kylie Kwong",
-      "tier": "schooler"
-    },
-    {
-      "text": "Maggie Beer",
-      "tier": "schooler"
-    },
-    {
-      "text": "Poh Ling Yeow",
-      "tier": "schooler"
-    },
-    {
-      "text": "Donna Hay",
-      "tier": "schooler"
-    },
-    {
-      "text": "Stephanie Alexander",
-      "tier": "schooler"
-    },
-    {
-      "text": "Christine Manfield",
-      "tier": "schooler"
-    },
-    {
-      "text": "Analiese Gregory",
-      "tier": "schooler"
-    },
-    {
-      "text": "Nadia Lim",
-      "tier": "schooler"
-    },
-    {
-      "text": "Monique Fiso",
-      "tier": "schooler"
-    },
-    {
-      "text": "Fanny Cradock",
-      "tier": "schooler"
-    },
-    {
-      "text": "Elizabeth David",
-      "tier": "schooler"
-    },
-    {
-      "text": "Marguerite Patten",
-      "tier": "schooler"
-    },
-    {
-      "text": "Rachel Khoo",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lorraine Pascale",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ching-He Huang",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ravneet Gill",
-      "tier": "schooler"
-    },
-    {
-      "text": "Nieves Barragán Mohacho",
-      "tier": "schooler"
-    },
-    {
-      "text": "Skye Gyngell",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ruth Rogers",
-      "tier": "schooler"
-    },
-    {
-      "text": "Rose Gray",
-      "tier": "schooler"
-    },
-    {
-      "text": "Sally Clarke",
-      "tier": "schooler"
-    },
-    {
-      "text": "Margot Henderson",
-      "tier": "schooler"
-    },
-    {
-      "text": "Darina Allen",
-      "tier": "schooler"
-    },
-    {
-      "text": "Rachel Allen",
-      "tier": "schooler"
-    },
-    {
-      "text": "Myrtle Allen",
-      "tier": "schooler"
-    },
-    {
-      "text": "Eugénie Brazier",
-      "tier": "schooler",
-      "aliases": [
-        "Eugenie Brazier"
-      ]
-    },
-    {
-      "text": "Marie Bourgeois",
-      "tier": "schooler"
-    },
-    {
-      "text": "Marguerite Bise",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ghislaine Arabian",
-      "tier": "schooler"
-    },
-    {
-      "text": "Reine Sammut",
-      "tier": "schooler"
-    },
-    {
-      "text": "Stéphanie Le Quellec",
-      "tier": "schooler",
-      "aliases": [
-        "Stephanie Le Quellec"
-      ]
-    },
-    {
-      "text": "Fanny Rey",
-      "tier": "schooler"
-    },
-    {
-      "text": "Amélie Darvas",
-      "tier": "schooler"
-    },
-    {
-      "text": "Julia Sedefdjian",
-      "tier": "schooler"
-    },
-    {
-      "text": "Jessica Préalpato",
-      "tier": "schooler",
-      "aliases": [
-        "Jessica Prealpato"
-      ]
-    },
-    {
-      "text": "Nina Métayer",
-      "tier": "schooler",
-      "aliases": [
-        "Nina Metayer"
-      ]
-    },
-    {
-      "text": "Claire Heitzler",
-      "tier": "rare"
-    },
-    {
-      "text": "Christelle Brua",
-      "tier": "rare"
-    },
-    {
-      "text": "Cornelia Poletto",
-      "tier": "rare"
-    },
-    {
-      "text": "Sarah Wiener",
-      "tier": "rare"
-    },
-    {
-      "text": "Léa Linster",
-      "tier": "rare",
-      "aliases": [
-        "Lea Linster"
-      ]
-    },
-    {
-      "text": "Tanja Grandits",
-      "tier": "rare"
-    },
-    {
-      "text": "Douce Steiner",
-      "tier": "rare"
-    },
-    {
-      "text": "Viktoria Fuchs",
-      "tier": "rare"
-    },
-    {
-      "text": "Margo Reuten",
-      "tier": "rare"
-    },
-    {
-      "text": "Begoña Rodrigo",
-      "tier": "rare"
-    },
-    {
-      "text": "Fina Puigdevall",
-      "tier": "rare"
-    },
-    {
-      "text": "Macarena de Castro",
-      "tier": "rare"
-    },
-    {
-      "text": "Susi Díaz",
-      "tier": "rare",
-      "aliases": [
-        "Susi Diaz"
-      ]
-    },
-    {
-      "text": "Samantha Vallejo-Nágera",
-      "tier": "rare"
-    },
-    {
-      "text": "Marlene Vieira",
-      "tier": "rare"
-    },
-    {
-      "text": "Justa Nobre",
-      "tier": "rare"
-    },
-    {
-      "text": "Filipa Vacondeus",
-      "tier": "rare"
-    },
-    {
-      "text": "Viviana Varese",
-      "tier": "rare"
-    },
-    {
-      "text": "Isabella Potì",
-      "tier": "rare",
-      "aliases": [
-        "Isabella Poti"
-      ]
-    },
-    {
-      "text": "Caterina Ceraudo",
-      "tier": "rare"
-    },
-    {
-      "text": "Valeria Piccini",
-      "tier": "rare"
-    },
-    {
-      "text": "Annie Féolde",
-      "tier": "rare",
-      "aliases": [
-        "Annie Feolde"
-      ]
-    },
-    {
-      "text": "Marianna Vitale",
-      "tier": "rare"
-    },
-    {
-      "text": "Chiara Pavan",
-      "tier": "rare"
-    },
-    {
-      "text": "Karime López",
-      "tier": "rare",
-      "aliases": [
-        "Karime Lopez"
-      ]
-    },
-    {
-      "text": "Nancy Silverton",
-      "tier": "rare"
-    },
-    {
-      "text": "Suzanne Goin",
-      "tier": "rare"
-    },
-    {
-      "text": "Susan Feniger",
-      "tier": "rare"
-    },
-    {
-      "text": "Mary Sue Milliken",
-      "tier": "rare"
-    },
-    {
-      "text": "Lydia Shire",
-      "tier": "rare"
-    },
-    {
-      "text": "Barbara Lynch",
-      "tier": "rare"
-    },
-    {
-      "text": "Jody Adams",
-      "tier": "rare"
-    },
-    {
-      "text": "Joanne Chang",
-      "tier": "rare"
-    },
-    {
-      "text": "Gabrielle Hamilton",
-      "tier": "rare"
-    },
-    {
-      "text": "Anita Lo",
-      "tier": "rare"
-    },
-    {
-      "text": "Amanda Cohen",
-      "tier": "rare"
-    },
-    {
-      "text": "Missy Robbins",
-      "tier": "rare"
-    },
-    {
-      "text": "April Bloomfield",
-      "tier": "rare"
-    },
-    {
-      "text": "Angie Mar",
-      "tier": "rare"
-    },
-    {
-      "text": "Rita Sodi",
-      "tier": "rare"
-    },
-    {
-      "text": "Jody Williams",
-      "tier": "rare"
-    },
-    {
-      "text": "Fany Gerson",
-      "tier": "rare"
-    },
-    {
-      "text": "Camilla Marcus",
-      "tier": "rare"
     },
     {
       "text": "Mashama Bailey",
-      "tier": "rare"
+      "aliases": [],
+      "source": "https://www.ice.edu/blog/mashama-bailey-the-grey-chefs-table",
+      "tier": "tooclever"
     },
     {
-      "text": "Leah Chase",
-      "tier": "rare"
+      "text": "Cristina Martinez (South Philly Barbacoa)",
+      "aliases": [],
+      "source": "https://jbf-media.s3.amazonaws.com/production/pressreleases/Platform%20May%20Chef%20in%20Residence%20Release%20Final.pdf#page=5",
+      "tier": "tooclever"
     },
     {
-      "text": "Edna Lewis",
-      "tier": "rare"
-    },
-    {
-      "text": "Nina Compton",
-      "tier": "rare"
-    },
-    {
-      "text": "Tanya Holland",
-      "tier": "rare"
-    },
-    {
-      "text": "Nyesha Arrington",
-      "tier": "rare"
-    },
-    {
-      "text": "Adrienne Cheatham",
-      "tier": "rare"
-    },
-    {
-      "text": "Sophia Roe",
-      "tier": "rare"
-    },
-    {
-      "text": "Tabitha Brown",
-      "tier": "rare"
-    },
-    {
-      "text": "Carla Lalli Music",
-      "tier": "rare"
-    },
-    {
-      "text": "Alison Roman",
-      "tier": "rare"
-    },
-    {
-      "text": "Molly Baz",
-      "tier": "rare"
-    },
-    {
-      "text": "Sohla El-Waylly",
-      "tier": "rare"
-    },
-    {
-      "text": "Priya Krishna",
-      "tier": "rare"
-    },
-    {
-      "text": "Hetty Lui McKinnon",
-      "tier": "rare"
-    },
-    {
-      "text": "Deb Perelman",
-      "tier": "rare"
-    },
-    {
-      "text": "Tieghan Gerard",
-      "tier": "rare"
-    },
-    {
-      "text": "Yumna Jawad",
-      "tier": "rare"
-    },
-    {
-      "text": "Gaby Dalkin",
-      "tier": "rare"
-    },
-    {
-      "text": "Joy Wilson",
-      "tier": "rare",
+      "text": "Evelyn Garcia (JŪN)",
       "aliases": [
-        "Joy the Baker"
-      ]
+        "Chef Evelyn Garcia (JŪN)"
+      ],
+      "source": "https://www.chefevelyngarcia.com/about",
+      "tier": "tooclever"
     },
     {
-      "text": "Dorie Greenspan",
-      "tier": "rare"
+      "text": "Genie Kwon",
+      "aliases": [],
+      "source": "https://archive.jamesbeard.org/index.php/events/virtual-the-art-of-halo-halo-at-home-with-kasama",
+      "tier": "schooler"
     },
     {
-      "text": "Rose Levy Beranbaum",
-      "tier": "rare"
+      "text": "Sherry Pocknett",
+      "aliases": [],
+      "source": "https://mashpeewampanoagtribe-nsn.gov/sherry-james-beard",
+      "tier": "schooler"
     },
     {
-      "text": "Sherry Yard",
-      "tier": "rare"
-    },
-    {
-      "text": "Nancy Olson",
-      "tier": "rare"
-    },
-    {
-      "text": "Claudia Fleming",
-      "tier": "rare"
-    },
-    {
-      "text": "Mindy Segal",
-      "tier": "rare"
-    },
-    {
-      "text": "Sarah Grueneberg",
-      "tier": "rare"
-    },
-    {
-      "text": "Beverly Kim",
-      "tier": "rare"
-    },
-    {
-      "text": "Karen Akunowicz",
-      "tier": "rare"
-    },
-    {
-      "text": "Carrie Nahabedian",
-      "tier": "rare"
-    },
-    {
-      "text": "Traci Des Jardins",
-      "tier": "rare"
-    },
-    {
-      "text": "Elizabeth Falkner",
-      "tier": "rare"
-    },
-    {
-      "text": "Judy Rodgers",
-      "tier": "rare"
-    },
-    {
-      "text": "Joyce Goldstein",
-      "tier": "rare"
-    },
-    {
-      "text": "Marcella Hazan",
-      "tier": "rare"
-    },
-    {
-      "text": "Paula Wolfert",
-      "tier": "rare"
-    },
-    {
-      "text": "Diana Kennedy",
-      "tier": "rare"
-    },
-    {
-      "text": "Zarela Martínez",
-      "tier": "rare"
-    },
-    {
-      "text": "Claudette Zepeda",
-      "tier": "rare"
-    },
-    {
-      "text": "Bricia Lopez",
-      "tier": "rare"
-    },
-    {
-      "text": "Margarita Carrillo Arronte",
-      "tier": "rare"
-    },
-    {
-      "text": "Susanna Foo",
-      "tier": "rare"
-    },
-    {
-      "text": "Cecilia Chiang",
-      "tier": "rare"
-    },
-    {
-      "text": "Grace Young",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Fuchsia Dunlop",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Andrea Nguyen",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Chantal Tseng",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Niki Nakayama",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Renee Erickson",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Maria Hines",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Naomi Pomeroy",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Katy Millard",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sarah Minnick",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Michelle Bernstein",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Eileen Andrade",
-      "tier": "deepcut"
+      "text": "Iliana de la Vega",
+      "aliases": [],
+      "source": "https://lib.utsa.edu/venacomer/chefs/iliana-de-la-vega",
+      "tier": "schooler"
     },
     {
       "text": "Valerie Chang",
-      "tier": "deepcut"
+      "aliases": [
+        "Valerie Chang Cumpa"
+      ],
+      "source": "https://www.pebblebeachfoodandwine.com/chef/valerie-chang/",
+      "tier": "schooler"
     },
     {
-      "text": "Ashley Christensen",
-      "tier": "deepcut"
+      "text": "Robynne Maii",
+      "aliases": [
+        "Robynne Maiʻi"
+      ],
+      "source": "https://hawaiifoodandwinefestival.com/talent/robynne-maii-speaker/",
+      "tier": "schooler"
     },
     {
-      "text": "Katie Button",
-      "tier": "deepcut"
+      "text": "Masako Morishita",
+      "aliases": [],
+      "source": "https://www.jamesbeard.org/stories/emerging-chef-winner-masako-morishita-on-achieving-her-american-dream",
+      "tier": "schooler"
     },
     {
-      "text": "Vivian Howard",
-      "tier": "deepcut"
+      "text": "Christina Nguyen (Hai Hai)",
+      "aliases": [],
+      "source": "https://www.stadiumchefseries.com/christina-nguyen",
+      "tier": "rare"
     },
     {
-      "text": "Lisa Donovan",
-      "tier": "deepcut"
+      "text": "Benchawan Jabthong Painter",
+      "aliases": [],
+      "source": "https://www.starchefs.com/profiles/benchawan-jabthong-painter",
+      "tier": "rare"
     },
     {
-      "text": "Kelly Fields",
-      "tier": "deepcut"
+      "text": "Sarah Thompson (Casa Playa)",
+      "aliases": [
+        "Chef Sarah Thompson (Casa Playa)"
+      ],
+      "source": "https://www.wynnlasvegas.com/dining/fine-dining/casa-playa",
+      "tier": "rare"
     },
     {
-      "text": "Sue Zemanick",
-      "tier": "deepcut"
+      "text": "Natalia Vallejo",
+      "aliases": [],
+      "source": "https://www.cocinaalfondo.com/about-us",
+      "tier": "rare"
     },
     {
-      "text": "Rebecca Wilcomb",
-      "tier": "deepcut"
+      "text": "Caroline Glover",
+      "aliases": [],
+      "source": "https://www.annettescratchtotable.com/the-team",
+      "tier": "rare"
     },
     {
-      "text": "Kristen Essig",
-      "tier": "deepcut"
+      "text": "Nisachon Morgan",
+      "aliases": [
+        "Nisachon Rung Morgan",
+        "Rung Morgan"
+      ],
+      "source": "https://saaprestaurant.com/james-beard-award/",
+      "tier": "rare"
     },
     {
-      "text": "Ann Kim",
+      "text": "Penelope Wong",
+      "aliases": [],
+      "source": "https://www.pebblebeachfoodandwine.com/chef/penelope-wong/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ana Liz Pulido",
+      "aliases": [],
+      "source": "https://texasstandard.org/stories/rgv-chef-wins-best-in-texas-james-beard-award-by-embracing-her-roots/",
       "tier": "deepcut"
     },
     {
       "text": "Karyn Tomlinson",
+      "aliases": [],
+      "source": "https://www.jamesbeard.org/events/platform-dinner-midwestern-harvest-dinner-james-beard-award-winner-karyn-tomlinson",
       "tier": "deepcut"
     },
     {
-      "text": "Christina Nguyen",
+      "text": "Yotaka Martin",
+      "aliases": [],
+      "source": "https://www.lomwongaz.com/about",
       "tier": "deepcut"
     },
     {
-      "text": "Iliana Regan",
+      "text": "Loryn Nalic",
+      "aliases": [],
+      "source": "https://www.jamesbeard.org/stories/balkan-baking-loryn-nalic-miro-uskokovic",
       "tier": "deepcut"
     },
     {
-      "text": "Sarah Welch",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Kate Williams",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Chrysta Poulos",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ruthie Sirkis",
-      "tier": "deepcut",
+      "text": "Sky Haneul Kim",
       "aliases": [
-        "Ruth Sirkis"
-      ]
-    },
-    {
-      "text": "Karin Goren",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Michal Ansky",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Nof Atamna-Ismaeel",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Shirel Berger",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Hila Alpert",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Einat Admony",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Adeena Sussman",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Reem Assil",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Fatmata Binta",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Selassie Atadika",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Hilda Baci",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Siba Mtongana",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Zola Nene",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Lorna Maseko",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Chantel Dartnall",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Margot Janse",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Manal Al Alem",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Choumicha",
-      "tier": "deepcut",
-      "aliases": [
-        "Choumicha Chafay"
-      ]
-    },
-    {
-      "text": "Najat Kaanache",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Dalia Dogmoch",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Salam Dakkak",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Tala Bashmi",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Mona Mosly",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ebru Baybara Demir",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Pınar Taşdemir",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Şemsa Denizsel",
+        "Sky Kim (Gift Horse)"
+      ],
+      "source": "https://www.jwu.edu/all-news/sky-haneul-kim-14-wins-james-beard-award-for-best-chef-in-the-northeast/",
       "tier": "krillion"
     }
-  ]
+  ],
+  "limitedScopeAtLimit": true
 }

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T12:40:41Z",
+  "updatedAt": "2026-12-28T12:55:30Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T12:55:30Z",
+      "batchSize": 15,
+      "autoPushedOver10k": [],
+      "stagedNew": 5,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T12:05:49Z",
       "batchSize": 15,
@@ -269,21 +276,21 @@
       "newUnapprovedIdeasAdded": 7
     }
   ],
-  "unapprovedIdeasCount": 207,
-  "stagedForVettingCount": 180,
+  "unapprovedIdeasCount": 206,
+  "stagedForVettingCount": 185,
   "packCounts": {
     "brands": {
-      "independentlyVerifiedChecking": 2,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 2,
-      "rawPopulatedChecking": 2,
+      "independentlyVerifiedTotal": 3,
+      "rawPopulatedChecking": 3,
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 18,
+      "independentlyVerifiedChecking": 19,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 18,
-      "rawPopulatedChecking": 19,
+      "independentlyVerifiedTotal": 19,
+      "rawPopulatedChecking": 20,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -294,9 +301,9 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 10,
+      "independentlyVerifiedChecking": 12,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 10,
+      "independentlyVerifiedTotal": 12,
       "rawPopulatedChecking": 12,
       "rawPopulatedDev": 0
     },
@@ -308,10 +315,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 10,
+      "independentlyVerifiedChecking": 11,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 10,
-      "rawPopulatedChecking": 10,
+      "independentlyVerifiedTotal": 11,
+      "rawPopulatedChecking": 11,
       "rawPopulatedDev": 7
     },
     "general": {
@@ -322,30 +329,30 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 18,
+      "independentlyVerifiedChecking": 23,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 18,
+      "independentlyVerifiedTotal": 23,
       "rawPopulatedChecking": 25,
       "rawPopulatedDev": 9
     },
     "history": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 4,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 3,
+      "independentlyVerifiedTotal": 4,
+      "rawPopulatedChecking": 4,
       "rawPopulatedDev": 3
     },
     "music": {
-      "independentlyVerifiedChecking": 6,
+      "independentlyVerifiedChecking": 7,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 6,
-      "rawPopulatedChecking": 11,
+      "independentlyVerifiedTotal": 7,
+      "rawPopulatedChecking": 12,
       "rawPopulatedDev": 5
     },
     "science": {
-      "independentlyVerifiedChecking": 17,
+      "independentlyVerifiedChecking": 18,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 17,
+      "independentlyVerifiedTotal": 18,
       "rawPopulatedChecking": 21,
       "rawPopulatedDev": 9
     },
@@ -357,29 +364,29 @@
       "rawPopulatedDev": 3
     },
     "words": {
-      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedChecking": 7,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 5,
-      "rawPopulatedChecking": 7,
+      "independentlyVerifiedTotal": 7,
+      "rawPopulatedChecking": 9,
       "rawPopulatedDev": 4
     }
   },
   "waveTotals": {
-    "wavesPublished": 6,
-    "latestWave": 6,
-    "latestBatch": 10,
+    "wavesPublished": 7,
+    "latestWave": 7,
+    "latestBatch": 11,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 100,
+    "independentlyVerifiedChecking": 115,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 100,
+    "independentlyVerifiedTotal": 115,
     "target": 1000,
-    "rawPopulatedChecking": 134,
+    "rawPopulatedChecking": 141,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 205,
-    "zeroAnswerStaging": 46,
-    "regularWavesPublished": 6,
+    "rawPopulatedTotal": 212,
+    "zeroAnswerStaging": 44,
+    "regularWavesPublished": 7,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -407,17 +414,23 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 6,
-      "batch": 10,
-      "rawCanonicalVerified": 1061,
-      "rawAliasesVerified": 443,
+      "wave": 7,
+      "batch": 11,
+      "rawCanonicalVerified": 960,
+      "rawAliasesVerified": 412,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 15,
-      "redundantIdeasReconciled": 0,
+      "scopeNotesUpdated": 14,
+      "redundantIdeasReconciled": 1,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
-      "belowDevProdTechnicalMinimum": []
+      "belowDevProdTechnicalMinimum": [
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+          "answers": 20,
+          "technicalMinimum": 21
+        }
+      ]
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,
@@ -683,6 +696,12 @@
         "technicalMinimum": 21
       },
       {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "prompt": "Name a UN member state whose listed English name starts and ends with a vowel.",
+        "answers": 20,
+        "technicalMinimum": 21
+      },
+      {
         "file": "staging/hourly-vetting/remake-aircraft-model.json",
         "prompt": "Name an original full-size airplane in the Smithsonian’s 2025 Pioneers of Flight exhibit.",
         "answers": 7,
@@ -709,7 +728,8 @@
     "Protected bay/gulf, boxing champion, blues musician and sausage questions have additional supported factual and tier findings in the protected factual audit. They remain outside the verified Checking and Dev totals.",
     "Known scoring holds include programming languages, Game Boy, European Car of the Year, original PlayStation, NBA Finals MVP, European Cup winners, Brazil capitals and NYC DOT plazas.",
     "Exoplanets, AFI musical films, Simpsons characters, shrimp, spy films, salad and breakfast retain scoring holds. The numbered song, motorcycle and wearable suits trials still fail concrete real-input controls. The historical Navy losses draft is held for false scoring on an explicit wrong hull or year.",
-    "The standard-deck and 1990s remake paths are the chosen canonical drafts. Each broader duplicate remains the original empty file. The Tour de France pair remains held. Other exact held paths remain reserved.",
-    "Keep scoped Staging repairs and protected factual reviews outside independently verified Checking and Dev totals."
+    "The standard-deck and 1990s remake canonical selections are recorded. Their parallel overlap drafts remain empty. The Tour de France pair remains held.",
+    "Keep scoped Staging repairs and protected factual reviews outside independently verified Checking and Dev totals.",
+    "The SNOW-letter UN country draft is held because explicit conflicting country guesses can receive direct credit on the released matcher. The product-catalog qualifier excludes real Nicotrol NS inputs, with a documented residual for the contradictory NS name and TD formulation string."
   ]
 }
