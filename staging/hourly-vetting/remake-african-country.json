@@ -1,6 +1,375 @@
 {
-  "prompt": "Name an African country.",
+  "prompt": "Name an African country that is a UN member state.",
   "pack": "geography",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Egypt",
+      "aliases": [
+        "Arab Republic of Egypt"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Egypt",
+      "tier": "plankton"
+    },
+    {
+      "text": "South Africa",
+      "aliases": [
+        "Republic of South Africa"
+      ],
+      "source": "https://en.wikipedia.org/wiki/South_Africa",
+      "tier": "plankton"
+    },
+    {
+      "text": "Nigeria",
+      "aliases": [
+        "Federal Republic of Nigeria"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Nigeria",
+      "tier": "plankton"
+    },
+    {
+      "text": "Kenya",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kenya",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Morocco",
+      "aliases": [
+        "Kingdom of Morocco"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Morocco",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ethiopia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ethiopia",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ghana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ghana",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Algeria",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Algeria",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tunisia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tunisia",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tanzania",
+      "aliases": [
+        "United Republic of Tanzania"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tanzania",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Uganda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Uganda",
+      "tier": "schooler"
+    },
+    {
+      "text": "Senegal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Senegal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cameroon",
+      "aliases": [
+        "Republic of Cameroon"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cameroon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Democratic Republic of the Congo",
+      "aliases": [
+        "DR Congo",
+        "DRC",
+        "Congo-Kinshasa",
+        "Democratic Republic of Congo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sudan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sudan",
+      "tier": "schooler"
+    },
+    {
+      "text": "Somalia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Somalia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Libya",
+      "aliases": [
+        "State of Libya"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Libya",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rwanda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rwanda",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zimbabwe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zimbabwe",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zambia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zambia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Madagascar",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Madagascar",
+      "tier": "schooler"
+    },
+    {
+      "text": "Côte d’Ivoire",
+      "aliases": [
+        "Côte D'Ivoire",
+        "Ivory Coast",
+        "Cote d'Ivoire"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ivory_Coast",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mauritius",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mauritius",
+      "tier": "schooler"
+    },
+    {
+      "text": "Eritrea",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Eritrea",
+      "tier": "schooler"
+    },
+    {
+      "text": "Burkina Faso",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Burkina_Faso",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seychelles",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Seychelles",
+      "tier": "rare"
+    },
+    {
+      "text": "Cabo Verde",
+      "aliases": [
+        "Cape Verde"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cape_Verde",
+      "tier": "rare"
+    },
+    {
+      "text": "Mauritania",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mauritania",
+      "tier": "rare"
+    },
+    {
+      "text": "Liberia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Liberia",
+      "tier": "rare"
+    },
+    {
+      "text": "Namibia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Namibia",
+      "tier": "rare"
+    },
+    {
+      "text": "Eswatini",
+      "aliases": [
+        "Swaziland"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Eswatini",
+      "tier": "rare"
+    },
+    {
+      "text": "The Gambia",
+      "aliases": [
+        "Gambia",
+        "Gambia (Republic of The)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Gambia",
+      "tier": "rare"
+    },
+    {
+      "text": "Sierra Leone",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sierra_Leone",
+      "tier": "rare"
+    },
+    {
+      "text": "Angola",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Angola",
+      "tier": "rare"
+    },
+    {
+      "text": "South Sudan",
+      "aliases": [
+        "Republic of South Sudan"
+      ],
+      "source": "https://en.wikipedia.org/wiki/South_Sudan",
+      "tier": "rare"
+    },
+    {
+      "text": "Equatorial Guinea",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+      "tier": "rare"
+    },
+    {
+      "text": "Botswana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Botswana",
+      "tier": "rare"
+    },
+    {
+      "text": "Mali",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mali",
+      "tier": "rare"
+    },
+    {
+      "text": "Niger",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Niger",
+      "tier": "rare"
+    },
+    {
+      "text": "Benin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Benin",
+      "tier": "rare"
+    },
+    {
+      "text": "Mozambique",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mozambique",
+      "tier": "rare"
+    },
+    {
+      "text": "Chad",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chad",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lesotho",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lesotho",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Djibouti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Djibouti",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Burundi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Burundi",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Central African Republic",
+      "aliases": [
+        "CAR"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Central_African_Republic",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Comoros",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Comoros",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gabon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gabon",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Malawi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Malawi",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Guinea",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Guinea",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Republic of the Congo",
+      "aliases": [
+        "Congo-Brazzaville",
+        "Republic of Congo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "São Tomé and Príncipe",
+      "aliases": [
+        "Sao Tome and Principe"
+      ],
+      "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Togo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Togo",
+      "tier": "krillion"
+    },
+    {
+      "text": "Guinea-Bissau",
+      "aliases": [
+        "Guinea Bissau"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "The 54 sovereign United Nations member states classified in Africa by UN M49.",
+  "totalDistinct": 54,
+  "limitedScopeAtLimit": true
 }

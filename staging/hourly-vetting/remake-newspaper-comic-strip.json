@@ -2,5 +2,1231 @@
   "prompt": "Name a newspaper comic strip.",
   "pack": "words",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Peanuts",
+      "aliases": [],
+      "source": "https://apnews.com/article/d41b5c0973b9bdbfa7622caf3a11ef92",
+      "tier": "plankton"
+    },
+    {
+      "text": "Garfield",
+      "aliases": [],
+      "source": "https://syndication.andrewsmcmeel.com/features/garfield/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Calvin and Hobbes",
+      "aliases": [],
+      "source": "https://syndication.andrewsmcmeel.com/features/calvin-and-hobbes/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Popeye",
+      "aliases": [
+        "Thimble Theatre"
+      ],
+      "source": "https://www.loc.gov/exhibitions/geppi-gems/about-this-exhibition/early-newspapers/thumble-theatre-starring-popeye/",
+      "aliasSources": {
+        "Thimble Theatre": "https://www.loc.gov/exhibitions/geppi-gems/about-this-exhibition/early-newspapers/thumble-theatre-starring-popeye/"
+      },
+      "tier": "plankton"
+    },
+    {
+      "text": "Tintin",
+      "aliases": [
+        "The Adventures of Tintin"
+      ],
+      "source": "https://apnews.com/article/e71ca89b7a430e68e66a7c6ce45a98eb",
+      "aliasSources": {
+        "The Adventures of Tintin": "https://en.wikipedia.org/wiki/The_Adventures_of_Tintin"
+      },
+      "tier": "plankton"
+    },
+    {
+      "text": "Dilbert",
+      "aliases": [],
+      "source": "https://apnews.com/article/d1d88fe02461930d9c2ad70e1f55b136",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blondie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blondie_(comic_strip)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Phantom",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Phantom",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dick Tracy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dick_Tracy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Beetle Bailey",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beetle_Bailey",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dennis the Menace (U.S.)",
+      "aliases": [
+        "Dennis the Menace"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dennis_the_Menace_(U.S._comics)",
+      "aliasSources": {
+        "Dennis the Menace": "https://en.wikipedia.org/wiki/Dennis_the_Menace_(U.S._comics)"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hägar the Horrible",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/H%C3%A4gar_the_Horrible",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Little Orphan Annie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Little_Orphan_Annie",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flash Gordon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flash_Gordon",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Prince Valiant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prince_Valiant",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mafalda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mafalda",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sazae-san",
+      "aliases": [],
+      "source": "https://www.fujitv.com/animation/sazae-san/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cathy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cathy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Doonesbury",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Doonesbury",
+      "tier": "tooclever"
+    },
+    {
+      "text": "For Better or For Worse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/For_Better_or_For_Worse",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Moomin",
+      "source": "https://www.comicscenter.net/en/exhibitions/the-great-temporary-exhibitions/moomin",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Boondocks",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Boondocks_(comic_strip)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "FoxTrot",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/FoxTrot",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pearls Before Swine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pearls_Before_Swine_(comics)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Wizard of Id",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Id",
+      "tier": "tooclever"
+    },
+    {
+      "text": "B.C.",
+      "aliases": [
+        "BC"
+      ],
+      "source": "https://en.wikipedia.org/wiki/B.C._(comic_strip)",
+      "aliasSources": {
+        "BC": "https://en.wikipedia.org/wiki/B.C._(comic_strip)"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mary Worth",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mary_Worth",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gasoline Alley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gasoline_Alley_(comic_strip)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bringing Up Father",
+      "aliases": [
+        "Jiggs and Maggie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bringing_Up_Father",
+      "aliasSources": {
+        "Jiggs and Maggie": "https://en.wikipedia.org/wiki/Bringing_Up_Father"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hi and Lois",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hi_and_Lois",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mandrake the Magician",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mandrake_the_Magician",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tarzan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tarzan_in_comics",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rex Morgan, M.D.",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rex_Morgan,_M.D.",
+      "tier": "schooler"
+    },
+    {
+      "text": "Footrot Flats",
+      "aliases": [],
+      "source": "https://natlib.govt.nz/records/37922313",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pogo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pogo_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Andy Capp",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Andy_Capp",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fred Basset",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fred_Basset",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rupert Bear",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rupert_Bear",
+      "tier": "schooler"
+    },
+    {
+      "text": "Krazy Kat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Krazy_Kat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nancy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nancy_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Little Nemo",
+      "aliases": [
+        "Little Nemo in Slumberland",
+        "In the Land of Wonderful Dreams"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Little_Nemo",
+      "aliasSources": {
+        "Little Nemo in Slumberland": "https://en.wikipedia.org/wiki/Little_Nemo",
+        "In the Land of Wonderful Dreams": "https://en.wikipedia.org/wiki/Little_Nemo"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Mutt and Jeff",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mutt_and_Jeff",
+      "tier": "schooler"
+    },
+    {
+      "text": "Li'l Abner",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Li'l_Abner",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buck Rogers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Buck_Rogers",
+      "tier": "schooler"
+    },
+    {
+      "text": "Steve Canyon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Steve_Canyon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alley Oop",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Alley_Oop",
+      "tier": "schooler"
+    },
+    {
+      "text": "Terry and the Pirates",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Terry_and_the_Pirates",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rose Is Rose",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rose_Is_Rose",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zits",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zits_(comics)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ginger Meggs",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ginger_Meggs",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baby Blues",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baby_Blues_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Get Fuzzy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Get_Fuzzy",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mutts",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mutts_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pickles",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pickles_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Luann",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Luann_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sally Forth",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sally_Forth_(Greg_Howard_comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arlo and Janis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arlo_and_Janis",
+      "tier": "schooler"
+    },
+    {
+      "text": "Funky Winkerbean",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Funky_Winkerbean",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crankshaft",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crankshaft_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dustin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dustin_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Brenda Starr",
+      "source": "https://www.americanhistory.si.edu/collections/object/nmah_1400630",
+      "aliases": [
+        "Brenda Starr, Reporter"
+      ],
+      "aliasSources": {
+        "Brenda Starr, Reporter": "https://cla.purdue.edu/academic/history/documents/newsletters-documents/2011%20Department%20of%20History%20Newsletter.pdf#page=33"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Agnes",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Agnes_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "9 Chickweed Lane",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/9_Chickweed_Lane",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pugad Baboy",
+      "aliases": [],
+      "source": "https://www.gmanetwork.com/news/lifestyle/content/313009/lipat-bahay-for-pol-medina-jr-and-pugad-baboy/story/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Curtis",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Curtis_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baldo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baldo_(Hector_Cant%C3%BA_comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jump Start",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jump_Start_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shoe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Shoe_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mother Goose and Grimm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mother_Goose_and_Grimm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Frank and Ernest",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Frank_and_Ernest_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Duplex",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Duplex",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Born Loser",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Born_Loser",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tumbleweeds",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tumbleweeds_(comic_strip)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Family Circus",
+      "aliases": [],
+      "source": "https://comicskingdom.com/family-circus/about",
+      "tier": "schooler"
+    },
+    {
+      "text": "Broom-Hilda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Broom-Hilda",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Katzenjammer Kids",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Katzenjammer_Kids",
+      "tier": "schooler"
+    },
+    {
+      "text": "Macanudo",
+      "source": "https://kingfeatures.com/2018/07/liniers-wins-eisner-inkpot-awards-at-comic-con-international-ahead-of-macanudos-u-s-debut/",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "schooler"
+    },
+    {
+      "text": "The Gumps",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Gumps",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hogan's Alley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Yellow_Kid",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buster Brown",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Buster_Brown",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kobo-chan",
+      "aliases": [],
+      "source": "https://www.oricon.co.jp/news/2181097/full/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Polly and Her Pals",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Polly_and_Her_Pals",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barney Google and Snuffy Smith",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barney_Google_and_Snuffy_Smith",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rusty Riley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rusty_Riley",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buz Sawyer",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Buz_Sawyer",
+      "tier": "schooler"
+    },
+    {
+      "text": "Apartment 3-G",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Apartment_3-G",
+      "tier": "schooler"
+    },
+    {
+      "text": "Judge Parker",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Judge_Parker",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mark Trail",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mark_Trail",
+      "tier": "rare"
+    },
+    {
+      "text": "Gaturro",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gaturro",
+      "tier": "rare"
+    },
+    {
+      "text": "Rip Kirby",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rip_Kirby",
+      "tier": "rare"
+    },
+    {
+      "text": "Secret Agent X-9",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Secret_Agent_X-9",
+      "tier": "rare"
+    },
+    {
+      "text": "The Heart of Juliet Jones",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Heart_of_Juliet_Jones",
+      "tier": "rare"
+    },
+    {
+      "text": "The Amazing Spider-Man",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Perishers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Perishers",
+      "tier": "rare"
+    },
+    {
+      "text": "Modesty Blaise",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Modesty_Blaise",
+      "tier": "rare"
+    },
+    {
+      "text": "Jeff Hawke",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jeff_Hawke",
+      "tier": "rare"
+    },
+    {
+      "text": "Garth",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Garth_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Clemente",
+      "source": "https://www.argentina.gob.ar/node/448743",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "rare"
+    },
+    {
+      "text": "Jane",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jane_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Alex",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Alex_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Axa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Axa_(comics)",
+      "tier": "rare"
+    },
+    {
+      "text": "Flook",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flook_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Carol Day",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carol_Day",
+      "tier": "rare"
+    },
+    {
+      "text": "Tiffany Jones",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tiffany_Jones",
+      "tier": "rare"
+    },
+    {
+      "text": "The Fosdyke Saga",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Fosdyke_Saga",
+      "tier": "rare"
+    },
+    {
+      "text": "The Gambols",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Gambols",
+      "tier": "rare"
+    },
+    {
+      "text": "Inodoro Pereyra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Inodoro_Pereyra",
+      "tier": "rare"
+    },
+    {
+      "text": "Patoruzú",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Patoruz%C3%BA",
+      "tier": "rare"
+    },
+    {
+      "text": "Yo, Matías",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yo,_Mat%C3%ADas",
+      "tier": "rare"
+    },
+    {
+      "text": "Nono-chan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nono-chan",
+      "tier": "rare"
+    },
+    {
+      "text": "Bluey and Curley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bluey_and_Curley",
+      "tier": "rare"
+    },
+    {
+      "text": "The Potts",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Potts",
+      "tier": "rare"
+    },
+    {
+      "text": "Snake Tales",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Snake_Tales",
+      "tier": "rare"
+    },
+    {
+      "text": "Professeur Nimbus",
+      "source": "https://gallica.bnf.fr/selections/fr/html/le-professeur-nimbus",
+      "aliases": [
+        "Les Aventures du professeur Nimbus"
+      ],
+      "aliasSources": {
+        "Les Aventures du professeur Nimbus": "https://gallica.bnf.fr/selections/fr/html/le-professeur-nimbus"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Air Hawk and the Flying Doctors",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Air_Hawk_and_the_Flying_Doctors",
+      "tier": "rare"
+    },
+    {
+      "text": "Beyond the Black Stump",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beyond_the_Black_Stump_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Swamp",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Swamp_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "13 rue de l'Espoir",
+      "source": "https://comics.lib.msu.edu/rri/trri/tree.htm",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "rare"
+    },
+    {
+      "text": "Pondus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pondus",
+      "tier": "rare"
+    },
+    {
+      "text": "Nemi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nemi_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Rocky",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rocky_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Asatte-kun",
+      "source": "https://www.oricon.co.jp/news/2181097/full/#:~:text=%E3%82%A2%E3%82%B5%E3%83%83%E3%83%86%E5%90%9B",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "rare"
+    },
+    {
+      "text": "Poeten og Lillemor",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Poet_and_the_Little_Mother",
+      "tier": "rare"
+    },
+    {
+      "text": "Viivi & Wagner",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Viivi_%26_Wagner",
+      "tier": "rare"
+    },
+    {
+      "text": "Wally and the Major",
+      "source": "https://collection.awm.gov.au/C169076",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "rare"
+    },
+    {
+      "text": "Fingerpori",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fingerpori",
+      "tier": "rare"
+    },
+    {
+      "text": "Tundra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tundra_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Brilliant Mind of Edison Lee",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Brilliant_Mind_of_Edison_Lee",
+      "tier": "rare"
+    },
+    {
+      "text": "Rhymes with Orange",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rhymes_with_Orange",
+      "tier": "rare"
+    },
+    {
+      "text": "Retail",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Retail_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Six Chix",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Six_Chix",
+      "tier": "rare"
+    },
+    {
+      "text": "Non Sequitur",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Non_Sequitur_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Over the Hedge",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Over_the_Hedge_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Middletons",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Middletons",
+      "tier": "rare"
+    },
+    {
+      "text": "Herman",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Herman_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Kudzu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kudzu_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Sherman's Lagoon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sherman's_Lagoon",
+      "tier": "rare"
+    },
+    {
+      "text": "Adam@home",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Adam%40home",
+      "tier": "rare"
+    },
+    {
+      "text": "Frazz",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Frazz",
+      "tier": "rare"
+    },
+    {
+      "text": "Monty",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Monty_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Zippy the Pinhead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zippy_the_Pinhead",
+      "tier": "rare"
+    },
+    {
+      "text": "Watch Your Head",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Watch_Your_Head",
+      "tier": "rare"
+    },
+    {
+      "text": "My Cage",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/My_Cage",
+      "tier": "rare"
+    },
+    {
+      "text": "PreTeena",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/PreTeena",
+      "tier": "rare"
+    },
+    {
+      "text": "Heart of the City",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Heart_of_the_City_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Lio",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Li%C5%8D",
+      "tier": "rare"
+    },
+    {
+      "text": "Cul de Sac",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cul_de_Sac_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Red and Rover",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Red_and_Rover",
+      "tier": "rare"
+    },
+    {
+      "text": "One Big Happy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/One_Big_Happy_(comic_strip)",
+      "tier": "rare"
+    },
+    {
+      "text": "Pooch Café",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pooch_Caf%C3%A9",
+      "tier": "rare"
+    },
+    {
+      "text": "Liberty Meadows",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Liberty_Meadows",
+      "tier": "rare"
+    },
+    {
+      "text": "Opus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Opus_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bloom County",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bloom_County",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Outland",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Outland_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Perry Bible Fellowship",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Perry_Bible_Fellowship",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Piranha Club",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Piranha_Club",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dykes to Watch Out For",
+      "aliases": [],
+      "source": "https://www.theatlantic.com/magazine/archive/2025/06/alison-bechdel-spent-comic-review/682583/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ernie Pook's Comeek",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ernie_Pook's_Comeek",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Quincy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Quincy_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gil Thorp",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gil_Thorp",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Adventures of Patsy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Adventures_of_Patsy",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Adventures of Smilin' Jack",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Adventures_of_Smilin'_Jack",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dan Dunn",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dan_Dunn",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Big Ben Bolt",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Big_Ben_Bolt",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dondi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dondi",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dr. Kildare",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dr._Kildare",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Our Boarding House",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Our_Boarding_House",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Room and Board",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Room_and_Board_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mary Perkins, On Stage",
+      "source": "https://americanhistory.si.edu/collections/object/nmah_799558",
+      "aliases": [
+        "On Stage"
+      ],
+      "aliasSources": {
+        "On Stage": "https://americanhistory.si.edu/collections/object/nmah_799558"
+      },
+      "tier": "deepcut"
+    },
+    {
+      "text": "Priscilla's Pop",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Priscilla's_Pop",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Conchy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Conchy",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Crock",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crock_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Redeye",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Redeye_(comics)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Momma",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Momma",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Bungle Family",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Bungle_Family",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gordo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gordo_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Skippy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Skippy_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boots and Her Buddies",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Boots_and_Her_Buddies",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Abbie an' Slats",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Abbie_an'_Slats",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ella Cinders",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ella_Cinders",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moon Mullins",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Moon_Mullins",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dixie Dugan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dixie_Dugan",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Etta Kett",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Etta_Kett",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Smitty",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Smitty_(comic_strip)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Freckles and His Friends",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Freckles_and_His_Friends",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wash Tubbs",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wash_Tubbs",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tim Tyler's Luck",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tim_Tyler's_Luck",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Brick Bradford",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Brick_Bradford",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scorchy Smith",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Scorchy_Smith",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Johnny Hazard",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Johnny_Hazard",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kerry Drake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kerry_Drake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barnaby",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barnaby_(comics)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Harold Teen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Harold_Teen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Twin Earths",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Twin_Earths",
+      "tier": "krillion"
+    },
+    {
+      "text": "Red Ryder",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Red_Ryder",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Open coverage of named comic strips documented in newspapers and newspaper supplements, across publication eras and markets.",
+  "totalDistinct": 195
 }

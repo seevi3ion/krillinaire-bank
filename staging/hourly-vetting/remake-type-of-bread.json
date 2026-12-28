@@ -1,1 +1,1159 @@
-{"prompt":"Name a type of bread.","pack":"food-brands","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a type of bread.",
+  "pack": "food",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "Baguette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baguette",
+      "tier": "plankton"
+    },
+    {
+      "text": "Sourdough bread",
+      "aliases": [
+        "Sourdough"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sourdough",
+      "aliasSources": {
+        "Sourdough": "https://en.wikipedia.org/wiki/Sourdough"
+      },
+      "tier": "plankton"
+    },
+    {
+      "text": "White bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/White_bread",
+      "tier": "plankton"
+    },
+    {
+      "text": "Whole-wheat bread",
+      "aliases": [
+        "Wholemeal bread"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Whole_wheat_bread",
+      "aliasSources": {
+        "Wholemeal bread": "https://en.wikipedia.org/wiki/Whole_wheat_bread"
+      },
+      "tier": "plankton"
+    },
+    {
+      "text": "Pita",
+      "aliases": [
+        "Pitta"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pita",
+      "aliasSources": {
+        "Pitta": "https://en.wikipedia.org/wiki/Pita"
+      },
+      "tier": "plankton"
+    },
+    {
+      "text": "Naan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Naan",
+      "tier": "plankton"
+    },
+    {
+      "text": "Bagel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bagel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Brioche",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Brioche",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ciabatta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ciabatta",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Focaccia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Focaccia",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rye bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rye_bread",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tortilla",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tortilla",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flour tortilla",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flour_tortilla",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Corn tortilla",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Corn_tortilla",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flatbread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flatbread",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pumpernickel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pumpernickel",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Roti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Roti",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chapati",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Chapati",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Challah",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Challah",
+      "tier": "tooclever"
+    },
+    {
+      "text": "English muffin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/English_muffin",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pretzel",
+      "aliases": [
+        "Brezel"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pretzel",
+      "aliasSources": {
+        "Brezel": "https://en.wikipedia.org/wiki/Pretzel"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bánh mì",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/B%C3%A1nh_m%C3%AC",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cornbread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cornbread",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Matzo",
+      "source": "https://www.chabad.org/holidays/passover/pesach_cdo/aid/661092/jewish/What-Is-Matzo-Matzah.htm",
+      "aliases": [
+        "Matzah"
+      ],
+      "aliasSources": {
+        "Matzah": "https://www.chabad.org/holidays/passover/pesach_cdo/aid/661092/jewish/What-Is-Matzo-Matzah.htm"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Banana bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Banana_bread",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Soda bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Soda_bread",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lavash",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lavash",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Arepa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Arepa",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Injera",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Injera",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Crispbread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crispbread",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Breadstick",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Breadstick",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bread roll",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bread_roll",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crumpet",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crumpet",
+      "tier": "schooler"
+    },
+    {
+      "text": "Paratha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Paratha",
+      "tier": "schooler"
+    },
+    {
+      "text": "Puri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Puri_(food)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Roti canai",
+      "aliases": [
+        "Roti prata"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Roti_canai",
+      "aliasSources": {
+        "Roti prata": "https://en.wikipedia.org/wiki/Roti_canai"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Multigrain bread",
+      "source": "https://web.uri.edu/wp-content/uploads/sites/1241/A-Guide-to-Types-of-Bread-ENG.pdf#page=1",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "schooler"
+    },
+    {
+      "text": "Mantou",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mantou",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pão de queijo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Potato bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Potato_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Brown bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Brown_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sprouted bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sprouted_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Panettone",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Panettone",
+      "tier": "schooler"
+    },
+    {
+      "text": "Piadina",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Piadina_romagnola",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bannock",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bannock_(British_and_Irish_food)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pandesal",
+      "aliases": [
+        "Pan de sal"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pandesal",
+      "aliasSources": {
+        "Pan de sal": "https://en.wikipedia.org/wiki/Pandesal"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Shokupan",
+      "aliases": [
+        "Japanese milk bread"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Japanese_milk_bread",
+      "aliasSources": {
+        "Japanese milk bread": "https://en.wikipedia.org/wiki/Shokupan"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Anpan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Anpan",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stollen",
+      "source": "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/dresdner-christsollen-pgi_en",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "schooler"
+    },
+    {
+      "text": "Tiger bread",
+      "aliases": [
+        "Dutch crunch bread"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tiger_bread",
+      "aliasSources": {
+        "Dutch crunch bread": "https://en.wikipedia.org/wiki/Tiger_bread"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Pain de mie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pain_de_mie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vienna bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vienna_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khachapuri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Khachapuri",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cuban bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cuban_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bolillo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bolillo",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fougasse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fougasse_(bread)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Farl",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Farl",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barmbrack",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barmbrack",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bara brith",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bara_brith",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bialy",
+      "aliases": [
+        "Bialystoker kuchen"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bialy_(bread)",
+      "aliasSources": {
+        "Bialystoker kuchen": "https://en.wikipedia.org/wiki/Bialy_(bread)"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Montreal-style bagel",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Montreal-style_bagel",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lye roll",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lye_roll",
+      "tier": "schooler"
+    },
+    {
+      "text": "Milk roll",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Milk_roll",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hoagie roll",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hoagie_roll",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kifli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kifli",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zopf",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zopf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Melonpan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Melonpan",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koulouri",
+      "aliases": [],
+      "source": "https://thessalonikitourism.gr/index.php/el/component/k2/item/163-koulouri-thessalonikis",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pogača",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Poga%C4%8Da",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rēwena bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/R%C4%93wena_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Damper",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Damper_(food)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barbari bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barbari_bread",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sangak",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sangak",
+      "tier": "schooler"
+    },
+    {
+      "text": "Taftan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Taftan_(bread)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kulcha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kulcha",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bhakri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bhakri",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rumali roti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Manda_roti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Parotta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/South_Indian_parotta",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bhatura",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bhatura",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pan de muerto",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pan_de_muerto",
+      "tier": "schooler"
+    },
+    {
+      "text": "Luchi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Luchi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Makki di roti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Makki_ki_roti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bolani",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bolani",
+      "tier": "rare"
+    },
+    {
+      "text": "Roti jala",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Roti_jala",
+      "tier": "rare"
+    },
+    {
+      "text": "Msemen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Msemmen",
+      "tier": "rare"
+    },
+    {
+      "text": "Kisra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kisra",
+      "tier": "rare"
+    },
+    {
+      "text": "Lahoh",
+      "aliases": [
+        "Canjeero"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lahoh",
+      "aliasSources": {
+        "Canjeero": "https://en.wikipedia.org/wiki/Lahoh"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Himbasha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Himbasha",
+      "tier": "rare"
+    },
+    {
+      "text": "Bammy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bammy",
+      "tier": "rare"
+    },
+    {
+      "text": "Rugbrød",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rugbr%C3%B8d",
+      "tier": "rare"
+    },
+    {
+      "text": "Hard dough bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hard_dough_bread",
+      "tier": "rare"
+    },
+    {
+      "text": "Balep korkun",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Balep_korkun",
+      "tier": "rare"
+    },
+    {
+      "text": "Samoon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Samoon",
+      "tier": "rare"
+    },
+    {
+      "text": "Markook",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Saj_bread",
+      "tier": "rare"
+    },
+    {
+      "text": "Taboon bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tabun_oven#Taboon_bread",
+      "tier": "rare"
+    },
+    {
+      "text": "Bazlama",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bazlama",
+      "tier": "rare"
+    },
+    {
+      "text": "Yufka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yufka",
+      "tier": "rare"
+    },
+    {
+      "text": "Lagana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lagana_(bread)",
+      "tier": "rare"
+    },
+    {
+      "text": "Ka’ak",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ka'ak",
+      "tier": "rare"
+    },
+    {
+      "text": "Potbrood",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Potbrood",
+      "tier": "rare"
+    },
+    {
+      "text": "Kitcha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kitcha",
+      "tier": "rare"
+    },
+    {
+      "text": "Dombolo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dombolo",
+      "aliasSources": {},
+      "tier": "rare"
+    },
+    {
+      "text": "Malooga",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maluj",
+      "tier": "rare"
+    },
+    {
+      "text": "Bazin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bazin_(bread)",
+      "tier": "rare"
+    },
+    {
+      "text": "Eish merahrah",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Eish_merahrah",
+      "tier": "rare"
+    },
+    {
+      "text": "Bakarkhani",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bakarkhani",
+      "tier": "rare"
+    },
+    {
+      "text": "Mchadi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mchadi",
+      "tier": "rare"
+    },
+    {
+      "text": "Agege bread",
+      "source": "https://www.sustainweb.org/realbread/articles/may26-agege-a-go-go/",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "rare"
+    },
+    {
+      "text": "Shotis puri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Shoti",
+      "tier": "rare"
+    },
+    {
+      "text": "Kulich",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kulich,_Iran",
+      "tier": "rare"
+    },
+    {
+      "text": "Tonis puri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tonis_puri",
+      "tier": "rare"
+    },
+    {
+      "text": "Česnica",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/%C4%8Cesnica",
+      "tier": "rare"
+    },
+    {
+      "text": "Proja",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Proja",
+      "tier": "rare"
+    },
+    {
+      "text": "Slavski kolač",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Slavski_kola%C4%8D",
+      "tier": "rare"
+    },
+    {
+      "text": "Mohnflesserl",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mohnflesserl",
+      "tier": "rare"
+    },
+    {
+      "text": "Bublik",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bublik",
+      "tier": "rare"
+    },
+    {
+      "text": "Obwarzanek krakowski",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Obwarzanek_krakowski",
+      "tier": "rare"
+    },
+    {
+      "text": "Kalach",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kolach_(bread)",
+      "tier": "rare"
+    },
+    {
+      "text": "Korovai",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Korovai",
+      "tier": "rare"
+    },
+    {
+      "text": "Palianytsia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Palianytsia",
+      "tier": "rare"
+    },
+    {
+      "text": "Paska",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Paska_(bread)",
+      "tier": "rare"
+    },
+    {
+      "text": "Borodinsky bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Borodinsky_bread",
+      "tier": "rare"
+    },
+    {
+      "text": "Limpa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Limpa",
+      "tier": "rare"
+    },
+    {
+      "text": "Lefse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lefse",
+      "tier": "rare"
+    },
+    {
+      "text": "Flatbrød",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flatbr%C3%B8d",
+      "tier": "rare"
+    },
+    {
+      "text": "Flatkaka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flatkaka",
+      "tier": "rare"
+    },
+    {
+      "text": "Laufabrauð",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Laufabrau%C3%B0",
+      "tier": "rare"
+    },
+    {
+      "text": "Tunnbröd",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tunnbr%C3%B6d",
+      "tier": "rare"
+    },
+    {
+      "text": "Rieska",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Finnish_bread",
+      "tier": "rare"
+    },
+    {
+      "text": "Talo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Talo_(food)",
+      "tier": "rare"
+    },
+    {
+      "text": "Pane carasau",
+      "aliases": [
+        "Music paper bread"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Pane_carasau",
+      "aliasSources": {
+        "Music paper bread": "https://en.wikipedia.org/wiki/Pane_carasau"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Pane di Altamura",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pane_di_Altamura",
+      "tier": "rare"
+    },
+    {
+      "text": "Pane toscano",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pane_sciocco",
+      "tier": "rare"
+    },
+    {
+      "text": "Filone",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Filone",
+      "tier": "rare"
+    },
+    {
+      "text": "Michetta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Michetta",
+      "tier": "rare"
+    },
+    {
+      "text": "Coppia Ferrarese",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coppia_ferrarese",
+      "tier": "rare"
+    },
+    {
+      "text": "Wotou",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wotou",
+      "tier": "rare"
+    },
+    {
+      "text": "Pão Alentejano",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/P%C3%A3o_Alentejano",
+      "tier": "rare"
+    },
+    {
+      "text": "Bolo do caco",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bolo_do_caco",
+      "tier": "rare"
+    },
+    {
+      "text": "Portuguese sweet bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Portuguese_sweet_bread",
+      "tier": "rare"
+    },
+    {
+      "text": "Pan gallego",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Galician_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pa de pagès",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pa_de_pag%C3%A8s",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pan sobao",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pan_sobao",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pandoro",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pandoro",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hallulla",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hallulla",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Marraqueta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Marraqueta",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chipá",
+      "aliases": [
+        "Chipa"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Chipa",
+      "aliasSources": {
+        "Chipa": "https://en.wikipedia.org/wiki/Chipa"
+      },
+      "tier": "deepcut"
+    },
+    {
+      "text": "Broa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Broa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pão de cará",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/P%C3%A3o_de_car%C3%A1",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Karē pan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Curry_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shaobing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Shaobing",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bing_(bread)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Laobing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Laobing",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Guokui",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Guokui",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pan de Cea",
+      "source": "https://www.foodswinesfromspain.com/en/food/products/sweets/pan-de-cea-pgi",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "deepcut"
+    },
+    {
+      "text": "Monay",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Monay_(bread)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Roti buaya",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Roti_buaya",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Anadama bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Anadama_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Salt-rising bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Salt-rising_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Beer bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beer_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blaa",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blaa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Graham bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Graham_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Spelt bread",
+      "aliases": [],
+      "source": "https://www.kingarthurbaking.com/blog/2017/04/27/fresh-milled-spelt-sourdough",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pumpkin bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pumpkin_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zucchini bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zucchini_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zwieback",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zwieback",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cottage loaf",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cottage_loaf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boule",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Boule_(bread)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pistolet",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pistolet_(bread)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Röggelchen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/R%C3%B6ggelchen",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Qistibi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Qistibi",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shirmal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sheermal",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dhebra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dhebra",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Veda bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Veda_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dumb bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dumb_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barm cake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barm_cake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Apple bread",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Apple_bread",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Penia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Penia_(bread)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vánočka",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/V%C3%A1no%C4%8Dka",
+      "tier": "krillion"
+    },
+    {
+      "text": "Tsoureki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tsoureki",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Open coverage of named bread types across culinary traditions, including loaves, rolls and flatbreads.",
+  "totalDistinct": 180
+}

@@ -1658,7 +1658,21 @@
           "change": "Removed six labels beginning with a consonantal click or Hawaiian okina and corrected the stored answer count. Full language coverage and punctuation conventions remain open.",
           "independentlyQaCleared": false
         }
-      ]
+      ],
+      "coverage": {
+        "secondPinnedFactualFollowup": {
+          "contentSha256": "c616379c7d67eab934543f6c05b696db5324b7e5b50455016b4b4718434c280d",
+          "canonicalOutcomes": {
+            "supported": 637,
+            "unresolved": 345,
+            "rejected": 6
+          },
+          "aliasOutcomes": {},
+          "catalogExpected": 1125,
+          "catalogRepresented": 520,
+          "fullyQaCleared": false
+        }
+      }
     },
     {
       "stage": "checking",
@@ -3712,7 +3726,25 @@
         "https://my.clevelandclinic.org/health/articles/24675-hip-joint",
         "https://my.clevelandclinic.org/health/body/22503-femur",
         "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
-      ]
+      ],
+      "coverage": {
+        "secondPinnedFactualFollowup": {
+          "contentSha256": "2ff8883398a7063f64d87912cf17f35ed2acf5f22a405058cadd3d9eacbba0a4",
+          "canonicalOutcomes": {
+            "supported": 47,
+            "rejected": 5,
+            "unresolved": 16
+          },
+          "aliasOutcomes": {
+            "supported": 40,
+            "rejected": 6,
+            "unresolved": 18
+          },
+          "catalogExpected": 120,
+          "catalogRepresented": 47,
+          "fullyQaCleared": false
+        }
+      }
     },
     {
       "stage": "dev",
@@ -5075,7 +5107,21 @@
           "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "secondPinnedFactualFollowup": {
+          "contentSha256": "9dadd8523589609febdc04758131b33210aa926a1053a3f48172fd9892932085",
+          "canonicalOutcomes": {
+            "rejected": 22,
+            "unresolved": 4263,
+            "supported": 793
+          },
+          "aliasOutcomes": {},
+          "catalogExpected": 6904,
+          "catalogRepresented": 712,
+          "fullyQaCleared": false
+        }
+      }
     },
     {
       "stage": "dev",
@@ -5856,7 +5902,21 @@
           "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "secondPinnedFactualFollowup": {
+          "contentSha256": "a054040489b33c9f9aaf4dbcfb27d02d22497628f80ff370126eee74120e97b0",
+          "canonicalOutcomes": {
+            "unresolved": 199,
+            "supported": 19,
+            "rejected": 50
+          },
+          "aliasOutcomes": {},
+          "catalogExpected": 29,
+          "catalogRepresented": 2,
+          "fullyQaCleared": false
+        }
+      }
     },
     {
       "stage": "prod",
@@ -6112,7 +6172,20 @@
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "secondPinnedFactualFollowup": {
+          "contentSha256": "4201a42757912dc48e3285ccee6ef33e5bdf03bd91fb23b4b75f7fce66a76496",
+          "canonicalOutcomes": {
+            "supported": 3707,
+            "unresolved": 1933
+          },
+          "aliasOutcomes": {},
+          "catalogExpected": 7164,
+          "catalogRepresented": 3576,
+          "fullyQaCleared": false
+        }
+      }
     },
     {
       "stage": "prod",
@@ -22670,6 +22743,164 @@
           "repeatedSourceIdentityGroups": 0,
           "rankFinding": "No persisted answer popularity metric was available for a full tier order check.",
           "stageBlocker": "The draft has zero answers. A named territory policy and geospatial boundary edition are needed to build its full cohort."
+        }
+      ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "summary": {
+        "questionsCompared": 5,
+        "canonical": {
+          "supported": 5203,
+          "unresolved": 6756,
+          "rejected": 83
+        },
+        "aliases": {
+          "supported": 40,
+          "rejected": 6,
+          "unresolved": 18
+        },
+        "fullyQaCleared": 0
+      },
+      "historicalOnly": true,
+      "cohorts": [
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "stage": "checking",
+          "contentSha256": "c616379c7d67eab934543f6c05b696db5324b7e5b50455016b4b4718434c280d",
+          "answerCount": 988,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 637,
+            "unresolved": 345,
+            "rejected": 6
+          },
+          "aliasOutcomes": {},
+          "fullyQaCleared": false,
+          "evidenceSha256": "ffcd88bf3714933fb8b4034a04cef971408b303626d9c947a0116cf7644e9974",
+          "catalogExpected": 1125,
+          "catalogRepresented": 520,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open.",
+          "scope": "Case/diacritic folded English label. Baseline denominator uses primary display names of Glottolog 5.4 genealogically classifiable spoken L1 language IDs; unique attested alternatives are tested as submitted. Historical documentation does not disqualify a language. Catalog special categories and ambiguous families/macrolanguages are held unresolved unless clear evidence applies.",
+          "issues": [
+            "The prompt omits the English naming authority, relationship of language to dialect, historical/living rule and macrolanguage policy."
+          ],
+          "publicSources": [
+            "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3.tab",
+            "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3_Name_Index.tab",
+            "https://raw.githubusercontent.com/glottolog/glottolog-cldf/v5.4/cldf/languages.csv",
+            "https://raw.githubusercontent.com/glottolog/glottolog-cldf/v5.4/cldf/names.csv"
+          ]
+        },
+        {
+          "path": "source/dev/questions/approved-human-bone-4115.json",
+          "prompt": "Name a human bone.",
+          "stage": "dev",
+          "contentSha256": "2ff8883398a7063f64d87912cf17f35ed2acf5f22a405058cadd3d9eacbba0a4",
+          "answerCount": 68,
+          "aliasCount": 64,
+          "canonicalOutcomes": {
+            "supported": 47,
+            "rejected": 5,
+            "unresolved": 16
+          },
+          "aliasOutcomes": {
+            "supported": 40,
+            "rejected": 6,
+            "unresolved": 18
+          },
+          "fullyQaCleared": false,
+          "evidenceSha256": "885eb4031cebe155f4686d8f4ba4fb80a9536b0db9b8fdbd20e7368b069f00dd",
+          "catalogExpected": 120,
+          "catalogRepresented": 47,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check.",
+          "scope": "Standard adult 206 skeleton, with left and right labels collapsed into 120 named/numbered identities. Groups, regions, parts and variants are separated. Extending the prompt to accessory/juvenile bones changes the denominator.",
+          "issues": [],
+          "publicSources": [
+            "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf"
+          ]
+        },
+        {
+          "path": "source/dev/questions/remake-mammal.json",
+          "prompt": "Name a mammal.",
+          "stage": "dev",
+          "contentSha256": "9dadd8523589609febdc04758131b33210aa926a1053a3f48172fd9892932085",
+          "answerCount": 5078,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "rejected": 22,
+            "unresolved": 4263,
+            "supported": 793
+          },
+          "aliasOutcomes": {},
+          "fullyQaCleared": false,
+          "evidenceSha256": "24e3f8c4fcf5613c268f0171e3cd7eb87501d50fbd2cf500bd242925900267e0",
+          "catalogExpected": 6904,
+          "catalogRepresented": 712,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check.",
+          "scope": "ASM MDD v2.5 (July 28, 2026) extant, domesticated, and recently extinct species; accepted scientific names and uniquely mapped common or species-rank scientific synonyms. This scope does not cover deep-time fossils or resolve allowed taxonomic rank.",
+          "issues": [
+            "Species-level comparison covers the entire public catalog. The prompt remains broader than that catalog.",
+            "Plankton includes year-in-paleomammalogy pages and unrelated mythology/planet or anatomy topics."
+          ],
+          "publicSources": [
+            "https://www.mammaldiversity.org/releases/"
+          ]
+        },
+        {
+          "path": "source/questions/178-v11-expansion-178.json",
+          "prompt": "Name a unit of measurement.",
+          "stage": "prod",
+          "contentSha256": "a054040489b33c9f9aaf4dbcfb27d02d22497628f80ff370126eee74120e97b0",
+          "answerCount": 268,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "unresolved": 199,
+            "supported": 19,
+            "rejected": 50
+          },
+          "aliasOutcomes": {},
+          "fullyQaCleared": false,
+          "evidenceSha256": "951e8d055158c55ba322763fe9f1dbbd090d08c8cd8424e6aba3b45bb1128762",
+          "catalogExpected": 29,
+          "catalogRepresented": 2,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check.",
+          "scope": "Exact match to BIPM SI core, explicit compound units and selected non-SI sources. Completeness benchmark is only the 7 SI base and 22 special-name derived units; all real-world unit possibilities are open-ended.",
+          "issues": [],
+          "publicSources": [
+            "https://github.com/ucum-org/ucum/blob/master/ucum-essence.xml",
+            "https://www.bipm.org/en/web/guest/publications/si-brochure",
+            "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+          ]
+        },
+        {
+          "path": "source/questions/krillion-io-2026-12-15-04.json",
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "stage": "prod",
+          "contentSha256": "4201a42757912dc48e3285ccee6ef33e5bdf03bd91fb23b4b75f7fce66a76496",
+          "answerCount": 5640,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 3707,
+            "unresolved": 1933
+          },
+          "aliasOutcomes": {},
+          "fullyQaCleared": false,
+          "evidenceSha256": "1b8abe19618dbeb92fb0583c78bf7c6de5ccb10ffbdca4afcdda3488cee32630",
+          "catalogExpected": 7164,
+          "catalogRepresented": 3576,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open.",
+          "scope": "Case/diacritic folded English label. Baseline denominator uses primary display names of Glottolog 5.4 genealogically classifiable spoken L1 language IDs; unique attested alternatives are tested as submitted. Historical documentation does not disqualify a language. Catalog special categories and ambiguous families/macrolanguages are held unresolved unless clear evidence applies.",
+          "issues": [
+            "The prompt omits the English naming authority, relationship of language to dialect, historical/living rule and macrolanguage policy."
+          ],
+          "publicSources": [
+            "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3.tab",
+            "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3_Name_Index.tab",
+            "https://raw.githubusercontent.com/glottolog/glottolog-cldf/v5.4/cldf/languages.csv",
+            "https://raw.githubusercontent.com/glottolog/glottolog-cldf/v5.4/cldf/names.csv"
+          ]
         }
       ]
     }

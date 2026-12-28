@@ -1,11 +1,756 @@
 {
   "id": "v11-vetted-008-pasta",
   "prompt": "Name a type of pasta.",
-  "pack": "food-brands",
-  "themeId": "food-brands",
+  "pack": "food",
+  "themeId": "food",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
   "limitedScopeAtLimit": false,
-  "answers": []
+  "answers": [
+    {
+      "text": "Spaghetti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spaghetti",
+      "tier": "plankton"
+    },
+    {
+      "text": "Macaroni",
+      "aliases": [
+        "Elbow macaroni",
+        "Elbow pasta"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Macaroni",
+      "tier": "plankton",
+      "aliasSources": {
+        "Elbow macaroni": "https://www.delallo.com/blog/what-is-elbow-pasta",
+        "Elbow pasta": "https://www.delallo.com/blog/what-is-elbow-pasta"
+      }
+    },
+    {
+      "text": "Penne",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Penne",
+      "tier": "plankton"
+    },
+    {
+      "text": "Ravioli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ravioli",
+      "tier": "plankton"
+    },
+    {
+      "text": "Lasagne",
+      "aliases": [
+        "Lasagna"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lasagna",
+      "aliasSources": {
+        "Lasagna": "https://en.wikipedia.org/wiki/Lasagna"
+      },
+      "tier": "plankton"
+    },
+    {
+      "text": "Fettuccine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fettuccine",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Linguine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Linguine",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fusilli",
+      "aliases": [],
+      "source": "https://www.delallo.com/fusilli/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rotini",
+      "aliases": [],
+      "source": "https://www.barilla.com/en-us/products/pasta/classic-blue-box/rotini",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tortellini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tortellini",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tagliatelle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tagliatelle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rigatoni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rigatoni",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Farfalle",
+      "aliases": [
+        "Bow-tie pasta"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Farfalle",
+      "aliasSources": {
+        "Bow-tie pasta": "https://www.bbcgoodfood.com/howto/guide/types-of-pasta"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gnocchi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gnocchi",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Orzo",
+      "aliases": [
+        "Risoni"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Orzo",
+      "aliasSources": {
+        "Risoni": "https://en.wikipedia.org/wiki/Orzo"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Angel hair pasta",
+      "aliases": [
+        "Capelli d'angelo"
+      ],
+      "source": "https://www.delallo.com/blog/what-is-capellini",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Capelli d'angelo": "https://www.sangiorgio.com/about/pasta-101/"
+      }
+    },
+    {
+      "text": "Pappardelle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pappardelle",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cannelloni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cannelloni",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bucatini",
+      "aliases": [
+        "Perciatelli"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bucatini",
+      "aliasSources": {
+        "Perciatelli": "https://en.wikipedia.org/wiki/Bucatini"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Vermicelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vermicelli",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Orecchiette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Orecchiette",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cavatappi",
+      "aliases": [
+        "Cellentani"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cavatappi",
+      "aliasSources": {
+        "Cellentani": "https://en.wikipedia.org/wiki/Cavatappi"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Conchiglie",
+      "aliases": [
+        "Pasta shells"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Conchiglie",
+      "aliasSources": {
+        "Pasta shells": "https://en.wikipedia.org/wiki/Conchiglie"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Ziti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ziti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manicotti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Manicotti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ditalini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ditalini",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cavatelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cavatelli",
+      "tier": "schooler"
+    },
+    {
+      "text": "Paccheri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Paccheri",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stelline",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Stelle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Agnolotti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Agnolotti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Capellini",
+      "aliases": [],
+      "source": "https://www.barilla.com/it-it/prodotti/pasta/i-classici/capellini",
+      "tier": "schooler"
+    },
+    {
+      "text": "Casarecce",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Casarecce",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gemelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gemelli_(pasta)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cappelletti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cappelletti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tortelloni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tortelloni",
+      "tier": "schooler"
+    },
+    {
+      "text": "Spätzle",
+      "aliases": [
+        "Spaetzle"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sp%C3%A4tzle",
+      "aliasSources": {
+        "Spaetzle": "https://en.wikipedia.org/wiki/Sp%C3%A4tzle"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Trofie",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Trofie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fregula",
+      "aliases": [
+        "Fregola"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fregula",
+      "aliasSources": {
+        "Fregola": "https://en.wikipedia.org/wiki/Fregula"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Ptitim",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Israeli_couscous",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mafaldine",
+      "aliases": [
+        "Reginette"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mafaldine",
+      "aliasSources": {
+        "Reginette": "https://en.wikipedia.org/wiki/Mafaldine"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Radiatori",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Radiatori",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pastina",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pastina",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alphabet pasta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Alphabet_pasta",
+      "tier": "schooler"
+    },
+    {
+      "text": "Acini di pepe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Acini_di_pepe",
+      "tier": "schooler"
+    },
+    {
+      "text": "Anelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Anelli",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rotelle",
+      "aliases": [
+        "Wagon wheels"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Rotelle",
+      "aliasSources": {
+        "Wagon wheels": "https://en.wikipedia.org/wiki/Rotelle"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Malloreddus",
+      "aliases": [
+        "Gnocchetti sardi"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Malloreddus",
+      "aliasSources": {
+        "Gnocchetti sardi": "https://en.wikipedia.org/wiki/Malloreddus"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Trenette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Trenette",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mezze maniche",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Mezze%20maniche",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tortiglioni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tortiglioni",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strozzapreti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Strozzapreti",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fusilli bucati",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Fusilli%20bucati",
+      "tier": "rare"
+    },
+    {
+      "text": "Garganelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Garganelli",
+      "tier": "rare"
+    },
+    {
+      "text": "Pici",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pici",
+      "tier": "rare"
+    },
+    {
+      "text": "Bigoli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bigoli",
+      "tier": "rare"
+    },
+    {
+      "text": "Spaghetti alla chitarra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spaghetti_alla_chitarra",
+      "tier": "rare"
+    },
+    {
+      "text": "Pizzoccheri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pizzoccheri",
+      "tier": "rare"
+    },
+    {
+      "text": "Campanelle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Campanelle",
+      "tier": "rare"
+    },
+    {
+      "text": "Tortelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tortelli",
+      "tier": "rare"
+    },
+    {
+      "text": "Mezzelune",
+      "aliases": [
+        "Mezzaluna"
+      ],
+      "source": "https://www.emilianagourmet.com/en/prodotti/mezzelune/",
+      "tier": "rare",
+      "aliasSources": {
+        "Mezzaluna": "https://www.giogiopasta.com/docs/gio-and-gio-pasta-catalogue.pdf#page=4"
+      }
+    },
+    {
+      "text": "Lumache",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Lumache",
+      "tier": "rare"
+    },
+    {
+      "text": "Calamarata",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Calamarata",
+      "tier": "rare"
+    },
+    {
+      "text": "Sorrentinos",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sorrentinos",
+      "tier": "rare"
+    },
+    {
+      "text": "Hilopites",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hilopites",
+      "tier": "rare"
+    },
+    {
+      "text": "Egg barley",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tarhonya",
+      "tier": "rare"
+    },
+    {
+      "text": "Bavette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bavette_(pasta)",
+      "tier": "rare"
+    },
+    {
+      "text": "Tagliolini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tagliolini",
+      "tier": "rare"
+    },
+    {
+      "text": "Maltagliati",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maltagliati",
+      "tier": "rare"
+    },
+    {
+      "text": "Lanterne",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lanterne_(pasta)",
+      "tier": "rare"
+    },
+    {
+      "text": "Busiate",
+      "aliases": [
+        "Busiati"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Busiate",
+      "aliasSources": {
+        "Busiati": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Busiate"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Testaroli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Testaroli",
+      "tier": "rare"
+    },
+    {
+      "text": "Passatelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Passatelli",
+      "tier": "rare"
+    },
+    {
+      "text": "Sedani",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sedani",
+      "tier": "rare"
+    },
+    {
+      "text": "Pasta al ceppo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Pasta%20al%20ceppo",
+      "tier": "rare"
+    },
+    {
+      "text": "Corzetti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Corzetti",
+      "tier": "rare"
+    },
+    {
+      "text": "Culurgioni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Culurgiones",
+      "tier": "rare"
+    },
+    {
+      "text": "Gramigna",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Gramigna",
+      "tier": "rare"
+    },
+    {
+      "text": "Pansotti",
+      "aliases": [
+        "Pan-soti"
+      ],
+      "source": "https://www.visitgenoa.it/sites/default/files/2025-07/In%20the%20heart%20of%20Genoa.pdf#page=5",
+      "aliasSources": {
+        "Pan-soti": "https://www.visitgenoa.it/sites/default/files/2025-07/In%20the%20heart%20of%20Genoa.pdf#page=5"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Casoncelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Casoncelli",
+      "tier": "rare"
+    },
+    {
+      "text": "Casunziei",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Casunziei",
+      "tier": "rare"
+    },
+    {
+      "text": "Pipe rigate",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Pipe%20rigate",
+      "tier": "rare"
+    },
+    {
+      "text": "Fazzoletti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Fazzoletti",
+      "tier": "rare"
+    },
+    {
+      "text": "Cencioni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cencioni",
+      "tier": "rare"
+    },
+    {
+      "text": "Lagane",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lagane_e_ceci",
+      "tier": "rare"
+    },
+    {
+      "text": "Fagottini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fagottini",
+      "tier": "rare"
+    },
+    {
+      "text": "Sacchettoni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sacchettoni",
+      "tier": "rare"
+    },
+    {
+      "text": "Agnolini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Agnolini",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fileja",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fileja",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cascatelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cascatelli",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scialatelli",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Scialatielli",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Stringozzi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Stringozzi",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Foglie d'ulivo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Foglie_d'ulivo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Creste di gallo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Creste%20di%20gallo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fiori",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fiori_(pasta)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vesuvio",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Vesuvio",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maccheroni alla molinara",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maccheroni_alla_molinara",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Occhi di lupo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Occhi_di_lupo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pillus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pillus",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sagne 'ncannulate",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Sagne%20%27ncannulate",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barbine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Barbine",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Filini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Filini",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lasagnette",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lasagnette",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Trottole",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Trottole",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Occhi di pernice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Occhi%20di%20pernice",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lasagnotte",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lasagnotte",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maccheroncini di Campofilone",
+      "aliases": [],
+      "source": "https://www.gov.uk/protected-food-drink-names/maccheroncini-di-campofilone",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fagioloni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_pasta#:~:text=Fagioloni",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fedelini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fedelini",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lorighittas",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lorighittas",
+      "tier": "krillion"
+    },
+    {
+      "text": "Su Filindeu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Filindeu",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Open list of named shapes, filled pasta, soup pasta and documented regional forms. Distinct catalogue shapes are accepted separately, including Italian capellini and thinner capelli d’angelo and the two corkscrews fusilli and rotini. Macaroni accepts elbow macaroni in its usual English sense.",
+  "totalDistinct": 110
 }

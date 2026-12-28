@@ -1,5 +1,498 @@
 [
   {
+    "timestamp": "2026-12-28T05:50:59Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name an African country that is a UN member state.",
+        "pack": "geography",
+        "before": 0,
+        "after": 54,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-african-country.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "73b8740b2c07172c65961aef29fdc583872833462b33af1c3963ed4128fc2398",
+          "payloadFingerprint": "59a97929799fcba651b9e69103f32500cc3e90cf3f1591b0f05b8929f4d28b1a",
+          "canonicalVerified": 54,
+          "aliasesVerified": 24,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 7,
+            "schooler": 15,
+            "rare": 16,
+            "deepcut": 11,
+            "krillion": 2
+          },
+          "verification": "Independent exact equality against 54 official United Nations member-state codes in UN M49 Africa. All aliases matched UN or African Union formal and former names, geographic authorities for Congo disambiguation, or documented orthographic variants. Egypt, South Africa and Nigeria form the editorial household tier with recent readership evidence. Player-facing UN membership boundary excludes nonmember territories and Western Sahara.",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states",
+            "https://au.int/en/member_states/countryprofiles2",
+            "https://yen.uneca.org/country-profile/cd/congo-democratic-republic"
+          ]
+        },
+        "previousPrompt": "Name an African country."
+      },
+      {
+        "prompt": "Name a sovereign country in the UN’s Europe region.",
+        "pack": "geography",
+        "before": 0,
+        "after": 44,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-003-european-country.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "38d8823e7f3367d71253a1125f53654652642140972400742d5c0d62ceb38aed",
+          "payloadFingerprint": "d9062b25177006b88b19312f4a47e74d35c40c8afc9f371f01f0918a235e6d37",
+          "canonicalVerified": 44,
+          "aliasesVerified": 33,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 13,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independent exact equality with 43 official United Nations member-state codes and VA/VAT in UN M49 Europe. Verified aliases use the same country identities, including national-language and formal names. Holy See is the UN label associated with the Vatican City territorial identity. France, United Kingdom and Germany anchor the editorial household tier, supported by recent readership.",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states",
+            "https://www.un.org/en/about-us/non-member-states",
+            "https://www.gov.uk/government/publications/country-names/country-names-the-permanent-committee-on-geographical-names-for-british-official-use"
+          ]
+        },
+        "previousPrompt": "Name a European country."
+      },
+      {
+        "prompt": "Name an airport.",
+        "pack": "geography",
+        "before": 0,
+        "after": 961,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-airport.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "2288246be4c12add3111219397243d2a924ef70edf4da9aabcb4df938cb3be53",
+          "payloadFingerprint": "8e2d85e1b6a332b94a598619512f11f74cd7417dc5678ae405696328de9b5bdd",
+          "canonicalVerified": 961,
+          "aliasesVerified": 1957,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 133,
+            "schooler": 285,
+            "rare": 324,
+            "deepcut": 209,
+            "krillion": 3
+          },
+          "verification": "Independent join verified 961 current scheduled airports across 233 countries or territories, with 960 canonical names exact to the public OurAirports register and Orange County Airport confirmed by the operator and FAA. Matched 1,921 stored codes mechanically and checked 36 remaining names or historical codes with public airport, aviation authority, airline and article sources. Covers all 100 WAIS comparison airports. Rank reviewed against readership and passenger traffic with seven household airports. Smaller unscheduled fields and historic facilities remain open-scope gaps.",
+          "sources": [
+            "https://ourairports.com/data/",
+            "https://wais.world/267-2/",
+            "https://aci.aero/resources/busiest-airports-in-the-world/",
+            "https://www.faa.gov/flight_deck/sna",
+            "https://www.pbia.org/articles/post/president-donald-j-trump-international-airport-name-change-takes-effect/"
+          ]
+        }
+      },
+      {
+        "prompt": "Name a type of pasta.",
+        "pack": "food",
+        "before": 0,
+        "after": 110,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-008-pasta.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "46e71dd0cc94d8d0a83452ef44180412500ac1054a6ad40a9eccbda0807a2f7e",
+          "payloadFingerprint": "4197ca2d8a311bca14a3399251bdd7b72fd06e8cd6a51b5064b6cf24219c75cb",
+          "canonicalVerified": 110,
+          "aliasesVerified": 17,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 15,
+            "schooler": 31,
+            "rare": 35,
+            "deepcut": 22,
+            "krillion": 2
+          },
+          "verification": "Independent exact-array factual review verified every named pasta and every retained alias, including the documented capellini and angel hair trade-label distinctions, fusilli and rotini, elbow macaroni naming and Mezzelune. Tier evidence supports the five familiar household types. Broad named shapes include filled, soup, market and regional examples, with smaller local names and broader noodle conventions still open.",
+          "sources": [
+            "https://www.barilla.com/",
+            "https://www.delallo.com/",
+            "https://www.emilianagourmet.it/"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands"
+      },
+      {
+        "prompt": "Name a town or city in Mexico.",
+        "pack": "geography",
+        "before": 0,
+        "after": 520,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-town-or-city-in-mexico-7194.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "46252d6ba523c271c82d813efa66dc244637960b19146db97df2f6b13fa55a9c",
+          "payloadFingerprint": "d727ffc7763b874a59d6c37db558259a74a220e33f843e4867b153efc2f1b377",
+          "canonicalVerified": 520,
+          "aliasesVerified": 192,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 72,
+            "schooler": 154,
+            "rare": 174,
+            "deepcut": 112,
+            "krillion": 3
+          },
+          "verification": "Independent join matched all 519 exact locality codes and populations to INEGI's 2020 national ITER census and verified Mexico City separately. Every alias checked against official locality labels, documented spelling variants or specific alternate-name source text. All 32 entities and 121 of 130 noncapital localities above 100,000 residents are represented, with smaller localities underrepresented. Real de Catorce qualifies as a documented municipal seat. Population, tourism, heritage and border visibility support the familiarity order.",
+          "sources": [
+            "https://www.inegi.org.mx/app/descarga/ficha.html?ag=0&f=csv&tit=326108",
+            "https://mexicocity.cdmx.gob.mx/e/about/about-mexico-city/?lang=en",
+            "https://lugares.inah.gob.mx/es/node/4843"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name a 1980s movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 420,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-1980s-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "bee05ea4b73e76f425761c0bf188fcc7bcf6ca8d2e74dbdb4b1262130bb72f65",
+          "payloadFingerprint": "e2a25ccd0fd9cd83f9ff23f83d9f8cd862afcf12f176b0e85371f1ce420182cd",
+          "canonicalVerified": 420,
+          "aliasesVerified": 14,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 58,
+            "schooler": 124,
+            "rare": 140,
+            "deepcut": 91,
+            "krillion": 2
+          },
+          "verification": "Independent film-article and archive checks confirmed all 420 titles and release years from 1980 through 1989. All 14 aliases supported, no repeated film identities. Each year has 37 to 51 titles. 64 of 65 familiar reference titles represented. International and small releases remain unevenly covered. Documented global familiarity supports five household films and the reviewed promotions of prominent US and Hong Kong releases.",
+          "sources": [
+            "https://catalog.afi.com/Catalog/MovieDetails/56402",
+            "https://www.miramax.com/movie/jackie-chans-project-a/",
+            "https://tr.jpf.go.jp/event/dagger-of-kamui/",
+            "https://silver.afi.com/movies/detail/0100004959/"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name a shark.",
+        "pack": "science",
+        "before": 0,
+        "after": 579,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-shark.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "b5e5e63ade2ae6329197aa45c85267ba1802bbe66256203ceaaaae5933a9774b",
+          "payloadFingerprint": "ec0d6f2b1eebf1db8b8882b33952bb2422ef192e14965f63308fd98fcee56acc",
+          "canonicalVerified": 579,
+          "aliasesVerified": 782,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 80,
+            "schooler": 171,
+            "rare": 194,
+            "deepcut": 125,
+            "krillion": 3
+          },
+          "verification": "Independent systematic comparison proved all 565 species in the pinned January 2026 extant Shark-References catalogue, with nine orders and 38 families. The ten group names and four fossil species were independently checked. All 782 binomial, historic synonym and vernacular aliases are supported. Six globally familiar household exemplars. Later discoveries and fossil lineages remain selectively covered.",
+          "sources": [
+            "https://www.shark-references.com/post/517",
+            "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-shark-species",
+            "https://ocean.si.edu/ocean-life/sharks-rays/sharks"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a reptile.",
+        "pack": "science",
+        "before": 0,
+        "after": 526,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-reptile.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "371016f954fa08d10c5eea028fb60288ce74804dca2bbf577956d3660e565136",
+          "payloadFingerprint": "42cbaadab4509f84745280ac08ad77e0cd53844eadd0f6a4cdc8e80f13ffada1",
+          "canonicalVerified": 526,
+          "aliasesVerified": 262,
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 72,
+            "schooler": 154,
+            "rare": 174,
+            "deepcut": 113,
+            "krillion": 3
+          },
+          "verification": "Independent registry comparison verified 482 living species across each of the 94 families in the October 2026 Reptile Database and 44 documented groups and fossils. All 262 aliases checked against accepted scientific names, synonym exports and named sources. Ten common household anchors plus registry-supported deeper bands. Most extant species and further fossil lineages remain outside this representative open list.",
+          "sources": [
+            "https://www.reptile-database.org/data/index.html",
+            "https://www.nhm.ac.uk/discover/what-are-dinosaurs.html",
+            "https://www.nature.com/articles/d44151-024-00196-3"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a newspaper comic strip.",
+        "pack": "words",
+        "before": 0,
+        "after": 195,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-newspaper-comic-strip.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "b979a6b6631188610fbcfc500465103bdb75799c3319e6e255fedb2a49c56ae8",
+          "payloadFingerprint": "0d27ecfd7f4745730fd6dfbd8dfd1244d4d8bd9f2deecccb5f58a9a39c76ff02",
+          "canonicalVerified": 195,
+          "aliasesVerified": 10,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 26,
+            "schooler": 56,
+            "rare": 64,
+            "deepcut": 42,
+            "krillion": 2
+          },
+          "verification": "All 195 canonical titles and 10 aliases independently checked for actual newspaper, supplement, or alt-weekly publication. Strong historical syndication and multiple national traditions, with remaining gaps in local and non-English archives. Independently checked five household anchor titles, all six persisted tiers and exact old same-lineage archive relationship.",
+          "sources": [
+            "https://www.loc.gov/",
+            "https://www.bnf.fr/",
+            "https://natlib.govt.nz/"
+          ],
+          "reviewer": "krillionaire-2"
+        }
+      },
+      {
+        "prompt": "Name a Sega Genesis game.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 894,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-sega-genesis-game.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "7df9d21d55e9c99a18f22d7771a11f4168e95a393e35af2ec0e2bcbb673c27d5",
+          "payloadFingerprint": "bf23a7ba235229a1fa3fde57938a7c97bd6582c2e81c731b30d45ffb2ada4d41",
+          "canonicalVerified": 894,
+          "aliasesVerified": 143,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 125,
+            "schooler": 265,
+            "rare": 302,
+            "deepcut": 194,
+            "krillion": 3
+          },
+          "verification": "Independent release catalogue, MAME software metadata and individual source comparison verified all 894 game or release identities and all 143 aliases. Original Sega Genesis prompt. Representative coverage spans the Americas, Japan, PAL and Brazil, including original cartridges and selected service and later releases. Service and regional releases remain selectively covered. Five household picks have documented commercial and series prominence.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/List_of_Sega_Genesis_games",
+            "https://github.com/mamedev/mame/blob/master/hash/megadriv.xml",
+            "https://asia.sega.com/SonicOrigins/en/about/",
+            "https://www.sega-16.com/2014/04/mega-games-1-triple-score-3-games-in-1/"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
+        "pack": "food",
+        "before": 0,
+        "after": 229,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-002-fruit.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "c0a253d14b4571cd058f4a2ad988f53b9a062749781e26dc07b870a01f8f5550",
+          "payloadFingerprint": "0ee421f69b33a212199624ba5e39e0c46d5727c6bfdbe41729add3a48647bdb2",
+          "canonicalVerified": 229,
+          "aliasesVerified": 21,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 31,
+            "schooler": 66,
+            "rare": 75,
+            "deepcut": 48,
+            "krillion": 2
+          },
+          "verification": "Independent complete review verified all 229 canonical records and the 21 retained aliases. Exact revised comparison preserved every canonical source, order and tier. Player wording discloses edible botanical fruits used as vegetables. Dropped bare Pitaya because USDA identifies multiple distinct genera under that common name. Open global coverage, with seven household anchors and residual underrepresentation of local cultivars.",
+          "sources": [
+            "https://www.hort.purdue.edu/newcrop/morton/index.html",
+            "https://www.fao.org/4/V5030E/V5030E05.htm",
+            "https://www.aphis.usda.gov/sites/default/files/scientificnames_dragon_fruit_species.pdf#page=2"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands",
+        "previousPrompt": "Name a fruit."
+      },
+      {
+        "prompt": "Name a type of bread.",
+        "pack": "food",
+        "before": 0,
+        "after": 180,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-type-of-bread.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "83a408c487ac5d709202724bd9d26d189da8041a413b2c932247ee19aa5bb6a9",
+          "payloadFingerprint": "8e369855e503549d7815807ee5345ff27212d7b79f9d543b33154b62f91cd9e0",
+          "canonicalVerified": 180,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 24,
+            "schooler": 52,
+            "rare": 58,
+            "deepcut": 38,
+            "krillion": 2
+          },
+          "verification": "Independent review verified all 180 named breads across rolls, loaves, regional types and flatbreads and their 13 retained aliases. The protected Catalan PGI label was removed as a narrower designation than the underlying bread name. All canonical names, sources, tiers and ordering retained. Six familiar household breads with additional regional gaps documented.",
+          "sources": [
+            "https://ich.unesco.org/en/RL/baguette-bread-craft-knowledge-and-culture-01883",
+            "https://en.wikipedia.org/wiki/List_of_breads",
+            "https://eur-lex.europa.eu/eli/C/2024/6593/oj/eng"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands"
+      },
+      {
+        "prompt": "Name a Super Nintendo (SNES) game.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 1729,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-super-nintendo-snes-game.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "a8c5da7c77114272d6bbe36e40894a16d31d0544ce32a5c22ec6a30c909b3051",
+          "payloadFingerprint": "df5826c8ed84e39b3c4b8f40fb716593bb89912fa88361dccb5a482f95761dc0",
+          "canonicalVerified": 1729,
+          "aliasesVerified": 378,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 242,
+            "schooler": 518,
+            "rare": 584,
+            "deepcut": 377,
+            "krillion": 3
+          },
+          "verification": "Independently verified all 1,729 release identities and 378 aliases via the public retail catalog, MAME software parent identities and separately documented broadcast releases. The Angelique Premium Box packaging label now scores as an alias of the original title. Separately playable editions retained with direct evidence. Representative Japanese, North American and PAL coverage; service and regional gaps remain. Five commercial household anchors.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/List_of_Super_Nintendo_Entertainment_System_games",
+            "https://github.com/mamedev/mame/blob/master/hash/snes.xml",
+            "https://www.super-famicom.jp/data/a/a_0049.html",
+            "https://www.gamecity.ne.jp/neoromance/angelique/stories.htm"
+          ],
+          "reviewer": "krillionaire-12",
+          "repairs": [
+            "Consolidated identical Angelique Premium Box game identity under its original release, retaining the exact package name as an alias."
+          ]
+        }
+      },
+      {
+        "prompt": "Name a town or village in England.",
+        "pack": "geography",
+        "before": 0,
+        "after": 295,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-town-or-village-in-england-3955.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "51a96ebb2831078184b59231aa23ecd8023eae6f733a0934838699b6279dcbaf",
+          "payloadFingerprint": "72eeeb7bcf35facc7ca049db982fa893a3bca8f2a7fb59f6d8bf58285845c374",
+          "canonicalVerified": 295,
+          "aliasesVerified": 14,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 41,
+            "schooler": 89,
+            "rare": 100,
+            "deepcut": 61,
+            "krillion": 2
+          },
+          "verification": "Exact independently reproduced 233 prior public town-roster name and article joins, plus 48 named villages and 14 added towns verified against individual public articles and regional authority records. Current GOV.UK England city-status list tested with no city answers. Fourteen local-name, alternate and geographical variants checked. Windsor and Stratford-upon-Avon anchor the familiarity order. Nine regions represented, with South West and South East emphasis and small-settlement gaps. Wimbledon, Wembley and Harrow are rostered historic local towns within modern Greater London.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/List_of_towns_in_England",
+            "https://www.gov.uk/government/publications/list-of-cities/list-of-cities-html",
+            "https://www.northumberlandcoast-nl.org.uk/Places",
+            "https://www.cheshireeast.gov.uk/council_and_democracy/your_council/about_cheshire_east/town_information.aspx",
+            "https://www.wirral.gov.uk/business/regeneration/birkenhead-regeneration",
+            "https://www.northlincs.gov.uk/community-advice-and-support/life-in-north-lincolnshire/",
+            "https://www.english-heritage.org.uk/visit/places/castle-acre-castle-and-bailey-gate/"
+          ],
+          "repairs": [
+            "Added 14 independently confirmed towns from underrepresented regions, with no change to the original tiers."
+          ]
+        }
+      },
+      {
+        "prompt": "Name a zoo or aquarium.",
+        "pack": "geography",
+        "before": 0,
+        "after": 280,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-zoo-or-aquarium-7077.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "4ac9d334826c85fa7f30d2fe1d78c884fe89655cf696493bd3fd4240e4cd7c9c",
+          "payloadFingerprint": "8fea36691cf9c1113c0c238c0086e33c0b56d949a41413e9eae671161fbed5f8",
+          "canonicalVerified": 280,
+          "aliasesVerified": 78,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 39,
+            "schooler": 84,
+            "rare": 93,
+            "deepcut": 59,
+            "krillion": 2
+          },
+          "verification": "Independent full review and exact delta verified all 280 named facilities and 78 aliases across 72 countries or territories, using operating authorities, association registers and individual references. North America and Europe have deeper coverage. The ongoing public visitor scope admits regular seasonal operation. Official operator titles disambiguate facilities in Denmark and Moscow.",
+          "sources": [
+            "https://denblaaplanet.dk/en/book-buy/general-terms-and-conditions/",
+            "https://moskvarium.ru/aquarium/",
+            "https://www.sbzoo.org/about",
+            "https://www.aquaworld-crete.com/",
+            "https://dpi.gov.gy/zoo-botanical-gardens-redevelopment-targets-reopening-within-three-years/"
+          ],
+          "reviewer": "krillionaire-2",
+          "repairs": [
+            "Removed three facilities whose public access was unresolved or outside the current visitor scope.",
+            "Qualified Den Blå Planet and Moskvarium names and verified the current Santa Barbara Zoo operator name."
+          ]
+        }
+      }
+    ],
+    "wave": 1,
+    "batch": 3,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 50,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": [
+      "Name a town or city in Mexico.",
+      "Name a zoo or aquarium."
+    ]
+  },
+  {
     "timestamp": "2026-12-28T05:21:33Z",
     "processed": 18,
     "autoPushedDev": 0,

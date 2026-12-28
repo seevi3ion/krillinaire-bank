@@ -17,6 +17,21 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "auto-staged-name-a-super-nintendo-snes-game.json",
+    "prompt": "Name a Super Nintendo (SNES) game.",
+    "pack": "gaming",
+    "totalDistinct": 1729,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 242,
+      "schooler": 518,
+      "rare": 584,
+      "deepcut": 377,
+      "krillion": 3
+    },
+    "scope": "Representative games for Super Nintendo and Super Famicom, drawn mainly from the original cartridge library across North America, Japan and PAL markets. Also includes documented compilations, selected Nintendo Power and Satellaview releases, and Nintendo's 2017 release of Star Fox 2. Regional titles are grouped by game. Regional, service and later-release coverage is incomplete."
+  },
+  {
     "file": "krillion-io-2026-12-25-05.json",
     "prompt": "Name a type of place you pay to temporarily stay overnight",
     "pack": "general",
@@ -170,6 +185,22 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "remake-airport.json",
+    "prompt": "Name an airport.",
+    "pack": "geography",
+    "totalDistinct": 961,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 133,
+      "schooler": 285,
+      "rare": 324,
+      "deepcut": 209,
+      "krillion": 3
+    },
+    "scope": "Named airports, with coverage focused on currently scheduled passenger airports.",
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "krillion-io-2026-12-27-04.json",
     "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
     "pack": "food-brands",
@@ -202,6 +233,21 @@
     "scope": "krillion.io 2026-12-15",
     "updatedAt": "2026-12-16T03:00:07.410294+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "auto-staged-name-a-sega-genesis-game.json",
+    "prompt": "Name a Sega Genesis game.",
+    "pack": "gaming",
+    "totalDistinct": 894,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 125,
+      "schooler": 265,
+      "rare": 302,
+      "deepcut": 194,
+      "krillion": 3
+    },
+    "scope": "Representative games for Sega Genesis and Mega Drive, drawn mainly from the original cartridge library across North America, Japan, PAL markets and Brazil. Also includes documented compilations, a lock-on game, selected Sega Channel and Meganet releases, and selected later games for the hardware. Regional titles are grouped by game. Regional, service and later-release coverage is incomplete."
   },
   {
     "file": "krillion-io-2026-12-16-06.json",
@@ -304,6 +350,54 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "remake-shark.json",
+    "prompt": "Name a shark.",
+    "pack": "science",
+    "totalDistinct": 579,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 80,
+      "schooler": 171,
+      "rare": 194,
+      "deepcut": 125,
+      "krillion": 3
+    },
+    "scope": "Sharks worldwide, including the accepted living shark species in the January 2026 Shark-References snapshot, documented shark groups, and selected fossil sharks. Fossil coverage and species revisions after the checklist release are selective.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-reptile.json",
+    "prompt": "Name a reptile.",
+    "pack": "science",
+    "totalDistinct": 526,
+    "tierCounts": {
+      "plankton": 10,
+      "tooclever": 72,
+      "schooler": 154,
+      "rare": 174,
+      "deepcut": 113,
+      "krillion": 3
+    },
+    "scope": "Non-avian reptiles worldwide, including familiar reptile groups, living species sampled across the Reptile Database families, and selected fossil reptiles. Living names follow the October 2026 Reptile Database release. Most living species and fossil lineages extend beyond this candidate coverage.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-town-or-city-in-mexico-7194.json",
+    "prompt": "Name a town or city in Mexico.",
+    "pack": "geography",
+    "totalDistinct": 520,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 72,
+      "schooler": 154,
+      "rare": 174,
+      "deepcut": 112,
+      "krillion": 3
+    },
+    "scope": "Named Mexican towns and cities, using INEGI census localities and the national capital as a single answer.",
+    "flare": "approved idea"
+  },
+  {
     "file": "approved-primate-species-9956.json",
     "prompt": "Name a living primate species.",
     "pack": "science",
@@ -337,6 +431,21 @@
     "flare": "approved idea"
   },
   {
+    "file": "auto-staged-name-a-1980s-movie.json",
+    "prompt": "Name a 1980s movie.",
+    "pack": "cinema",
+    "totalDistinct": 420,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 58,
+      "schooler": 124,
+      "rare": 140,
+      "deepcut": 91,
+      "krillion": 2
+    },
+    "scope": "Films from any country with a documented release year from 1980 through 1989, inclusive. Coverage is representative."
+  },
+  {
     "file": "user-sub-band-formed-before-2000.json",
     "prompt": "Name a band that formed before 2000",
     "pack": "music",
@@ -367,6 +476,38 @@
     },
     "scope": "All distinct English names of officially used Abilities across the main-series games through Pokémon Scarlet and Violet v3.0.0, including The Indigo Disk and the Mochi Mayhem epilogue. Identity follows the displayed Ability name. As One and Embody Aspect each accept their official form variants under one answer.",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-town-or-village-in-england-3955.json",
+    "prompt": "Name a town or village in England.",
+    "pack": "geography",
+    "totalDistinct": 295,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 41,
+      "schooler": 89,
+      "rare": 100,
+      "deepcut": 61,
+      "krillion": 2
+    },
+    "scope": "Named towns and villages in England. English places with current city status are outside the town-or-village scope.",
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-zoo-or-aquarium-7077.json",
+    "prompt": "Name a zoo or aquarium.",
+    "pack": "geography",
+    "totalDistinct": 280,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 39,
+      "schooler": 84,
+      "rare": 93,
+      "deepcut": 59,
+      "krillion": 2
+    },
+    "scope": "Named public zoological parks and public aquariums worldwide, including named combined zoo-and-aquarium facilities. Eligible facilities have an ongoing public visitor programme, including regular seasonal operations. Poznań Zoo scores once as the institution operating the Stare Zoo and Nowe Zoo sites. Its accepted names refer to the institution.",
+    "flare": "approved idea"
   },
   {
     "file": "user-sub-famous-female-chef.json",
@@ -433,6 +574,21 @@
     "flare": "submitted by elirobmce14"
   },
   {
+    "file": "v11-vetted-002-fruit.json",
+    "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
+    "pack": "food",
+    "totalDistinct": 229,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 31,
+      "schooler": 66,
+      "rare": 75,
+      "deepcut": 48,
+      "krillion": 2
+    },
+    "scope": "Open coverage of commonly eaten fruits around the world, including familiar culinary fruits and edible fruits also used as vegetables."
+  },
+  {
     "file": "krillion-io-2026-12-16-04.json",
     "prompt": "Name an illness you can catch from another person",
     "pack": "science",
@@ -448,6 +604,53 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-newspaper-comic-strip.json",
+    "prompt": "Name a newspaper comic strip.",
+    "pack": "words",
+    "totalDistinct": 195,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 26,
+      "schooler": 56,
+      "rare": 64,
+      "deepcut": 42,
+      "krillion": 2
+    },
+    "scope": "Open coverage of named comic strips documented in newspapers and newspaper supplements, across publication eras and markets.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-type-of-bread.json",
+    "prompt": "Name a type of bread.",
+    "pack": "food",
+    "totalDistinct": 180,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 24,
+      "schooler": 52,
+      "rare": 58,
+      "deepcut": 38,
+      "krillion": 2
+    },
+    "scope": "Open coverage of named bread types across culinary traditions, including loaves, rolls and flatbreads.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "v11-vetted-008-pasta.json",
+    "prompt": "Name a type of pasta.",
+    "pack": "food",
+    "totalDistinct": 110,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 15,
+      "schooler": 31,
+      "rare": 35,
+      "deepcut": 22,
+      "krillion": 2
+    },
+    "scope": "Open list of named shapes, filled pasta, soup pasta and documented regional forms. Distinct catalogue shapes are accepted separately, including Italian capellini and thinner capelli d’angelo and the two corkscrews fusilli and rotini. Macaroni accepts elbow macaroni in its usual English sense."
   },
   {
     "file": "krillion-io-2026-12-23-03.json",
@@ -532,6 +735,39 @@
     "scope": "krillion.io 2026-12-27",
     "updatedAt": "2026-12-27T06:24:42.186978+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-african-country.json",
+    "prompt": "Name an African country that is a UN member state.",
+    "pack": "geography",
+    "totalDistinct": 54,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 7,
+      "schooler": 15,
+      "rare": 16,
+      "deepcut": 11,
+      "krillion": 2
+    },
+    "scope": "The 54 sovereign United Nations member states classified in Africa by UN M49.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-003-european-country.json",
+    "prompt": "Name a sovereign country in the UN’s Europe region.",
+    "pack": "geography",
+    "totalDistinct": 44,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 13,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "The 43 United Nations member states and the Holy See (Vatican City) classified in Europe by UN M49.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "approved-wild-cat-species-1234.json",
@@ -689,36 +925,6 @@
     "flare": "approved idea"
   },
   {
-    "file": "approved-town-or-city-in-mexico-7194.json",
-    "prompt": "Name a town or city in Mexico.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-town-or-village-in-england-3955.json",
-    "prompt": "Name a town or village in England.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
     "file": "approved-type-of-pastry-or-cake-9474.json",
     "prompt": "Name a type of pastry or cake.",
     "pack": "food-brands",
@@ -747,35 +953,6 @@
       "krillion": 0
     },
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "approved-zoo-or-aquarium-7077.json",
-    "prompt": "Name a zoo or aquarium.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "auto-staged-name-a-1980s-movie.json",
-    "prompt": "Name a 1980s movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
   },
   {
     "file": "auto-staged-name-a-1990s-movie.json",
@@ -1086,20 +1263,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-sega-genesis-game.json",
-    "prompt": "Name a Sega Genesis game.",
-    "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-shrimp-or-prawn-species.json",
     "prompt": "Name a shrimp or prawn species.",
     "pack": "science",
@@ -1187,20 +1350,6 @@
     "file": "auto-staged-name-a-studio-ghibli-character.json",
     "prompt": "Name a Studio Ghibli character.",
     "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-super-nintendo-snes-game.json",
-    "prompt": "Name a Super Nintendo (SNES) game.",
-    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1410,39 +1559,9 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-african-country.json",
-    "prompt": "Name an African country.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-aircraft-model.json",
     "prompt": "Name an aircraft model.",
     "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-airport.json",
-    "prompt": "Name an airport.",
-    "pack": "geography",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1846,21 +1965,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-newspaper-comic-strip.json",
-    "prompt": "Name a newspaper comic strip.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-non-alcoholic-drink.json",
     "prompt": "Name a non-alcoholic drink.",
     "pack": "food-brands",
@@ -2042,21 +2146,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-reptile.json",
-    "prompt": "Name a reptile.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-rice-dish.json",
     "prompt": "Name a rice dish.",
     "pack": "food-brands",
@@ -2132,21 +2221,6 @@
     },
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-shark.json",
-    "prompt": "Name a shark.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-soccer-club.json",
@@ -2255,21 +2329,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-type-of-bread.json",
-    "prompt": "Name a type of bread.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-type-of-candy.json",
     "prompt": "Name a type of candy.",
     "pack": "food",
@@ -2361,34 +2420,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "v11-vetted-002-fruit.json",
-    "prompt": "Name a fruit.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-003-european-country.json",
-    "prompt": "Name a European country.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "v11-vetted-004-musical-instrument.json",
     "prompt": "Name a musical instrument.",
     "pack": "music",
@@ -2434,20 +2465,6 @@
     "file": "v11-vetted-007-dog-breed.json",
     "prompt": "Name a dog breed.",
     "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-008-pasta.json",
-    "prompt": "Name a type of pasta.",
-    "pack": "food-brands",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

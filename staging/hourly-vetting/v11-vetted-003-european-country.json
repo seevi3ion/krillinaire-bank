@@ -1,11 +1,332 @@
 {
   "id": "v11-vetted-003-european-country",
-  "prompt": "Name a European country.",
+  "prompt": "Name a sovereign country in the UN’s Europe region.",
   "pack": "geography",
   "themeId": "geography",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
-  "limitedScopeAtLimit": false,
-  "answers": []
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "France",
+      "aliases": [
+        "French Republic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/France",
+      "tier": "plankton"
+    },
+    {
+      "text": "United Kingdom",
+      "aliases": [
+        "United Kingdom of Great Britain and Northern Ireland",
+        "UK",
+        "U.K."
+      ],
+      "source": "https://en.wikipedia.org/wiki/United_Kingdom",
+      "tier": "plankton"
+    },
+    {
+      "text": "Germany",
+      "aliases": [
+        "Deutschland",
+        "Federal Republic of Germany"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Germany",
+      "tier": "plankton"
+    },
+    {
+      "text": "Italy",
+      "aliases": [
+        "Italian Republic",
+        "Italia"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Italy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Spain",
+      "aliases": [
+        "España",
+        "Kingdom of Spain"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Spain",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Russia",
+      "aliases": [
+        "Russian Federation"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Russia",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Greece",
+      "aliases": [
+        "Hellenic Republic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Greece",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sweden",
+      "aliases": [
+        "Sverige",
+        "Kingdom of Sweden"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sweden",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Switzerland",
+      "aliases": [
+        "Swiss Confederation"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Switzerland",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Netherlands",
+      "aliases": [
+        "Netherlands (Kingdom of the)",
+        "The Netherlands",
+        "Kingdom of the Netherlands"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Netherlands",
+      "tier": "schooler"
+    },
+    {
+      "text": "Portugal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Portugal",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ukraine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ukraine",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ireland",
+      "aliases": [
+        "Republic of Ireland",
+        "Éire"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ireland",
+      "tier": "schooler"
+    },
+    {
+      "text": "Norway",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Norway",
+      "tier": "schooler"
+    },
+    {
+      "text": "Poland",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Poland",
+      "tier": "schooler"
+    },
+    {
+      "text": "Austria",
+      "aliases": [
+        "Österreich"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Austria",
+      "tier": "schooler"
+    },
+    {
+      "text": "Belgium",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Belgium",
+      "tier": "schooler"
+    },
+    {
+      "text": "Denmark",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Denmark",
+      "tier": "schooler"
+    },
+    {
+      "text": "Finland",
+      "aliases": [
+        "Suomi",
+        "Republic of Finland"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Finland",
+      "tier": "schooler"
+    },
+    {
+      "text": "Czechia",
+      "aliases": [
+        "Czech Republic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czech_Republic",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iceland",
+      "aliases": [
+        "Ísland"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Iceland",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hungary",
+      "aliases": [
+        "Magyarország"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hungary",
+      "tier": "rare"
+    },
+    {
+      "text": "Romania",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Romania",
+      "tier": "rare"
+    },
+    {
+      "text": "Vatican City",
+      "aliases": [
+        "Holy See",
+        "Vatican City State",
+        "The Vatican"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vatican_City",
+      "tier": "rare"
+    },
+    {
+      "text": "Serbia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Serbia",
+      "tier": "rare"
+    },
+    {
+      "text": "Malta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Malta",
+      "tier": "rare"
+    },
+    {
+      "text": "Albania",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Albania",
+      "tier": "rare"
+    },
+    {
+      "text": "Monaco",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Monaco",
+      "tier": "rare"
+    },
+    {
+      "text": "Liechtenstein",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Liechtenstein",
+      "tier": "rare"
+    },
+    {
+      "text": "Estonia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Estonia",
+      "tier": "rare"
+    },
+    {
+      "text": "Montenegro",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Montenegro",
+      "tier": "rare"
+    },
+    {
+      "text": "Lithuania",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lithuania",
+      "tier": "rare"
+    },
+    {
+      "text": "Latvia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Latvia",
+      "tier": "rare"
+    },
+    {
+      "text": "Bosnia and Herzegovina",
+      "aliases": [
+        "Bosnia & Herzegovina"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+      "tier": "rare"
+    },
+    {
+      "text": "Luxembourg",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Luxembourg",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Belarus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Belarus",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Croatia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Croatia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bulgaria",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bulgaria",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Andorra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Andorra",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Slovenia",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Slovenia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "North Macedonia",
+      "aliases": [
+        "Republic of North Macedonia"
+      ],
+      "source": "https://en.wikipedia.org/wiki/North_Macedonia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moldova",
+      "aliases": [
+        "Republic of Moldova"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Moldova",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Slovakia",
+      "aliases": [
+        "Slovak Republic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Slovakia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "San Marino",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/San_Marino",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "The 43 United Nations member states and the Holy See (Vatican City) classified in Europe by UN M49.",
+  "totalDistinct": 44
 }

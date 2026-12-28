@@ -1,11 +1,1492 @@
 {
   "id": "v11-vetted-002-fruit",
-  "prompt": "Name a fruit.",
-  "pack": "food-brands",
-  "themeId": "food-brands",
+  "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
+  "pack": "food",
+  "themeId": "food",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
   "limitedScopeAtLimit": false,
-  "answers": []
+  "answers": [
+    {
+      "text": "Apple",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Apple",
+      "tier": "plankton"
+    },
+    {
+      "text": "Banana",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/banana.html",
+      "tier": "plankton"
+    },
+    {
+      "text": "Orange",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+      "tier": "plankton"
+    },
+    {
+      "text": "Grape",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Grape",
+      "tier": "plankton"
+    },
+    {
+      "text": "Strawberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Strawberry",
+      "tier": "plankton"
+    },
+    {
+      "text": "Watermelon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Watermelon",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mango",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/mango_ars.html",
+      "tier": "plankton"
+    },
+    {
+      "text": "Pineapple",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/pineapple.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pear",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pear",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peach",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Peach",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lemon",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/lemon.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cherry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cherry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tomato",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tomato",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kiwifruit",
+      "aliases": [
+        "Kiwi",
+        "Chinese gooseberry"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/kiwifruit_ars.html",
+      "aliasSources": {
+        "Kiwi": "https://en.wikipedia.org/wiki/Kiwifruit",
+        "Chinese gooseberry": "https://en.wikipedia.org/wiki/Kiwifruit"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blueberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blueberry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Raspberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Raspberry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blackberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blackberry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Plum",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Coconut",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Coconut",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Grapefruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/grapefruit.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lime",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lime_(fruit)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pomegranate",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/pomegranate.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nectarine",
+      "source": "https://uwyoextension.org/uwnutrition/newsletters/nectarine-a-smooth-peach/",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "tooclever"
+    },
+    {
+      "text": "Papaya",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/papaya_ars.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Apricot",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prunus_armeniaca",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fig",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fig",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Date",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Date_palm",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Olive",
+      "source": "https://en.wikipedia.org/wiki/Olive",
+      "aliases": [],
+      "aliasSources": {},
+      "tier": "tooclever"
+    },
+    {
+      "text": "Guava",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/guava.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cantaloupe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cantaloupe",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pumpkin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pumpkin",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Avocado",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/avocado_ars.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cranberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cranberry",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tangerine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tangerine",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mandarin orange",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/mandarin_orange.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Clementine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Clementine",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Satsuma",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Citrus_unshiu",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lychee",
+      "aliases": [
+        "Litchi"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/lychee.html",
+      "aliasSources": {
+        "Litchi": "https://en.wikipedia.org/wiki/Lychee"
+      },
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dragon fruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/strawberry_pear_ars.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Passion fruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/passionfruit.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jackfruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/jackfruit_ars.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Durian",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/durian_ars.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cucumber",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cucumber",
+      "tier": "schooler"
+    },
+    {
+      "text": "Plantain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cooking_banana",
+      "tier": "schooler"
+    },
+    {
+      "text": "Persimmon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Persimmon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Honeydew",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Honeydew_(melon)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Star fruit",
+      "aliases": [
+        "Carambola"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/carambola.html",
+      "aliasSources": {
+        "Carambola": "https://www.hort.purdue.edu/newcrop/morton/carambola.html"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Blackcurrant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blackcurrant",
+      "tier": "schooler"
+    },
+    {
+      "text": "Redcurrant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Redcurrant",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rambutan",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/rambutan.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mangosteen",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/mangosteen.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bell pepper",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bell_pepper",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tamarind",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/tamarind.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mulberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Morus_(plant)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gooseberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gooseberry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pomelo",
+      "aliases": [
+        "Pummelo"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/pummelo.html",
+      "aliasSources": {
+        "Pummelo": "https://www.hort.purdue.edu/newcrop/morton/pummelo.html"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Blood orange",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blood_orange",
+      "tier": "schooler"
+    },
+    {
+      "text": "Eggplant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Eggplant",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yuzu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yuzu",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kumquat",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/kumquat.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sour cherry",
+      "source": "https://en.wikipedia.org/wiki/Prunus_cerasus",
+      "aliases": [
+        "Tart cherry"
+      ],
+      "aliasSources": {
+        "Tart cherry": "https://en.wikipedia.org/wiki/Prunus_cerasus"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Calamansi",
+      "aliases": [
+        "Calamondin"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/calamondin.html",
+      "aliasSources": {
+        "Calamondin": "https://en.wikipedia.org/wiki/Calamansi"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Breadfruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/breadfruit.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zucchini",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zucchini",
+      "tier": "schooler"
+    },
+    {
+      "text": "Longan",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/longan.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Acerola",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/barbados_cherry.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Soursop",
+      "aliases": [
+        "Guanábana"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/soursop.html",
+      "aliasSources": {
+        "Guanábana": "https://en.wikipedia.org/wiki/Soursop"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Cherimoya",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/cherimoya.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sugar apple",
+      "aliases": [
+        "Sweetsop"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/sugar_apple.html",
+      "aliasSources": {
+        "Sweetsop": "https://en.wikipedia.org/wiki/Sugar_apple"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Atemoya",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/atemoya.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Reticulated custard apple",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Annona_reticulata",
+      "tier": "schooler"
+    },
+    {
+      "text": "Medlar",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mespilus_germanica",
+      "tier": "schooler"
+    },
+    {
+      "text": "Quince",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Quince",
+      "tier": "schooler"
+    },
+    {
+      "text": "Loquat",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/loquat.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jujube",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jujube",
+      "tier": "schooler"
+    },
+    {
+      "text": "Indian jujube",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/indian_jujube.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chinese hawthorn",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crataegus_pinnatifida",
+      "tier": "schooler"
+    },
+    {
+      "text": "Okra",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Okra",
+      "tier": "schooler"
+    },
+    {
+      "text": "Elderberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sambucus",
+      "tier": "schooler"
+    },
+    {
+      "text": "Saskatoon berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Amelanchier_alnifolia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Huckleberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Huckleberry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boysenberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Boysenberry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Loganberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Loganberry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tayberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tayberry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cloudberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rubus_chamaemorus",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lingonberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bilberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bilberry",
+      "tier": "schooler"
+    },
+    {
+      "text": "Damson",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Damson",
+      "tier": "schooler"
+    },
+    {
+      "text": "Greengage",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Greengage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mirabelle plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mirabelle_plum",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sloe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prunus_spinosa",
+      "tier": "schooler"
+    },
+    {
+      "text": "Muscadine",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vitis_rotundifolia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Prickly pear",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Opuntia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pawpaw",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Asimina_triloba",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sapodilla",
+      "aliases": [
+        "Chikoo"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/sapodilla.html",
+      "aliasSources": {
+        "Chikoo": "https://en.wikipedia.org/wiki/Manilkara_zapota"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Mamey sapote",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/mamey.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Black sapote",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/black_sapote.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "White sapote",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/white_sapote.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Canistel",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/canistel.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Star apple",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/star_apple.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Feijoa",
+      "aliases": [
+        "Pineapple guava"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/feijoa.html",
+      "aliasSources": {
+        "Pineapple guava": "https://en.wikipedia.org/wiki/Feijoa_sellowiana"
+      },
+      "tier": "schooler"
+    },
+    {
+      "text": "Jabuticaba",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/jaboticabas.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Açaí berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/A%C3%A7a%C3%AD_palm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Goji berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Goji",
+      "tier": "schooler"
+    },
+    {
+      "text": "Camu camu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Myrciaria_dubia",
+      "tier": "rare"
+    },
+    {
+      "text": "Ugli fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jamaican_tangelo",
+      "tier": "rare"
+    },
+    {
+      "text": "Tangelo",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/tangelo.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Tangor",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/tangor.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Citron",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/citron.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Key lime",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Key_lime",
+      "tier": "rare"
+    },
+    {
+      "text": "Persian lime",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Persian_lime",
+      "tier": "rare"
+    },
+    {
+      "text": "Sweet lime",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/sweet_lime.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Finger lime",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Citrus_australasica",
+      "tier": "rare"
+    },
+    {
+      "text": "Makrut lime",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kaffir_lime",
+      "tier": "rare"
+    },
+    {
+      "text": "Bergamot orange",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bergamot_orange",
+      "tier": "rare"
+    },
+    {
+      "text": "Buddha’s hand",
+      "aliases": [
+        "Fingered citron"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Buddha's_hand",
+      "aliasSources": {
+        "Fingered citron": "https://en.wikipedia.org/wiki/Buddha's_hand"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Seville orange",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bitter_orange",
+      "tier": "rare"
+    },
+    {
+      "text": "Sudachi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sudachi",
+      "tier": "rare"
+    },
+    {
+      "text": "Kabosu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kabosu",
+      "tier": "rare"
+    },
+    {
+      "text": "Rangpur lime",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rangpur_lime",
+      "tier": "rare"
+    },
+    {
+      "text": "Limequat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Limequat",
+      "tier": "rare"
+    },
+    {
+      "text": "Ichang papeda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Citrus_cavaleriei",
+      "tier": "rare"
+    },
+    {
+      "text": "Ackee",
+      "aliases": [
+        "Akee"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/akee.html",
+      "aliasSources": {
+        "Akee": "https://www.hort.purdue.edu/newcrop/morton/akee.html"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Tomatillo",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tomatillo",
+      "tier": "rare"
+    },
+    {
+      "text": "Bael",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/bael_fruit.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Wood apple",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/wood-apple.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Indian gooseberry",
+      "aliases": [
+        "Amla"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/emblic.html",
+      "aliasSources": {
+        "Amla": "https://en.wikipedia.org/wiki/Phyllanthus_emblica"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Cashew apple",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/cashew_apple.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Ambarella",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/ambarella_ars.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Purple mombin",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/purple_mombin.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Marula",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sclerocarya_birrea",
+      "tier": "rare"
+    },
+    {
+      "text": "Nance",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/nance.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Wampee",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/wampee.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Santol",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/santol.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Langsat",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/langsat.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Rambai",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/rambai_ars.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Salak",
+      "aliases": [
+        "Snake fruit"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Salak",
+      "aliasSources": {
+        "Snake fruit": "https://en.wikipedia.org/wiki/Salak"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Maprang",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bouea_macrophylla",
+      "tier": "rare"
+    },
+    {
+      "text": "Pulasan",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/pulasan.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Bilimbi",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/bilimbi.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Spanish lime",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/mamoncillo.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Buriti",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mauritia_flexuosa",
+      "tier": "rare"
+    },
+    {
+      "text": "Peach palm fruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/pejibaye.html",
+      "tier": "rare"
+    },
+    {
+      "text": "American persimmon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Diospyros_virginiana",
+      "tier": "rare"
+    },
+    {
+      "text": "Jelly palm fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Butia_odorata",
+      "tier": "rare"
+    },
+    {
+      "text": "Ice apple",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Borassus_flabellifer",
+      "tier": "rare"
+    },
+    {
+      "text": "Karonda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carissa_carandas",
+      "tier": "rare"
+    },
+    {
+      "text": "Cattley guava",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/cattley_guava.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Surinam cherry",
+      "aliases": [
+        "Pitanga"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/surinam_cherry.html",
+      "aliasSources": {
+        "Pitanga": "https://en.wikipedia.org/wiki/Eugenia_uniflora"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Jamaican cherry",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/jamaica_cherry.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Grumichama",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/grumichama.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Genipap",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/genipap.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Abiu",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/abiu.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Lucuma",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/lucmo.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Cupuaçu",
+      "aliases": [
+        "Cupuacu"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Theobroma_grandiflorum",
+      "aliasSources": {
+        "Cupuacu": "https://en.wikipedia.org/wiki/Theobroma_grandiflorum"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Achachairú",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Garcinia_humilis",
+      "tier": "rare"
+    },
+    {
+      "text": "Bacuri",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Platonia",
+      "tier": "rare"
+    },
+    {
+      "text": "Bacupari",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Garcinia_gardneriana",
+      "tier": "rare"
+    },
+    {
+      "text": "Pequi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Caryocar_brasiliense",
+      "tier": "rare"
+    },
+    {
+      "text": "Umbu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Spondias_tuberosa",
+      "tier": "rare"
+    },
+    {
+      "text": "Rumberry",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/rumberry_ars.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Jambul",
+      "aliases": [
+        "Java plum"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/jambolan.html",
+      "aliasSources": {
+        "Java plum": "https://en.wikipedia.org/wiki/Syzygium_cumini"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Chempedak",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Artocarpus_integer",
+      "tier": "rare"
+    },
+    {
+      "text": "Marang",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Artocarpus_odoratissimus",
+      "tier": "rare"
+    },
+    {
+      "text": "Breadnut",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Artocarpus_camansi",
+      "tier": "rare"
+    },
+    {
+      "text": "Pedalai",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Artocarpus_sericicarpus",
+      "tier": "rare"
+    },
+    {
+      "text": "Kwai muk",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Artocarpus_parvus",
+      "tier": "rare"
+    },
+    {
+      "text": "Nipa palm fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nypa_fruticans",
+      "tier": "rare"
+    },
+    {
+      "text": "Kiwano",
+      "aliases": [
+        "African horned cucumber"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cucumis_metuliferus",
+      "aliasSources": {
+        "African horned cucumber": "https://en.wikipedia.org/wiki/Cucumis_metuliferus"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Pepino melon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Solanum_muricatum",
+      "tier": "rare"
+    },
+    {
+      "text": "Tamarillo",
+      "aliases": [
+        "Tree tomato"
+      ],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/tree_tomato.html",
+      "aliasSources": {
+        "Tree tomato": "https://en.wikipedia.org/wiki/Tamarillo"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Cape gooseberry",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/cape_gooseberry.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Naranjilla",
+      "aliases": [
+        "Lulo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Solanum_quitoense",
+      "aliasSources": {
+        "Lulo": "https://en.wikipedia.org/wiki/Solanum_quitoense"
+      },
+      "tier": "rare"
+    },
+    {
+      "text": "Cocona",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/cocona.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Chupa-Chupa",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/chupa-chupa.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Cassabanana",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/cassabanana.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Giant granadilla",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/giant_granadilla.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Sweet granadilla",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/sweet_granadilla.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Banana passion fruit",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/banana_passion_fruit.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Kei apple",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/kei_apple_ars.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Safou",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dacryodes_edulis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Monkey orange",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Strychnos_spinosa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Natal plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carissa_macrocarpa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Black apple",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Planchonella_australis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kakadu plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Terminalia_ferdinandiana",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Davidson’s plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Davidsonia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Illawarra plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Podocarpus_elatus",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Quandong",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Santalum_acuminatum",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Muntries",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kunzea_pomifera",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Riberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Syzygium_luehmannii",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Midyim berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Austromyrtus_dulcis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Noni",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Morinda_citrifolia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lapsi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Choerospondias",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ceylon gooseberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dovyalis_hebecarpa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bignay",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/bignay_ars.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Burmese grape",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baccaurea_ramiflora",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Korlan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nephelium_hypoleucum",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Biribá",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/biriba.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "African star apple",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gambeya_albida",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baobab fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Adansonia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mobola plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Parinari_curatellifolia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Velvet tamarind",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dialium_guineense",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Desert date",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Balanites_aegyptiaca",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Doum palm fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hyphaene_thebaica",
+      "tier": "deepcut"
+    },
+    {
+      "text": "African custard apple",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Annona_senegalensis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ice-cream bean",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Inga_edulis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Araçá-boi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Eugenia_stipitata",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Miracle fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Synsepalum_dulcificum",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maqui berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Aristotelia_chilensis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aronia berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Aronia",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Berberis_vulgaris",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Golden currant",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ribes_aureum",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jostaberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jostaberry",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sea buckthorn berry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sea_buckthorn",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Goumi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Elaeagnus_multiflora",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Che fruit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Maclura_tricuspidata",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Buffaloberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Shepherdia_argentea",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nanking cherry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prunus_tomentosa",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cornelian cherry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cornus_mas",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chokecherry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prunus_virginiana",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Beach plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prunus_maritima",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mayhaw",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mayhaw",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wild plum",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Prunus_americana",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wineberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rubus_phoenicolasius",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Salmonberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rubus_spectabilis",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Thimbleberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rubus_parviflorus",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dewberry",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dewberry",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mysore raspberry",
+      "aliases": [],
+      "source": "https://www.hort.purdue.edu/newcrop/morton/mysore_raspberry.html",
+      "tier": "krillion"
+    },
+    {
+      "text": "Mangaba",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hancornia",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Open coverage of commonly eaten fruits around the world, including familiar culinary fruits and edible fruits also used as vegetables.",
+  "totalDistinct": 229
 }
