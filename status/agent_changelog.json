@@ -1,5 +1,122 @@
 [
   {
+    "timestamp": "2026-12-28T05:09:42Z",
+    "processed": 3,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name an NFL football player.",
+        "pack": "sports",
+        "before": 0,
+        "after": 655,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-nfl-football-player-5315.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "5550535b823be2365dd0fe874ee0f2f89a5eeb9bc736403ce42ae3b51c54edd6",
+          "payloadFingerprint": "82cd029fc1fa9beb79f372e79f500d01107a9c94456b16c34910caa0db96cb6c",
+          "canonicalVerified": 655,
+          "aliasesVerified": 23,
+          "tierCounts": {
+            "plankton": 8,
+            "tooclever": 108,
+            "schooler": 211,
+            "rare": 198,
+            "deepcut": 127,
+            "krillion": 3
+          },
+          "verification": "Independent baseline and exact delta QA verified all 655 names as NFL participants and all 23 aliases. NFL records show positive career games for all 12 added players. Decades and position families represented, with remaining US and long-career skew. Reviewed editorial tier corrections with Hall of Fame, All-Time Team, league profiles and recent English readership.",
+          "sources": [
+            "https://nflverse.com/data.html",
+            "https://github.com/NossaGTS/pfyscraper/tree/main/data",
+            "https://www.nfl.com/players/pat-mcafee/stats/career",
+            "https://www.profootballhof.com/hall-of-famers/alphabetically"
+          ],
+          "reviewer": "krillionaire-11",
+          "repairs": [
+            "Added twelve verified real players, adjusted evidence-backed household and familiarity placements."
+          ]
+        }
+      },
+      {
+        "prompt": "Name an NHL ice hockey player.",
+        "pack": "sports",
+        "before": 0,
+        "after": 492,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-nhl-ice-hockey-player-3885.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "c0bc04aa4b92b72be0304ec0de84d382892c7a9fbf27df34b2c5e788e1897dee",
+          "payloadFingerprint": "ebdff718fbc1de887a7a568eeeb446ad549b217db3ce3f3906e886c670e04314",
+          "canonicalVerified": 492,
+          "aliasesVerified": 39,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 67,
+            "schooler": 160,
+            "rare": 168,
+            "deepcut": 87,
+            "krillion": 3
+          },
+          "verification": "Independent NHL historical skater and goalie data joined all 492 exact identities and proved positive games. All 39 aliases retained from full baseline verification. Three out-of-scope clubs removed and nine positive-games players added. Reviewed editorial tier changes against NHL Centennial selections and readership. Open coverage spans five player roles and 18 birth countries with remaining Canada/US and long-career skew.",
+          "sources": [
+            "https://api.nhle.com/stats/rest/en/skater/bios",
+            "https://api.nhle.com/stats/rest/en/goalie/bios",
+            "https://www.nhl.com/news/100-greatest-nhl-players-complete-list-286199184"
+          ],
+          "reviewer": "krillionaire-11",
+          "repairs": [
+            "Removed three franchise names, added nine independently verified players and revised familiarity tiers."
+          ]
+        }
+      },
+      {
+        "prompt": "Name a PGA Tour golfer.",
+        "pack": "sports",
+        "before": 0,
+        "after": 693,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-pga-tour-golfer-6925.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "8255f3fe5dd2709d535db4e9d28ba752cdef442e6afe4a3e38551f8a107c428d",
+          "payloadFingerprint": "318b629d773bc60de57e285e8440b58e7da0715ce41b985433bab6c5ae304515",
+          "canonicalVerified": 693,
+          "aliasesVerified": 45,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 99,
+            "schooler": 207,
+            "rare": 231,
+            "deepcut": 147,
+            "krillion": 3
+          },
+          "verification": "Independent exact-delta review verified all 693 player names and PGA TOUR professional competition, matching official TOUR IDs and positive starts. All 45 aliases supported after removing the unsupported III from Charles Henry Beck. Added ten recognized players with official positive starts, including Faldo and Rahm. Recent English article readership and major titles informed the editorial Scheffler, Graham and Ferrier tier corrections. Broad era and country coverage retains USA and career-earnings selection skew.",
+          "sources": [
+            "https://www.pgatour.com/stats/detail/014",
+            "https://www.pgatour.com/stats/detail/110",
+            "https://www.pgatour.com/stats/detail/2-14-727",
+            "https://pgatourmedia.pgatourhq.com/static-assets/page/header/files/1993_pgatour.pdf#page=33"
+          ],
+          "reviewer": "krillionaire-11",
+          "repairs": [
+            "Corrected Charles Henry Beck alias, added ten verified PGA TOUR participants and revised familiarity tiers."
+          ]
+        }
+      }
+    ],
+    "wave": 1,
+    "batch": 2,
+    "publicationKind": "starter follow-on",
+    "independentlyVerified": 3,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 35,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": []
+  },
+  {
     "timestamp": "2026-12-28T04:25:25Z",
     "processed": 5,
     "autoPushedDev": 0,

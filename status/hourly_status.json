@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T04:25:25Z",
+  "updatedAt": "2026-12-28T05:09:42Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T05:09:42Z",
+      "batchSize": 3,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T04:25:25Z",
       "batchSize": 5,
@@ -217,10 +224,10 @@
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 2,
+      "independentlyVerifiedTotal": 3,
+      "rawPopulatedChecking": 5,
       "rawPopulatedDev": 3
     },
     "words": {
@@ -234,18 +241,26 @@
   "waveTotals": {
     "wavesPublished": 1,
     "latestWave": 1,
-    "latestBatch": 1,
-    "latestWaveVerified": 5,
+    "latestBatch": 2,
+    "latestWaveVerified": 3,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 5,
+    "independentlyVerifiedChecking": 8,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 5,
+    "independentlyVerifiedTotal": 8,
     "target": 1000,
-    "rawPopulatedChecking": 32,
+    "rawPopulatedChecking": 35,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 103,
-    "zeroAnswerStaging": 138
+    "rawPopulatedTotal": 106,
+    "zeroAnswerStaging": 135,
+    "regularWavesPublished": 0,
+    "starterVerified": 8,
+    "starterBatches": [
+      5,
+      3
+    ],
+    "standardWaveTargetMin": 15,
+    "standardWaveTargetMax": 25
   },
   "qaSummary": {
     "baselineStatus": "completed",
@@ -266,14 +281,16 @@
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
       "wave": 1,
-      "batch": 1,
-      "rawCanonicalVerified": 2401,
-      "rawAliasesVerified": 3733,
-      "questionsVerified": 5,
+      "batch": 2,
+      "publicationKind": "starter follow-on",
+      "rawCanonicalVerified": 1840,
+      "rawAliasesVerified": 107,
+      "questionsVerified": 3,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 5,
-      "redundantIdeasReconciled": 1
+      "scopeNotesUpdated": 0,
+      "redundantIdeasReconciled": 0,
+      "olderVerifiedFingerprintsAbsentOnCurrentBase": 0
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,
@@ -282,8 +299,7 @@
     }
   },
   "activeBlockers": [
-    "Wave 1 remains open. Other candidates are awaiting full evidence comparison, alias or rank remediation.",
-    "NFL membership and aliases cleared, with familiarity ranking under revision. NHL candidate held after two team names were found in its player list.",
-    "The baseline audit recorded a Critical Day 10 Prod answer-validity issue and outstanding legacy factual coverage. Prod and Dev payload remediation remain outside this publishing scope."
+    "Regular candidate wave remains under factual, scope, rank and duplicate QA. Held exact files are queued to their original writers for remediation.",
+    "Baseline coverage remains structural and partly factual. The Critical Day 10 Prod eligibility finding is active in audit history."
   ]
 }

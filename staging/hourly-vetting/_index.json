@@ -238,6 +238,38 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "approved-pga-tour-golfer-6925.json",
+    "prompt": "Name a PGA Tour golfer.",
+    "pack": "sports",
+    "totalDistinct": 693,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 99,
+      "schooler": 207,
+      "rare": 231,
+      "deepcut": 147,
+      "krillion": 3
+    },
+    "scope": "Current and former golfers who competed on the PGA Tour, including historically credited Tour winners. Curated coverage is incomplete.",
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-nfl-football-player-5315.json",
+    "prompt": "Name an NFL football player.",
+    "pack": "sports",
+    "totalDistinct": 655,
+    "tierCounts": {
+      "plankton": 8,
+      "tooclever": 108,
+      "schooler": 211,
+      "rare": 198,
+      "deepcut": 127,
+      "krillion": 3
+    },
+    "scope": "Current and former players who appeared in an NFL game. Curated historical and modern coverage across positions is incomplete.",
+    "flare": "approved idea"
+  },
+  {
     "file": "krillion-io-2026-12-15-01.json",
     "prompt": "Name something designed to spray water",
     "pack": "general",
@@ -287,6 +319,22 @@
     "scope": "Name a living primate species.",
     "flare": "approved idea",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-nhl-ice-hockey-player-3885.json",
+    "prompt": "Name an NHL ice hockey player.",
+    "pack": "sports",
+    "totalDistinct": 492,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 67,
+      "schooler": 160,
+      "rare": 168,
+      "deepcut": 87,
+      "krillion": 3
+    },
+    "scope": "Current and former skaters or goaltenders who appeared in an NHL game. Curated historical and modern coverage is incomplete.",
+    "flare": "approved idea"
   },
   {
     "file": "user-sub-band-formed-before-2000.json",
@@ -566,54 +614,9 @@
     "flare": "approved idea"
   },
   {
-    "file": "approved-nfl-football-player-5315.json",
-    "prompt": "Name an NFL football player.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-nhl-ice-hockey-player-3885.json",
-    "prompt": "Name an NHL ice hockey player.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
     "file": "approved-palace-8676.json",
     "prompt": "Name a palace.",
     "pack": "history",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-pga-tour-golfer-6925.json",
-    "prompt": "Name a PGA Tour golfer.",
-    "pack": "sports",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
