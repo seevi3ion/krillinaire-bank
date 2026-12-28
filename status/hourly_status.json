@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T07:26:40Z",
+  "updatedAt": "2026-12-28T07:28:59Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T07:28:59Z",
+      "batchSize": 1,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T07:26:40Z",
       "batchSize": 2,
@@ -418,8 +425,8 @@
       "fullyQaCleared": 0
     },
     "latestScopedRepairFollowOn": {
-      "scopedRepairsVerified": 2,
-      "cumulativeFollowOnScopedRepairs": 21,
+      "scopedRepairsVerified": 1,
+      "cumulativeFollowOnScopedRepairs": 22,
       "fullyQaCleared": 0,
       "baselineFlagTotal": 205
     },
@@ -449,6 +456,6 @@
   "activeBlockers": [
     "Nightly maintenance changed tiers on 10 previously verified Checking questions. Independently review compatible exact rank revisions before restoring their verified status.",
     "The next wave is in independent factual, alias, scope and familiarity review. Active findings include India’s current settlement identities, pastry eligibility and aliases, and exact film and taxonomy revisions.",
-    "Prior baseline flags remain recorded, including the protected Critical Day 10 Prod answer eligibility finding. The scoped music-title alias repair is pending a verified ultra-slim tier correction."
+    "Prior baseline flags remain recorded, including the protected Critical Day 10 Prod answer eligibility finding. Remaining song eligibility and familiarity tiers are still under review."
   ]
 }

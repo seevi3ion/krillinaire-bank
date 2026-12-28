@@ -1,5 +1,37 @@
 [
   {
+    "timestamp": "2026-12-28T07:28:59Z",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-02.json",
+        "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
+        "pack": "music",
+        "before": 1578,
+        "after": 1578,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Added the official Dreamgirls track alias Lorrell Loves Jimmy/Family (Reprise) and moved the documented Columbia soundtrack performance Time to Come Home from krillion to deepcut within the four-way recorded count tie. The original sixteen household entries meet the nightly cap. The performer eligibility of This Year's Love and broader membership and ranking remain open.",
+        "sources": [
+          "https://music.apple.com/us/song/395768598",
+          "https://sony.mediaroom.com/2003-09-09-Music-World-Music-Columbia-Sony-Music-Soundtrax-Releases-The-Fighting-Temptations-Music-From-The-Motion-Picture",
+          "https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2003/BB-2003-10-11.pdf#page=20"
+        ],
+        "beforeSha256": "11b77a02de730cc9e34ff4142d8fc70c76e18293a942ca1839e8c099418ef8e2",
+        "reviewedBytesSha256": "83b672643970b81a6b3b09ad2ff1b42ba31743954dd6c24aacf5d4fa116bd8a0",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      }
+    ],
+    "publicationKind": "baseline scoped repair follow-on",
+    "independentlyVerified": 0,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T07:26:40Z",
     "processed": 2,
     "autoPushedDev": 0,
