@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T05:09:42Z",
+  "updatedAt": "2026-12-28T05:21:33Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T05:21:33Z",
+      "batchSize": 18,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T05:09:42Z",
       "batchSize": 3,
@@ -192,14 +199,14 @@
       "independentlyVerifiedChecking": 0,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 11,
+      "rawPopulatedChecking": 7,
       "rawPopulatedDev": 10
     },
     "geography": {
       "independentlyVerifiedChecking": 1,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 1,
-      "rawPopulatedChecking": 5,
+      "rawPopulatedChecking": 6,
       "rawPopulatedDev": 9
     },
     "history": {
@@ -220,7 +227,7 @@
       "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 4,
+      "rawPopulatedChecking": 7,
       "rawPopulatedDev": 9
     },
     "sports": {
@@ -296,10 +303,60 @@
       "questionsFullyVerified": 0,
       "sourceBaseline": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
       "note": "Auditor's later factual checks replace earlier coverage for the same rows and are not additive to baseline totals."
+    },
+    "latestBaselineRepairCheckpoint": {
+      "scopedRepairsVerified": 18,
+      "independentlyQaCleared": 0,
+      "baselineFlagTotal": 205,
+      "high": 9,
+      "medium": 9,
+      "held": "The music title alias is awaiting a verified ultra-slim tier correction in its 1,578-answer payload.",
+      "followupSourceAudit": {
+        "adjudicatedPopulatedQuestions": 9,
+        "uniqueQuestionPaths": 15,
+        "updatedStageCounts": {
+          "checking": {
+            "supported": 244,
+            "unresolved": 11,
+            "populatedQuestions": 4,
+            "canonicalRecords": 263,
+            "storedAliases": 0,
+            "rejected": 8
+          },
+          "dev": {
+            "supported": 1027,
+            "unresolved": 254,
+            "rejected": 18,
+            "populatedQuestions": 2,
+            "canonicalRecords": 1299,
+            "storedAliases": 0
+          },
+          "prod": {
+            "supported": 134,
+            "populatedQuestions": 3,
+            "canonicalRecords": 143,
+            "storedAliases": 0,
+            "unresolved": 4,
+            "rejected": 5
+          }
+        },
+        "fullyQaClearedQuestions": 0,
+        "duplicateSensitivityCountedOnce": "Mid-2026 Top 100 is a separate reference run for the same Checking question. Only the WUP mid-2025 reference enters the aggregate.",
+        "pendingGeographicPopulatedQuestions": [
+          "coastal",
+          "medCarib"
+        ],
+        "draftQuestions": [
+          "unesco",
+          "africa",
+          "europe",
+          "southEquator"
+        ]
+      }
     }
   },
   "activeBlockers": [
-    "Regular candidate wave remains under factual, scope, rank and duplicate QA. Held exact files are queued to their original writers for remediation.",
-    "Baseline coverage remains structural and partly factual. The Critical Day 10 Prod eligibility finding is active in audit history."
+    "Regular candidate wave is in factual, scope and rank review.",
+    "Scoped repairs address specific baseline flags. Remaining legacy factual scope and rank findings stay open, including the Critical Day 10 Prod finding."
   ]
 }

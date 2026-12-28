@@ -688,6 +688,15 @@
       ],
       "sources": [
         "https://www.grammy.com/news/three-new-categories-added-for-the-2024-grammys/"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "80faf3c78516276905e678e0686cc625a8f76a927be7409f00e458e029a03e91",
+          "change": "Removed Afrobeat as an alias for the distinct Afrobeats genre. Full membership, rank provenance and a distinct Afrobeat entry remain open.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -1059,6 +1068,15 @@
         "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a665e64-9f30-be37-4a83-38789f1f1e89",
         "https://www.fda.gov/drugs/frequently-asked-questions-popular-topics/prescription-drugs-and-over-counter-otc-drugs-questions-and-answers",
         "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "9821dc61da76fb769b8a08640fc28600edda0469e1bf30d17d96a6bda6a1e417",
+          "change": "Removed two ambiguous brand aliases, Unisom and Benadryl. Jurisdiction, formulations and other aliases remain under review.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -1102,6 +1120,15 @@
       ],
       "sources": [
         "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "a0a92ef57ce064b65765e2e45899da1496c3859480ee8f604cab275b9223c1a3",
+          "change": "Corrected the geology draft to science. Overlap with the protected rock question remains open.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -1392,7 +1419,28 @@
           "action": "Review the full middle-tier distribution after evidence-based ordering.",
           "samples": []
         }
-      ]
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "51075bf174c2819276807a646919be612ab0de69ed8e202c28428bcadcf90b79",
+          "change": "Added USA, which meets the vowel predicate, as a documented abbreviation of United States of America. The complete roster and familiarity distribution remain under review.",
+          "independentlyQaCleared": false
+        }
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "ef6318c404876fab852d4a6f79601c06812ad06ec065744d501a7fa43527618f",
+          "canonicalOutcomes": {
+            "supported": 19
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 20,
+          "representedUnique": 19,
+          "factStatus": "allStoredRecordsSupportedButCohortIncomplete"
+        }
+      }
     },
     {
       "stage": "checking",
@@ -1423,6 +1471,15 @@
           "issue": "All 206 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "e30ff07c9cc093798ac736ed6036195f8da1b8d855d172d8e5824fe531a0c645",
+          "change": "Corrected the person-to-person illness pack and theme to science. Transmission-route membership remains open.",
+          "independentlyQaCleared": false
         }
       ]
     },
@@ -1529,6 +1586,15 @@
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
         }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "51022188f48ce14ca95f8b462723726265130e3e37ceb9e3560823fae5bd93f8",
+          "change": "Added the documented Ping-pong name to Table tennis. Other sports and gear sizes remain under review.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -1582,6 +1648,15 @@
             "ǀʼAuni",
             "ǂʼAmkoe"
           ]
+        }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "f19ebd71f41bb7fdba0c84b1ec54122fd1b1ae64b383f84691122f42e0dc2eb3",
+          "change": "Removed six labels beginning with a consonantal click or Hawaiian okina and corrected the stored answer count. Full language coverage and punctuation conventions remain open.",
+          "independentlyQaCleared": false
         }
       ]
     },
@@ -1641,7 +1716,29 @@
       "sources": [
         "https://population.un.org/wup/downloads/?tab=Cities",
         "https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/"
-      ]
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "363f14aad73fd187119cdb648659fe9783032a12d2066ef039885a9234c4a38c",
+          "change": "Corrected geography pack and theme. The table, year, urban-centre definition and full pool remain under review.",
+          "independentlyQaCleared": false
+        }
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "7688285cea0e4ce33b257272b56113c72b2cdb5615344a02e61d26704e10ffcf",
+          "canonicalOutcomes": {
+            "supported": 98,
+            "unresolved": 2
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 100,
+          "representedUnique": 98,
+          "factStatus": "partial"
+        }
+      }
     },
     {
       "stage": "checking",
@@ -1681,7 +1778,28 @@
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
         }
-      ]
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "d24bac45f2d9e7f89f6359d965d74eeead5c3de05b0086135e4f3d5349c45c92",
+          "change": "Added five documented country-name aliases. Geographic eligibility and the territory convention remain under review.",
+          "independentlyQaCleared": false
+        }
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "0be93e516b335785a4e1dc62997c6bb0ed4a78f2d01a80f1c4445015e44a0312",
+          "canonicalOutcomes": {
+            "unresolved": 105
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": null,
+          "representedUnique": null,
+          "factStatus": "scopeBlocked"
+        }
+      }
     },
     {
       "stage": "checking",
@@ -1771,6 +1889,15 @@
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
         }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "9a8d427666df5060fea2cd5dd2a3783b9ce99c00892af3c6b8f803fad949df91",
+          "change": "Corrected the animal ability pack and theme to science. Moved one familiar spider behavior out of a four-way tie in the ultra-slim tier and brought that tier to its cap. Membership still requires review.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -1852,7 +1979,21 @@
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "52d94abbd827eb9ee8414937658c1d591e6bd025a08504a4cf30caf3d01a2a6a",
+          "canonicalOutcomes": {
+            "supported": 78,
+            "rejected": 6,
+            "unresolved": 3
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 87,
+          "representedUnique": 78,
+          "factStatus": "partial"
+        }
+      }
     },
     {
       "stage": "checking",
@@ -1913,6 +2054,15 @@
       ],
       "sources": [
         "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "c470fc28e477d5de65a53e87642006ab86d2b502addf00e05e152b9e539b7f82",
+          "change": "Corrected science pack and theme. Clinical membership and multiple ambiguous answers remain under review.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -2009,7 +2159,21 @@
       "sources": [
         "https://www.britannica.com/place/Scotland",
         "https://www.un.org/en/about-us/member-states"
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "a91a54aee47d8b99fd1e5cdba6a9f77b135f1afbe816ea7944612a2dbce2be50",
+          "canonicalOutcomes": {
+            "supported": 49,
+            "unresolved": 6,
+            "rejected": 2
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 49,
+          "representedUnique": 49,
+          "factStatus": "partial"
+        }
+      }
     },
     {
       "stage": "staging",
@@ -2061,6 +2225,15 @@
       ],
       "relatedFiles": [
         "source/dev/questions/approved-camera-model-or-brand-2674.json"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
+          "change": "Corrected the camera model draft to brands. Its overlap with a Dev question remains flagged.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -2090,6 +2263,15 @@
       ],
       "relatedFiles": [
         "source/questions/v11-vetted-154-car-model-like-honda-civic.json"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "c73fd15981eccac83e1573cbcba6f0b96bf78bf3e287f2e82b58404054b00ec7",
+          "change": "Corrected the automotive model draft to brands. The equivalent protected Prod prompt remains flagged.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -2156,6 +2338,15 @@
       ],
       "relatedFiles": [
         "staging/hourly-vetting/v11-vetted-030-card-game.json"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "04367687fa218af74f56ffbfb497ec550de70afcd2640bdbff15b61c5bf86bd5",
+          "change": "Corrected the standard-deck game draft to gaming. Its subset overlap remains flagged.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -2178,6 +2369,15 @@
           "issue": "Phone models are brands or technology. The legacy food-brands pack carries both meanings.",
           "action": "Resolve the precise pack when the owner reviews this draft.",
           "samples": []
+        }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "aa545e2e806a9bc0a14c408023fb9c6b1e320e3a2ad08f1ef0e988f9b4a2e133",
+          "change": "Corrected the mobile phone model draft to brands.",
+          "independentlyQaCleared": false
         }
       ]
     },
@@ -2230,6 +2430,15 @@
           "issue": "The prompt is about musical performers. It is in the words pack.",
           "action": "Assign music.",
           "samples": []
+        }
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "e8d2a4a8d581534558f90828e7561a6de4d0f15e3e46f38e2cf20a3df9acc12c",
+          "change": "Corrected the musical-duo draft to music per the preserved owner note.",
+          "independentlyQaCleared": false
         }
       ]
     },
@@ -2478,6 +2687,15 @@
       ],
       "relatedFiles": [
         "source/questions/krillion-io-2026-12-24-01.json"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "MEDIUM",
+          "afterSha256": "dbde83c17dc593882951514cb9e8fab4955dda46f05d2baf6cc62d99eecc9f33",
+          "change": "Corrected the confectionery draft to food. Its subset overlap with chewy candy remains flagged.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -2501,7 +2719,17 @@
           "action": "Pin an official list date and use recognized aliases tied to a site ID.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "0146c3ee058d26e30bd35ecd12d56a21e00954c44f77ed6cf089548b7cd97f75",
+          "canonicalOutcomes": {},
+          "aliasOutcomes": {},
+          "expectedUnique": 1273,
+          "representedUnique": 0,
+          "factStatus": "unansweredDraft"
+        }
+      }
     },
     {
       "stage": "staging",
@@ -2703,6 +2931,15 @@
       ],
       "sources": [
         "https://llc.uncg.edu/the-2023-uncg-asian-autumn-festival/"
+      ],
+      "repairs": [
+        {
+          "timestamp": "2026-12-28T05:21:33Z",
+          "severity": "HIGH",
+          "afterSha256": "aecb045da0a5eae523ae4b6dc6d59c9953edf5c2698c1b11ba54ce5e1a129f62",
+          "change": "Merged Yuebing into its equivalent Mooncake entry and removed Kettle Corn as a generic Popcorn alias. Festival eligibility and a separate kettle corn entry remain open.",
+          "independentlyQaCleared": false
+        }
       ]
     },
     {
@@ -3139,7 +3376,21 @@
       "sources": [
         "https://www.officialcharts.com/songs/future-sound-of-london-papua-new-guinea/",
         "https://www.officialcharts.com/songs/grid-swamp-thing/"
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "c1541e534c73e8473ac18210ea5efa5b869f6f559a8fa1abf776ae1926880546",
+          "canonicalOutcomes": {
+            "rejected": 11,
+            "supported": 11,
+            "unresolved": 64
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 1460,
+          "representedUnique": 11,
+          "factStatus": "partial"
+        }
+      }
     },
     {
       "stage": "dev",
@@ -4969,7 +5220,19 @@
           "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "d916e78333ea6cf69c3e987048f8dcb8bf274605ac7813f6ea5a239c8ee6fb3a",
+          "canonicalOutcomes": {
+            "unresolved": 46
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": null,
+          "representedUnique": null,
+          "factStatus": "scopeBlocked"
+        }
+      }
     },
     {
       "stage": "dev",
@@ -5059,7 +5322,21 @@
       "sources": [
         "https://api.nobelprize.org/2.1/laureates?limit=2000",
         "https://www.nobelprize.org/prizes/peace/1979/teresa/facts/"
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "b0b05ec32a445c44b926c924d271bf4054a652c85cf9c94f1271d241a2085e1d",
+          "canonicalOutcomes": {
+            "supported": 1016,
+            "unresolved": 190,
+            "rejected": 7
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 1028,
+          "representedUnique": 1014,
+          "factStatus": "partial"
+        }
+      }
     },
     {
       "stage": "dev",
@@ -7102,7 +7379,19 @@
           "action": "Record the provenance for the existing ranking or review all tiers using actual evidence.",
           "samples": []
         }
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "8b0aeac4be285b18da5a054cf8ec4b3a407b17cc4744c30f94909185e2ac1b3c",
+          "canonicalOutcomes": {
+            "supported": 25
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 25,
+          "representedUnique": 25,
+          "factStatus": "completeStoredAndExpectedFacts"
+        }
+      }
     },
     {
       "stage": "prod",
@@ -7149,7 +7438,19 @@
       ],
       "sources": [
         "https://awardsdatabase.oscars.org/?lang=en"
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "9ad24226060b063bf181fb17111fff0d8a3b5d2400a3e4effb07f3aa193062c9",
+          "canonicalOutcomes": {
+            "supported": 50
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 98,
+          "representedUnique": 50,
+          "factStatus": "allStoredRecordsSupportedButCohortIncomplete"
+        }
+      }
     },
     {
       "stage": "prod",
@@ -8353,7 +8654,21 @@
       "sources": [
         "https://www.britannica.com/place/Northern-Ireland",
         "https://www.un.org/en/about-us/member-states"
-      ]
+      ],
+      "coverage": {
+        "pinnedFactualFollowup": {
+          "contentSha256": "3f098ed5663f499bb7c7408e8436ed21c31ac5dc6cf6b3ce4e0ef8cb871a2365",
+          "canonicalOutcomes": {
+            "supported": 59,
+            "unresolved": 4,
+            "rejected": 5
+          },
+          "aliasOutcomes": {},
+          "expectedUnique": 66,
+          "representedUnique": 59,
+          "factStatus": "partial"
+        }
+      }
     },
     {
       "stage": "prod",
@@ -21844,6 +22159,849 @@
         "aliasesSupported": 0,
         "aliasesUnverified": 0
       }
+    }
+  ],
+  "factualFollowups": [
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "originalAuditCommit": "d061587406bc8897c36059cb9784e909274dcc47",
+      "evidenceSha256": "99074bb54dc0f7aea6c8522d847ac95f6f3d8dc59fff92a3b9b69c6f70fe89e5",
+      "coverageRelationship": "A later comparison of the same stored records. Original baseline counts remain historical and these results do not increase them.",
+      "summary": {
+        "adjudicatedPopulatedQuestions": 9,
+        "uniqueQuestionPaths": 15,
+        "updatedStageCounts": {
+          "checking": {
+            "supported": 244,
+            "unresolved": 11,
+            "populatedQuestions": 4,
+            "canonicalRecords": 263,
+            "storedAliases": 0,
+            "rejected": 8
+          },
+          "dev": {
+            "supported": 1027,
+            "unresolved": 254,
+            "rejected": 18,
+            "populatedQuestions": 2,
+            "canonicalRecords": 1299,
+            "storedAliases": 0
+          },
+          "prod": {
+            "supported": 134,
+            "populatedQuestions": 3,
+            "canonicalRecords": 143,
+            "storedAliases": 0,
+            "unresolved": 4,
+            "rejected": 5
+          }
+        },
+        "fullyQaClearedQuestions": 0,
+        "duplicateSensitivityCountedOnce": "Mid-2026 Top 100 is a separate reference run for the same Checking question. Only the WUP mid-2025 reference enters the aggregate.",
+        "pendingGeographicPopulatedQuestions": [
+          "coastal",
+          "medCarib"
+        ],
+        "draftQuestions": [
+          "unesco",
+          "africa",
+          "europe",
+          "southEquator"
+        ]
+      },
+      "cohorts": [
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "stage": "checking",
+          "contentSha256": "7688285cea0e4ce33b257272b56113c72b2cdb5615344a02e61d26704e10ffcf",
+          "scope": "UN DESA WUP 2025 revision F18, DEGURBA urban centres, mid-2025. 2025 estimate is the latest completed reference-year estimate in this release.",
+          "answerCount": 100,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 98,
+            "unresolved": 2
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored general. The prompt subject is geography.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "cities",
+          "sources": [
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F18-DEGURBA-100_Largest_Cities.xlsx"
+          ],
+          "issueSummary": [
+            "Prompt gives no ranking year and uses generic import scope. Treat the chosen year as an explicit reference test.",
+            "Population determines eligibility, not player familiarity. Stored popularity is a separate signal."
+          ],
+          "expectedUnique": 100,
+          "representedUnique": 98,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open."
+        },
+        {
+          "path": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+          "prompt": "Name a Nobel Prize laureate.",
+          "stage": "dev",
+          "contentSha256": "b0b05ec32a445c44b926c924d271bf4054a652c85cf9c94f1271d241a2085e1d",
+          "scope": "Complete Nobel Foundation API laureate IDs through award year 2026. Includes organizations and the Economic Sciences prize as catalogued.",
+          "answerCount": 1213,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 1016,
+            "unresolved": 190,
+            "rejected": 7
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored history. Cross-disciplinary people and organizations, acceptable under a broad historical-figures category.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "nobel",
+          "sources": [
+            "https://api.nobelprize.org/2.1/laureates?limit=2000"
+          ],
+          "issueSummary": [
+            "Use stable laureate IDs to distinguish verified identity from matching spelling. Exclude an award venue, subject, discovery, prize, work or related person unless the roster identifies that entry as a laureate.",
+            "Keep nonmatches open unless their specific saved source identifies an unrelated entity."
+          ],
+          "expectedUnique": 1028,
+          "representedUnique": 1014,
+          "repeatedSourceIdentityGroups": 2,
+          "rankFinding": "No recorded popularity values or rankingSource. Review top-tier identity and household evidence by Nobel ID before accepting the ordering."
+        },
+        {
+          "path": "source/questions/v11-vetted-149-chemical-element-whose-name-ends-in-n-r-or-e.json",
+          "prompt": "Name a chemical element whose name ends in N, R, or E",
+          "stage": "prod",
+          "contentSha256": "8b0aeac4be285b18da5a054cf8ec4b3a407b17cc4744c30f94909185e2ac1b3c",
+          "scope": "118 currently named elements. English names ending in N, R, or E, IUPAC table (2022-05-04) and NIH PubChem machine-readable names.",
+          "answerCount": 25,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 25
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Science aligns.",
+          "factStatus": "completeStoredAndExpectedFacts",
+          "fullyQaCleared": false,
+          "referenceName": "elements",
+          "sources": [
+            "https://iupac.org/wp-content/uploads/2022/07/IUPAC_Periodic_Table-04May22_CRA.pdf",
+            "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV"
+          ],
+          "issueSummary": [
+            "IUPAC and PubChem spelling variants such as aluminium/aluminum and caesium/cesium do not change this letter cohort. The complete names were checked."
+          ],
+          "expectedUnique": 25,
+          "representedUnique": 25,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "All 25 labels were compared on the same English Wikipedia article view dates. Some lower-tier labels exceed a stored plankton label in this independent proxy. The tier ordering needs a household-familiarity review."
+        },
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+          "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
+          "stage": "checking",
+          "contentSha256": "ef6318c404876fab852d4a6f79601c06812ad06ec065744d501a7fa43527618f",
+          "scope": "Official 193 UN Member States English display roster as observed 2026-12-28. Display names normalized through accent/case folding and non-letter removal. The name starts and ends with A, E, I, O or U.",
+          "answerCount": 19,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 19
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored geography aligns to scope.",
+          "factStatus": "allStoredRecordsSupportedButCohortIncomplete",
+          "fullyQaCleared": false,
+          "referenceName": "vowel",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The prompt lacks an explicit roster and alternate-name policy. All rejections based on roster boundaries apply to this declared test population.",
+            "For an expected name that differs from a displayed short form, keep both the country identity and the precise string predicate."
+          ],
+          "expectedUnique": 20,
+          "representedUnique": 19,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open."
+        },
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+          "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
+          "stage": "checking",
+          "contentSha256": "52d94abbd827eb9ee8414937658c1d591e6bd025a08504a4cf30caf3d01a2a6a",
+          "scope": "Official 193 UN Member States English display roster as observed 2026-12-28. Display names normalized through accent/case folding and non-letter removal. The name contains at least two distinct letters from SNOW.",
+          "answerCount": 87,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 78,
+            "rejected": 6,
+            "unresolved": 3
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored geography aligns to scope.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "snow",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The prompt lacks an explicit roster and alternate-name policy. All rejections based on roster boundaries apply to this declared test population.",
+            "For an expected name that differs from a displayed short form, keep both the country identity and the precise string predicate."
+          ],
+          "expectedUnique": 87,
+          "representedUnique": 78,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open."
+        },
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-27-07.json",
+          "prompt": "Name a country with no repeated letters in its name",
+          "stage": "checking",
+          "contentSha256": "a91a54aee47d8b99fd1e5cdba6a9f77b135f1afbe816ea7944612a2dbce2be50",
+          "scope": "Official 193 UN Member States English display roster as observed 2026-12-28. Display names normalized through accent/case folding and non-letter removal. The name contains no repeated letter.",
+          "answerCount": 57,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 49,
+            "unresolved": 6,
+            "rejected": 2
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored geography aligns to scope.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "unique",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The prompt lacks an explicit roster and alternate-name policy. All rejections based on roster boundaries apply to this declared test population.",
+            "For an expected name that differs from a displayed short form, keep both the country identity and the precise string predicate."
+          ],
+          "expectedUnique": 49,
+          "representedUnique": 49,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open."
+        },
+        {
+          "path": "source/questions/v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y.json",
+          "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+          "stage": "prod",
+          "contentSha256": "3f098ed5663f499bb7c7408e8436ed21c31ac5dc6cf6b3ce4e0ef8cb871a2365",
+          "scope": "Official 193 UN Member States English display roster as observed 2026-12-28. Display names normalized through accent/case folding and non-letter removal. The name starts and ends with an English consonant, including Y.",
+          "answerCount": 68,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 59,
+            "unresolved": 4,
+            "rejected": 5
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored geography aligns to scope.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "consonant",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The prompt lacks an explicit roster and alternate-name policy. All rejections based on roster boundaries apply to this declared test population.",
+            "For an expected name that differs from a displayed short form, keep both the country identity and the precise string predicate."
+          ],
+          "expectedUnique": 66,
+          "representedUnique": 59,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open."
+        },
+        {
+          "path": "staging/hourly-vetting/remake-african-country.json",
+          "prompt": "Name an African country.",
+          "stage": "staging",
+          "contentSha256": "a930b25c6aab6ca5d23ae46864bdf9dd589dcda5b1318f54d253e1f260c0437b",
+          "scope": "Empty draft. UN members classified into the Africa region by UN M49.",
+          "answerCount": 0,
+          "aliasCount": 0,
+          "canonicalOutcomes": {},
+          "aliasOutcomes": {},
+          "packFinding": "Geography aligns to the tested roster policy.",
+          "factStatus": "unansweredDraft",
+          "fullyQaCleared": false,
+          "referenceName": "africa",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "Draft. No canonical answer or alias was submitted. Total is a catalog target and confers no QA clearance."
+          ],
+          "expectedUnique": 54,
+          "representedUnique": 0,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check."
+        },
+        {
+          "path": "staging/hourly-vetting/v11-vetted-003-european-country.json",
+          "prompt": "Name a European country.",
+          "stage": "staging",
+          "contentSha256": "25b0c1613b3c6ddbd9e3d842dae0645e237432821dd73a169a6af9e1c6dfde5d",
+          "scope": "Empty draft. UN members classified into the Europe region by UN M49.",
+          "answerCount": 0,
+          "aliasCount": 0,
+          "canonicalOutcomes": {},
+          "aliasOutcomes": {},
+          "packFinding": "Geography aligns to the tested roster policy.",
+          "factStatus": "unansweredDraft",
+          "fullyQaCleared": false,
+          "referenceName": "europe",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "Draft. No canonical answer or alias was submitted. Total is a catalog target and confers no QA clearance."
+          ],
+          "expectedUnique": 43,
+          "representedUnique": 0,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check."
+        },
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "stage": "checking",
+          "contentSha256": "7688285cea0e4ce33b257272b56113c72b2cdb5615344a02e61d26704e10ffcf",
+          "scope": "UN DESA WUP 2025 revision F21, annual mid-2026 DEGURBA urban-centre population projection. Reconstructed top 100 by numeric sorting. The same method reproduced F18’s mid-2025 top-100 City_Code set exactly.",
+          "answerCount": 100,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 97,
+            "unresolved": 2,
+            "rejected": 1
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored general. Geography is the subject.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "cities2026",
+          "sources": [
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F18-DEGURBA-100_Largest_Cities.xlsx",
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
+          ],
+          "issueSummary": [
+            "This is a separate projected-year sensitivity test. The stored prompt specifies neither the ranking year nor a policy on broader or constituent labels.",
+            "Rank changes can alter the accepted set between 2025 and 2026. The source ranks population, not fame."
+          ],
+          "expectedUnique": 100,
+          "representedUnique": 97,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open."
+        },
+        {
+          "path": "source/dev/questions/911-expand-11.json",
+          "prompt": "Name a song that reached number one on the UK Singles Chart.",
+          "stage": "dev",
+          "contentSha256": "c1541e534c73e8473ac18210ea5efa5b869f6f559a8fa1abf776ae1926880546",
+          "scope": "Official UK Singles Chart number-one releases from 14 November 1952 through 28 December 2026. Deduplicate re-entries by the recorded normalized release title and credited artist. Bank asks for a song, so verified title eligibility and a performer-specific mismatch are recorded separately.",
+          "answerCount": 86,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "rejected": 11,
+            "supported": 11,
+            "unresolved": 64
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Stored daily is an invalid authoring pack. Subject belongs to music.",
+          "factStatus": "partial",
+          "fullyQaCleared": false,
+          "referenceName": "charts",
+          "sources": [
+            "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/"
+          ],
+          "issueSummary": [
+            "A label absent from the chart catalog is an explicit structural nonmatch against authority, not proof that a particular recording was never a number one.",
+            "Double A-side title components use the same chart release ID. Songs and release identities are not assumed interchangeable."
+          ],
+          "expectedUnique": 1460,
+          "representedUnique": 11,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No bank popularity measurement. Official Chart peak verifies UK eligibility, not international household familiarity. Both stored plankton entries are directly contradicted recordings."
+        },
+        {
+          "path": "source/questions/v11-vetted-151-movie-that-won-an-oscar.json",
+          "prompt": "Name a movie that won an Oscar.",
+          "stage": "prod",
+          "contentSha256": "9ad24226060b063bf181fb17111fff0d8a3b5d2400a3e4effb07f3aa193062c9",
+          "scope": "Academy Best Picture and predecessor-category winning films, ceremonies 1–98 ending March 15, 2026. This is a complete Best Picture reference cohort and a lower bound on the broad any-Oscar prompt.",
+          "answerCount": 50,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "supported": 50
+          },
+          "aliasOutcomes": {},
+          "packFinding": "Cinema aligns.",
+          "factStatus": "allStoredRecordsSupportedButCohortIncomplete",
+          "fullyQaCleared": false,
+          "referenceName": "oscars",
+          "sources": [
+            "https://awardsdatabase.oscars.org/search/getresults?query=%7B%22Sort%22%3A%223-Award+Category-Chron%22%2C%22AwardCategory%22%3A%5B%2219%22%5D%2C%22AwardShowNumberFrom%22%3A1%2C%22AwardShowNumberTo%22%3A94%2C%22Search%22%3A30%2C%22IsWinnersOnly%22%3Atrue%7D"
+          ],
+          "issueSummary": [
+            "The bank prompt admits movies winning any Oscar. A partial Best Picture answer set is incomplete even under this narrower comparison.",
+            "The complete awards database includes non-Best Picture winning films. Technical awards lacking an individual film credit would need a separate policy."
+          ],
+          "expectedUnique": 98,
+          "representedUnique": 50,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check."
+        },
+        {
+          "path": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
+          "prompt": "Name a UNESCO World Heritage Site.",
+          "stage": "staging",
+          "contentSha256": "0146c3ee058d26e30bd35ecd12d56a21e00954c44f77ed6cf089548b7cd97f75",
+          "scope": "UNESCO World Heritage List XML snapshot observed 2026-12-28. Active listed properties with inscription year through 2026. Each transnational property counts once by UNESCO id_number.",
+          "answerCount": 0,
+          "aliasCount": 0,
+          "canonicalOutcomes": {},
+          "aliasOutcomes": {},
+          "packFinding": "Geography aligns.",
+          "factStatus": "unansweredDraft",
+          "fullyQaCleared": false,
+          "referenceName": "unesco",
+          "sources": [
+            "https://whc.unesco.org/en/list/xml/"
+          ],
+          "issueSummary": [
+            "All catalog IDs are currently missing from the zero-answer draft. This is a reference cohort, not factual verification of any stored answer.",
+            "Catalog identity establishes formal site names and inscription. It does not establish aliases or global familiarity."
+          ],
+          "expectedUnique": 1273,
+          "representedUnique": 0,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check."
+        },
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "stage": "checking",
+          "contentSha256": "0be93e516b335785a4e1dc62997c6bb0ed4a78f2d01a80f1c4445015e44a0312",
+          "scope": "Roster membership alone does not establish the geographic predicate.",
+          "answerCount": 105,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "unresolved": 105
+          },
+          "aliasOutcomes": {},
+          "packFinding": "The prompt concerns geography.",
+          "factStatus": "scopeBlocked",
+          "fullyQaCleared": false,
+          "referenceName": "coastal",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The bank has no jurisdiction convention for partial or multi-island nations, mainland/overseas coasts, and inland seas. Require a declared country and coastline geometry with dates before treating any roster join as factual verification of coastline."
+          ],
+          "expectedUnique": null,
+          "representedUnique": null,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "Stored popularity ordering was checked. Metric provenance and household recognizability remain open.",
+          "stageBlocker": "The bank has no jurisdiction convention for partial or multi-island nations, mainland/overseas coasts, and inland seas. Require a declared country and coastline geometry with dates before treating any roster join as factual verification of coastline."
+        },
+        {
+          "path": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+          "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+          "stage": "dev",
+          "contentSha256": "d916e78333ea6cf69c3e987048f8dcb8bf274605ac7813f6ea5a239c8ee6fb3a",
+          "scope": "Roster membership alone does not establish the geographic predicate.",
+          "answerCount": 46,
+          "aliasCount": 0,
+          "canonicalOutcomes": {
+            "unresolved": 46
+          },
+          "aliasOutcomes": {},
+          "packFinding": "The prompt concerns geography.",
+          "factStatus": "scopeBlocked",
+          "fullyQaCleared": false,
+          "referenceName": "medCarib",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The stored file gives no sea-boundary edition or rule for connecting seas, islands and dependencies. A roster join cannot prove the two-sea eligibility predicate."
+          ],
+          "expectedUnique": null,
+          "representedUnique": null,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check.",
+          "stageBlocker": "The stored file gives no sea-boundary edition or rule for connecting seas, islands and dependencies. A roster join cannot prove the two-sea eligibility predicate."
+        },
+        {
+          "path": "staging/hourly-vetting/krillion-io-2026-12-12-04.json",
+          "prompt": "Name a country entirely south of the equator",
+          "stage": "staging",
+          "contentSha256": "da8c0895eb18dedd0b8ccdde4f773efcdca2f7f654659ea5f1f901e4c4d53a75",
+          "scope": "Roster membership alone does not establish the geographic predicate.",
+          "answerCount": 0,
+          "aliasCount": 0,
+          "canonicalOutcomes": {},
+          "aliasOutcomes": {},
+          "packFinding": "The prompt concerns geography.",
+          "factStatus": "unansweredDraft",
+          "fullyQaCleared": false,
+          "referenceName": "southEquator",
+          "sources": [
+            "https://unstats.un.org/unsd/methodology/m49/overview/",
+            "https://www.un.org/en/about-us/member-states"
+          ],
+          "issueSummary": [
+            "The draft has zero answers. A named territory policy and geospatial boundary edition are needed to build its full cohort."
+          ],
+          "expectedUnique": null,
+          "representedUnique": null,
+          "repeatedSourceIdentityGroups": 0,
+          "rankFinding": "No persisted answer popularity metric was available for a full tier order check.",
+          "stageBlocker": "The draft has zero answers. A named territory policy and geospatial boundary edition are needed to build its full cohort."
+        }
+      ]
+    }
+  ],
+  "publishedScopedRepairCheckpoints": [
+    {
+      "timestamp": "2026-12-28T05:21:33Z",
+      "base": "6ba0f244b2788b4206431a9558319d1450e7159b",
+      "repairs": [
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-music-genre.json",
+          "prompt": "Name a music genre",
+          "pack": "music",
+          "before": 236,
+          "after": 236,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Removed Afrobeat as an alias for the distinct Afrobeats genre. Full membership, rank provenance and a distinct Afrobeat entry remain open.",
+          "sources": [
+            "https://www.grammy.com/news/special-merit-awards-2026/"
+          ],
+          "beforeSha256": "96f31c141af48b1dc92916d66a55edbaf5b09e8a90a1b4f287a067aa3d6b0067",
+          "reviewedBytesSha256": "80faf3c78516276905e678e0686cc625a8f76a927be7409f00e458e029a03e91",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/user-sub-festival-food.json",
+          "prompt": "Name a food that is usually eaten during a festival",
+          "pack": "food",
+          "before": 242,
+          "after": 241,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Merged Yuebing into its equivalent Mooncake entry and removed Kettle Corn as a generic Popcorn alias. Festival eligibility and a separate kettle corn entry remain open.",
+          "sources": [
+            "https://llc.uncg.edu/the-2023-uncg-asian-autumn-festival/",
+            "https://researchguides.case.edu/c.php?g=379819&p=2572090",
+            "https://csa.mgcafe.uky.edu/resources/popcorn"
+          ],
+          "beforeSha256": "aceae963fe628fbeba2e632400d89e9c89562e646c4f63477d4c94570efbf5cf",
+          "reviewedBytesSha256": "aecb045da0a5eae523ae4b6dc6d59c9953edf5c2698c1b11ba54ce5e1a129f62",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "pack": "geography",
+          "before": 100,
+          "after": 100,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Corrected geography pack and theme. The table, year, urban-centre definition and full pool remain under review.",
+          "sources": [
+            "https://population.un.org/wup/downloads/?tab=Cities"
+          ],
+          "beforeSha256": "7688285cea0e4ce33b257272b56113c72b2cdb5615344a02e61d26704e10ffcf",
+          "reviewedBytesSha256": "363f14aad73fd187119cdb648659fe9783032a12d2066ef039885a9234c4a38c",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "general"
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-27-02.json",
+          "prompt": "Name a sign or symptom of pregnancy",
+          "pack": "science",
+          "before": 715,
+          "after": 715,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Corrected science pack and theme. Clinical membership and multiple ambiguous answers remain under review.",
+          "sources": [
+            "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+          ],
+          "beforeSha256": "c65e613518841b96c792c590387293349b73ca08e90995412eb70e543983178a",
+          "reviewedBytesSha256": "c470fc28e477d5de65a53e87642006ab86d2b502addf00e05e152b9e539b7f82",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "general"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json",
+          "prompt": "Name an igneous or sedimentary rock.",
+          "pack": "science",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Corrected the geology draft to science. Overlap with the protected rock question remains open.",
+          "sources": [
+            "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+          ],
+          "beforeSha256": "2dc823ffa784dff97468673505b6f2ec6f1dffeda20782c3e389d4895d4ffde2",
+          "reviewedBytesSha256": "a0a92ef57ce064b65765e2e45899da1496c3859480ee8f604cab275b9223c1a3",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "music"
+        },
+        {
+          "file": "staging/hourly-vetting/remake-musical-duo.json",
+          "prompt": "Name a musical duo.",
+          "pack": "music",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Corrected the musical-duo draft to music per the preserved owner note.",
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/duo?topic=groups-of-musicians"
+          ],
+          "beforeSha256": "0eff4b742e67f52878e1d4253d11e82a0b57d365a54dc41b85f4fd94a489643b",
+          "reviewedBytesSha256": "e8d2a4a8d581534558f90828e7561a6de4d0f15e3e46f38e2cf20a3df9acc12c",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "words"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+          "prompt": "Name a type of non-prescription drug",
+          "pack": "science",
+          "before": 100,
+          "after": 100,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Removed two ambiguous brand aliases, Unisom and Benadryl. Jurisdiction, formulations and other aliases remain under review.",
+          "sources": [
+            "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e",
+            "https://www.nhs.uk/medicines/acrivastine/about-acrivastine/"
+          ],
+          "beforeSha256": "88bd4adb5735df1f4f5142150a1768a68dc88fda57684cb493818e64f250f521",
+          "reviewedBytesSha256": "9821dc61da76fb769b8a08640fc28600edda0469e1bf30d17d96a6bda6a1e417",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "pack": "words",
+          "before": 988,
+          "after": 982,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Removed six labels beginning with a consonantal click or Hawaiian okina and corrected the stored answer count. Full language coverage and punctuation conventions remain open.",
+          "sources": [
+            "https://www.internationalphoneticassociation.org/IPAcharts/IPA_chart_orig/pdfs/IPA_unitipa_2020_full.pdf",
+            "https://westoahu.hawaii.edu/brand/identity/olelo-hawaii/"
+          ],
+          "beforeSha256": "c616379c7d67eab934543f6c05b696db5324b7e5b50455016b4b4718434c280d",
+          "reviewedBytesSha256": "f19ebd71f41bb7fdba0c84b1ec54122fd1b1ae64b383f84691122f42e0dc2eb3",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/remake-car-model.json",
+          "prompt": "Name a car model.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "HIGH",
+          "change": "Corrected the automotive model draft to brands. The equivalent protected Prod prompt remains flagged.",
+          "sources": [
+            "https://www.toyota.com/all-vehicles/"
+          ],
+          "beforeSha256": "f6292d564d5b2cee2aed2851bb6dcdfeec04ac1967413f5d6a17bbe9868e1020",
+          "reviewedBytesSha256": "c73fd15981eccac83e1573cbcba6f0b96bf78bf3e287f2e82b58404054b00ec7",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "food-brands"
+        },
+        {
+          "file": "staging/hourly-vetting/remake-mobile-phone-model.json",
+          "prompt": "Name a mobile phone model.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Corrected the mobile phone model draft to brands.",
+          "sources": [
+            "https://support.apple.com/en-us/108044"
+          ],
+          "beforeSha256": "b9a12b51df3dd482c55f96495113d7b553ad721722f0250b108ad2670b07e9a2",
+          "reviewedBytesSha256": "aa545e2e806a9bc0a14c408023fb9c6b1e320e3a2ad08f1ef0e988f9b4a2e133",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "food-brands"
+        },
+        {
+          "file": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "pack": "gaming",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Corrected the standard-deck game draft to gaming. Its subset overlap remains flagged.",
+          "sources": [
+            "https://www.pagat.com/alpha/"
+          ],
+          "beforeSha256": "69fbf58f71ff06830c0e49b445bd0f9fb1f7856795807c44944d6d33d3196bb8",
+          "reviewedBytesSha256": "04367687fa218af74f56ffbfb497ec550de70afcd2640bdbff15b61c5bf86bd5",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "general"
+        },
+        {
+          "file": "staging/hourly-vetting/remake-type-of-candy.json",
+          "prompt": "Name a type of candy.",
+          "pack": "food",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Corrected the confectionery draft to food. Its subset overlap with chewy candy remains flagged.",
+          "sources": [],
+          "beforeSha256": "35e43701a16e267a9c9424412ca7caae9fb3b4a578f9342f7414b29e696d5714",
+          "reviewedBytesSha256": "dbde83c17dc593882951514cb9e8fab4955dda46f05d2baf6cc62d99eecc9f33",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "food-brands"
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-16-04.json",
+          "prompt": "Name an illness you can catch from another person",
+          "pack": "science",
+          "before": 206,
+          "after": 206,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Corrected the person-to-person illness pack and theme to science. Transmission-route membership remains open.",
+          "sources": [
+            "https://www.cdc.gov/shigella/causes/"
+          ],
+          "beforeSha256": "a8c64ca59180bc99acaebb0c3aeccda7e352707ea37aedc05b992914e6132472",
+          "reviewedBytesSha256": "e30ff07c9cc093798ac736ed6036195f8da1b8d855d172d8e5824fe531a0c645",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "general"
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-23-07.json",
+          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+          "pack": "science",
+          "before": 1878,
+          "after": 1878,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Corrected the animal ability pack and theme to science. Moved one familiar spider behavior out of a four-way tie in the ultra-slim tier and brought that tier to its cap. Membership still requires review.",
+          "sources": [
+            "https://australian.museum/learn/animals/spiders/prey-capture-and-feeding/"
+          ],
+          "beforeSha256": "348e6298406143c20d0481f1b10be68f6a3e7e9093bbea62e625cf5e767d0135",
+          "reviewedBytesSha256": "9a8d427666df5060fea2cd5dd2a3783b9ce99c00892af3c6b8f803fad949df91",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "general"
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "pack": "geography",
+          "before": 105,
+          "after": 105,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Added five documented country-name aliases. Geographic eligibility and the territory convention remain under review.",
+          "sources": [
+            "https://www.un.org/en/about-us/member-states",
+            "https://ask.un.org/faq/14345"
+          ],
+          "beforeSha256": "0be93e516b335785a4e1dc62997c6bb0ed4a78f2d01a80f1c4445015e44a0312",
+          "reviewedBytesSha256": "d24bac45f2d9e7f89f6359d965d74eeead5c3de05b0086135e4f3d5349c45c92",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+          "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
+          "pack": "geography",
+          "before": 19,
+          "after": 19,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Added USA, which meets the vowel predicate, as a documented abbreviation of United States of America. The complete roster and familiarity distribution remain under review.",
+          "sources": [
+            "https://www.usa.gov/"
+          ],
+          "beforeSha256": "ef6318c404876fab852d4a6f79601c06812ad06ec065744d501a7fa43527618f",
+          "reviewedBytesSha256": "51075bf174c2819276807a646919be612ab0de69ed8e202c28428bcadcf90b79",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-20-03.json",
+          "prompt": "Name a sport played with a ball smaller than a soccer ball",
+          "pack": "sports",
+          "before": 593,
+          "after": 593,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Added the documented Ping-pong name to Table tennis. Other sports and gear sizes remain under review.",
+          "sources": [
+            "https://www.usatt.org/what-is-table-tennis",
+            "https://www.ittf.com/2021/07/22/table-tennis-101/"
+          ],
+          "beforeSha256": "756fcdc8179c679b3d055eeaf82c9776b10e6f2ca2cf69947b45a2b0a9345f6d",
+          "reviewedBytesSha256": "51022188f48ce14ca95f8b462723726265130e3e37ceb9e3560823fae5bd93f8",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false
+        },
+        {
+          "file": "staging/hourly-vetting/remake-camera-model.json",
+          "prompt": "Name a camera model.",
+          "pack": "brands",
+          "before": 0,
+          "after": 0,
+          "status": "scoped baseline repair verified",
+          "severity": "MEDIUM",
+          "change": "Corrected the camera model draft to brands. Its overlap with a Dev question remains flagged.",
+          "sources": [
+            "https://www.usa.canon.com/digital-cameras/eos-r-system"
+          ],
+          "beforeSha256": "0682c2a752df13064dc2d2ad1321d401b3f3448a44d95e12f2cfbf8c231bab59",
+          "reviewedBytesSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
+          "writer": "krillionaire-14",
+          "independentlyQaCleared": false,
+          "previousPack": "general"
+        }
+      ],
+      "fullyQaCleared": 0
     }
   ]
 }

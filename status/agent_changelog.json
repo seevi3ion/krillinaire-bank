@@ -1,5 +1,339 @@
 [
   {
+    "timestamp": "2026-12-28T05:21:33Z",
+    "processed": 18,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-music-genre.json",
+        "prompt": "Name a music genre",
+        "pack": "music",
+        "before": 236,
+        "after": 236,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Removed Afrobeat as an alias for the distinct Afrobeats genre. Full membership, rank provenance and a distinct Afrobeat entry remain open.",
+        "sources": [
+          "https://www.grammy.com/news/special-merit-awards-2026/"
+        ],
+        "beforeSha256": "96f31c141af48b1dc92916d66a55edbaf5b09e8a90a1b4f287a067aa3d6b0067",
+        "reviewedBytesSha256": "80faf3c78516276905e678e0686cc625a8f76a927be7409f00e458e029a03e91",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-festival-food.json",
+        "prompt": "Name a food that is usually eaten during a festival",
+        "pack": "food",
+        "before": 242,
+        "after": 241,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Merged Yuebing into its equivalent Mooncake entry and removed Kettle Corn as a generic Popcorn alias. Festival eligibility and a separate kettle corn entry remain open.",
+        "sources": [
+          "https://llc.uncg.edu/the-2023-uncg-asian-autumn-festival/",
+          "https://researchguides.case.edu/c.php?g=379819&p=2572090",
+          "https://csa.mgcafe.uky.edu/resources/popcorn"
+        ],
+        "beforeSha256": "aceae963fe628fbeba2e632400d89e9c89562e646c4f63477d4c94570efbf5cf",
+        "reviewedBytesSha256": "aecb045da0a5eae523ae4b6dc6d59c9953edf5c2698c1b11ba54ce5e1a129f62",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+        "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+        "pack": "geography",
+        "before": 100,
+        "after": 100,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Corrected geography pack and theme. The table, year, urban-centre definition and full pool remain under review.",
+        "sources": [
+          "https://population.un.org/wup/downloads/?tab=Cities"
+        ],
+        "beforeSha256": "7688285cea0e4ce33b257272b56113c72b2cdb5615344a02e61d26704e10ffcf",
+        "reviewedBytesSha256": "363f14aad73fd187119cdb648659fe9783032a12d2066ef039885a9234c4a38c",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "general"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-02.json",
+        "prompt": "Name a sign or symptom of pregnancy",
+        "pack": "science",
+        "before": 715,
+        "after": 715,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Corrected science pack and theme. Clinical membership and multiple ambiguous answers remain under review.",
+        "sources": [
+          "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-that-might-mean-youre-pregnant/"
+        ],
+        "beforeSha256": "c65e613518841b96c792c590387293349b73ca08e90995412eb70e543983178a",
+        "reviewedBytesSha256": "c470fc28e477d5de65a53e87642006ab86d2b502addf00e05e152b9e539b7f82",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "general"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json",
+        "prompt": "Name an igneous or sedimentary rock.",
+        "pack": "science",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Corrected the geology draft to science. Overlap with the protected rock question remains open.",
+        "sources": [
+          "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+        ],
+        "beforeSha256": "2dc823ffa784dff97468673505b6f2ec6f1dffeda20782c3e389d4895d4ffde2",
+        "reviewedBytesSha256": "a0a92ef57ce064b65765e2e45899da1496c3859480ee8f604cab275b9223c1a3",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "music"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-musical-duo.json",
+        "prompt": "Name a musical duo.",
+        "pack": "music",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Corrected the musical-duo draft to music per the preserved owner note.",
+        "sources": [
+          "https://dictionary.cambridge.org/dictionary/english/duo?topic=groups-of-musicians"
+        ],
+        "beforeSha256": "0eff4b742e67f52878e1d4253d11e82a0b57d365a54dc41b85f4fd94a489643b",
+        "reviewedBytesSha256": "e8d2a4a8d581534558f90828e7561a6de4d0f15e3e46f38e2cf20a3df9acc12c",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "words"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "prompt": "Name a type of non-prescription drug",
+        "pack": "science",
+        "before": 100,
+        "after": 100,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Removed two ambiguous brand aliases, Unisom and Benadryl. Jurisdiction, formulations and other aliases remain under review.",
+        "sources": [
+          "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e",
+          "https://www.nhs.uk/medicines/acrivastine/about-acrivastine/"
+        ],
+        "beforeSha256": "88bd4adb5735df1f4f5142150a1768a68dc88fda57684cb493818e64f250f521",
+        "reviewedBytesSha256": "9821dc61da76fb769b8a08640fc28600edda0469e1bf30d17d96a6bda6a1e417",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+        "prompt": "Name a real-world spoken language that starts with a vowel",
+        "pack": "words",
+        "before": 988,
+        "after": 982,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Removed six labels beginning with a consonantal click or Hawaiian okina and corrected the stored answer count. Full language coverage and punctuation conventions remain open.",
+        "sources": [
+          "https://www.internationalphoneticassociation.org/IPAcharts/IPA_chart_orig/pdfs/IPA_unitipa_2020_full.pdf",
+          "https://westoahu.hawaii.edu/brand/identity/olelo-hawaii/"
+        ],
+        "beforeSha256": "c616379c7d67eab934543f6c05b696db5324b7e5b50455016b4b4718434c280d",
+        "reviewedBytesSha256": "f19ebd71f41bb7fdba0c84b1ec54122fd1b1ae64b383f84691122f42e0dc2eb3",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/remake-car-model.json",
+        "prompt": "Name a car model.",
+        "pack": "brands",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Corrected the automotive model draft to brands. The equivalent protected Prod prompt remains flagged.",
+        "sources": [
+          "https://www.toyota.com/all-vehicles/"
+        ],
+        "beforeSha256": "f6292d564d5b2cee2aed2851bb6dcdfeec04ac1967413f5d6a17bbe9868e1020",
+        "reviewedBytesSha256": "c73fd15981eccac83e1573cbcba6f0b96bf78bf3e287f2e82b58404054b00ec7",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "food-brands"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-mobile-phone-model.json",
+        "prompt": "Name a mobile phone model.",
+        "pack": "brands",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Corrected the mobile phone model draft to brands.",
+        "sources": [
+          "https://support.apple.com/en-us/108044"
+        ],
+        "beforeSha256": "b9a12b51df3dd482c55f96495113d7b553ad721722f0250b108ad2670b07e9a2",
+        "reviewedBytesSha256": "aa545e2e806a9bc0a14c408023fb9c6b1e320e3a2ad08f1ef0e988f9b4a2e133",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "food-brands"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "prompt": "Name a game you can play with a standard deck of cards",
+        "pack": "gaming",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Corrected the standard-deck game draft to gaming. Its subset overlap remains flagged.",
+        "sources": [
+          "https://www.pagat.com/alpha/"
+        ],
+        "beforeSha256": "69fbf58f71ff06830c0e49b445bd0f9fb1f7856795807c44944d6d33d3196bb8",
+        "reviewedBytesSha256": "04367687fa218af74f56ffbfb497ec550de70afcd2640bdbff15b61c5bf86bd5",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "general"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-type-of-candy.json",
+        "prompt": "Name a type of candy.",
+        "pack": "food",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Corrected the confectionery draft to food. Its subset overlap with chewy candy remains flagged.",
+        "sources": [],
+        "beforeSha256": "35e43701a16e267a9c9424412ca7caae9fb3b4a578f9342f7414b29e696d5714",
+        "reviewedBytesSha256": "dbde83c17dc593882951514cb9e8fab4955dda46f05d2baf6cc62d99eecc9f33",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "food-brands"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-04.json",
+        "prompt": "Name an illness you can catch from another person",
+        "pack": "science",
+        "before": 206,
+        "after": 206,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Corrected the person-to-person illness pack and theme to science. Transmission-route membership remains open.",
+        "sources": [
+          "https://www.cdc.gov/shigella/causes/"
+        ],
+        "beforeSha256": "a8c64ca59180bc99acaebb0c3aeccda7e352707ea37aedc05b992914e6132472",
+        "reviewedBytesSha256": "e30ff07c9cc093798ac736ed6036195f8da1b8d855d172d8e5824fe531a0c645",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "general"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-07.json",
+        "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+        "pack": "science",
+        "before": 1878,
+        "after": 1878,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Corrected the animal ability pack and theme to science. Moved one familiar spider behavior out of a four-way tie in the ultra-slim tier and brought that tier to its cap. Membership still requires review.",
+        "sources": [
+          "https://australian.museum/learn/animals/spiders/prey-capture-and-feeding/"
+        ],
+        "beforeSha256": "348e6298406143c20d0481f1b10be68f6a3e7e9093bbea62e625cf5e767d0135",
+        "reviewedBytesSha256": "9a8d427666df5060fea2cd5dd2a3783b9ce99c00892af3c6b8f803fad949df91",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "general"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+        "prompt": "Name a country that has a coastline and isn’t an island nation",
+        "pack": "geography",
+        "before": 105,
+        "after": 105,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Added five documented country-name aliases. Geographic eligibility and the territory convention remain under review.",
+        "sources": [
+          "https://www.un.org/en/about-us/member-states",
+          "https://ask.un.org/faq/14345"
+        ],
+        "beforeSha256": "0be93e516b335785a4e1dc62997c6bb0ed4a78f2d01a80f1c4445015e44a0312",
+        "reviewedBytesSha256": "d24bac45f2d9e7f89f6359d965d74eeead5c3de05b0086135e4f3d5349c45c92",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
+        "pack": "geography",
+        "before": 19,
+        "after": 19,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Added USA, which meets the vowel predicate, as a documented abbreviation of United States of America. The complete roster and familiarity distribution remain under review.",
+        "sources": [
+          "https://www.usa.gov/"
+        ],
+        "beforeSha256": "ef6318c404876fab852d4a6f79601c06812ad06ec065744d501a7fa43527618f",
+        "reviewedBytesSha256": "51075bf174c2819276807a646919be612ab0de69ed8e202c28428bcadcf90b79",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-20-03.json",
+        "prompt": "Name a sport played with a ball smaller than a soccer ball",
+        "pack": "sports",
+        "before": 593,
+        "after": 593,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Added the documented Ping-pong name to Table tennis. Other sports and gear sizes remain under review.",
+        "sources": [
+          "https://www.usatt.org/what-is-table-tennis",
+          "https://www.ittf.com/2021/07/22/table-tennis-101/"
+        ],
+        "beforeSha256": "756fcdc8179c679b3d055eeaf82c9776b10e6f2ca2cf69947b45a2b0a9345f6d",
+        "reviewedBytesSha256": "51022188f48ce14ca95f8b462723726265130e3e37ceb9e3560823fae5bd93f8",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/remake-camera-model.json",
+        "prompt": "Name a camera model.",
+        "pack": "brands",
+        "before": 0,
+        "after": 0,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Corrected the camera model draft to brands. Its overlap with a Dev question remains flagged.",
+        "sources": [
+          "https://www.usa.canon.com/digital-cameras/eos-r-system"
+        ],
+        "beforeSha256": "0682c2a752df13064dc2d2ad1321d401b3f3448a44d95e12f2cfbf8c231bab59",
+        "reviewedBytesSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false,
+        "previousPack": "general"
+      }
+    ],
+    "publicationKind": "baseline scoped repairs",
+    "independentlyVerified": 0,
+    "rawPopulatedChecking": 35,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T05:09:42Z",
     "processed": 3,
     "autoPushedDev": 0,
