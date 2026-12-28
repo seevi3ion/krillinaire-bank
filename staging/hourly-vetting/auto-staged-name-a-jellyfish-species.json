@@ -1,7 +1,1286 @@
 {
   "prompt": "Name a jellyfish species.",
   "pack": "science",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Living cnidarian jellyfish at species rank, including true jellyfish, box jellyfish, stalked jellyfish and hydrozoans documented as jellyfish medusae. Includes marine and freshwater species. Coverage is selective. Use the scientific or a qualified species name for common names shared by multiple species.",
+  "totalDistinct": 200,
+  "answers": [
+    {
+      "text": "Immortal jellyfish",
+      "aliases": [
+        "Turritopsis dohrnii"
+      ],
+      "source": "https://www.amnh.org/explore/news-blogs/immortal-jellyfish",
+      "tier": "plankton"
+    },
+    {
+      "text": "Australian box jellyfish",
+      "aliases": [
+        "Chironex fleckeri"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289593",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cyanea capillata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135301",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aurelia aurita",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135306",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nomura's jellyfish",
+      "aliases": [
+        "Nemopilema nomurai"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Nomura%27s_jellyfish",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mauve stinger",
+      "aliases": [
+        "Pelagia noctiluca"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135305",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lagoon jelly",
+      "aliases": [
+        "Mastigias papua"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220485",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Australian spotted jellyfish",
+      "aliases": [
+        "Phyllorhiza punctata",
+        "White-spotted jellyfish"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135298",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Carukia barnesi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Carukia_barnesi",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Peach blossom jellyfish",
+      "aliases": [
+        "Craspedacusta sowerbii"
+      ],
+      "source": "https://www.nps.gov/articles/000/freshwater-jellyfish.htm",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pacific sea nettle",
+      "aliases": [
+        "Chrysaora fuscescens"
+      ],
+      "source": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/jellies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rhizostoma pulmo",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135299",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mediterranean jellyfish",
+      "aliases": [
+        "Cotylorhiza tuberculata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135297",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Crystal jelly",
+      "aliases": [
+        "Aequorea victoria"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283998",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Atlantic sea nettle",
+      "aliases": [
+        "Chrysaora quinquecirrha"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220476",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Egg-yolk jelly",
+      "aliases": [
+        "Phacellophora camtschatica",
+        "Egg-yolk jellyfish"
+      ],
+      "source": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/egg-yolk-jelly",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flower hat jelly",
+      "aliases": [
+        "Olindias formosus"
+      ],
+      "source": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/jellies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mangrove upside-down jellyfish",
+      "aliases": [
+        "Cassiopea xamachana",
+        "Cassiopea maremetens"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287172",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wyville's crown jelly",
+      "aliases": [
+        "Atolla wyvillei"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Atolla_jellyfish",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pacific moon jelly",
+      "aliases": [
+        "Aurelia labiata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287213",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Purple-striped jelly",
+      "aliases": [
+        "Chrysaora colorata",
+        "Purple-striped jellyfish"
+      ],
+      "source": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/jellies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Northern sea nettle",
+      "aliases": [
+        "Chrysaora melanaster"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287209",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Giant phantom jelly",
+      "aliases": [
+        "Stygiomedusa gigantea"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Stygiomedusa",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cannonball jellyfish",
+      "aliases": [
+        "Stomolophus meleagris"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291140",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cephea cephea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=213582",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blue blubber jellyfish",
+      "aliases": [
+        "Catostylus mosaicus",
+        "Jelly blubber"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220491",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blue jellyfish",
+      "aliases": [
+        "Cyanea lamarckii",
+        "Bluefire jellyfish"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135302",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cyanea annaskala",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287189",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Desmonema gaudichaudi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289804",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Drymonema larsoni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=867502",
+      "tier": "schooler"
+    },
+    {
+      "text": "Black jelly",
+      "aliases": [
+        "Chrysaora achlyos"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287202",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bay nettle",
+      "aliases": [
+        "Chrysaora chesapeakei"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1039867",
+      "tier": "schooler"
+    },
+    {
+      "text": "Compass jellyfish",
+      "aliases": [
+        "Chrysaora hysoscella"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135304",
+      "tier": "schooler"
+    },
+    {
+      "text": "Japanese sea nettle",
+      "aliases": [
+        "Chrysaora pacifica"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291320",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thimble jellyfish",
+      "aliases": [
+        "Linuche unguiculata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=221098",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mushroom cap jellyfish",
+      "aliases": [
+        "Rhopilema verrilli"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158198",
+      "tier": "schooler"
+    },
+    {
+      "text": "Brown-banded moon jelly",
+      "aliases": [
+        "Aurelia limbata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158199",
+      "tier": "schooler"
+    },
+    {
+      "text": "Big red jellyfish",
+      "aliases": [
+        "Tiburonia granrojo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tiburonia",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cross jelly",
+      "aliases": [
+        "Mitrocoma cellularia"
+      ],
+      "source": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/jellies",
+      "tier": "schooler"
+    },
+    {
+      "text": "Clinging jellyfish",
+      "aliases": [
+        "Gonionemus vertens"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117768",
+      "tier": "schooler"
+    },
+    {
+      "text": "Drymonema dalmatinum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135303",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chrysaora plocamia",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287210",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chrysaora lactea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287208",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chrysaora fulgida",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287205",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chrysaora africana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=292504",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sanderia malayensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220478",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sanderia pampinosus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=472846",
+      "tier": "schooler"
+    },
+    {
+      "text": "Periphylla periphylla",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135294",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atorella vanhoeffeni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287152",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla chuni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287146",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla gigantea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287147",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla parva",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135280",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla russelli",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287148",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla tenella",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=423167",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla verrillii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955214",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atolla reynoldsi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1568662",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe punctata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135290",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe werneri",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135292",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe atlantica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135284",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe sorbei",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287162",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe marginata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135288",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe albatrossi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287153",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe globifera",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135286",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe rubra",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135291",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nausithoe racemosa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287161",
+      "tier": "schooler"
+    },
+    {
+      "text": "Linuche draco",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=292495",
+      "tier": "schooler"
+    },
+    {
+      "text": "Netrostoma setouchianum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290472",
+      "tier": "schooler"
+    },
+    {
+      "text": "Netrostoma coerulescens",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290470",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cephea coerulea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289239",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cephea octostyla",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=213583",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhopilema esculentum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287187",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhopilema nomadica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=232032",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhopilema hispidum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220494",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhizostoma octopus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=152203",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhizostoma luteum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287186",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lobonemoides gracilis",
+      "aliases": [
+        "Lobonemoides robustus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290313",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lobonema smithii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290312",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rhopilema asamushi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=292502",
+      "tier": "schooler"
+    },
+    {
+      "text": "Acromitus flagellatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220489",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lychnorhiza lucerna",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290320",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lychnorhiza malayensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367851",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pseudorhiza haeckeli",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290912",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pseudorhiza aurosa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290911",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crambione mastigophora",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289724",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crambione bartschi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289722",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crambionella orsini",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220493",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crambionella stuhlmanni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289197",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crambionella annandalei",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1436770",
+      "tier": "schooler"
+    },
+    {
+      "text": "Catostylus tagi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135296",
+      "tier": "rare"
+    },
+    {
+      "text": "Catostylus townsendi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287177",
+      "tier": "rare"
+    },
+    {
+      "text": "Catostylus perezi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220492",
+      "tier": "rare"
+    },
+    {
+      "text": "Thysanostoma loriferum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220488",
+      "tier": "rare"
+    },
+    {
+      "text": "Thysanostoma thysanura",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287986",
+      "tier": "rare"
+    },
+    {
+      "text": "Thysanostoma flagellatum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287985",
+      "tier": "rare"
+    },
+    {
+      "text": "Mastigias albipunctata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=288701",
+      "tier": "rare"
+    },
+    {
+      "text": "Mastigias sidereus",
+      "aliases": [
+        "Mastigias siderea"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=288705",
+      "tier": "rare"
+    },
+    {
+      "text": "Mastigias andersoni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=288702",
+      "tier": "rare"
+    },
+    {
+      "text": "Mastigias ocellatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220484",
+      "tier": "rare"
+    },
+    {
+      "text": "Cotylorhiza erythraea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220483",
+      "tier": "rare"
+    },
+    {
+      "text": "Cassiopea andromeda",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135295",
+      "tier": "rare"
+    },
+    {
+      "text": "Cassiopea frondosa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287166",
+      "tier": "rare"
+    },
+    {
+      "text": "Cassiopea ornata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287170",
+      "tier": "rare"
+    },
+    {
+      "text": "Cassiopea mertensi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287168",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia coerulea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=292506",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia solida",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287214",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia marginalis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1393176",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia relicta",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=994646",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia clausa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539759",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia columbia",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539760",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia insularia",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539735",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia persea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539761",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia cebimarensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539747",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia malayensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539758",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia mianzani",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539740",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia mozambica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1485626",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia montyi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539744",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia rara",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539743",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia hyalina",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1393175",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia smithsoniana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1539746",
+      "tier": "rare"
+    },
+    {
+      "text": "Aurelia vitiana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1393177",
+      "tier": "rare"
+    },
+    {
+      "text": "Poralia rufescens",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135310",
+      "tier": "rare"
+    },
+    {
+      "text": "Deepstaria enigmatica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135307",
+      "tier": "rare"
+    },
+    {
+      "text": "Deepstaria reticulum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287215",
+      "tier": "rare"
+    },
+    {
+      "text": "Diplulmaris antarctica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220481",
+      "tier": "rare"
+    },
+    {
+      "text": "Sthenonia albida",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291131",
+      "tier": "rare"
+    },
+    {
+      "text": "Santjordia pagesi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1719587",
+      "tier": "rare"
+    },
+    {
+      "text": "Parumbrosa polylobata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290697",
+      "tier": "rare"
+    },
+    {
+      "text": "Phyllorhiza luzoni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287183",
+      "tier": "rare"
+    },
+    {
+      "text": "Phyllorhiza pacifica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287184",
+      "tier": "rare"
+    },
+    {
+      "text": "Versuriga anadyomene",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1393184",
+      "tier": "rare"
+    },
+    {
+      "text": "Leptobrachia leptopus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290283",
+      "tier": "rare"
+    },
+    {
+      "text": "Chironex yamaguchii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=395227",
+      "tier": "rare"
+    },
+    {
+      "text": "Chironex indrasaksajiae",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013028",
+      "tier": "rare"
+    },
+    {
+      "text": "Chironex blakangmati",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1889094",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea marsupialis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135279",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea brevipedalia",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=527654",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea murrayana",
+      "aliases": [
+        "Carybdea branchi"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=527656",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea arborifera",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=567184",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea confusa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=994784",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea rastonii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287143",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea xaymacana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287145",
+      "tier": "rare"
+    },
+    {
+      "text": "Carybdea wayamba",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1468006",
+      "tier": "rare"
+    },
+    {
+      "text": "Tamoya haplonema",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=288081",
+      "tier": "rare"
+    },
+    {
+      "text": "Tamoya ohboya",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=559023",
+      "tier": "rare"
+    },
+    {
+      "text": "Morbakka fenneri",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=395229",
+      "tier": "rare"
+    },
+    {
+      "text": "Malo kingi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=567183",
+      "tier": "rare"
+    },
+    {
+      "text": "Malo maxima",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290326",
+      "tier": "rare"
+    },
+    {
+      "text": "Malo bella",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=814802",
+      "tier": "rare"
+    },
+    {
+      "text": "Malo filipina",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=711480",
+      "tier": "rare"
+    },
+    {
+      "text": "Copula sivickisi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287144",
+      "tier": "rare"
+    },
+    {
+      "text": "Tripedalia cystophora",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291241",
+      "tier": "rare"
+    },
+    {
+      "text": "Tripedalia binata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291240",
+      "tier": "rare"
+    },
+    {
+      "text": "Tripedalia maipoensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1649593",
+      "tier": "rare"
+    },
+    {
+      "text": "Alatina alata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289378",
+      "tier": "rare"
+    },
+    {
+      "text": "Alatina grandis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289379",
+      "tier": "rare"
+    },
+    {
+      "text": "Alatina morandinii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=869957",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chiropsalmus quadrumanus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=157924",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chiropsalmus alipes",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287432",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chiropsella bronzie",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=390003",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chiropsella bart",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289594",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chirodectes maculatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289590",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chiropsoides buitendijki",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289596",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Keesingia gigas",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=814801",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gerongia rifkinae",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=289989",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Haliclystus auricula",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135322",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Haliclystus octoradiatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135323",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Haliclystus sanjuanensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1718121",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Haliclystus tenuis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287231",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Haliclystus antarcticus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287224",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Craterolophus convolvulus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135312",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lucernaria quadricornis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135328",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lucernaria bathyphila",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135325",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Calvadosia campanulata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=886183",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Calvadosia cruxmelitensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=886195",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manania handi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287220",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manania gwilliami",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287219",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lipkea ruspoliana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=135320",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lipkea stephensoni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=287223",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sarsia tubulosa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117491",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ptychogena lactea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117728",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Polyorchis penicillatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=290843",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aequorea forskalea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117270",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aequorea macrodactyla",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117271",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aequorea australis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283989",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Turritopsis nutricula",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117440",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Olindias muelleri",
+      "aliases": [
+        "Olindias phosphorica"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=292470",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Olindias sambaquiensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=285109",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Solmissus incisa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117504",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Solmissus albescens",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117503",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Halitrephes maasi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117622",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pantachogon haeckeli",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117860",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Crossota millsae",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=285347",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Crossota rufobrunnea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117856",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Benthocodon pedunculatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1417788",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vampyrocrossota childressi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=291274",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pandea rubra",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117799",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Liriope tetraphylla",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117568",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rhopalonema velatum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117865",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aglantha digitale",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117849",
+      "tier": "krillion"
+    },
+    {
+      "text": "Aglaura hemistoma",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=117851",
+      "tier": "krillion"
+    }
+  ]
 }

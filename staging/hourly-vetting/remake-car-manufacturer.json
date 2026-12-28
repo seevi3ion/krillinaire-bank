@@ -1,1 +1,183 @@
-{"prompt":"Name a car manufacturer.","pack":"food-brands","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a carmaker in the EPA’s list of U.S. model-year 2024 manufacturers.",
+  "pack": "brands",
+  "flare": "remake (0 ans)",
+  "scope": "All 25 named manufacturers in Table 1.1 of the EPA’s 2025 Automotive Trends Report, published February 2026. The table covers new light-duty vehicles for sale in the United States in model year 2024. Each entry in the Manufacturer column scores once. Separate vehicle makes, models and corporate parents outside that column are excluded.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 25,
+  "answers": [
+    {
+      "text": "Toyota",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "plankton"
+    },
+    {
+      "text": "Mercedes-Benz",
+      "aliases": [
+        "Mercedes"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "tooclever"
+    },
+    {
+      "text": "BMW",
+      "aliases": [
+        "BMW Group"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ford",
+      "aliases": [
+        "Ford Motor Company"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Volkswagen",
+      "aliases": [
+        "VW",
+        "Volkswagen Group",
+        "Volkswagen (VW)"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Honda",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tesla",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hyundai",
+      "aliases": [
+        "Hyundai Motor Company"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ferrari",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nissan",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kia",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "General Motors",
+      "aliases": [
+        "GM",
+        "General Motors (GM)"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Mazda",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Volvo Cars",
+      "aliases": [
+        "Volvo"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Subaru",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Mitsubishi Motors",
+      "aliases": [
+        "Mitsubishi"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Aston Martin",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "McLaren",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Jaguar Land Rover",
+      "aliases": [
+        "JLR"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Stellantis",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rivian",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lucid",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fisker",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "VinFast",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "deepcut"
+    },
+    {
+      "text": "INEOS Automotive",
+      "aliases": [
+        "INEOS"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+      "tier": "krillion"
+    }
+  ]
+}

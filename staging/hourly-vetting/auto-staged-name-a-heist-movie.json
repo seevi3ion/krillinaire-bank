@@ -1,7 +1,793 @@
 {
   "prompt": "Name a heist movie.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Released narrative movies built around a major planned theft or robbery, including the preparation, execution, or consequences of that central heist. Includes capers and other genre hybrids with a central heist. Coverage is selective across eras and film industries.",
+  "totalDistinct": 126,
+  "answers": [
+    {
+      "text": "Ocean's Eleven (2001)",
+      "aliases": [
+        "Ocean's Eleven"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean's_Eleven",
+      "tier": "plankton"
+    },
+    {
+      "text": "Fast Five",
+      "aliases": [
+        "Fast & Furious 5",
+        "Fast & Furious 5: Rio Heist"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fast_Five",
+      "tier": "plankton"
+    },
+    {
+      "text": "Heat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Heat_(1995_film)",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Italian Job (2003)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Reservoir Dogs",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Reservoir_Dogs",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Now You See Me",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Now_You_See_Me_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Sting",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Sting",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Baby Driver",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Baby_Driver",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Inside Man",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Inside_Man",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Town",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Town_(2010_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ocean's Twelve",
+      "aliases": [
+        "Ocean's 12"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean's_Twelve",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ocean's Thirteen",
+      "aliases": [
+        "Ocean's 13"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean's_Thirteen",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ocean's 8",
+      "aliases": [
+        "Ocean's Eight"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean's_8",
+      "tier": "tooclever"
+    },
+    {
+      "text": "A Fish Called Wanda",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/A_Fish_Called_Wanda",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Thomas Crown Affair (1999)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1999_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lock, Stock and Two Smoking Barrels",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lock,_Stock_and_Two_Smoking_Barrels",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Snatch",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Snatch_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Italian Job (1969)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Italian_Job",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Pink Panther",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Pink_Panther_(1963_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Den of Thieves",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Den_of_Thieves_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Logan Lucky",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Logan_Lucky",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dog Day Afternoon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Point Break",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Point_Break",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dhoom 3",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dhoom_3",
+      "tier": "schooler"
+    },
+    {
+      "text": "Happy New Year",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Happy_New_Year_(2014_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Special 26",
+      "aliases": [
+        "Special Chabbis"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Special_26",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dhoom",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dhoom",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dhoom 2",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dhoom_2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mankatha",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Mankatha",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crew",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crew_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Bank Job",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Bank_Job",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wrath of Man",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Wrath_of_Man",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hell or High Water",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hell_or_High_Water_(2016_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ronin",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ronin_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jackie Brown",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Jackie_Brown",
+      "tier": "schooler"
+    },
+    {
+      "text": "Out of Sight",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Out_of_Sight",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Thomas Crown Affair (1968)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1968_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Entrapment",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Entrapment_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Score",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Score_(2001_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Widows",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Widows_(2018_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Army of the Dead",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Army_of_the_Dead",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Bad Guys",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Bad_Guys_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Three Kings",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Three_Kings_(1999_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Metro Manila",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Metro_Manila_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sugar & Spice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sugar_%26_Spice",
+      "tier": "schooler"
+    },
+    {
+      "text": "Small Time Crooks",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Small_Time_Crooks",
+      "tier": "schooler"
+    },
+    {
+      "text": "Money Train",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Money_Train",
+      "tier": "schooler"
+    },
+    {
+      "text": "Now You See Me: Now You Don't",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Now_You_See_Me:_Now_You_Don't",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tower Heist",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tower_Heist",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Good Thief",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Good_Thief_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Once a Thief",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Once_a_Thief_(1991_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seoul Vibe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Seoul_Vibe",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Thieves",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Thieves",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thunivu",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Thunivu",
+      "tier": "schooler"
+    },
+    {
+      "text": "The League of Gentlemen",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_League_of_Gentlemen_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strongroom",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/bfi-film-releases/strongroom/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Art of the Steal",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Art_of_the_Steal_(2013_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Man on a Ledge",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Man_on_a_Ledge",
+      "tier": "rare"
+    },
+    {
+      "text": "Triple Frontier",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Triple_Frontier_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Lift",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Lift_(2024_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Now You See Me 2",
+      "aliases": [
+        "Now You See Me: The Second Act"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Now_You_See_Me_2",
+      "tier": "rare"
+    },
+    {
+      "text": "Masterminds",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Masterminds_(2016_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Ambulance",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ambulance_(2022_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Getaway (1994)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Getaway_(1994_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Army of Thieves",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Army_of_Thieves",
+      "tier": "rare"
+    },
+    {
+      "text": "Den of Thieves 2: Pantera",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Den_of_Thieves_2:_Pantera",
+      "tier": "rare"
+    },
+    {
+      "text": "Criss Cross",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Criss_Cross_(1949_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Ocean's 11 (1960)",
+      "aliases": [
+        "Ocean's 11"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ocean's_11",
+      "tier": "rare"
+    },
+    {
+      "text": "The Great Train Robbery (1903)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Great_Train_Robbery_(1903_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The First Great Train Robbery",
+      "aliases": [
+        "The Great Train Robbery (1978)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_First_Great_Train_Robbery",
+      "tier": "rare"
+    },
+    {
+      "text": "Rififi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Rififi",
+      "tier": "rare"
+    },
+    {
+      "text": "The Asphalt Jungle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Asphalt_Jungle",
+      "tier": "rare"
+    },
+    {
+      "text": "The Killing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Killing_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Le Cercle Rouge",
+      "aliases": [
+        "The Red Circle"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Le_Cercle_Rouge",
+      "tier": "rare"
+    },
+    {
+      "text": "Bob le flambeur",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bob_le_flambeur",
+      "tier": "rare"
+    },
+    {
+      "text": "The Lavender Hill Mob",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Lavender_Hill_Mob",
+      "tier": "rare"
+    },
+    {
+      "text": "Thief",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Thief_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Topkapi",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Topkapi_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Getaway (1972)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Getaway_(1972_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Silent Partner",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Silent_Partner_(1978_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Sexy Beast",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sexy_Beast",
+      "tier": "rare"
+    },
+    {
+      "text": "Set It Off",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Set_It_Off_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Sneakers",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sneakers_(1992_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Return of the Pink Panther",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Return_of_the_Pink_Panther",
+      "tier": "rare"
+    },
+    {
+      "text": "How to Steal a Million",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+      "tier": "rare"
+    },
+    {
+      "text": "Quick Change",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Quick_Change",
+      "tier": "rare"
+    },
+    {
+      "text": "King of Thieves",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/King_of_Thieves_(2018_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Going in Style (2017)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Going_in_Style_(2017_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Going in Style (1979)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Going_in_Style_(1979_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Gambit (1966)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gambit_(1966_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Gambit (2012)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gambit_(2012_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Heist (2001)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Heist_(2001_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Heist (2015)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Heist_(2015_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hot Rock",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hot_Rock_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Big Deal on Madonna Street",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Big_Deal_on_Madonna_Street",
+      "tier": "rare"
+    },
+    {
+      "text": "Bottle Rocket",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bottle_Rocket",
+      "tier": "rare"
+    },
+    {
+      "text": "Blue Collar",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Blue_Collar_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Dead Presidents",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dead_Presidents",
+      "tier": "rare"
+    },
+    {
+      "text": "The Con Artists",
+      "aliases": [
+        "The Technicians"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Con_Artists_(2014_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Collectors",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Collectors_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Heist of the Century",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Heist_of_the_Century_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Vault",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Vault_(2021_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "American Animals",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/American_Animals",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Foolproof",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Foolproof_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Any Number Can Win",
+      "aliases": [
+        "Mélodie en sous-sol"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Any_Number_Can_Win_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Brain",
+      "aliases": [
+        "Le Cerveau"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Brain_(1969_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Sicilian Clan",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Sicilian_Clan",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Hurricane Heist",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hurricane_Heist",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bande à part",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bande_%C3%A0_part_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Le deuxième souffle",
+      "aliases": [
+        "Second Breath"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Le_deuxi%C3%A8me_souffle_(1966_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Un flic",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Un_flic",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Aura",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Aura_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kshana Kshanam",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kshana_Kshanam",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Flawless",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flawless_(2007_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hudson Hawk",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hudson_Hawk",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grand Slam",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Grand_Slam_(1967_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Anderson Tapes",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Anderson_Tapes",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Armored Car Robbery",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Armored_Car_Robbery",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vinci",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Vinci_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hell's Angels '69",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hell's_Angels_'69",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Misfits",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Misfits_(2021_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "11 Harrowhouse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/11_Harrowhouse",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Hatton Garden Job",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hatton_Garden_Job",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Maiden Heist",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Maiden_Heist",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Mastermind",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Mastermind_(2025_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Split",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Split_(film)",
+      "tier": "krillion"
+    }
+  ]
 }

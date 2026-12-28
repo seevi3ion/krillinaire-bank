@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T08:40:07Z",
+  "updatedAt": "2026-12-28T09:31:35Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T09:31:35Z",
+      "batchSize": 15,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T08:05:01Z",
       "batchSize": 15,
@@ -241,21 +248,21 @@
       "newUnapprovedIdeasAdded": 7
     }
   ],
-  "unapprovedIdeasCount": 209,
+  "unapprovedIdeasCount": 207,
   "stagedForVettingCount": 177,
   "packCounts": {
     "brands": {
-      "independentlyVerifiedChecking": 1,
+      "independentlyVerifiedChecking": 2,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 1,
-      "rawPopulatedChecking": 1,
+      "independentlyVerifiedTotal": 2,
+      "rawPopulatedChecking": 2,
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 10,
+      "independentlyVerifiedChecking": 12,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 10,
-      "rawPopulatedChecking": 11,
+      "independentlyVerifiedTotal": 12,
+      "rawPopulatedChecking": 13,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -294,10 +301,10 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 10,
+      "independentlyVerifiedChecking": 11,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 10,
-      "rawPopulatedChecking": 17,
+      "independentlyVerifiedTotal": 11,
+      "rawPopulatedChecking": 18,
       "rawPopulatedDev": 9
     },
     "history": {
@@ -315,43 +322,43 @@
       "rawPopulatedDev": 5
     },
     "science": {
-      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedChecking": 11,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 5,
-      "rawPopulatedChecking": 9,
+      "independentlyVerifiedTotal": 11,
+      "rawPopulatedChecking": 15,
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedChecking": 8,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 5,
-      "rawPopulatedChecking": 7,
+      "independentlyVerifiedTotal": 8,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 3
     },
     "words": {
-      "independentlyVerifiedChecking": 1,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 1,
-      "rawPopulatedChecking": 3,
+      "independentlyVerifiedTotal": 3,
+      "rawPopulatedChecking": 5,
       "rawPopulatedDev": 4
     }
   },
   "waveTotals": {
-    "wavesPublished": 2,
-    "latestWave": 2,
-    "latestBatch": 6,
+    "wavesPublished": 3,
+    "latestWave": 3,
+    "latestBatch": 7,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 40,
+    "independentlyVerifiedChecking": 55,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 40,
+    "independentlyVerifiedTotal": 55,
     "target": 1000,
-    "rawPopulatedChecking": 74,
+    "rawPopulatedChecking": 89,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 145,
-    "zeroAnswerStaging": 103,
-    "regularWavesPublished": 2,
+    "rawPopulatedTotal": 160,
+    "zeroAnswerStaging": 88,
+    "regularWavesPublished": 3,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -379,15 +386,15 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 2,
-      "batch": 6,
-      "rawCanonicalVerified": 6163,
-      "rawAliasesVerified": 3188,
+      "wave": 3,
+      "batch": 7,
+      "rawCanonicalVerified": 2542,
+      "rawAliasesVerified": 877,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
       "scopeNotesUpdated": 7,
-      "redundantIdeasReconciled": 0,
+      "redundantIdeasReconciled": 2,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0
     },
     "followupSourceAudit": {
@@ -490,23 +497,26 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 4,
+      "questionsCompared": 11,
       "canonical": {
-        "supported": 1106,
-        "rejected": 93,
-        "unresolved": 16
+        "supported": 3157,
+        "rejected": 260,
+        "unresolved": 389
       },
       "aliases": {
-        "supported": 30,
-        "rejected": 17,
-        "unresolved": 4
+        "supported": 213,
+        "rejected": 33,
+        "unresolved": 38
       },
       "fullyQaCleared": 0
     }
   },
   "activeBlockers": [
-    "Exact India, Game Boy and webcomic gameplay deltas stay on their independent-review paths for the following wave. The exact India alias correction has been independently cleared since this group froze.",
-    "Programming-language and European Car of the Year input-scoring defects remain held for exact candidate corrections. Other catalog and open-world candidate checks continue.",
-    "Original baseline flags remain archived, including the protected Critical Day 10 Prod answer eligibility finding. Scoped repairs are tracked separately from fully verified questions."
+    "Protected Prod Day 10 eligibility flag remains open. Independent baseline follow-up found 235 ineligible non-person labels in the WWE wrestler question (SHA-256 8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003), including every Plankton row. Protected payloads are unchanged.",
+    "Gameplay holds for programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, and original PlayStation 0a870f58 reflect wrong answer ownership on real adjacent names.",
+    "Gameplay holds for NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98 reflect real adjacent players, teams or places receiving credit or ordinary intended qualifications failing.",
+    "Exoplanets 458b8fc6, AFI musical ballot 1b72a906, Simpsons dd234ff0, shrimp e2cd6fd6 and spy films 55f62a1f have outstanding exact scoring holds. Novel, Italy, Canada, mountain, south-of-equator, palace, dinosaur and sports-movie draft holds remain zero-answer.",
+    "Next-wave exact reviews continue. Current targeted scoring holds include sandwich eef6d787, rice c3442188 and vampire films a1735d28. Batman alias successor 0aaee8ab and Paris avenues 972b12c5 are reserved for independent review.",
+    "Targeted Staging repairs and baseline factual audits are tracked separately from independently verified Checking and Dev questions."
   ]
 }

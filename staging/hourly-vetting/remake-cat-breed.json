@@ -2,5 +2,601 @@
   "prompt": "Name a cat breed.",
   "pack": "science",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Siamese",
+      "aliases": [],
+      "source": "https://cfa.org/breed/siamese/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Persian",
+      "aliases": [],
+      "source": "https://cfa.org/breed/persian/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Maine Coon",
+      "aliases": [
+        "Maine Coon Cat"
+      ],
+      "source": "https://cfa.org/breed/maine-coon-cat/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ragdoll",
+      "aliases": [],
+      "source": "https://cfa.org/breed/ragdoll/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bengal",
+      "aliases": [],
+      "source": "https://cfa.org/breed/bengal/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sphynx",
+      "aliases": [],
+      "source": "https://cfa.org/breed/sphynx/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "British Shorthair",
+      "aliases": [],
+      "source": "https://cfa.org/breed/british-shorthair/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Scottish Fold",
+      "aliases": [],
+      "source": "https://cfa.org/breed/scottish-fold/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Russian Blue",
+      "aliases": [],
+      "source": "https://cfa.org/breed/russian-blue/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Abyssinian",
+      "aliases": [],
+      "source": "https://cfa.org/breed/abyssinian/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "American Shorthair",
+      "aliases": [],
+      "source": "https://cfa.org/breed/american-shorthair/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Norwegian Forest Cat",
+      "aliases": [
+        "Norwegian Forest"
+      ],
+      "source": "https://cfa.org/breed/norwegian-forest-cat/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Siberian",
+      "aliases": [],
+      "source": "https://cfa.org/breed/siberian/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Burmese",
+      "aliases": [],
+      "source": "https://cfa.org/breed/burmese/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Himalayan",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Birman",
+      "aliases": [
+        "Sacred Birman"
+      ],
+      "source": "https://cfa.org/breed/birman/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Exotic Shorthair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "schooler"
+    },
+    {
+      "text": "Devon Rex",
+      "aliases": [],
+      "source": "https://cfa.org/breed/devon-rex/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Turkish Angora",
+      "aliases": [],
+      "source": "https://cfa.org/breed/turkish-angora/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manx",
+      "aliases": [],
+      "source": "https://cfa.org/breed/manx/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Savannah",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "schooler"
+    },
+    {
+      "text": "Munchkin",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "schooler"
+    },
+    {
+      "text": "Japanese Bobtail",
+      "aliases": [],
+      "source": "https://cfa.org/breed/japanese-bobtail/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Egyptian Mau",
+      "aliases": [],
+      "source": "https://cfa.org/breed/egyptian-mau/",
+      "tier": "schooler"
+    },
+    {
+      "text": "British Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oriental Shorthair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "schooler"
+    },
+    {
+      "text": "Burmilla",
+      "aliases": [],
+      "source": "https://cfa.org/breed/burmilla/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bombay",
+      "aliases": [],
+      "source": "https://cfa.org/breed/bombay/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cornish Rex",
+      "aliases": [],
+      "source": "https://cfa.org/breed/cornish-rex/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chartreux",
+      "aliases": [],
+      "source": "https://cfa.org/breed/chartreux/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Turkish Van",
+      "aliases": [],
+      "source": "https://cfa.org/breed/turkish-van/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Balinese",
+      "aliases": [],
+      "source": "https://cfa.org/breed/balinese/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Somali",
+      "aliases": [],
+      "source": "https://cfa.org/breed/somali/",
+      "tier": "schooler"
+    },
+    {
+      "text": "American Curl",
+      "aliases": [],
+      "source": "https://cfa.org/breed/american-curl/",
+      "tier": "schooler"
+    },
+    {
+      "text": "American Bobtail",
+      "aliases": [],
+      "source": "https://cfa.org/breed/american-bobtail/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ragamuffin",
+      "aliases": [],
+      "source": "https://cfa.org/breed/ragamuffin/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tonkinese",
+      "aliases": [],
+      "source": "https://cfa.org/breed/tonkinese/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Thai",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "schooler"
+    },
+    {
+      "text": "Snowshoe",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ocicat",
+      "aliases": [],
+      "source": "https://cfa.org/breed/ocicat/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Korat",
+      "aliases": [],
+      "source": "https://cfa.org/breed/korat/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Singapura",
+      "aliases": [],
+      "source": "https://cfa.org/breed/singapura/",
+      "tier": "rare"
+    },
+    {
+      "text": "Selkirk Rex",
+      "aliases": [],
+      "source": "https://cfa.org/breed/selkirk-rex/",
+      "tier": "rare"
+    },
+    {
+      "text": "European Shorthair",
+      "aliases": [
+        "European"
+      ],
+      "source": "https://fifeweb.org/cats/breeds/european/",
+      "tier": "rare"
+    },
+    {
+      "text": "Havana Brown",
+      "aliases": [],
+      "source": "https://cfa.org/breed/havana-brown/",
+      "tier": "rare"
+    },
+    {
+      "text": "Toyger",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "Lykoi",
+      "aliases": [],
+      "source": "https://cfa.org/breed/lykoi/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nebelung",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "Khao Manee",
+      "aliases": [],
+      "source": "https://cfa.org/breed/khao-manee/",
+      "tier": "rare"
+    },
+    {
+      "text": "Kurilian Bobtail",
+      "aliases": [
+        "Kurilean Bobtail"
+      ],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "Sokoke",
+      "aliases": [],
+      "source": "https://fifeweb.org/cats/breeds/",
+      "tier": "rare"
+    },
+    {
+      "text": "Australian Mist",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "Cymric",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "American Wirehair",
+      "aliases": [],
+      "source": "https://cfa.org/breed/american-wirehair/",
+      "tier": "rare"
+    },
+    {
+      "text": "Scottish Straight",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "Oriental Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "LaPerm",
+      "aliases": [],
+      "source": "https://cfa.org/breed/laperm/",
+      "tier": "rare"
+    },
+    {
+      "text": "Peterbald",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "Donskoy",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "Pixiebob",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "Chausie",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "Minuet",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "Neva Masquerade",
+      "aliases": [],
+      "source": "https://fifeweb.org/cats/breeds/neva-masquerade/",
+      "tier": "rare"
+    },
+    {
+      "text": "Colorpoint Shorthair",
+      "aliases": [],
+      "source": "https://cfa.org/breed/colorpoint-shorthair/",
+      "tier": "rare"
+    },
+    {
+      "text": "European Burmese",
+      "aliases": [],
+      "source": "https://cfa.org/breed/european-burmese/",
+      "tier": "rare"
+    },
+    {
+      "text": "Japanese Bobtail Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "Maine Coon Polydactyl",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "rare"
+    },
+    {
+      "text": "Scottish Fold Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "rare"
+    },
+    {
+      "text": "German Rex",
+      "aliases": [],
+      "source": "https://fifeweb.org/cats/breeds/",
+      "tier": "rare"
+    },
+    {
+      "text": "Asian",
+      "aliases": [],
+      "source": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/asian/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bengal Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "American Bobtail Shorthair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "American Curl Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scottish Straight Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ceylon",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=54",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Selkirk Rex Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Turkish Vankedisi",
+      "aliases": [],
+      "source": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/turkish-van-turkish-vankedisi/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Asian Semi-longhair",
+      "aliases": [
+        "Tiffanie",
+        "Asian Longhair"
+      ],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=54",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Toybob",
+      "aliases": [],
+      "source": "https://cfa.org/breed/toybob/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Highlander Shorthair",
+      "aliases": [
+        "Highlander",
+        "Highlander SH"
+      ],
+      "source": "https://tica.org/wp-content/uploads/2026/05/ALLBREEDSTANDARDS.pdf#page=18",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Munchkin Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kurilian Bobtail Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Burmilla Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "LaPerm Shorthair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Minuet Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pixiebob Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=53",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Suffolk",
+      "aliases": [],
+      "source": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/suffolk/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Highlander Longhair",
+      "aliases": [
+        "Highlander LH"
+      ],
+      "source": "https://tica.org/wp-content/uploads/2026/05/ALLBREEDSTANDARDS.pdf#page=18",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tennessee Rex Shorthair",
+      "aliases": [
+        "Tennessee Rex SH"
+      ],
+      "source": "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=55",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cymric Tailed",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=54",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Manx Tailed",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=55",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Minuet Tall",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=55",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Minuet Tall Longhair",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=55",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cherubim",
+      "aliases": [],
+      "source": "https://tica.org/wp-content/uploads/2025/12/Standing-Rules-Version-D-2-Dec-2025.pdf#page=52",
+      "tier": "krillion"
+    },
+    {
+      "text": "Tennessee Rex Longhair",
+      "aliases": [
+        "Tennessee Rex",
+        "Tennessee Rex LH"
+      ],
+      "source": "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=55",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Domestic cat breeds documented by established pedigree registries worldwide. Includes CFA breed-list entries, all 82 codes on the November 30, 2026 TICA championship roster and selected other documented CFA, TICA, FIFe or GCCF breed names. Coverage of additional regional, emerging and historical breeds is selective. Named coat forms with separate TICA championship codes can count as separate answers. An unqualified breed name matches one answer, and names shared by distinct registry identities are excluded as aliases.",
+  "totalDistinct": 95
 }

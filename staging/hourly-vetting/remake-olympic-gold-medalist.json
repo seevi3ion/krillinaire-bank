@@ -1,6 +1,474 @@
 {
-  "prompt": "Name an Olympic gold medalist.",
+  "prompt": "Name an athlete who won Olympic gold in the individual 100 metres through Paris 2024.",
   "pack": "sports",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Usain Bolt",
+      "aliases": [
+        "Usain St. Leo Bolt"
+      ],
+      "source": "https://www.olympedia.org/results/358560",
+      "tier": "plankton",
+      "aliasSources": {
+        "Usain St. Leo Bolt": "https://www.olympedia.org/athletes/105512"
+      }
+    },
+    {
+      "text": "Jesse Owens",
+      "aliases": [
+        "James Cleveland Owens"
+      ],
+      "source": "https://www.olympedia.org/results/58143",
+      "tier": "plankton",
+      "aliasSources": {
+        "James Cleveland Owens": "https://www.olympedia.org/athletes/78869"
+      }
+    },
+    {
+      "text": "Carl Lewis",
+      "aliases": [
+        "Frederick Carlton Lewis"
+      ],
+      "source": "https://www.olympedia.org/results/63261",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Frederick Carlton Lewis": "https://www.olympedia.org/athletes/78692"
+      }
+    },
+    {
+      "text": "Florence Griffith Joyner",
+      "aliases": [
+        "Flo-Jo"
+      ],
+      "source": "https://www.olympedia.org/results/63682",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Flo-Jo": "https://www.olympedia.org/athletes/77849"
+      }
+    },
+    {
+      "text": "Wilma Rudolph",
+      "aliases": [
+        "Wilma Glodean Rudolph"
+      ],
+      "source": "https://www.olympedia.org/results/59952",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Wilma Glodean Rudolph": "https://www.olympedia.org/athletes/77958"
+      }
+    },
+    {
+      "text": "Shelly-Ann Fraser-Pryce",
+      "aliases": [
+        "Shelly-Ann Fraser"
+      ],
+      "source": "https://www.olympedia.org/results/302089",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Shelly-Ann Fraser": "https://www.olympedia.org/results/257553"
+      }
+    },
+    {
+      "text": "Elaine Thompson-Herah",
+      "aliases": [
+        "Elaine Thompson",
+        "Elaine Sandra-Lee Thompson-Herah"
+      ],
+      "source": "https://www.olympedia.org/results/19000663",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Elaine Thompson": "https://www.olympedia.org/results/358986",
+        "Elaine Sandra-Lee Thompson-Herah": "https://www.olympedia.org/athletes/130722"
+      }
+    },
+    {
+      "text": "Noah Lyles",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/2013500",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fanny Blankers-Koen",
+      "aliases": [
+        "Francina Elsje Blankers-Koen"
+      ],
+      "source": "https://www.olympedia.org/results/58767",
+      "tier": "schooler",
+      "aliasSources": {
+        "Francina Elsje Blankers-Koen": "https://www.olympedia.org/athletes/73711"
+      }
+    },
+    {
+      "text": "Justin Gatlin",
+      "aliases": [
+        "Justin Alexander Gatlin"
+      ],
+      "source": "https://www.olympedia.org/results/66009",
+      "tier": "schooler",
+      "aliasSources": {
+        "Justin Alexander Gatlin": "https://www.olympedia.org/athletes/105463"
+      }
+    },
+    {
+      "text": "Donovan Bailey",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/64629",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maurice Greene",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/65310",
+      "tier": "schooler"
+    },
+    {
+      "text": "Linford Christie",
+      "aliases": [
+        "Linford Ecerio Christie"
+      ],
+      "source": "https://www.olympedia.org/results/63952",
+      "tier": "schooler",
+      "aliasSources": {
+        "Linford Ecerio Christie": "https://www.olympedia.org/athletes/68957"
+      }
+    },
+    {
+      "text": "Gail Devers",
+      "aliases": [
+        "Yolanda Gail Devers"
+      ],
+      "source": "https://www.olympedia.org/results/65030",
+      "tier": "schooler",
+      "aliasSources": {
+        "Yolanda Gail Devers": "https://www.olympedia.org/athletes/77805"
+      }
+    },
+    {
+      "text": "Julien Alfred",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/2013815",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lamont Marcell Jacobs",
+      "aliases": [
+        "Marcell Jacobs"
+      ],
+      "source": "https://www.olympedia.org/results/19000360",
+      "tier": "schooler",
+      "aliasSources": {
+        "Marcell Jacobs": "https://worldathletics.org/competitions/olympic-games/the-xxxiii-olympic-games-7153115/news/article/tokyo-olympic-games-men-100m-report"
+      }
+    },
+    {
+      "text": "Harold Abrahams",
+      "aliases": [
+        "Harold Maurice Abrahams"
+      ],
+      "source": "https://www.olympedia.org/results/57285",
+      "tier": "schooler",
+      "aliasSources": {
+        "Harold Maurice Abrahams": "https://www.olympedia.org/athletes/68824"
+      }
+    },
+    {
+      "text": "Bob Hayes",
+      "aliases": [
+        "Robert Lee Hayes",
+        "Bullet Bob"
+      ],
+      "source": "https://www.olympedia.org/results/60072",
+      "tier": "schooler",
+      "aliasSources": {
+        "Robert Lee Hayes": "https://www.olympedia.org/athletes/78533",
+        "Bullet Bob": "https://www.olympedia.org/athletes/78533"
+      }
+    },
+    {
+      "text": "Betty Cuthbert",
+      "aliases": [
+        "Elizabeth Alyse Cuthbert"
+      ],
+      "source": "https://www.olympedia.org/results/59512",
+      "tier": "schooler",
+      "aliasSources": {
+        "Elizabeth Alyse Cuthbert": "https://www.olympedia.org/athletes/64506"
+      }
+    },
+    {
+      "text": "Evelyn Ashford",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/63032",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wyomia Tyus",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/60855",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jim Hines",
+      "aliases": [
+        "James Ray Hines"
+      ],
+      "source": "https://www.olympedia.org/results/60512",
+      "tier": "rare",
+      "aliasSources": {
+        "James Ray Hines": "https://www.olympedia.org/athletes/78559"
+      }
+    },
+    {
+      "text": "Valery Borzov",
+      "aliases": [
+        "Valeriy Pylypovych Borzov",
+        "Valery Filippovich Borzov"
+      ],
+      "source": "https://www.olympedia.org/results/61005",
+      "tier": "rare",
+      "aliasSources": {
+        "Valeriy Pylypovych Borzov": "https://www.olympedia.org/athletes/77390",
+        "Valery Filippovich Borzov": "https://www.olympedia.org/athletes/77390"
+      }
+    },
+    {
+      "text": "Allan Wells",
+      "aliases": [
+        "Allan Wipper Wells"
+      ],
+      "source": "https://www.olympedia.org/results/62161",
+      "tier": "rare",
+      "aliasSources": {
+        "Allan Wipper Wells": "https://www.olympedia.org/athletes/69577"
+      }
+    },
+    {
+      "text": "Tom Burke",
+      "aliases": [
+        "Thomas Burke",
+        "Thomas Edmund Burke"
+      ],
+      "source": "https://www.olympedia.org/results/56000",
+      "tier": "rare",
+      "aliasSources": {
+        "Thomas Burke": "https://worldathletics.org/download/download?filename=c177c17b-bd27-4a1f-aac5-ee07e53a4137.pdf&urlSlug=tokyo-2020-olympic-games-statistics-handbook1",
+        "Thomas Edmund Burke": "https://www.olympedia.org/athletes/78175"
+      }
+    },
+    {
+      "text": "Betty Robinson",
+      "aliases": [
+        "Elizabeth Robinson"
+      ],
+      "source": "https://www.olympedia.org/results/57875",
+      "tier": "rare",
+      "aliasSources": {
+        "Elizabeth Robinson": "https://www.olympedia.org/athletes/77953"
+      }
+    },
+    {
+      "text": "Marjorie Jackson",
+      "aliases": [
+        "Marjorie Jackson-Nelson"
+      ],
+      "source": "https://www.olympedia.org/results/59137",
+      "tier": "rare",
+      "aliasSources": {
+        "Marjorie Jackson-Nelson": "https://www.olympedia.org/athletes/64528"
+      }
+    },
+    {
+      "text": "Stanisława Walasiewicz",
+      "aliases": [
+        "Stanislawa Walasiewicz",
+        "Stella Walsh"
+      ],
+      "source": "https://www.olympedia.org/results/58111",
+      "tier": "rare",
+      "aliasSources": {
+        "Stanislawa Walasiewicz": "https://worldathletics.org/download/download?filename=c177c17b-bd27-4a1f-aac5-ee07e53a4137.pdf&urlSlug=tokyo-2020-olympic-games-statistics-handbook1",
+        "Stella Walsh": "https://www.olympedia.org/athletes/74664"
+      }
+    },
+    {
+      "text": "Armin Hary",
+      "aliases": [
+        "Armin Erich Hary"
+      ],
+      "source": "https://www.olympedia.org/results/59618",
+      "tier": "rare",
+      "aliasSources": {
+        "Armin Erich Hary": "https://www.olympedia.org/athletes/70267"
+      }
+    },
+    {
+      "text": "Yuliya Nestsiarenka",
+      "aliases": [
+        "Yuliya Nesterenko",
+        "Yuliya Viktarauna Nestsiarenka"
+      ],
+      "source": "https://www.olympedia.org/results/66411",
+      "tier": "rare",
+      "aliasSources": {
+        "Yuliya Nesterenko": "https://worldathletics.org/download/download?filename=c177c17b-bd27-4a1f-aac5-ee07e53a4137.pdf&urlSlug=tokyo-2020-olympic-games-statistics-handbook1",
+        "Yuliya Viktarauna Nestsiarenka": "https://www.olympedia.org/athletes/104894"
+      }
+    },
+    {
+      "text": "Harrison Dillard",
+      "aliases": [
+        "William Harrison Dillard"
+      ],
+      "source": "https://www.olympedia.org/results/58482",
+      "tier": "rare",
+      "aliasSources": {
+        "William Harrison Dillard": "https://www.olympedia.org/athletes/78324"
+      }
+    },
+    {
+      "text": "Eddie Tolan",
+      "aliases": [
+        "Thomas Edward Tolan Jr."
+      ],
+      "source": "https://www.olympedia.org/results/57919",
+      "tier": "rare",
+      "aliasSources": {
+        "Thomas Edward Tolan Jr.": "https://www.olympedia.org/athletes/79132"
+      }
+    },
+    {
+      "text": "Percy Williams",
+      "aliases": [
+        "Percy Alfred Williams"
+      ],
+      "source": "https://www.olympedia.org/results/57590",
+      "tier": "rare",
+      "aliasSources": {
+        "Percy Alfred Williams": "https://www.olympedia.org/athletes/66279"
+      }
+    },
+    {
+      "text": "Hasely Crawford",
+      "aliases": [
+        "Hasely Joachim Crawford"
+      ],
+      "source": "https://www.olympedia.org/results/61607",
+      "tier": "rare",
+      "aliasSources": {
+        "Hasely Joachim Crawford": "https://www.olympedia.org/athletes/76913"
+      }
+    },
+    {
+      "text": "Charley Paddock",
+      "aliases": [
+        "Charles Paddock",
+        "Charles William Paddock"
+      ],
+      "source": "https://www.olympedia.org/results/57032",
+      "tier": "rare",
+      "aliasSources": {
+        "Charles Paddock": "https://www.olympedia.org/athletes/78873",
+        "Charles William Paddock": "https://www.olympedia.org/athletes/78873"
+      }
+    },
+    {
+      "text": "Archie Hahn",
+      "aliases": [
+        "Charles Archibald Hahn"
+      ],
+      "source": "https://www.olympedia.org/results/56117",
+      "tier": "rare",
+      "aliasSources": {
+        "Charles Archibald Hahn": "https://www.olympedia.org/athletes/78496"
+      }
+    },
+    {
+      "text": "Bobby Joe Morrow",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/59241",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Helen Stephens",
+      "aliases": [
+        "Helen Herring Stephens"
+      ],
+      "source": "https://www.olympedia.org/results/58430",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Helen Herring Stephens": "https://www.olympedia.org/athletes/77976"
+      }
+    },
+    {
+      "text": "Renate Stecher",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/61396",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Annegret Richter",
+      "aliases": [],
+      "source": "https://www.olympedia.org/results/61963",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lyudmila Kondratyeva",
+      "aliases": [
+        "Lyudmila Andreyevna Kondratyeva"
+      ],
+      "source": "https://www.olympedia.org/results/62463",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Lyudmila Andreyevna Kondratyeva": "https://www.olympedia.org/athletes/77229"
+      }
+    },
+    {
+      "text": "Reggie Walker",
+      "aliases": [
+        "Reginald Walker"
+      ],
+      "source": "https://www.olympedia.org/results/56265",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Reginald Walker": "https://www.olympedia.org/athletes/75343"
+      }
+    },
+    {
+      "text": "Ralph Craig",
+      "aliases": [
+        "Ralph Cook Craig"
+      ],
+      "source": "https://www.olympedia.org/results/56530",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Ralph Cook Craig": "https://www.olympedia.org/athletes/61691"
+      }
+    },
+    {
+      "text": "Frank Jarvis",
+      "aliases": [
+        "Frank Washington Jarvis"
+      ],
+      "source": "https://www.olympedia.org/results/56034",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Frank Washington Jarvis": "https://www.olympedia.org/athletes/78599"
+      }
+    },
+    {
+      "text": "Lindy Remigino",
+      "aliases": [
+        "Lindy John Remigino"
+      ],
+      "source": "https://www.olympedia.org/results/58826",
+      "tier": "krillion",
+      "aliasSources": {
+        "Lindy John Remigino": "https://www.olympedia.org/athletes/78940"
+      }
+    }
+  ],
+  "scope": "Men’s or women’s individual 100 metres athletics at the official Summer Olympics, from Athens 1896 through Paris 2024. Each athlete counts once. Use the final medal allocation, including any reallocations. The Sydney 2000 women’s gold was left vacant. Relays, hurdles, other distances, Youth Olympics, Paralympics and the 1906 Intercalated Games are outside this scope.",
+  "totalDistinct": 45,
+  "limitedScopeAtLimit": true
 }

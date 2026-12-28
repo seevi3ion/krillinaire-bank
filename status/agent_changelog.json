@@ -1,5 +1,507 @@
 [
   {
+    "timestamp": "2026-12-28T09:31:35Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a town or city in India.",
+        "pack": "geography",
+        "before": 0,
+        "after": 734,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-town-or-city-in-india-9323.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "0ae6a5512346618e2bbc8887323e269dc0ae9c9ee0273ac512191f7434aeb706",
+          "reviewedGitBytesSha256": "0ae6a5512346618e2bbc8887323e269dc0ae9c9ee0273ac512191f7434aeb706",
+          "payloadFingerprint": "9dd5b59cbbed56e752098030f508056f05244062be6af14846d1bc8c60946c6b",
+          "canonicalVerified": 734,
+          "aliasesVerified": 64,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 106,
+            "schooler": 216,
+            "rare": 244,
+            "deepcut": 158,
+            "krillion": 3
+          },
+          "verification": "Independent review corroborated 734 town and city identities and 130 aliases, with broad coverage across all 28 states and eight union territories. The final delta adds four independently supported towns and corrects the register evidence for Faizabad and Mathura while retaining distinct twin-town identities. Six government-attested current names and former-name aliases are verified; unqualified or merged settlement entries were removed. Seven defensible household anchors pass. Small towns and eligible settlements outside the representative set remain possible. Independent exact runtime delta retained all 734 canonical identities and 64 sourced Latin-script aliases. It removed 66 unscorable native-script alias strings from the game payload only, preserving the private authoritative evidence. All 798 saved labels resolve with no empty or overlapping keys.",
+          "sources": [
+            "https://censusindia.gov.in/nada/index.php/catalog/6368",
+            "https://nmcg.nic.in/action_plan/urmp/ayodhya.pdf#page=26",
+            "https://censusindia.mha.gov.in/nada/index.php/catalog/6251/study-description",
+            "https://devbhumidwarka.nic.in/public-utility/dwarka-municipality/",
+            "https://censusindia.gov.in/nada/index.php/catalog/6336",
+            "https://censusindia.gov.in/nada/index.php/catalog/6190"
+          ],
+          "reviewer": "krillionaire-13"
+        }
+      },
+      {
+        "prompt": "Name a webcomic.",
+        "pack": "words",
+        "before": 0,
+        "after": 174,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-webcomic-5864.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "812ce4357e913ee39020b2de118889ded8fe54a93e740a97d84b937a78f90802",
+          "reviewedGitBytesSha256": "441721498c3dbdf4c78206920d95a1676284ae678441a1fd5587cefc3504cef1",
+          "payloadFingerprint": "72916d6f1808c957b03cdee2deb9238cba8c91d25d1e42a79e462ea8d25d5d6b",
+          "canonicalVerified": 174,
+          "aliasesVerified": 19,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 23,
+            "schooler": 51,
+            "rare": 58,
+            "deepcut": 38,
+            "krillion": 2
+          },
+          "verification": "Independently confirmed 174 webcomic identities and all 19 retained aliases. Excluded Polandball as a meme format and the print-first strips; removed the unsupported Bugcat alias. Eleven separately sourced native-script aliases were removed from the scoring payload because the deployed normalizer returned empty keys. All 193 stored inputs independently reach their intended identity and tier, with zero cross-owner/plural conflicts or keys shared with the newspaper-comic prompt. Two household anchors within nightly cap four.",
+          "sources": [
+            "https://www.bugcatcapoo.com/pages/brand-story-1",
+            "https://anilist.co/manga/105398/",
+            "https://www.sciencedirect.com/science/article/pii/S2211695817302969"
+          ],
+          "reviewer": "krillionaire-2"
+        }
+      },
+      {
+        "prompt": "Name a disaster movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 141,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-disaster-movie.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "8e30bad3ae0469ce1bc6241bad0253aa25bd2102494b3174babf1a62ef3fc6d7",
+          "reviewedGitBytesSha256": "8e30bad3ae0469ce1bc6241bad0253aa25bd2102494b3174babf1a62ef3fc6d7",
+          "payloadFingerprint": "10f08f860270e47388107c2050354c1eb798bdc87d321a6f1e95cee25b5182ff",
+          "canonicalVerified": 141,
+          "aliasesVerified": 17,
+          "tierCounts": {
+            "plankton": 4,
+            "tooclever": 20,
+            "schooler": 39,
+            "rare": 46,
+            "deepcut": 30,
+            "krillion": 2
+          },
+          "verification": "Independent review confirmed all 141 released film identities within the unfolding or impending large-scale disaster scope and all 17 alternate titles. Backdraft was removed because the main plot is an arson investigation. The saved tiers retain four familiar anchors within the nightly cap; 2012 leads the next tier. Coverage spans classic and recent releases and several national cinemas. Eligible films including Chernobyl 1986, Threads and Bullet Train remain outside this representative set.",
+          "sources": [
+            "https://catalog.afi.com/Catalog/moviedetails/54867",
+            "https://player.bfi.org.uk/rentals/film/watch-aftershock-2010-online",
+            "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20124937",
+            "https://www.universalpicturesathome.com/movies/backdraft"
+          ],
+          "reviewer": "krillionaire-11"
+        }
+      },
+      {
+        "prompt": "Name a heist movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 126,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-heist-movie.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "fda113c407227d0404e1107d1ff5b72f81b564122bb608f3ec4271144fbc3041",
+          "reviewedGitBytesSha256": "fda113c407227d0404e1107d1ff5b72f81b564122bb608f3ec4271144fbc3041",
+          "payloadFingerprint": "07dec9c76bb55c4dbb5d4e8517553ad5a7a4dc944a1397ca61604020bbc5fa7f",
+          "canonicalVerified": 126,
+          "aliasesVerified": 15,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 17,
+            "schooler": 37,
+            "rare": 41,
+            "deepcut": 27,
+            "krillion": 1
+          },
+          "verification": "The independent reviewer verified all 126 distinct released titles whose central plot involves a planned theft or robbery, all 15 aliases and all 126 source links. Inception and 80 Million were removed under that scope. The Strongroom bank caper has the direct BFI link. The Mastermind moves to deepcut, preserving The Split as the sole ultra-rare title and three defensible household anchors. Representative international and historical breadth passes, with eligible omissions documented.",
+          "sources": [
+            "https://www.bfi.org.uk/bfi-film-releases/strongroom/",
+            "https://www.bfi.org.uk/lists/10-great-heist-films",
+            "https://www.festival-cannes.com/en/f/the-mastermind/",
+            "https://www.filmfestivalcottbus.de/en/program-en/film-archive/movie/535.html"
+          ],
+          "reviewer": "krillionaire-11"
+        }
+      },
+      {
+        "prompt": "Name a cat breed.",
+        "pack": "science",
+        "before": 0,
+        "after": 95,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-cat-breed.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "dd66b1c6e8fd21982c640068b23f3e65e623b1de55253b5ef4b1b95fd20dfd0c",
+          "reviewedGitBytesSha256": "dd66b1c6e8fd21982c640068b23f3e65e623b1de55253b5ef4b1b95fd20dfd0c",
+          "payloadFingerprint": "179cf254710a256d91614facbab33d7d490b5cc02a6cf43ee900e986e5d7037b",
+          "canonicalVerified": 95,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 13,
+            "schooler": 26,
+            "rare": 29,
+            "deepcut": 23,
+            "krillion": 2
+          },
+          "verification": "Verified all 82 current TICA championship codes and 45 CFA breeds, with additional sourced registry entries under the representative cat-breed scope. The last exact change adds the TICA-attested Highlander LH alias to Highlander Longhair. Both coats, their shorthands and all 108 saved inputs resolve to the intended tier and owner. Persian and Siamese are the household anchors under the cap of two. Regional varieties outside the representative set may remain.",
+          "sources": [
+            "https://tica.org/wp-content/uploads/2026/12/Standing-Rules-Version-D-30-Nov-2026.pdf#page=54",
+            "https://tica.org/phocadownload/stdgrules18e%20080418.pdf#page=46",
+            "https://tica.org/wp-content/uploads/2026/05/ALLBREEDSTANDARDS.pdf#page=18",
+            "https://cfa.org/breeds/"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
+        "pack": "words",
+        "before": 0,
+        "after": 36,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-painting-held-in-a-museum-collection.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "65d132ef3832994758e0ca1935628482b93d88bd96e113932022bc0bcdf9ceb8",
+          "reviewedGitBytesSha256": "961819a2cbbbd4013edcd8ed9f938fbfd1ac81d5d311e6aed4b9beaec6cc5477",
+          "payloadFingerprint": "c7614c1ec77e7dd20e3d59901dcc56306b90a5be703887ba20c32c83246dc95e",
+          "canonicalVerified": 36,
+          "aliasesVerified": 16,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 12,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent roster and object-page evidence match all 36 distinct accession numbers on the dated National Gallery Highlights list. All 16 alternate titles point to the same accession. All 52 saved inputs score on their intended row with no exact or plural conflicts. Sunflowers and The Arnolfini Portrait are the two household anchors. The broader archived painting question is a different predicate.",
+          "sources": [
+            "https://www.nationalgallery.org.uk/paintings/must-sees",
+            "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+            "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPrompt": "Name a painting held in a museum collection."
+      },
+      {
+        "prompt": "Name a crab species.",
+        "pack": "science",
+        "before": 0,
+        "after": 213,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-crab-species.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "de0b86d61c2a756a23c9b2b5e8e43a134cb86e1610f3cfeb78be93c645f63683",
+          "reviewedGitBytesSha256": "de0b86d61c2a756a23c9b2b5e8e43a134cb86e1610f3cfeb78be93c645f63683",
+          "payloadFingerprint": "e9c0806874a7c59fa1c1ade57cda057e588a5f1dead0b6047b1a0d1052bb05ce",
+          "canonicalVerified": 213,
+          "aliasesVerified": 108,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 29,
+            "schooler": 63,
+            "rare": 71,
+            "deepcut": 46,
+            "krillion": 2
+          },
+          "verification": "Independent accepted-taxon crosswalk verifies 213 unique WoRMS-linked identities in 55 families, 185 direct accepted rows and 28 exact synonym-to-accepted ID matches. The representative scope includes marine, freshwater and terrestrial species, 180 true crabs and 33 anomurans. Eight shared names were qualified. All 108 aliases and 321 exact gameplay labels map to their intended tier and identity. Additional valid species outside the representative set remain.",
+          "sources": [
+            "https://www.marinespecies.org/",
+            "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1991/893/stehlik.pdf#page=1",
+            "https://www.nw-ifca.gov.uk/managing-sustainable-fisheries/species/shellfish/brown-edible-crab/"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a jellyfish species.",
+        "pack": "science",
+        "before": 0,
+        "after": 200,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-jellyfish-species.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "5ff029aa7ec7fa4275c59fa76adf2d086dcf86f331d199dd83ad1f84d1c758ed",
+          "reviewedGitBytesSha256": "5ff029aa7ec7fa4275c59fa76adf2d086dcf86f331d199dd83ad1f84d1c758ed",
+          "payloadFingerprint": "eac289e0b527bc92e3a2e51dca4b55bb5b328b7f4e0e8de58f68a42d32c57de4",
+          "canonicalVerified": 200,
+          "aliasesVerified": 42,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 27,
+            "schooler": 59,
+            "rare": 67,
+            "deepcut": 43,
+            "krillion": 2
+          },
+          "verification": "Independently matched 200 accepted WoRMS species identities in 44 families, including Scyphozoa, Cubozoa, medusa-form Hydrozoa and Staurozoa. The three shared-name groups resolve to precise species and all 42 retained aliases are source supported. All 242 saved forms score on intended rows, old ambiguous common names and the Portuguese man o' war miss. Australian box jellyfish and immortal jellyfish are defensible household anchors. The open set remains representative rather than exhaustive.",
+          "sources": [
+            "https://www.marinespecies.org/",
+            "https://australian.museum/learn/animals/jellyfish/boxjellyfish/",
+            "https://www.amnh.org/explore/news-blogs/immortal-jellyfish"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a dog breed.",
+        "pack": "science",
+        "before": 0,
+        "after": 382,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-007-dog-breed.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "8fb5f9bdd1b2d6236d8d489c5b4cc7fd5693537d1f4727d1152e82e2249d9f68",
+          "reviewedGitBytesSha256": "8fb5f9bdd1b2d6236d8d489c5b4cc7fd5693537d1f4727d1152e82e2249d9f68",
+          "payloadFingerprint": "956626aef1530496ec7f5d6ca01bbb3eace8657e3a8e697e8c09ea249a8c5b2a",
+          "canonicalVerified": 382,
+          "aliasesVerified": 269,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 58,
+            "schooler": 111,
+            "rare": 122,
+            "deepcut": 84,
+            "krillion": 2
+          },
+          "verification": "Independent review matched all 364 Federation Cynologique Internationale breed codes plus 18 independently registered identities. The open dog-breed answer pool uses FCI group scores where it combines named varieties, preserving separately registered Collie and Pyrenean Sheepdog identities. Twelve verified everyday variety and English labels were added under six correct owners. All 651 saved labels matched their intended answer and tier, with zero cross-owner collisions. Remaining non-FCI breeds and other alternative variety names are selective.",
+          "sources": [
+            "https://www.fci.be/en/Nomenclature/varietes.aspx",
+            "https://www.fci.be/Nomenclature/Standards/148g04-en.pdf#page=9",
+            "https://www.fci.be/Nomenclature/Standards/138g01-en.pdf#page=2",
+            "https://www.akc.org/dog-breeds/poodle-standard/",
+            "https://www.royalkennelclub.com/breed-standards/hound/portuguese-podengo"
+          ],
+          "reviewer": "krillionaire-12"
+        }
+      },
+      {
+        "prompt": "Name a carmaker in the EPA’s list of U.S. model-year 2024 manufacturers.",
+        "pack": "brands",
+        "before": 0,
+        "after": 25,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-car-manufacturer.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "4b8b2204550bd8ada2020a7f3466bacd24a0fc58d087edc6b4a0c12c9d157faa",
+          "reviewedGitBytesSha256": "4b8b2204550bd8ada2020a7f3466bacd24a0fc58d087edc6b4a0c12c9d157faa",
+          "payloadFingerprint": "6cd0652c50078a1565e646d9eb4bc0de1a179e2f7804af650bbb23b3243bc99b",
+          "canonicalVerified": 25,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 8,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Complete manufacturer identity and alias review against the February 2026 EPA Automotive Trends Report Table 1.1 for U.S. model-year 2024 light-duty regulatory manufacturers. The 14 large and 11 other manufacturer rows are distinct; marketing makes outside the listed regulatory identities are excluded. All 38 saved labels, including all 25 literal printed table forms, scored to their owners and all 62 independent exclusions missed. Toyota is the single household answer under the stricter nightly cap.",
+          "sources": [
+            "https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf#page=8",
+            "https://www.epa.gov/automotive-trends/about-automotive-trends-data"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPack": "food-brands",
+        "previousPrompt": "Name a car manufacturer."
+      },
+      {
+        "prompt": "Name an NHL franchise that won the Stanley Cup from 1927 through 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-pro-sports-team-that-has-won-its-league-champion.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "5df1ecd1bae142f2383e84e38f6a2029a038c72561329428a00cd0b0f7dd7a9a",
+          "reviewedGitBytesSha256": "5df1ecd1bae142f2383e84e38f6a2029a038c72561329428a00cd0b0f7dd7a9a",
+          "payloadFingerprint": "57ac5342d8812580f0976c6516b092472908eb476b387c4102091fb602f3a0eb",
+          "canonicalVerified": 24,
+          "aliasesVerified": 46,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Complete NHL-exclusive Stanley Cup season list from 1927 to 2026. Independent comparison matched 99 awarded seasons to 24 official franchise IDs, excluded the 2005 vacancy, and confirmed Carolina as the 2026 champion. All 46 same-franchise aliases and 70 saved forms passed owner checks. Original Ottawa and St. Louis Eagles identify the historic winning franchise. The registry-only year form is omitted to avoid crediting the modern Senators. Montreal Maroons are the least familiar answer and Toronto Maple Leafs are the single household anchor.",
+          "sources": [
+            "https://www.nhl.com/news/topic/playoffs/nhl-stanley-cup-champions-winners-complete-list-287705398",
+            "https://www.nhl.com/news/2026-stanley-cup-final-schedule-television-results",
+            "https://records.nhl.com/records/playoff-team-records/stanley-cups",
+            "https://api.nhle.com/stats/rest/en/team?limit=-1"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a pro sports team that has won its league championship since 2000"
+      },
+      {
+        "prompt": "Name an athlete who won Olympic gold in the individual 100 metres through Paris 2024.",
+        "pack": "sports",
+        "before": 0,
+        "after": 45,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-olympic-gold-medalist.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "31514113ff52a3aa9e82d12804144ce417974480a9fce65ebfb5957b3198033c",
+          "reviewedGitBytesSha256": "d879f2ce584b24ac0068c396b3c8fa0269f9b4be98d3bf9de8c55399be5395d1",
+          "payloadFingerprint": "5e747cb5a9e427673fba90656d411d3d7ee14c55dd32c967e8fd0b6ed034949e",
+          "canonicalVerified": 45,
+          "aliasesVerified": 43,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 13,
+            "rare": 15,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Complete Olympic individual 100 m champions from Athens 1896 through Paris 2024. Independent event and athlete ID review matched 53 eligible finals, 52 awarded golds, 27 men and 18 women, excluding the 1906 Intercalated Games and the unallocated Sydney 2000 women's gold. All 43 aliases and 88 saved forms mapped to their intended athlete and tier. The 116 independent exclusions included ineligible podium finishers, disqualifications, other distances and relay-only medalists. Bolt and Owens are the household anchors.",
+          "sources": [
+            "https://www.olympedia.org/event_names/40",
+            "https://www.olympedia.org/event_names/95",
+            "https://www.olympedia.org/results/63261",
+            "https://www.olympics.com.au/news/thanou-will-not-recieve-jones-gold/",
+            "https://iaafmedia.s3.amazonaws.com/misc/olympics/OG2024_ATHLETICS.pdf"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name an Olympic gold medalist."
+      },
+      {
+        "prompt": "Name a recognized species of seaweed or microalga in FAO’s 2026.1 fisheries catalog.",
+        "pack": "science",
+        "before": 0,
+        "after": 304,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-seaweed-or-algae.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "01edc90ab7523db415f8ad715ad8dd114a0f03a1aa819b16d2c814cbaa1c3caa",
+          "reviewedGitBytesSha256": "01edc90ab7523db415f8ad715ad8dd114a0f03a1aa819b16d2c814cbaa1c3caa",
+          "payloadFingerprint": "01b2fd3ab7bb1ba18a20cdb16181b6036115e7af9b2c2d613b0ef01a628064bf",
+          "canonicalVerified": 304,
+          "aliasesVerified": 148,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 42,
+            "schooler": 90,
+            "rare": 101,
+            "deepcut": 64,
+            "krillion": 2
+          },
+          "verification": "Independent FAO ASFIS 2026.1 census and accepted WoRMS, AlgaeBase and culture-collection records reconcile all 304 listed eukaryotic species under the exact declared scope. The scoped final delta removes one real alias that falsely awarded Sea bell to Sugar kelp. All 452 saved label owner/tier results and 122 relevant controls pass, including distinct qualified sea bells, after the single deletion. Historical and unlisted taxa are covered only where the catalog predicate permits.",
+          "sources": [
+            "https://fisheries.apps.fao.org/fishery/collection/asfis/en",
+            "https://www.marinespecies.org/",
+            "https://www.algaebase.org/",
+            "https://www.ccap.ac.uk/catalogue/strain-1017-15",
+            "https://doi.org/10.5252/cryptogamie-algologie2025v46a7"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a seaweed or algae."
+      },
+      {
+        "prompt": "Name a species or subspecies designated as a U.S. state insect or state bug as of December 28, 2026.",
+        "pack": "science",
+        "before": 0,
+        "after": 19,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-insect.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "8dcc48549f7abbb1571a5294bb6c96db36d472681eb7c5dddb99fb721466c868",
+          "reviewedGitBytesSha256": "8dcc48549f7abbb1571a5294bb6c96db36d472681eb7c5dddb99fb721466c868",
+          "payloadFingerprint": "888fc2b8ced8e6f59b86330746aa39beab7405f1db3f4fc4e04b27ab5195d102",
+          "canonicalVerified": 19,
+          "aliasesVerified": 30,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 5,
+            "rare": 6,
+            "deepcut": 3,
+            "krillion": 1
+          },
+          "verification": "Exact independent clearance. The dated 50-state census reconciles all 36 qualifying designations to 19 scored taxa. Oklahoma's evidence-only correction follows enrolled SB 2065 and its current Historical Society symbols record. All 49 stored labels, 11 focused positives and 197 negatives pass; both caps are 1. Evidence SHA-256 9c687dc553020a3b877260fe966e59270446290cf3ef1cfdd2a7a1daa96698ae.",
+          "sources": [
+            "https://www.oklegislature.gov/BillInfo.aspx?Bill=SB+2065&Session=2600",
+            "https://www.okhistory.org/learn/symbols"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name an insect."
+      },
+      {
+        "prompt": "Name a pitcher on MLB’s official perfect-game list through 2026, including the postseason. If a short name doesn’t register, try the full name.",
+        "pack": "sports",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-baseball-player-who-has-played-in-mlb.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "a8af4f4b6f727ae996d7bddbab2cd281208a1d9269b974e374e7b984380e8ec0",
+          "reviewedGitBytesSha256": "a8af4f4b6f727ae996d7bddbab2cd281208a1d9269b974e374e7b984380e8ec0",
+          "payloadFingerprint": "476fed4bf4073debd886b3ae6c9788696e4d2590547439ccc5e6fe30effabdd2",
+          "canonicalVerified": 24,
+          "aliasesVerified": 34,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Complete official 24-game MLB cohort including Don Larsen's postseason game. Independent player, game and alias checks, 58 exact owner and tier hits, and 90 real exclusion controls pass. Four short names require a supported full name or nickname. Both caps are 1. Evidence SHA-256 1c1db6ec840018d639ea97ad707190f76a0227d77af0b8208da0b9f564ab74cf.",
+          "sources": [
+            "https://www.mlb.com/news/all-time-perfect-games",
+            "https://www.mlb.com/glossary/standard-stats/perfect-game",
+            "https://www.mlb.com/phillies/news/philip-humber-perfect-game-unlikeliest-in-mlb-history"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a baseball player who has played in MLB."
+      }
+    ],
+    "wave": 3,
+    "batch": 7,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 89,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": [
+      "Name a town or city in India.",
+      "Name a dog breed."
+    ]
+  },
+  {
     "timestamp": "2026-12-28T08:40:07Z",
     "processed": 3,
     "autoPushedDev": 0,

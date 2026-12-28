@@ -23056,6 +23056,300 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "5f40f834758e23ad980235c244027ac80e6eafd8",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 11,
+        "canonical": {
+          "supported": 3157,
+          "rejected": 260,
+          "unresolved": 389
+        },
+        "aliases": {
+          "supported": 213,
+          "rejected": 33,
+          "unresolved": 38
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/remake-game-released-for-the-nintendo-ds.json",
+          "stage": "dev",
+          "prompt": "Name a game released for the Nintendo DS.",
+          "reviewedBytesSha256": "8ef8075edb7abfa22334ee909f901bad5e7b34f08113b67b46367b78c0ab66a6",
+          "decisionLedgerSha256": "2c48475a7185643b4406a5156c8d4bcf6a4a39266fb88d0569a4550f86787a0d",
+          "note": "Four rows refer to other editions or platforms. Native Nintendo DS release excludes GBA backward compatibility. Membership corrections and a complete rank review remain open.",
+          "sources": [
+            "https://www.wwe.com/inside/thq/sdvsraw2011/exclusives/sdraw11",
+            "https://www.yukes.co.jp/en/service-en/games-en/works/",
+            "https://www.esrb.org/ratings/26250/marvel-ultimate-alliance-2/",
+            "https://nintendoworldreport.com/pr/14464/thq-ships-bratz-the-movie-for-gba-and-wii",
+            "https://www.konami.com/games/jp/ja/products/yugioh_wb_wii/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 577,
+            "rejected": 4,
+            "unresolved": 0
+          },
+          "aliases": {
+            "supported": 29,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-191-type-of-animal-that-talks-in-the-lion-king-findi.json",
+          "stage": "prod",
+          "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+          "reviewedBytesSha256": "fec6fd51b4944834836b9fb4d459dfd58d5f9890b9331103f41ca48f4a39841f",
+          "decisionLedgerSha256": "2b39eb9840ca97d953a3e6fab0a7fe3cf8a8b2564ed7b133fe9713e7e8f7f8d6",
+          "note": "The exact three original films are the comparator. Eight entries are sequel-only or misidentified roles. Unresolved voiced species and the meaning of animal-type overlap remain open.",
+          "sources": [
+            "https://www.pixar.com/finding-nemo",
+            "https://www.pixar.com/finding-dory",
+            "https://www.dreamworks.com/movies/kung-fu-panda",
+            "https://www.dreamworks.com/movies/kung-fu-panda-4",
+            "https://catalog.afi.com/Catalog/moviedetails/60348"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 41,
+            "rejected": 8,
+            "unresolved": 39
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/remake-musical-performed-on-broadway.json",
+          "stage": "prod",
+          "prompt": "Name a musical performed on Broadway.",
+          "reviewedBytesSha256": "039d290923ceebdfd5e2811ccdb1f98524b65bb2971e0de52bcb226609cf2b12",
+          "decisionLedgerSha256": "8a02b4bce5b09d02ed441439198c2a089e3682df99d8d6bdfd06db077212267c",
+          "note": "Imaginary Friends is classified by IBDB as a play with music. The remaining unresolved rows require production-type sources. Alternate titles all passed. Ranking remains open.",
+          "sources": [
+            "https://playbill.com/vault",
+            "https://www.ibdb.com/broadway-production/imaginary-friends-13421",
+            "https://www.ibdb.com/broadway-production/treemonisha-3760",
+            "https://www.ibdb.com/broadway-production/as-thousands-cheer-11762"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 488,
+            "rejected": 1,
+            "unresolved": 155
+          },
+          "aliases": {
+            "supported": 6,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/remake-horse-breed.json",
+          "stage": "prod",
+          "prompt": "Name a horse breed.",
+          "reviewedBytesSha256": "8be2e8d4fbef7c15fb311c5a3a67d5c9231b51f9b039c389828a3794147b3516",
+          "decisionLedgerSha256": "58f070430647dcb477e1416e23154206a78c7a180d51abc409343f508c19248b",
+          "note": "Four canonicals are out of scope or malformed, and seven aliases are compound fragments. The Burmese horse and pony rows may identify the same FAO breed. Native/historic names and ranking remain partially unresolved.",
+          "sources": [
+            "https://www.fao.org/dad-is/data/data-export/en",
+            "https://www.parks.vic.gov.au/getting-into-nature/conservation-and-science/feral-animals/feral-horse-faqs",
+            "https://nationalzoo.si.edu/animals/przewalskis-horse",
+            "https://welshponyandcob.org/about/the-breed/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 241,
+            "rejected": 4,
+            "unresolved": 175
+          },
+          "aliases": {
+            "supported": 43,
+            "rejected": 7,
+            "unresolved": 24
+          }
+        },
+        {
+          "file": "source/dev/questions/approved-gemstone-or-crystal-6828.json",
+          "stage": "dev",
+          "prompt": "Name a gemstone or crystal.",
+          "reviewedBytesSha256": "f67c3c08cb4efed6e372951d1965b072d8b8d8344e0d206a7b2e73896e99cf17",
+          "decisionLedgerSha256": "d3e4ba970e68198acb7a96b745aa41c7f9fc01149a5a80b8567005dfacd06a02",
+          "note": "Opalite and the Fool's gold alias need scope or identity decisions. Jadeite/Nephrite, Clear quartz and Cordierite were judged against their specific saved owners, with broader/narrower distinctions flagged. Rank and incomplete factual coverage remain open.",
+          "sources": [
+            "https://www.gia.edu/gem-encyclopedia",
+            "https://www.gia.edu/jade",
+            "https://www.usgs.gov/faqs/what-fools-gold"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 99,
+            "rejected": 0,
+            "unresolved": 1
+          },
+          "aliases": {
+            "supported": 6,
+            "rejected": 4,
+            "unresolved": 1
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-181-astronaut-who-has-traveled-into-space.json",
+          "stage": "prod",
+          "prompt": "Name an astronaut who has traveled into space.",
+          "reviewedBytesSha256": "eb056e2d0d9aa76cf041ce10c570fdecff6649512b60da822ae9f3f9abc2ca89",
+          "decisionLedgerSha256": "9e951dce3cf8c6af27a006bf38598a7671960e04b8f2fe612d7c96b39c70e141",
+          "note": "All completed crewed flight identities were verified under the stated scope, including suborbital crew and documented astronaut passengers. Shannon M. Walker remains unverified as a label. Ranking and any prospective altitude rule remain open.",
+          "sources": [
+            "https://www.planet4589.org/space/astro/tsv/astro.tsv",
+            "https://aerospace.csis.org/data/international-astronaut-database/",
+            "https://www.nasa.gov/wp-content/uploads/2023/10/walker-s.pdf",
+            "https://www.faa.gov/space/human_spaceflight/recognition"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 748,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "aliases": {
+            "supported": 50,
+            "rejected": 0,
+            "unresolved": 1
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-188-area-of-law-a-lawyer-can-specialize-in.json",
+          "stage": "prod",
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "reviewedBytesSha256": "0bc42999a3845d403301e15e1026f63f9fcc5509e3a83ea501b5cc606e20defa",
+          "decisionLedgerSha256": "fd721c14b09269cb5679029e18dede0847390af83b65fa149ab671ddfa9cec52",
+          "note": "All canonical practices are sourced. Ten saved aliases are narrower, broader or distinct under the references. Consumer law and law of the sea aliases remain unresolved. Household tier count exceeds its range and rank remains open.",
+          "sources": [
+            "https://www.martindale.com/areas-of-law/",
+            "https://www.ibanet.org/committees",
+            "https://www.law.cornell.edu/wex/defamation",
+            "https://www.law.cornell.edu/wex/land_use"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 165,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "aliases": {
+            "supported": 9,
+            "rejected": 10,
+            "unresolved": 2
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-180-professional-wrestler-who-has-competed-in-wwe.json",
+          "stage": "prod",
+          "prompt": "Name a professional wrestler who has competed in WWE.",
+          "reviewedBytesSha256": "8bdb5add9e1993dacbab1ebc68a3ff4903a904f7f52bd3193c9850aa77433003",
+          "decisionLedgerSha256": "7d31816a6c9b8dcab597ae3f20ee2187c832e7aa877f98ee39d7c8925574500b",
+          "note": "235 groups, organizations, headings or numeric labels fail the individual wrestler predicate. These include all seven Plankton entries. Six person-like rows need a billed match record or an eligibility decision on celebrity competitors. Rebuild before any QA clearance.",
+          "sources": [
+            "https://www.wwe.com/superstars",
+            "https://www.wwe.com/shows/summerslam/2014/brie-bella-vs-stephanie-mcmahon",
+            "https://www.wwe.com/shows/raw/archive/01112010/mainarticle"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 50,
+            "rejected": 235,
+            "unresolved": 6
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+          "stage": "dev",
+          "prompt": "Name a game released for the PlayStation 2.",
+          "reviewedBytesSha256": "8a5a0b318d0d1ed65fe454a2e477922b38303576b774d7bab520eb1576ac0b68",
+          "decisionLedgerSha256": "00d49699696eb00ce3cc8155c2051facc18541c3ddfc55b850e6641bd2ac44df",
+          "note": "Generic series labels and original games on other platforms fail the predicate. Nine release or mode identities need adjudication. The zero-answer Checking draft has an equivalent prompt and a separate duplication hold.",
+          "sources": [
+            "https://git.libretro.com/libretro-assets/libretro-database/-/blob/master/metadat/redump/Sony%20-%20PlayStation%202.dat",
+            "https://psxdatacenter.com/games/J/R/SLPS-00857.html",
+            "https://gamefaqs.gamespot.com/ps2/282590-half-life-decay/data"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 505,
+            "rejected": 8,
+            "unresolved": 9
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/approved-comic-book-publisher-or-imprint-2437.json",
+          "stage": "dev",
+          "prompt": "Name a comic book publisher or imprint.",
+          "reviewedBytesSha256": "8620cf4d78a728168b9693304af47442bbb12b3c9b33a8c1d21bd9d27bfd53cf",
+          "decisionLedgerSha256": "6284cc92ca06b40f85f00d193ab4f6ead23a06f961f00170eee1958f00fd2eeb",
+          "note": "Two aliases merge a supported publishing imprint with its distinct eligible parent company. The 86 saved canonical entities are supported. Ranking remains open.",
+          "sources": [
+            "https://www.lunardistribution.com/",
+            "https://2000ad.com/news/rebellion-announces-steve-morris-as-new-2000-ad-and-graphic-novels-marketing-manager/",
+            "https://press.na.square-enix.com/SQUARE-ENIX-TO-LAUNCH-NEW-ENGLISH-LANGUAGE-MANGA-BOOK-IMPRINT-DISTRIBU"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 86,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "aliases": {
+            "supported": 29,
+            "rejected": 2,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-187-herb-or-spice-used-in-cooking.json",
+          "stage": "prod",
+          "prompt": "Name a herb or spice used in cooking.",
+          "reviewedBytesSha256": "06d3b24394e6665d943d9f0747a30ab3a213a790e6e888b3ed11b37372b83d09",
+          "decisionLedgerSha256": "6150f927eb5742a8c4625a3e5dbad85a03c6f7e09394da9e0a96ad8997148702",
+          "note": "Four canonical labels need culinary seasoning evidence or scope resolution. Saved aliases include narrower species or plant parts. Plankton is nine over the seven-answer cap. Pack and full ranking remain open.",
+          "sources": [
+            "https://www.law.cornell.edu/cfr/text/21/182.10",
+            "https://plantnames.unimelb.edu.au/new/Sorting/Perilla.html",
+            "https://gd.eppo.int/taxon/AFRDA",
+            "https://gernot-katzers-spice-pages.com/engl/spice_over.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 157,
+            "rejected": 0,
+            "unresolved": 4
+          },
+          "aliases": {
+            "supported": 41,
+            "rejected": 10,
+            "unresolved": 10
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [

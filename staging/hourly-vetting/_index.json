@@ -418,6 +418,22 @@
     "scope": "Named seaports and harbors, with coverage focused on ocean-access ports and documented harbors."
   },
   {
+    "file": "approved-town-or-city-in-india-9323.json",
+    "prompt": "Name a town or city in India.",
+    "pack": "geography",
+    "totalDistinct": 734,
+    "tierCounts": {
+      "plankton": 7,
+      "tooclever": 106,
+      "schooler": 216,
+      "rare": 244,
+      "deepcut": 158,
+      "krillion": 3
+    },
+    "scope": "Name a town or city in India.",
+    "flare": "approved idea"
+  },
+  {
     "file": "krillion-io-2026-12-27-02.json",
     "prompt": "Name a sign or symptom of pregnancy",
     "pack": "science",
@@ -657,6 +673,21 @@
     "scope": "Films from any country with a documented first public release from January 1, 2020 through December 28, 2026, inclusive. Festival screenings, theatrical releases and streaming premieres count. Coverage is representative."
   },
   {
+    "file": "v11-vetted-007-dog-breed.json",
+    "prompt": "Name a dog breed.",
+    "pack": "science",
+    "totalDistinct": 382,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 58,
+      "schooler": 111,
+      "rare": 122,
+      "deepcut": 84,
+      "krillion": 2
+    },
+    "scope": "Domestic dog breeds documented by established pedigree registries worldwide. Covers all entries in the FCI definitive and provisional rosters checked, plus independently registered AKC, Royal Kennel Club and UKC breeds where applicable. Other local, developing and historical breeds are selectively represented. For overlapping registries, a single FCI breed number is one answer even when another registry splits its named varieties. When the FCI lists separate breed numbers, use the specific breed or coat name."
+  },
+  {
     "file": "user-sub-band-formed-before-2000.json",
     "prompt": "Name a band that formed before 2000",
     "pack": "music",
@@ -686,6 +717,22 @@
       "krillion": 3
     },
     "scope": "All distinct English names of officially used Abilities across the main-series games through Pokémon Scarlet and Violet v3.0.0, including The Indigo Disk and the Mochi Mayhem epilogue. Identity follows the displayed Ability name. As One and Embody Aspect each accept their official form variants under one answer.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-seaweed-or-algae.json",
+    "prompt": "Name a recognized species of seaweed or microalga in FAO’s 2026.1 fisheries catalog.",
+    "pack": "science",
+    "totalDistinct": 304,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 42,
+      "schooler": 90,
+      "rare": 101,
+      "deepcut": 64,
+      "krillion": 2
+    },
+    "scope": "All accepted species corresponding to species-rank algal records in the FAO ASFIS 2026.1 release. Brown, red and green algae count, as do listed euglenids, haptophytes, dinoflagellates, diatoms and eustigmatophytes. Cyanobacteria, seagrasses, other flowering plants, unnamed statistical groups and varieties do not count. Use a species name rather than a general term such as kelp, kombu or nori.",
     "limitedScopeAtLimit": true
   },
   {
@@ -878,6 +925,21 @@
     "flare": "approved idea"
   },
   {
+    "file": "auto-staged-name-a-crab-species.json",
+    "prompt": "Name a crab species.",
+    "pack": "science",
+    "totalDistinct": 213,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 29,
+      "schooler": 63,
+      "rare": 71,
+      "deepcut": 46,
+      "krillion": 2
+    },
+    "scope": "Living species of true crabs and decapod anomurans commonly known as crabs, including king, hermit, porcelain and coconut crabs. Accepts established species-level names and scientific synonyms. Coverage is selective across marine, freshwater and terrestrial species. Use the scientific or a qualified species name for common names shared by multiple species."
+  },
+  {
     "file": "krillion-io-2026-12-16-04.json",
     "prompt": "Name an illness you can catch from another person",
     "pack": "science",
@@ -893,6 +955,21 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "auto-staged-name-a-jellyfish-species.json",
+    "prompt": "Name a jellyfish species.",
+    "pack": "science",
+    "totalDistinct": 200,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 27,
+      "schooler": 59,
+      "rare": 67,
+      "deepcut": 43,
+      "krillion": 2
+    },
+    "scope": "Living cnidarian jellyfish at species rank, including true jellyfish, box jellyfish, stalked jellyfish and hydrozoans documented as jellyfish medusae. Includes marine and freshwater species. Coverage is selective. Use the scientific or a qualified species name for common names shared by multiple species."
   },
   {
     "file": "remake-newspaper-comic-strip.json",
@@ -925,6 +1002,52 @@
     },
     "scope": "Open coverage of named bread types across culinary traditions, including loaves, rolls and flatbreads.",
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "approved-webcomic-5864.json",
+    "prompt": "Name a webcomic.",
+    "pack": "words",
+    "totalDistinct": 174,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 23,
+      "schooler": 51,
+      "rare": 58,
+      "deepcut": 38,
+      "krillion": 2
+    },
+    "scope": "Named webcomics and webtoons published online as comics. Later print or screen adaptations do not change a comic’s web publication history.",
+    "flare": "remake (0 ans)"
+  },
+  {
+    "file": "auto-staged-name-a-disaster-movie.json",
+    "prompt": "Name a disaster movie.",
+    "pack": "cinema",
+    "totalDistinct": 141,
+    "tierCounts": {
+      "plankton": 4,
+      "tooclever": 20,
+      "schooler": 39,
+      "rare": 46,
+      "deepcut": 30,
+      "krillion": 2
+    },
+    "scope": "Released narrative movies in which an impending or unfolding large-scale disaster, the immediate survival effort, or both drive the main plot. Includes theatrical, streaming and standalone television films. Story categories include natural, transport, industrial, epidemic and existential disasters. Coverage is selective."
+  },
+  {
+    "file": "auto-staged-name-a-heist-movie.json",
+    "prompt": "Name a heist movie.",
+    "pack": "cinema",
+    "totalDistinct": 126,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 17,
+      "schooler": 37,
+      "rare": 41,
+      "deepcut": 27,
+      "krillion": 1
+    },
+    "scope": "Released narrative movies built around a major planned theft or robbery, including the preparation, execution, or consequences of that central heist. Includes capers and other genre hybrids with a central heist. Coverage is selective across eras and film industries."
   },
   {
     "file": "v11-vetted-008-pasta.json",
@@ -1022,6 +1145,22 @@
       "krillion": 2
     },
     "scope": "Individually named fictional characters from Warner Bros. Looney Tunes and Merrie Melodies shorts and original Looney Tunes films and television series. Covers the franchise cast and named supporting characters. Distinct characters who appear in pairs count individually."
+  },
+  {
+    "file": "remake-cat-breed.json",
+    "prompt": "Name a cat breed.",
+    "pack": "science",
+    "totalDistinct": 95,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 26,
+      "rare": 29,
+      "deepcut": 23,
+      "krillion": 2
+    },
+    "scope": "Domestic cat breeds documented by established pedigree registries worldwide. Includes CFA breed-list entries, all 82 codes on the November 30, 2026 TICA championship roster and selected other documented CFA, TICA, FIFe or GCCF breed names. Coverage of additional regional, emerging and historical breeds is selective. Named coat forms with separate TICA championship codes can count as separate answers. An unqualified breed name matches one answer, and names shared by distinct registry identities are excluded as aliases.",
+    "flare": "remake (0 ans)"
   },
   {
     "file": "krillion-io-2026-12-25-07.json",
@@ -1125,6 +1264,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-olympic-gold-medalist.json",
+    "prompt": "Name an athlete who won Olympic gold in the individual 100 metres through Paris 2024.",
+    "pack": "sports",
+    "totalDistinct": 45,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 13,
+      "rare": 15,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Men’s or women’s individual 100 metres athletics at the official Summer Olympics, from Athens 1896 through Paris 2024. Each athlete counts once. Use the final medal allocation, including any reallocations. The Sydney 2000 women’s gold was left vacant. Relays, hurdles, other distances, Youth Olympics, Paralympics and the 1906 Intercalated Games are outside this scope.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-003-european-country.json",
     "prompt": "Name a sovereign country in the UN’s Europe region.",
     "pack": "geography",
@@ -1174,6 +1330,74 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-painting-held-in-a-museum-collection.json",
+    "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
+    "pack": "words",
+    "totalDistinct": 36,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 12,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "The 36 paintings on the National Gallery, London’s official “Highlights from the collection” page on December 28, 2026. Each work counts once by gallery accession. Paintings on loan or temporarily off display count if they appear on that dated page.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-car-manufacturer.json",
+    "prompt": "Name a carmaker in the EPA’s list of U.S. model-year 2024 manufacturers.",
+    "pack": "brands",
+    "totalDistinct": 25,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 8,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "All 25 named manufacturers in Table 1.1 of the EPA’s 2025 Automotive Trends Report, published February 2026. The table covers new light-duty vehicles for sale in the United States in model year 2024. Each entry in the Manufacturer column scores once. Separate vehicle makes, models and corporate parents outside that column are excluded.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-baseball-player-who-has-played-in-mlb.json",
+    "prompt": "Name a pitcher on MLB’s official perfect-game list through 2026, including the postseason. If a short name doesn’t register, try the full name.",
+    "pack": "sports",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "MLB’s complete American League and National League perfect-game list through the completed 2026 season. Includes Don Larsen’s 1956 World Series perfect game and the two 1880 National League games. Each pitcher appears once.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-pro-sports-team-that-has-won-its-league-champion.json",
+    "prompt": "Name an NHL franchise that won the Stanley Cup from 1927 through 2026.",
+    "pack": "sports",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "The 24 franchises that won the NHL playoffs from the 1926–27 season through the 2025–26 season. Each franchise counts once under its current name or a verified former NHL name. Use “Original Ottawa Senators” or “St. Louis Eagles” for the franchise that won in 1927. No Cup was awarded in 2005.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-16-02.json",
     "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
     "pack": "geography",
@@ -1189,6 +1413,23 @@
     "scope": "krillion.io 2026-12-16",
     "updatedAt": "2026-12-17T03:00:08.834244+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-insect.json",
+    "prompt": "Name a species or subspecies designated as a U.S. state insect or state bug as of December 28, 2026.",
+    "pack": "science",
+    "totalDistinct": 19,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 5,
+      "rare": 6,
+      "deepcut": 3,
+      "krillion": 1
+    },
+    "scope": "Name the specific insect selected in a designation titled state insect or state bug in one of the 50 states. Separate titles such as state butterfly, state bee, state dragonfly and state agricultural insect do not qualify on their own. Designations that select only a broader group do not count. An insect selected by multiple states counts once. Scientific names are accepted.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
@@ -1297,66 +1538,8 @@
     "flare": "approved idea"
   },
   {
-    "file": "approved-town-or-city-in-india-9323.json",
-    "prompt": "Name a town or city in India.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-webcomic-5864.json",
-    "prompt": "Name a webcomic.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "auto-staged-name-a-1990s-movie.json",
     "prompt": "Name a 1990s movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-crab-species.json",
-    "prompt": "Name a crab species.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-disaster-movie.json",
-    "prompt": "Name a disaster movie.",
     "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
@@ -1386,34 +1569,6 @@
     "file": "auto-staged-name-a-game-boy-game.json",
     "prompt": "Name a Game Boy game.",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-heist-movie.json",
-    "prompt": "Name a heist movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-jellyfish-species.json",
-    "prompt": "Name a jellyfish species.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1498,20 +1653,6 @@
     "file": "auto-staged-name-a-playstation-4-game.json",
     "prompt": "Name a PlayStation 4 game.",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-seaweed-or-algae.json",
-    "prompt": "Name a seaweed or algae.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -1821,21 +1962,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-baseball-player-who-has-played-in-mlb.json",
-    "prompt": "Name a baseball player who has played in MLB.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-basketball-player-who-has-played-in-the-nba.json",
     "prompt": "Name a basketball player who has played in the NBA.",
     "pack": "sports",
@@ -1896,21 +2022,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-car-manufacturer.json",
-    "prompt": "Name a car manufacturer.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-car-model.json",
     "prompt": "Name a car model.",
     "pack": "brands",
@@ -1929,21 +2040,6 @@
     "file": "remake-castle.json",
     "prompt": "Name a castle.",
     "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-cat-breed.json",
-    "prompt": "Name a cat breed.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2019,21 +2115,6 @@
     "file": "remake-game-you-can-play-with-a-standard-deck-of-cards.json",
     "prompt": "Name a game you can play with a standard deck of cards",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-insect.json",
-    "prompt": "Name an insect.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2197,36 +2278,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-olympic-gold-medalist.json",
-    "prompt": "Name an Olympic gold medalist.",
-    "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-painting-held-in-a-museum-collection.json",
-    "prompt": "Name a painting held in a museum collection.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-planet-or-moon-in-our-solar-system.json",
     "prompt": "Name a planet or moon in our solar system.",
     "pack": "science",
@@ -2275,21 +2326,6 @@
     "file": "remake-pop-singer.json",
     "prompt": "Name a pop singer.",
     "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-pro-sports-team-that-has-won-its-league-champion.json",
-    "prompt": "Name a pro sports team that has won its league championship since 2000",
-    "pack": "sports",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2608,20 +2644,6 @@
     "file": "v11-vetted-006-ball-sport.json",
     "prompt": "Name a sport played with a ball.",
     "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-007-dog-breed.json",
-    "prompt": "Name a dog breed.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

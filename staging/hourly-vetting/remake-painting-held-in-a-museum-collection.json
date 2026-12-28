@@ -1,6 +1,297 @@
 {
-  "prompt": "Name a painting held in a museum collection.",
+  "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
   "pack": "words",
   "flare": "remake (0 ans)",
-  "answers": []
+  "answers": [
+    {
+      "text": "Sunflowers",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Arnolfini Portrait",
+      "aliases": [
+        "Portrait of Giovanni(?) Arnolfini and his Wife",
+        "The Arnolfini Marriage"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "tier": "plankton",
+      "aliasSources": {
+        "Portrait of Giovanni(?) Arnolfini and his Wife": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+        "The Arnolfini Marriage": "https://www.nationalgallery.org.uk/paintings/catalogues/campbell-1998/the-arnolfini-portrait"
+      }
+    },
+    {
+      "text": "The Ambassadors",
+      "aliases": [
+        "Jean de Dinteville and Georges de Selve ('The Ambassadors')"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Jean de Dinteville and Georges de Selve ('The Ambassadors')": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors"
+      }
+    },
+    {
+      "text": "The Virgin of the Rocks",
+      "aliases": [
+        "The Virgin with the Infant Saint John the Baptist adoring the Christ Child accompanied by an Angel ('The Virgin of the Rocks')"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-virgin-of-the-rocks",
+      "tier": "tooclever",
+      "aliasSources": {
+        "The Virgin with the Infant Saint John the Baptist adoring the Christ Child accompanied by an Angel ('The Virgin of the Rocks')": "https://www.nationalgallery.org.uk/paintings/leonardo-da-vinci-the-virgin-of-the-rocks"
+      }
+    },
+    {
+      "text": "The Fighting Temeraire",
+      "aliases": [
+        "The Fighting Temeraire tugged to her last berth to be broken up, 1838"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+      "tier": "tooclever",
+      "aliasSources": {
+        "The Fighting Temeraire tugged to her last berth to be broken up, 1838": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire"
+      }
+    },
+    {
+      "text": "The Toilet of Venus ('The Rokeby Venus')",
+      "aliases": [
+        "The Rokeby Venus",
+        "The Toilet of Venus"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-the-toilet-of-venus-the-rokeby-venus",
+      "tier": "tooclever",
+      "aliasSources": {
+        "The Rokeby Venus": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-the-toilet-of-venus-the-rokeby-venus",
+        "The Toilet of Venus": "https://www.nationalgallery.org.uk/paintings/diego-velazquez-the-toilet-of-venus-the-rokeby-venus"
+      }
+    },
+    {
+      "text": "Water-Lilies",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/claude-monet-water-lilies",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Hay Wain",
+      "aliases": [
+        "Landscape: Noon"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain",
+      "tier": "schooler",
+      "aliasSources": {
+        "Landscape: Noon": "https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain"
+      }
+    },
+    {
+      "text": "The Supper at Emmaus",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bacchus and Ariadne",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne",
+      "tier": "schooler"
+    },
+    {
+      "text": "Venus and Mars",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/sandro-botticelli-venus-and-mars",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bathers at Asnières",
+      "aliases": [
+        "Une baignade"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/georges-seurat-bathers-at-asnieres",
+      "tier": "schooler",
+      "aliasSources": {
+        "Une baignade": "https://www.nationalgallery.org.uk/paintings/georges-seurat-bathers-at-asnieres"
+      }
+    },
+    {
+      "text": "Whistlejacket",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/george-stubbs-whistlejacket",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Execution of Lady Jane Grey",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/paul-delaroche-the-execution-of-lady-jane-grey",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Battle of San Romano",
+      "aliases": [
+        "Niccolò Mauruzi da Tolentino at the Battle of San Romano"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/paolo-uccello-the-battle-of-san-romano",
+      "tier": "schooler",
+      "aliasSources": {
+        "Niccolò Mauruzi da Tolentino at the Battle of San Romano": "https://www.nationalgallery.org.uk/paintings/paolo-uccello-the-battle-of-san-romano"
+      }
+    },
+    {
+      "text": "Samson and Delilah",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/peter-paul-rubens-samson-and-delilah",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Horse Fair",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/rosa-bonheur-the-horse-fair",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Young Woman standing at a Virginal",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/johannes-vermeer-a-young-woman-standing-at-a-virginal",
+      "tier": "rare"
+    },
+    {
+      "text": "The Wilton Diptych",
+      "aliases": [
+        "Richard II presented to the Virgin and Child by his Patron Saint John the Baptist and Saints Edward and Edmund ('The Wilton Diptych')"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych",
+      "tier": "rare",
+      "aliasSources": {
+        "Richard II presented to the Virgin and Child by his Patron Saint John the Baptist and Saints Edward and Edmund ('The Wilton Diptych')": "https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych"
+      }
+    },
+    {
+      "text": "An Allegory with Venus and Cupid",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/bronzino-an-allegory-with-venus-and-cupid",
+      "tier": "rare"
+    },
+    {
+      "text": "Bathers (Les Grandes Baigneuses)",
+      "aliases": [
+        "Les Grandes Baigneuses"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/paul-cezanne-bathers-les-grandes-baigneuses",
+      "tier": "rare",
+      "aliasSources": {
+        "Les Grandes Baigneuses": "https://www.nationalgallery.org.uk/paintings/paul-cezanne-bathers-les-grandes-baigneuses"
+      }
+    },
+    {
+      "text": "The Entombment (or Christ being carried to his Tomb)",
+      "aliases": [
+        "The Entombment",
+        "Christ being carried to his Tomb"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/michelangelo-the-entombment-or-christ-being-carried-to-his-tomb",
+      "tier": "rare",
+      "aliasSources": {
+        "The Entombment": "https://www.nationalgallery.org.uk/paintings/michelangelo-the-entombment-or-christ-being-carried-to-his-tomb",
+        "Christ being carried to his Tomb": "https://www.nationalgallery.org.uk/paintings/michelangelo-the-entombment-or-christ-being-carried-to-his-tomb"
+      }
+    },
+    {
+      "text": "Mr and Mrs Andrews",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/thomas-gainsborough-mr-and-mrs-andrews",
+      "tier": "rare"
+    },
+    {
+      "text": "The Baptism of Christ",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ",
+      "tier": "rare"
+    },
+    {
+      "text": "Self Portrait at the Age of 34",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-34",
+      "tier": "rare"
+    },
+    {
+      "text": "Equestrian Portrait of Charles I",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/anthony-van-dyck-equestrian-portrait-of-charles-i",
+      "tier": "rare"
+    },
+    {
+      "text": "Doge Leonardo Loredan",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/giovanni-bellini-doge-leonardo-loredan",
+      "tier": "rare"
+    },
+    {
+      "text": "Self Portrait as Saint Catherine of Alexandria",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/artemisia-gentileschi-self-portrait-as-saint-catherine-of-alexandria",
+      "tier": "rare"
+    },
+    {
+      "text": "Flowers in a Vase",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/rachel-ruysch-flowers-in-a-vase",
+      "tier": "rare"
+    },
+    {
+      "text": "Self Portrait in a Straw Hat",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/elisabeth-louise-vigee-le-brun-self-portrait-in-a-straw-hat",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Madame Moitessier",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/jean-auguste-dominique-ingres-madame-moitessier",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Mond Crucifixion",
+      "aliases": [
+        "The Crucified Christ with the Virgin Mary, Saints and Angels (The Mond Crucifixion)"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/raphael-the-mond-crucifixion",
+      "tier": "deepcut",
+      "aliasSources": {
+        "The Crucified Christ with the Virgin Mary, Saints and Angels (The Mond Crucifixion)": "https://www.nationalgallery.org.uk/paintings/raphael-the-mond-crucifixion"
+      }
+    },
+    {
+      "text": "The Stonemason's Yard",
+      "aliases": [
+        "Venice: Campo S. Vidal and Santa Maria della Carità ('The Stonemason's Yard')"
+      ],
+      "source": "https://www.nationalgallery.org.uk/paintings/canaletto-the-stonemason-s-yard",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Venice: Campo S. Vidal and Santa Maria della Carità ('The Stonemason's Yard')": "https://www.nationalgallery.org.uk/paintings/canaletto-the-stonemason-s-yard"
+      }
+    },
+    {
+      "text": "The Adoration of the Kings",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/jan-gossaert-jean-gossart-the-adoration-of-the-kings",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Madame de Pompadour at her Tambour Frame",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/francois-hubert-drouais-madame-de-pompadour-at-her-tambour-frame",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Seaport with the Embarkation of Saint Ursula",
+      "aliases": [],
+      "source": "https://www.nationalgallery.org.uk/paintings/claude-seaport-with-the-embarkation-of-saint-ursula",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "The 36 paintings on the National Gallery, London’s official “Highlights from the collection” page on December 28, 2026. Each work counts once by gallery accession. Paintings on loan or temporarily off display count if they appear on that dated page.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 36
 }

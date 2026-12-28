@@ -1,6 +1,173 @@
 {
-  "prompt": "Name an insect.",
+  "prompt": "Name a species or subspecies designated as a U.S. state insect or state bug as of December 28, 2026.",
   "pack": "science",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "Name the specific insect selected in a designation titled state insect or state bug in one of the 50 states. Separate titles such as state butterfly, state bee, state dragonfly and state agricultural insect do not qualify on their own. Designations that select only a broader group do not count. An insect selected by multiple states counts once. Scientific names are accepted.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 19,
+  "answers": [
+    {
+      "text": "Monarch butterfly",
+      "aliases": [
+        "Danaus plexippus",
+        "Monarch"
+      ],
+      "source": "https://www.fws.gov/species/monarch-danaus-plexippus",
+      "tier": "plankton"
+    },
+    {
+      "text": "European honey bee",
+      "aliases": [
+        "Apis mellifera"
+      ],
+      "source": "https://lod.nal.usda.gov/nalt/en/page/11093",
+      "tier": "tooclever"
+    },
+    {
+      "text": "European mantis",
+      "aliases": [
+        "Mantis religiosa",
+        "European praying mantis"
+      ],
+      "source": "https://portal.ct.gov/en/About/State-Symbols/The-State-Insect",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Eastern tiger swallowtail (Papilio glaucus)",
+      "aliases": [
+        "Papilio glaucus"
+      ],
+      "source": "https://law.lis.virginia.gov/vacode/title1/chapter5/section1-510/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Common green darner",
+      "aliases": [
+        "Anax junius",
+        "Green darner dragonfly"
+      ],
+      "source": "https://apps.leg.wa.gov/rcw/default.aspx?cite=1.20.047",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carolina mantis",
+      "aliases": [
+        "Stagmomantis carolina",
+        "Carolina mantid"
+      ],
+      "source": "https://www.scstatehouse.gov/code/t01c001",
+      "tier": "schooler"
+    },
+    {
+      "text": "Four-spotted chaser",
+      "aliases": [
+        "Libellula quadrimaculata",
+        "Four-spotted skimmer",
+        "Four-spot skimmer dragonfly"
+      ],
+      "source": "https://british-dragonflies.org.uk/species/four-spotted-chaser/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pepsis grossa",
+      "aliases": [
+        "Pepsis formosa"
+      ],
+      "source": "https://www.sos.nm.gov/about-new-mexico/state-insect/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Convergent lady beetle",
+      "aliases": [
+        "Hippodamia convergens",
+        "Convergent ladybug"
+      ],
+      "source": "https://ndlegis.gov/cencode/t54c02.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "American burying beetle",
+      "aliases": [
+        "Nicrophorus americanus"
+      ],
+      "source": "https://www.fws.gov/species/american-burying-beetle-nicrophorus-americanus",
+      "tier": "rare"
+    },
+    {
+      "text": "California dogface butterfly",
+      "aliases": [
+        "Zerene eurydice",
+        "Colias eurydice"
+      ],
+      "source": "https://capitolmuseum.ca.gov/state-symbols/insect-california-dogface-butterfly/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pennsylvania firefly",
+      "aliases": [
+        "Photuris pensylvanica"
+      ],
+      "source": "https://extension.psu.edu/natures-quiet-fireworks",
+      "tier": "rare"
+    },
+    {
+      "text": "Oregon swallowtail",
+      "aliases": [
+        "Papilio machaon oregonius",
+        "Papilio oregonius"
+      ],
+      "source": "https://sos.oregon.gov/blue-book/explore/Pages/almanac-h-m.aspx",
+      "tier": "rare"
+    },
+    {
+      "text": "Kamehameha butterfly",
+      "aliases": [
+        "Vanessa tameamea"
+      ],
+      "source": "https://data.capitol.hawaii.gov/hrsarchive/hrs2024/Vol01_Ch0001-0042F/HRS0005/HRS_0005-0011_0003.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Baltimore checkerspot",
+      "aliases": [
+        "Euphydryas phaeton",
+        "Baltimore checkerspot butterfly"
+      ],
+      "source": "https://www.msa.maryland.gov/msa/mdmanual/01glance/html/symbols/insect.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Nine-spotted lady beetle (Coccinella novemnotata)",
+      "aliases": [
+        "Coccinella novemnotata"
+      ],
+      "source": "https://www.nysenate.gov/legislation/laws/STL/86",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Colorado hairstreak",
+      "aliases": [
+        "Hypaurotis crysalus"
+      ],
+      "source": "https://content.leg.colorado.gov/sites/default/files/images/coloradosymbolsandemblems.pdf#page=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Say's firefly",
+      "aliases": [
+        "Pyractomena angulata"
+      ],
+      "source": "https://www.in.gov/dnr/entomology/resources-and-links/says-firefly/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vivid dancer",
+      "aliases": [
+        "Argia vivida",
+        "Vivid dancer damselfly"
+      ],
+      "source": "https://www.leg.state.nv.us/nrs/nrs-235.html",
+      "tier": "krillion"
+    }
+  ]
 }

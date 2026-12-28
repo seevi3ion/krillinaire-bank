@@ -1,7 +1,1490 @@
 {
   "prompt": "Name a crab species.",
   "pack": "science",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Living species of true crabs and decapod anomurans commonly known as crabs, including king, hermit, porcelain and coconut crabs. Accepts established species-level names and scientific synonyms. Coverage is selective across marine, freshwater and terrestrial species. Use the scientific or a qualified species name for common names shared by multiple species.",
+  "totalDistinct": 213,
+  "answers": [
+    {
+      "text": "Red king crab",
+      "aliases": [
+        "Paralithodes camtschaticus"
+      ],
+      "source": "https://www.fisheries.noaa.gov/species/red-king-crab",
+      "tier": "plankton"
+    },
+    {
+      "text": "Coconut crab",
+      "aliases": [
+        "Birgus latro"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208668",
+      "tier": "plankton"
+    },
+    {
+      "text": "American blue crab",
+      "aliases": [
+        "Callinectes sapidus",
+        "Chesapeake Bay swimming crab"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107379",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Atlantic snow crab",
+      "aliases": [
+        "Chionoecetes opilio",
+        "Opilio tanner crab"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107315",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Japanese spider crab",
+      "aliases": [
+        "Macrocheira kaempferi"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=346131",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dungeness crab",
+      "aliases": [
+        "Metacarcinus magister",
+        "Cancer magister"
+      ],
+      "source": "https://apps-afsc.fisheries.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-259/NOAA-TM-AFSC-259-COMPLETE.pdf#page=65",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chinese mitten crab",
+      "aliases": [
+        "Eriocheir sinensis",
+        "Shanghai hairy crab"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107451",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Edible crab",
+      "aliases": [
+        "Cancer pagurus",
+        "European edible crab",
+        "Brown crab"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107276",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Giant mud crab",
+      "aliases": [
+        "Scylla serrata",
+        "Serrated mangrove swimming crab"
+      ],
+      "source": "https://decapoda.nhm.org/pdfs/14509/14509-002.pdf#page=175",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Christmas Island red crab",
+      "aliases": [
+        "Gecarcoidea natalis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444451",
+      "tier": "tooclever"
+    },
+    {
+      "text": "European green crab",
+      "aliases": [
+        "Carcinus maenas",
+        "European shore crab",
+        "North Atlantic shore crab"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107381",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pelagic swimming crab",
+      "aliases": [
+        "Portunus pelagicus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061754",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Caribbean hermit crab",
+      "aliases": [
+        "Coenobita clypeatus",
+        "Purple pincher"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=368191",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kiwa hirsuta",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=249751",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Florida stone crab",
+      "aliases": [
+        "Menippe mercenaria"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422070",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tasmanian giant crab",
+      "aliases": [
+        "Pseudocarcinus gigas"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440496",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chionoecetes bairdi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=368558",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Atlantic ghost crab",
+      "aliases": [
+        "Ocypode quadrata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158432",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Asian shore crab",
+      "aliases": [
+        "Hemigrapsus sanguineus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158417",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Korean horsehair crab",
+      "aliases": [
+        "Erimacrus isenbeckii",
+        "Hair crab"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440405",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Southern king crab",
+      "aliases": [
+        "Lithodes santolla"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=368559",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Golden king crab",
+      "aliases": [
+        "Lithodes aequispinus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=550622",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blue king crab",
+      "aliases": [
+        "Paralithodes platypus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254493",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blue land crab",
+      "aliases": [
+        "Cardisoma guanhumi"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422183",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Spotted reef crab",
+      "aliases": [
+        "Carpilius maculatus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209151",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Grapsus grapsus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422188",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cancer irroratus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158057",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gazami crab",
+      "aliases": [
+        "Portunus trituberculatus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061762",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Spanner crab",
+      "aliases": [
+        "Ranina ranina"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209574",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Graceful rock crab",
+      "aliases": [
+        "Metacarcinus gracilis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440387",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Romaleon antennarium",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440397",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Striped shore crab",
+      "aliases": [
+        "Pachygrapsus crassipes"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=395016",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yellow shore crab",
+      "aliases": [
+        "Hemigrapsus oregonensis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444778",
+      "tier": "schooler"
+    },
+    {
+      "text": "Purple shore crab",
+      "aliases": [
+        "Hemigrapsus nudus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444776",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mediterranean green crab",
+      "aliases": [
+        "Carcinus aestuarii"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107380",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strawberry hermit crab",
+      "aliases": [
+        "Coenobita perlatus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208660",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ecuadorian hermit crab",
+      "aliases": [
+        "Coenobita compressus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=368192",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ruggie hermit crab",
+      "aliases": [
+        "Coenobita rugosus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208657",
+      "tier": "schooler"
+    },
+    {
+      "text": "Common hermit crab",
+      "aliases": [
+        "Pagurus bernhardus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107232",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blueband hermit crab",
+      "aliases": [
+        "Pagurus samuelis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=366786",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blue-legged hermit crab",
+      "aliases": [
+        "Clibanarius tricolor"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367527",
+      "tier": "schooler"
+    },
+    {
+      "text": "Electric blue hermit crab",
+      "aliases": [
+        "Calcinus elegans"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208679",
+      "tier": "schooler"
+    },
+    {
+      "text": "White-spotted hermit crab",
+      "aliases": [
+        "Dardanus megistos"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208700",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flat porcelain crab",
+      "aliases": [
+        "Petrolisthes cinctipes"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=431841",
+      "tier": "schooler"
+    },
+    {
+      "text": "Green porcelain crab",
+      "aliases": [
+        "Petrolisthes armatus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=396707",
+      "tier": "schooler"
+    },
+    {
+      "text": "Broad-clawed porcelain crab",
+      "aliases": [
+        "Porcellana platycheles"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Long-clawed porcelain crab",
+      "aliases": [
+        "Pisidia longicornis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107188",
+      "tier": "schooler"
+    },
+    {
+      "text": "Northern stone crab",
+      "aliases": [
+        "Lithodes maja"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107205",
+      "tier": "schooler"
+    },
+    {
+      "text": "Northern lady crab",
+      "aliases": [
+        "Ovalipes ocellatus"
+      ],
+      "source": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1991/893/stehlik.pdf#page=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Speckled swimming crab",
+      "aliases": [
+        "Arenaeus cribrarius"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158046",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lesser blue crab",
+      "aliases": [
+        "Callinectes similis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158055",
+      "tier": "schooler"
+    },
+    {
+      "text": "Asian paddle crab",
+      "aliases": [
+        "Charybdis japonica"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208836",
+      "tier": "schooler"
+    },
+    {
+      "text": "Velvet swimming crab",
+      "aliases": [
+        "Necora puber"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107398",
+      "tier": "schooler"
+    },
+    {
+      "text": "Henslow's swimming crab",
+      "aliases": [
+        "Polybius henslowii"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107399",
+      "tier": "schooler"
+    },
+    {
+      "text": "Warty crab",
+      "aliases": [
+        "Eriphia verrucosa"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107409",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gulf stone crab",
+      "aliases": [
+        "Menippe adina"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422069",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atlantic mud crab",
+      "aliases": [
+        "Panopeus herbstii"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158436",
+      "tier": "schooler"
+    },
+    {
+      "text": "Harris mud crab",
+      "aliases": [
+        "Rhithropanopeus harrisii"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107414",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flatback mud crab",
+      "aliases": [
+        "Eurypanopeus depressus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158416",
+      "tier": "schooler"
+    },
+    {
+      "text": "Maja squinado",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107350",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atlantic spider crab",
+      "aliases": [
+        "Maja brachydactyla"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107347",
+      "tier": "schooler"
+    },
+    {
+      "text": "Longnose spider crab",
+      "aliases": [
+        "Libinia dubia"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107335",
+      "tier": "schooler"
+    },
+    {
+      "text": "Great spider crab",
+      "aliases": [
+        "Hyas araneus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107322",
+      "tier": "schooler"
+    },
+    {
+      "text": "Leach's spider crab",
+      "aliases": [
+        "Inachus phalangium"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107333",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yellowline arrow crab",
+      "aliases": [
+        "Stenorhynchus seticornis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=421957",
+      "tier": "schooler"
+    },
+    {
+      "text": "Graceful decorator crab",
+      "aliases": [
+        "Oregonia gracilis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442171",
+      "tier": "schooler"
+    },
+    {
+      "text": "Moss crab",
+      "aliases": [
+        "Loxorhynchus crispatus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=441601",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sheep crab",
+      "aliases": [
+        "Loxorhynchus grandis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=441602",
+      "tier": "schooler"
+    },
+    {
+      "text": "Northern kelp crab",
+      "aliases": [
+        "Pugettia producta"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=240780",
+      "tier": "schooler"
+    },
+    {
+      "text": "Masked crab",
+      "aliases": [
+        "Corystes cassivelaunus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107277",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flame box crab",
+      "aliases": [
+        "Calappa flammea"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158052",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gulfweed crab",
+      "aliases": [
+        "Planes minutus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107462",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nimble spray crab",
+      "aliases": [
+        "Percnon gibbesi"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107458",
+      "tier": "schooler"
+    },
+    {
+      "text": "Marbled rock crab",
+      "aliases": [
+        "Pachygrapsus marmoratus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107455",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pachygrapsus transversus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107457",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horned ghost crab",
+      "aliases": [
+        "Ocypode ceratophthalmus",
+        "Ocypode ceratophthalma"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207578",
+      "tier": "schooler"
+    },
+    {
+      "text": "Light-blue soldier crab",
+      "aliases": [
+        "Mictyris longicarpus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444980",
+      "tier": "schooler"
+    },
+    {
+      "text": "Purple marsh crab",
+      "aliases": [
+        "Sesarma reticulatum"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158458",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mangrove tree crab",
+      "aliases": [
+        "Aratus pisonii"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422190",
+      "tier": "schooler"
+    },
+    {
+      "text": "Squareback marsh crab",
+      "aliases": [
+        "Armases cinereum"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158049",
+      "tier": "schooler"
+    },
+    {
+      "text": "Panther crab",
+      "aliases": [
+        "Parathelphusa pantherina"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440723",
+      "tier": "schooler"
+    },
+    {
+      "text": "Leptuca pugilator",
+      "aliases": [
+        "Uca pugilator"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955239",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gecarcinus ruricola",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422185",
+      "tier": "schooler"
+    },
+    {
+      "text": "Minuca pugnax",
+      "aliases": [
+        "Uca pugnax"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955270",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cancer productus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440382",
+      "tier": "schooler"
+    },
+    {
+      "text": "Parasesarma bidens",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061901",
+      "tier": "schooler"
+    },
+    {
+      "text": "Scylla olivacea",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442831",
+      "tier": "schooler"
+    },
+    {
+      "text": "Scylla paramamosain",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442832",
+      "tier": "schooler"
+    },
+    {
+      "text": "Scylla tranquebarica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442833",
+      "tier": "schooler"
+    },
+    {
+      "text": "Afruca tangeri",
+      "aliases": [
+        "Uca tangeri"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955160",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hartnollius lateralis",
+      "aliases": [
+        "Gecarcinus lateralis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1817717",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cardisoma carnifex",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210291",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tuerkayana hirtipes",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1329348",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hartnollius quadratus",
+      "aliases": [
+        "Gecarcinus quadratus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1817718",
+      "tier": "schooler"
+    },
+    {
+      "text": "Geosesarma dennerle",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=881927",
+      "tier": "rare"
+    },
+    {
+      "text": "Gecarcoidea lalandii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217261",
+      "tier": "rare"
+    },
+    {
+      "text": "Johngarthia planata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444454",
+      "tier": "rare"
+    },
+    {
+      "text": "Johngarthia lagostoma",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444452",
+      "tier": "rare"
+    },
+    {
+      "text": "Coenobita brevimanus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208656",
+      "tier": "rare"
+    },
+    {
+      "text": "Coenobita purpureus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=368194",
+      "tier": "rare"
+    },
+    {
+      "text": "Coenobita violascens",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=246264",
+      "tier": "rare"
+    },
+    {
+      "text": "Coenobita cavipes",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208661",
+      "tier": "rare"
+    },
+    {
+      "text": "Pagurus longicarpus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158403",
+      "tier": "rare"
+    },
+    {
+      "text": "Pagurus pollicaris",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=366751",
+      "tier": "rare"
+    },
+    {
+      "text": "Pagurus prideaux",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107239",
+      "tier": "rare"
+    },
+    {
+      "text": "Dardanus pedunculatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208702",
+      "tier": "rare"
+    },
+    {
+      "text": "Aniculus maximus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208664",
+      "tier": "rare"
+    },
+    {
+      "text": "Neopetrolisthes maculatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217271",
+      "tier": "rare"
+    },
+    {
+      "text": "Paralomis granulosa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=394052",
+      "tier": "rare"
+    },
+    {
+      "text": "Chaceon quinquedens",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158407",
+      "tier": "rare"
+    },
+    {
+      "text": "Chaceon affinis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107369",
+      "tier": "rare"
+    },
+    {
+      "text": "Chaceon fenneri",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=394996",
+      "tier": "rare"
+    },
+    {
+      "text": "Geryon trispinosus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107374",
+      "tier": "rare"
+    },
+    {
+      "text": "Ovalipes catharus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442757",
+      "tier": "rare"
+    },
+    {
+      "text": "Callinectes bocourti",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=394860",
+      "tier": "rare"
+    },
+    {
+      "text": "Callinectes ornatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158053",
+      "tier": "rare"
+    },
+    {
+      "text": "Portunus sanguinolentus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061758",
+      "tier": "rare"
+    },
+    {
+      "text": "Portunus segnis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061760",
+      "tier": "rare"
+    },
+    {
+      "text": "Charybdis feriata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208822",
+      "tier": "rare"
+    },
+    {
+      "text": "Charybdis hellerii",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107382",
+      "tier": "rare"
+    },
+    {
+      "text": "Thranita crenata",
+      "aliases": [
+        "Thalamita crenata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1467070",
+      "tier": "rare"
+    },
+    {
+      "text": "Thranita danae",
+      "aliases": [
+        "Thalamita danae"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1467072",
+      "tier": "rare"
+    },
+    {
+      "text": "Polybius depurator",
+      "aliases": [
+        "Liocarcinus depurator"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1750291",
+      "tier": "rare"
+    },
+    {
+      "text": "Polybius holsatus",
+      "aliases": [
+        "Liocarcinus holsatus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1748246",
+      "tier": "rare"
+    },
+    {
+      "text": "Polybius vernalis",
+      "aliases": [
+        "Liocarcinus vernalis"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1750288",
+      "tier": "rare"
+    },
+    {
+      "text": "Pilumnus hirtellus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107418",
+      "tier": "rare"
+    },
+    {
+      "text": "Xantho hydrophilus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107440",
+      "tier": "rare"
+    },
+    {
+      "text": "Xantho pilipes",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107441",
+      "tier": "rare"
+    },
+    {
+      "text": "Atergatis floridus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209061",
+      "tier": "rare"
+    },
+    {
+      "text": "Atergatis integerrimus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209060",
+      "tier": "rare"
+    },
+    {
+      "text": "Zosimus aeneus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209076",
+      "tier": "rare"
+    },
+    {
+      "text": "Lophozozymus pictor",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444383",
+      "tier": "rare"
+    },
+    {
+      "text": "Eriphia sebana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207602",
+      "tier": "rare"
+    },
+    {
+      "text": "Maja crispata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107348",
+      "tier": "rare"
+    },
+    {
+      "text": "Libinia emarginata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158426",
+      "tier": "rare"
+    },
+    {
+      "text": "Hyas coarctatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107323",
+      "tier": "rare"
+    },
+    {
+      "text": "Macropodia rostrata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107345",
+      "tier": "rare"
+    },
+    {
+      "text": "Mithraculus sculptus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=421990",
+      "tier": "rare"
+    },
+    {
+      "text": "Mithraculus forceps",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=421988",
+      "tier": "rare"
+    },
+    {
+      "text": "Maguimithrax spinosissimus",
+      "aliases": [
+        "Mithrax spinosissimus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=987079",
+      "tier": "rare"
+    },
+    {
+      "text": "Mithrax hispidus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158429",
+      "tier": "rare"
+    },
+    {
+      "text": "Camposcia retusa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208891",
+      "tier": "rare"
+    },
+    {
+      "text": "Schizophrys aspera",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210145",
+      "tier": "rare"
+    },
+    {
+      "text": "Pisa tetraodon",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107358",
+      "tier": "rare"
+    },
+    {
+      "text": "Pugettia gracilis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=441478",
+      "tier": "rare"
+    },
+    {
+      "text": "Scyra acutifrons",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=441698",
+      "tier": "rare"
+    },
+    {
+      "text": "Dromia personata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107258",
+      "tier": "rare"
+    },
+    {
+      "text": "Homola barbata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107262",
+      "tier": "rare"
+    },
+    {
+      "text": "Raninoides louisianensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=421903",
+      "tier": "rare"
+    },
+    {
+      "text": "Calappa granulata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107268",
+      "tier": "rare"
+    },
+    {
+      "text": "Calappa hepatica",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209501",
+      "tier": "rare"
+    },
+    {
+      "text": "Matuta victor",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440354",
+      "tier": "rare"
+    },
+    {
+      "text": "Ashtoret lunaris",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107310",
+      "tier": "rare"
+    },
+    {
+      "text": "Pyrhila pisum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=557672",
+      "tier": "rare"
+    },
+    {
+      "text": "Ixa cylindrus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=441178",
+      "tier": "rare"
+    },
+    {
+      "text": "Leucosia anatum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209561",
+      "tier": "rare"
+    },
+    {
+      "text": "Hepatus epheliticus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158420",
+      "tier": "rare"
+    },
+    {
+      "text": "Cryptodromia hilgendorfi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209463",
+      "tier": "rare"
+    },
+    {
+      "text": "Carpilius convexus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=209150",
+      "tier": "rare"
+    },
+    {
+      "text": "Trapezia bidentata",
+      "aliases": [
+        "Trapezia ferruginea"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443875",
+      "tier": "rare"
+    },
+    {
+      "text": "Trapezia cymodoce",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210176",
+      "tier": "rare"
+    },
+    {
+      "text": "Tetralia glaberrima",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210304",
+      "tier": "rare"
+    },
+    {
+      "text": "Tetralia nigrolineata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443859",
+      "tier": "rare"
+    },
+    {
+      "text": "Planes marinus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=241202",
+      "tier": "rare"
+    },
+    {
+      "text": "Plagusia depressa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107459",
+      "tier": "rare"
+    },
+    {
+      "text": "Grapsus albolineatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207523",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pachygrapsus maurus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107456",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ocypode cordimana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207585",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ocypode cursor",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107464",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ocypode sinensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444997",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ocypode stimpsoni",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444998",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Minuca vocator",
+      "aliases": [
+        "Uca vocator"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955275",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Minuca rapax",
+      "aliases": [
+        "Uca rapax"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955271",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Leptuca panacea",
+      "aliases": [
+        "Uca panacea"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955238",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tubuca arcuata",
+      "aliases": [
+        "Uca arcuata"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955307",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Austruca lactea",
+      "aliases": [
+        "Uca lactea"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955183",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gelasimus tetragonon",
+      "aliases": [
+        "Uca tetragonon"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210223",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Paraleptuca crassipes",
+      "aliases": [
+        "Uca crassipes"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955294",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mictyris platycheles",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444982",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dotilla fenestrata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207599",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Scopimera globosa",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444911",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Macrophthalmus japonicus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367848",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Parasesarma plicatum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207569",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Metasesarma aubryi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=444590",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Orisarma dehaani",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1472768",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ptychognathus barbatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207550",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamon fluviatile",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442952",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamon potamios",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442960",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamon ibericum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442955",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamon persicum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442959",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamon algeriense",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442949",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamon gedrosianum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442953",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Geothelphusa dehaani",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443051",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Geothelphusa levicervix",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443067",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nanhaipotamon hongkongense",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443225",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Longpotamon yangtsekiense",
+      "aliases": [
+        "Sinopotamon yangtsekiense"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061336",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Somanniathelphusa sinensis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440817",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamonautes perlatus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443530",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Potamonautes sidneyi",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443546",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maritimonautes obesus",
+      "aliases": [
+        "Potamonautes obesus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1595875",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Acanthothelphusa niloticus",
+      "aliases": [
+        "Potamonautes niloticus"
+      ],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1595931",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Liberonautes latidactylus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443462",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sudanonautes africanus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443559",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dilocarcinus pagei",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443890",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sylviocarcinus pictus",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443910",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Trichodactylus fluviatilis",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443928",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kingsleya latifrons",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443663",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pseudothelphusa americana",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443753",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Microthelphusa odaelkae",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=443679",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kiwa puravida",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=590007",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kiwa tyleri",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=850310",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Trichopeltarion corallinum",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440361",
+      "tier": "krillion"
+    },
+    {
+      "text": "Pseudorhombila quadridentata",
+      "aliases": [],
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=422116",
+      "tier": "krillion"
+    }
+  ]
 }

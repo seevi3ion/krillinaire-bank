@@ -1,7 +1,886 @@
 {
   "prompt": "Name a disaster movie.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Released narrative movies in which an impending or unfolding large-scale disaster, the immediate survival effort, or both drive the main plot. Includes theatrical, streaming and standalone television films. Story categories include natural, transport, industrial, epidemic and existential disasters. Coverage is selective.",
+  "totalDistinct": 141,
+  "answers": [
+    {
+      "text": "Titanic (1997)",
+      "aliases": [
+        "Titanic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+      "tier": "plankton"
+    },
+    {
+      "text": "Armageddon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Armageddon_(1998_film)",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Day After Tomorrow",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Day_After_Tomorrow",
+      "tier": "plankton"
+    },
+    {
+      "text": "Twister (1996)",
+      "aliases": [
+        "Twister"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Twister_(1996_film)",
+      "tier": "plankton"
+    },
+    {
+      "text": "2012",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/2012_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Don't Look Up",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Don't_Look_Up",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Twisters",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Twisters_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "San Andreas",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/San_Andreas_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Impossible",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Impossible_(2012_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Wandering Earth",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wandering_Earth",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Deep Impact",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Deep_Impact_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Towering Inferno",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Towering_Inferno",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dante's Peak",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Dante's_Peak",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Greenland",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Greenland_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Geostorm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Geostorm",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Perfect Storm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Perfect_Storm_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Contagion",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Contagion_(2011_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Deepwater Horizon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Deepwater_Horizon_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Volcano",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Volcano_(1997_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Poseidon Adventure (1972)",
+      "aliases": [
+        "The Poseidon Adventure"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Poseidon_Adventure_(1972_film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sully",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sully_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "United 93",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/United_93_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Society of the Snow",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Society_of_the_Snow",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Moonfall",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Moonfall_(film)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Core",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Core",
+      "tier": "schooler"
+    },
+    {
+      "text": "Earthquake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Earthquake_(1974_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Poseidon",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Poseidon_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Wave",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wave_(2015_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sinkhole",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Sinkhole_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Airport (1970)",
+      "aliases": [
+        "Airport"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Airport_(1970_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Night to Remember",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/A_Night_to_Remember_(1958_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Knowing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Knowing_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Daylight",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Daylight_(1996_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Alive",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Alive_(1993_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Wandering Earth 2",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Wandering_Earth_2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ashfall",
+      "aliases": [
+        "Mount Paektu",
+        "Baekdusan"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ashfall_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Aftershock (2010)",
+      "aliases": [
+        "Aftershock"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Aftershock_(2010_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Happening",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Happening_(2008_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The 33",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_33_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Day After",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Day_After",
+      "tier": "schooler"
+    },
+    {
+      "text": "Into the Storm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Into_the_Storm_(2014_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Outbreak",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Outbreak_(1995_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pompeii",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pompeii_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ladder 49",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ladder_49",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kedarnath",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Kedarnath_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fukushima 50",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fukushima_50_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Great Flood (2025)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Great_Flood_(2025_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tunnel (2016)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tunnel_(2016_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Skyfire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Skyfire_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Captain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Captain_(2019_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Tunnel (2019)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tunnel_(2019_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Burning Sea",
+      "aliases": [
+        "The North Sea"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Burning_Sea",
+      "tier": "schooler"
+    },
+    {
+      "text": "The End We Start From",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_End_We_Start_From",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Finest Hours",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Finest_Hours_(2016_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Quake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Quake_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pandora",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pandora_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Bravest",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Bravest",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Tower",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Tower_(2012_South_Korean_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Virus (2019)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Virus_(2019_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "2018",
+      "aliases": [
+        "2018: Everyone Is a Hero"
+      ],
+      "source": "https://en.wikipedia.org/wiki/2018_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bhopal: A Prayer for Rain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bhopal:_A_Prayer_for_Rain",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Flu",
+      "aliases": [
+        "Flu (2013)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Flu_(film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tidal Wave (2009)",
+      "aliases": [
+        "Haeundae"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tidal_Wave_(2009_film)",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Hindenburg",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hindenburg_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Voyage to the Bottom of the Sea",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Voyage_to_the_Bottom_of_the_Sea",
+      "tier": "rare"
+    },
+    {
+      "text": "The Flight of the Phoenix (1965)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Flight_of_the_Phoenix_(1965_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Flight of the Phoenix (2004)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flight_of_the_Phoenix_(2004_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Crack in the World",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Crack_in_the_World",
+      "tier": "rare"
+    },
+    {
+      "text": "S.O.S. Titanic",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/S.O.S._Titanic",
+      "tier": "rare"
+    },
+    {
+      "text": "Titanic (1953)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Titanic_(1953_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "K-19: The Widowmaker",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/K-19:_The_Widowmaker",
+      "tier": "rare"
+    },
+    {
+      "text": "When Worlds Collide",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Worlds_Collide_(1951_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "On the Beach",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/On_the_Beach_(1959_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Andromeda Strain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Andromeda_Strain_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Cassandra Crossing",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Cassandra_Crossing",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hurricane Heist",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hurricane_Heist",
+      "tier": "rare"
+    },
+    {
+      "text": "Hard Rain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hard_Rain_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Flood (2007)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flood_(2007_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Airport 1975",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Airport_1975",
+      "tier": "rare"
+    },
+    {
+      "text": "Airport '77",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Airport_'77",
+      "tier": "rare"
+    },
+    {
+      "text": "The Concorde ... Airport '79",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Concorde_..._Airport_'79",
+      "tier": "rare"
+    },
+    {
+      "text": "Turbulence",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Turbulence_(1997_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Gray Lady Down",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gray_Lady_Down",
+      "tier": "rare"
+    },
+    {
+      "text": "The High and the Mighty",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_High_and_the_Mighty_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "The Last Voyage",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Last_Voyage",
+      "tier": "rare"
+    },
+    {
+      "text": "In Old Chicago",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/In_Old_Chicago",
+      "tier": "rare"
+    },
+    {
+      "text": "San Francisco",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/San_Francisco_(1936_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Krakatoa, East of Java",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Krakatoa,_East_of_Java",
+      "tier": "rare"
+    },
+    {
+      "text": "The Rains Came",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Rains_Came",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hurricane (1937)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Hurricane_(1937_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Tidal Wave (1973)",
+      "aliases": [
+        "Submersion of Japan",
+        "Japan Sinks (1973)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tidal_Wave_(1973_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Sinking of Japan (2006)",
+      "aliases": [
+        "Japan Sinks (2006)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sinking_of_Japan",
+      "tier": "rare"
+    },
+    {
+      "text": "When Time Ran Out",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/When_Time_Ran_Out",
+      "tier": "rare"
+    },
+    {
+      "text": "Beyond the Poseidon Adventure",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beyond_the_Poseidon_Adventure",
+      "tier": "rare"
+    },
+    {
+      "text": "Airspeed",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Airspeed_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Meteor",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Meteor_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Britannic",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Britannic_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Deluge",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Deluge_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Miracle Mile",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Miracle_Mile_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Avalanche",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Avalanche_(1978_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "13 Minutes (2021)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/13_Minutes_(2021_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Zero Hour!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Zero_Hour!",
+      "tier": "rare"
+    },
+    {
+      "text": "Night of the Twisters",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Night_of_the_Twisters_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "St. Helens",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/St._Helens_(film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Volcano: Fire on the Mountain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Volcano:_Fire_on_the_Mountain",
+      "tier": "rare"
+    },
+    {
+      "text": "Atomic Twister",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Atomic_Twister",
+      "tier": "rare"
+    },
+    {
+      "text": "Atomic Train",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Atomic_Train",
+      "tier": "rare"
+    },
+    {
+      "text": "Firestorm",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Firestorm_(1998_film)",
+      "tier": "rare"
+    },
+    {
+      "text": "Flood! (1976)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Flood!",
+      "tier": "rare"
+    },
+    {
+      "text": "The Great Los Angeles Earthquake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Great_Los_Angeles_Earthquake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Red Skies of Montana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Red_Skies_of_Montana",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Panic in Year Zero!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Panic_in_Year_Zero!",
+      "tier": "deepcut"
+    },
+    {
+      "text": "City on Fire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/City_on_Fire_(1979_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fire and Rain",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fire_and_Rain_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Heatwave!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Heatwave!_(1974_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "2012: Doomsday",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/2012:_Doomsday",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Poseidon Adventure (2005)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Poseidon_Adventure_(2005_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Virus (1995)",
+      "aliases": [
+        "Formula for Death"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Virus_(1995_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Virus (1980)",
+      "aliases": [
+        "Day of Resurrection"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Virus_(1980_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Earthquake in New York",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Earthquake_in_New_York",
+      "tier": "deepcut"
+    },
+    {
+      "text": "On Hostile Ground",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/On_Hostile_Ground",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hurricane (1979)",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Hurricane_(1979_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Plague",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Plague_(1979_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "After the Shock",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/After_the_Shock",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Disaster Zone: Volcano in New York",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Disaster_Zone:_Volcano_in_New_York",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Christmas Icetastrophe",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Christmas_Icetastrophe",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tornado!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tornado!",
+      "tier": "deepcut"
+    },
+    {
+      "text": "NYC: Tornado Terror",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/NYC:_Tornado_Terror",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fire Twister",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fire_Twister",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Magma: Volcanic Disaster",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Magma:_Volcanic_Disaster",
+      "tier": "deepcut"
+    },
+    {
+      "text": "10.0 Earthquake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/10.0_Earthquake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nature Unleashed: Earthquake",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Nature_Unleashed:_Earthquake",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ablaze",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ablaze_(2001_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Night the World Exploded",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Night_the_World_Exploded",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fire!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Fire!_(1977_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Volcano Disaster",
+      "aliases": [
+        "Nature Unleashed: Volcano"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Volcano_Disaster_(film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cyclone",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cyclone_(1978_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ice",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ice_(1998_film)",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tycus",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Tycus",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Survive!",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Survive!_(film)",
+      "tier": "krillion"
+    },
+    {
+      "text": "The Doomsday Flight",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Doomsday_Flight",
+      "tier": "krillion"
+    }
+  ]
 }

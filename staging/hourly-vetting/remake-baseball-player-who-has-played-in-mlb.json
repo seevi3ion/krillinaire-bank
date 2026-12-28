@@ -1,6 +1,211 @@
 {
-  "prompt": "Name a baseball player who has played in MLB.",
+  "prompt": "Name a pitcher on MLB’s official perfect-game list through 2026, including the postseason. If a short name doesn’t register, try the full name.",
   "pack": "sports",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "MLB’s complete American League and National League perfect-game list through the completed 2026 season. Includes Don Larsen’s 1956 World Series perfect game and the two 1880 National League games. Each pitcher appears once.",
+  "totalDistinct": 24,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Sandy Koufax",
+      "aliases": [
+        "Sanford Koufax"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/09091965.shtml",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cy Young",
+      "aliases": [
+        "Denton True Young"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/05051904.shtml",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Randy Johnson (Diamondbacks)",
+      "aliases": [
+        "Big Unit",
+        "Randy Johnson (Arizona Diamondbacks)",
+        "Randall David Johnson"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=200405180ATL",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Félix Hernández",
+      "aliases": [
+        "King Félix",
+        "Félix Abraham Graham Hernández"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=201208150SEA",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Roy Halladay",
+      "aliases": [
+        "Doc Halladay",
+        "Harry Leroy Halladay"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=201005290FLO",
+      "tier": "schooler"
+    },
+    {
+      "text": "Catfish Hunter",
+      "aliases": [
+        "Catfish",
+        "Jim Catfish Hunter",
+        "James Augustus Hunter"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/05081968.shtml",
+      "tier": "schooler"
+    },
+    {
+      "text": "Don J. Larsen",
+      "aliases": [
+        "Don James Larsen"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=195610080NYA",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jim P. Bunning",
+      "aliases": [
+        "James Paul David Bunning"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/06211964.shtml",
+      "tier": "schooler"
+    },
+    {
+      "text": "David B. Cone",
+      "aliases": [
+        "Coney",
+        "David Brian Cone"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/07181999.shtml",
+      "tier": "schooler"
+    },
+    {
+      "text": "David L. Wells",
+      "aliases": [
+        "David Lee Wells"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/05171998.shtml",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mark Buehrle",
+      "aliases": [
+        "Mark Alan Buehrle"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=200907230CHA",
+      "tier": "schooler"
+    },
+    {
+      "text": "J. Dennis Martínez",
+      "aliases": [
+        "El Presidente",
+        "José Dennis Martínez"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/07281991.shtml",
+      "tier": "rare"
+    },
+    {
+      "text": "Kenny S. Rogers",
+      "aliases": [
+        "Kenneth Scott Rogers"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/07281994.shtml",
+      "tier": "rare"
+    },
+    {
+      "text": "Matt Cain",
+      "aliases": [
+        "Matthew Thomas Cain"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=201206130SFN",
+      "tier": "rare"
+    },
+    {
+      "text": "Addie Joss",
+      "aliases": [
+        "Adrian Joss"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/10021908.shtml",
+      "tier": "rare"
+    },
+    {
+      "text": "Domingo Germán Polanco",
+      "aliases": [],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=202306280OAK",
+      "tier": "rare"
+    },
+    {
+      "text": "Dallas Braden",
+      "aliases": [
+        "Dallas Lee Braden"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=201005090OAK",
+      "tier": "rare"
+    },
+    {
+      "text": "Tom Browning",
+      "aliases": [
+        "Thomas Leo Browning"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/09161988.shtml",
+      "tier": "rare"
+    },
+    {
+      "text": "John Montgomery Ward",
+      "aliases": [
+        "Monte Ward",
+        "John Ward (Providence Grays)"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/06171880.shtml",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lee Richmond",
+      "aliases": [
+        "John Lee Richmond",
+        "J. Lee Richmond"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/06121880.shtml",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Leonard Harold Barker",
+      "aliases": [
+        "Len Harold Barker",
+        "Leonard Barker"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/05151981.shtml",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mike Witt",
+      "aliases": [
+        "Michael Atwater Witt"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/09301984.shtml",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Philip Humber",
+      "aliases": [
+        "Philip Gregory Humber"
+      ],
+      "source": "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=201204210SEA",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Charlie Robertson",
+      "aliases": [
+        "Charles Culbertson Robertson"
+      ],
+      "source": "https://www.baseball-almanac.com/boxscore/04301922.shtml",
+      "tier": "krillion"
+    }
+  ]
 }
