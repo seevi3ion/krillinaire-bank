@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:56:34Z",
+  "updatedAt": "2026-12-28T07:18:23Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -33,9 +33,9 @@
       "frequency": "daily_05",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-27T06:24:44Z",
+      "lastRun": "2026-12-28T07:18:21Z",
       "lastStatus": "ok",
-      "lastDurationSec": 2.85
+      "lastDurationSec": 4.55
     },
     "daily_7_dev_to_prod": {
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
@@ -136,9 +136,9 @@
       "frequency": "daily_06",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-27T06:24:46Z",
+      "lastRun": "2026-12-28T07:18:23Z",
       "lastStatus": "ok",
-      "lastDurationSec": 1.57
+      "lastDurationSec": 1.91
     }
   }
 }

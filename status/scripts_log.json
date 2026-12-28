@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-28T00:56:34Z",
+  "updatedAt": "2026-12-28T07:18:23Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-28T07:18:23Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.91,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (177) & dev _index.json (71).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (177) & dev _index.json (71).\nRecalibrated approved-nfl-football-player-5315.json (655 ans): plankton 8 -> 7\nRecalibrated approved-nhl-ice-hockey-player-3885.json (492 ans): plankton 7 -> 5\nRecalibrated approved-wild-cat-species-1234.json (40 ans): plankton 3 -> 2\nRecalibrated auto-staged-name-a-looney-tunes-character.json (95 ans): plankton 5 -> 2\nRecalibrated remake-african-country.json (54 ans): plankton 3 -> 2\nRecalibrated remake-reptile.json (526 ans): plankton 10 -> 5\nRecalibrated remake-type-of-bread.json (180 ans): plankton 6 -> 4\nRecalibrated v11-vetted-002-fruit.json (229 ans): plankton 7 -> 6\nRecalibrated v11-vetted-003-european-country.json (44 ans): plankton 3 -> 2\nRecalibrated v11-vetted-008-pasta.json (110 ans): plankton 5 -> 3\nDone: recalibrated 10 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-28T07:18:21Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 4.55,
+      "output": "krillion-io-2026-12-28-01.json: 73 answers | [geography] scope=krillion.io 2026-12-28 | Name a country where bears live in the wild\n  krillion-io-2026-12-28-02.json: 2,659 answers | [general] scope=krillion.io 2026-12-28 | Name something with physical numbered buttons\n  krillion-io-2026-12-28-03.json: 14,697 answers | [cinema] scope=krillion.io 2026-12-28 | Name a movie set outside the US but still on our planet (1,000+ IMDb votes)\n  krillion-io-2026-12-28-04.json: 4,278 answers | [general] scope=krillion.io 2026-12-28 | Name a job that only exists because of computers or the internet\n  krillion-io-2026-12-28-05.json: 10,192 answers | [geography] scope=krillion.io 2026-12-28 | Name a desert or mountain range\n  krillion-io-2026-12-28-06.json: 2,040 answers | [music] scope=krillion.io 2026-12-28 | Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify\n  krillion-io-2026-12-28-07.json: 5,580 answers | [general] scope=krillion.io 2026-12-28 | Name something designed to be mounted on a wall or ceiling\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-01.json\", \"answers\": 73, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 2, \"tooclever\": 9, \"schooler\": 21, \"rare\": 25, \"deepcut\": 15, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-02.json\", \"answers\": 2659, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 370, \"schooler\": 793, \"rare\": 901, \"deepcut\": 581, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-03.json\", \"answers\": 14697, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 44, \"tooclever\": 2050, \"schooler\": 4394, \"rare\": 4983, \"deepcut\": 3222, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-04.json\", \"answers\": 4278, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 13, \"tooclever\": 596, \"schooler\": 1278, \"rare\": 1450, \"deepcut\": 937, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-05.json\", \"answers\": 10192, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 31, \"tooclever\": 1421, \"schooler\": 3047, \"rare\": 3455, \"deepcut\": 2234, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-06.json\", \"answers\": 2040, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 283, \"schooler\": 607, \"rare\": 691, \"deepcut\": 445, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-28-07.json\", \"answers\": 5580, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 17, \"tooclever\": 778, \"schooler\": 1667, \"rare\": 1892, \"deepcut\": 1222, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (177) & dev _index.json (71).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-28!"
+    },
     {
       "taskKey": "test_daily_selection",
       "name": "Run Daily Selection Unit Tests",
