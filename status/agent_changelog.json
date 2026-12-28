@@ -1,5 +1,122 @@
 [
   {
+    "timestamp": "2026-12-28T07:45:12Z",
+    "processed": 2,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/approved-nfl-football-player-5315.json",
+        "prompt": "Name an NFL football player.",
+        "pack": "sports",
+        "before": 655,
+        "after": 655,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "61b7e26eb583527848f66bc73f57d3aff75a5d283321db7865fafdd1082cd7fc",
+          "payloadFingerprint": "528b06d0668d3f0d6db5356ba6616eeaf4d01d3b1e84f3f9ee80e45dde7722d9",
+          "canonicalVerified": 655,
+          "aliasesVerified": 23,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 109,
+            "schooler": 211,
+            "rare": 198,
+            "deepcut": 127,
+            "krillion": 3
+          },
+          "verification": "Independent baseline and exact delta QA verified all 655 names as NFL participants and all 23 aliases. NFL records show positive career games for all 12 added players. Decades and position families represented, with remaining US and long-career skew. Reviewed editorial tier corrections with Hall of Fame, All-Time Team, league profiles and recent English readership.",
+          "sources": [
+            "https://nflverse.com/data.html",
+            "https://github.com/NossaGTS/pfyscraper/tree/main/data",
+            "https://www.nfl.com/players/pat-mcafee/stats/career",
+            "https://www.profootballhof.com/hall-of-famers/alphabetically"
+          ],
+          "reviewer": "krillionaire-11",
+          "repairs": [
+            "Added twelve verified real players, adjusted evidence-backed household and familiarity placements."
+          ],
+          "originalReviewedBytesSha256": "5550535b823be2365dd0fe874ee0f2f89a5eeb9bc736403ce42ae3b51c54edd6",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "2a5d2c9f8784a52d841be7b379dc70a6fd683f6dcd35a01b069c723cacd69e49",
+            "externallyRecalibratedGitSha256": "b77b52945ee6bd642e138744339941117a1478ce00cb345dc9a2edd326d0e621",
+            "nightlyPlanktonCap": 7,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Deion Sanders",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-11",
+            "basis": "All 655 independently verified names, 23 aliases, sources, metadata and order carry forward. Deion Sanders moves one tier under the nightly cap of seven and retains the next familiarity boundary. The 70 other scheduler tier changes are restored. Independent comparative recognition evidence and valid-tier nightly fixed point confirmed."
+          }
+        }
+      },
+      {
+        "file": "staging/hourly-vetting/approved-nhl-ice-hockey-player-3885.json",
+        "prompt": "Name an NHL ice hockey player.",
+        "pack": "sports",
+        "before": 492,
+        "after": 492,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "0a3581ac5f93ce2bd9732ff21471be4bed4c1bf33327c25a2a2d5b95ebba9576",
+          "payloadFingerprint": "6bfd1617a280f9a02cd71f14643e033625208ab6a2d30431f84423023774956b",
+          "canonicalVerified": 492,
+          "aliasesVerified": 39,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 69,
+            "schooler": 160,
+            "rare": 168,
+            "deepcut": 87,
+            "krillion": 3
+          },
+          "verification": "Independent NHL historical skater and goalie data joined all 492 exact identities and proved positive games. All 39 aliases retained from full baseline verification. Three out-of-scope clubs removed and nine positive-games players added. Reviewed editorial tier changes against NHL Centennial selections and readership. Open coverage spans five player roles and 18 birth countries with remaining Canada/US and long-career skew.",
+          "sources": [
+            "https://api.nhle.com/stats/rest/en/skater/bios",
+            "https://api.nhle.com/stats/rest/en/goalie/bios",
+            "https://www.nhl.com/news/100-greatest-nhl-players-complete-list-286199184"
+          ],
+          "reviewer": "krillionaire-11",
+          "repairs": [
+            "Removed three franchise names, added nine independently verified players and revised familiarity tiers."
+          ],
+          "originalReviewedBytesSha256": "c0bc04aa4b92b72be0304ec0de84d382892c7a9fbf27df34b2c5e788e1897dee",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "0872a83cfbc1c563a7423074d6cee50b7eed1905f4e9cf7d1f8305800a8115b5",
+            "externallyRecalibratedGitSha256": "54161e4a4b68c719d8493a16aa77ec3959d47c8f8c13f6ad03ac23c7fa541208",
+            "nightlyPlanktonCap": 5,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Gordie Howe",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Bobby Orr",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-11",
+            "basis": "All 492 independently verified names, 39 aliases, sources, metadata and order carry forward. Gordie Howe and Bobby Orr move one tier under the nightly cap of five. The 38 other scheduler tier changes are restored. League recognition and recent reader reach support the narrower household boundary and the nightly fixed point was confirmed."
+          }
+        }
+      }
+    ],
+    "publicationKind": "independent rank verification restored after scheduled tier changes",
+    "independentlyVerified": 0,
+    "restoredIndependentVerification": 2,
+    "restorationPending": 0,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T07:42:42Z",
     "processed": 3,
     "autoPushedDev": 0,
