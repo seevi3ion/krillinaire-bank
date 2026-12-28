@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-28T07:37:59Z",
+    "processed": 3,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/remake-type-of-bread.json",
+        "prompt": "Name a type of bread.",
+        "pack": "food",
+        "before": 180,
+        "after": 180,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "15e51019e98ab0abbc3b68e3f922b4eb54007c4d999b9eccf4d443b76b7bef2e",
+          "payloadFingerprint": "ed106de58916bc0f082c89606086a8d0f349f80ac2a63491670669e735623c64",
+          "canonicalVerified": 180,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 4,
+            "tooclever": 26,
+            "schooler": 52,
+            "rare": 58,
+            "deepcut": 38,
+            "krillion": 2
+          },
+          "verification": "Independent review verified all 180 named breads across rolls, loaves, regional types and flatbreads and their 13 retained aliases. The protected Catalan PGI label was removed as a narrower designation than the underlying bread name. All canonical names, sources, tiers and ordering retained. Six familiar household breads with additional regional gaps documented.",
+          "sources": [
+            "https://ich.unesco.org/en/RL/baguette-bread-craft-knowledge-and-culture-01883",
+            "https://en.wikipedia.org/wiki/List_of_breads",
+            "https://eur-lex.europa.eu/eli/C/2024/6593/oj/eng"
+          ],
+          "reviewer": "krillionaire-2",
+          "originalReviewedBytesSha256": "83a408c487ac5d709202724bd9d26d189da8041a413b2c932247ee19aa5bb6a9",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "f56717ae61a46c43da1a1baa9691b606c7816e64962c0e147c480be919d43904",
+            "externallyRecalibratedGitSha256": "5dcfc609ac5653d603164881c254301accc0599a7fc7035dc26f6ff1fef3095b",
+            "nightlyPlanktonCap": 4,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Pita",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Naan",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-2",
+            "basis": "All 180 names, 13 aliases, sources and order unchanged from the last approval. Core bread familiarity preserves Baguette, Sourdough bread, White bread and Whole-wheat bread under cap four. Pita and Naan are retained at the next familiarity tier. Restores the earlier supported Injera, Crispbread, Luchi and Makki di roti ranks."
+          }
+        }
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-002-fruit.json",
+        "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
+        "pack": "food",
+        "before": 229,
+        "after": 229,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "f38abd4b39ea2fc715c05b0387d570bcd82dcedbf31cbe41f0f97ffe7e21e64e",
+          "payloadFingerprint": "0fbbb70f343feaa0bab45a964c0493e02d1df7b7a1d91d28cf6805634d7db4a8",
+          "canonicalVerified": 229,
+          "aliasesVerified": 21,
+          "tierCounts": {
+            "plankton": 6,
+            "tooclever": 32,
+            "schooler": 66,
+            "rare": 75,
+            "deepcut": 48,
+            "krillion": 2
+          },
+          "verification": "Independent complete review verified all 229 canonical records and the 21 retained aliases. Exact revised comparison preserved every canonical source, order and tier. Player wording discloses edible botanical fruits used as vegetables. Dropped bare Pitaya because USDA identifies multiple distinct genera under that common name. Open global coverage, with seven household anchors and residual underrepresentation of local cultivars.",
+          "sources": [
+            "https://www.hort.purdue.edu/newcrop/morton/index.html",
+            "https://www.fao.org/4/V5030E/V5030E05.htm",
+            "https://www.aphis.usda.gov/sites/default/files/scientificnames_dragon_fruit_species.pdf#page=2"
+          ],
+          "reviewer": "krillionaire-2",
+          "originalReviewedBytesSha256": "c0a253d14b4571cd058f4a2ad988f53b9a062749781e26dc07b870a01f8f5550",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "2133cadaf41d421fcae1fbce914efc7d59e6cd68d94aa9fcdfda0f575dcea285",
+            "externallyRecalibratedGitSha256": "05f978894c2784bcb263d9efc0f011cc8138fa658b579217e1b78e58404534d3",
+            "nightlyPlanktonCap": 6,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Mango",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-2",
+            "basis": "All 229 names, 21 aliases, sources and order unchanged from the last approval. Mango remains the first familiar spillover under cap six. Restores the reviewed scores for Satsuma, Lychee, Açaí berry and Goji berry, without changing membership."
+          }
+        }
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-008-pasta.json",
+        "prompt": "Name a type of pasta.",
+        "pack": "food",
+        "before": 110,
+        "after": 110,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "62e3f3fe93866ef08a3b553c93c148d9f7e21b64abd3c4b7d11725969e78cf57",
+          "payloadFingerprint": "84a43944c378b1ffe5c2e6813413b43a086302f2be715fec2a5c6006d988980e",
+          "canonicalVerified": 110,
+          "aliasesVerified": 17,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 17,
+            "schooler": 31,
+            "rare": 35,
+            "deepcut": 22,
+            "krillion": 2
+          },
+          "verification": "Independent exact-array factual review verified every named pasta and every retained alias, including the documented capellini and angel hair trade-label distinctions, fusilli and rotini, elbow macaroni naming and Mezzelune. Tier evidence supports the five familiar household types. Broad named shapes include filled, soup, market and regional examples, with smaller local names and broader noodle conventions still open.",
+          "sources": [
+            "https://www.barilla.com/",
+            "https://www.delallo.com/",
+            "https://www.emilianagourmet.it/"
+          ],
+          "reviewer": "krillionaire-2",
+          "originalReviewedBytesSha256": "46e71dd0cc94d8d0a83452ef44180412500ac1054a6ad40a9eccbda0807a2f7e",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "ab82882815184be6686b212e76877a07fb4451d416d85b6db796dbeeb2bfaae7",
+            "externallyRecalibratedGitSha256": "21964cc77a877ae67b6de5ca3ef24332ef0b93186060cef0ea82120a64e90060",
+            "nightlyPlanktonCap": 3,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Ravioli",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Lasagne",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-2",
+            "basis": "All 110 names, 17 aliases, sources and order unchanged from the last approval. Spaghetti, Macaroni and Penne are appropriate general-purpose household shapes. Ravioli and Lasagne immediately follow under cap three. Restores seven reviewed middle and lower-tier ranks."
+          }
+        }
+      }
+    ],
+    "publicationKind": "independent rank verification restored after scheduled tier changes",
+    "independentlyVerified": 0,
+    "restoredIndependentVerification": 3,
+    "restorationPending": 5,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T07:30:29Z",
     "processed": 2,
     "autoPushedDev": 0,
