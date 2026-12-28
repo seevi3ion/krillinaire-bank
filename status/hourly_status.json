@@ -1,7 +1,7 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-26T12:44:50Z",
-  "devCount": 61,
+  "updatedAt": "2026-12-28T03:52:07Z",
+  "devCount": 71,
   "prodDay": 8,
   "prodDateKey": "2026-12-26",
   "archiveDays": [],
@@ -137,5 +137,125 @@
     }
   ],
   "unapprovedIdeasCount": 226,
-  "stagedForVettingCount": 170
+  "stagedForVettingCount": 170,
+  "packCounts": {
+    "cinema": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 0,
+      "rawPopulatedDev": 7
+    },
+    "daily": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 0,
+      "rawPopulatedDev": 3
+    },
+    "food": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 2,
+      "rawPopulatedDev": 0
+    },
+    "food-brands": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 1,
+      "rawPopulatedDev": 11
+    },
+    "gaming": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 0,
+      "rawPopulatedDev": 7
+    },
+    "general": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 11,
+      "rawPopulatedDev": 10
+    },
+    "geography": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 4,
+      "rawPopulatedDev": 9
+    },
+    "history": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 0,
+      "rawPopulatedDev": 3
+    },
+    "music": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 4,
+      "rawPopulatedDev": 5
+    },
+    "science": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 1,
+      "rawPopulatedDev": 9
+    },
+    "sports": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 2,
+      "rawPopulatedDev": 3
+    },
+    "words": {
+      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedTotal": 0,
+      "rawPopulatedChecking": 2,
+      "rawPopulatedDev": 4
+    }
+  },
+  "waveTotals": {
+    "wavesPublished": 0,
+    "independentlyVerifiedChecking": 0,
+    "independentlyVerifiedDev": 0,
+    "independentlyVerifiedTotal": 0,
+    "target": 1000,
+    "rawPopulatedChecking": 27,
+    "rawPopulatedDev": 71,
+    "rawPopulatedTotal": 98,
+    "zeroAnswerStaging": 143
+  },
+  "qaSummary": {
+    "baselineStatus": "completed",
+    "baselineSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+    "baselineAuditCommit": "d061587406bc8897c36059cb9784e909274dcc47",
+    "baselineReport": "status/qa_audit_flags.json",
+    "baselineFlags": {
+      "MEDIUM": 139,
+      "HIGH": 65,
+      "CRITICAL": 1
+    },
+    "baselineSpellingRepairs": 2,
+    "baselineQuestionsAudited": 312,
+    "baselineStoredAnswers": 628301,
+    "baselineCanonicalSupported": 841,
+    "baselineCanonicalContradicted": 6,
+    "baselineAliasesSupported": 3,
+    "baselineIndependentlyVerifiedPopulated": 0
+  },
+  "activeBlockers": [
+    "Wave 1 writer drafts are awaiting independent coverage, scope, alias and rarity review.",
+    "The baseline sweep identified unresolved answer coverage and rank issues. No baseline question currently meets the full verification gate.",
+    "The baseline recorded one Critical Day 10 Prod answer-validity issue. Prod remediation is outside this publishing scope."
+  ]
 }
