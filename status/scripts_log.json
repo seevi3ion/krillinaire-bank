@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T23:03:45Z",
+  "updatedAt": "2026-12-28T00:11:33Z",
   "runs": [
+    {
+      "taskKey": "test_daily_selection",
+      "name": "Run Daily Selection Unit Tests",
+      "script": "scripts/test_daily_selection.py",
+      "reason": "schedule:weekly",
+      "timestamp": "2026-12-28T00:11:33Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 0.37,
+      "output": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.272s\n\nOK"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
