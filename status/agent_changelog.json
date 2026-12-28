@@ -1,5 +1,138 @@
 [
   {
+    "timestamp": "2026-12-28T07:24:06Z",
+    "processed": 10,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/approved-nfl-football-player-5315.json",
+        "prompt": "Name an NFL football player.",
+        "pack": "sports",
+        "before": 655,
+        "after": 655,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 71,
+        "previouslyVerifiedGitSha256": "2a5d2c9f8784a52d841be7b379dc70a6fd683f6dcd35a01b069c723cacd69e49",
+        "currentGitSha256": "b77b52945ee6bd642e138744339941117a1478ce00cb345dc9a2edd326d0e621"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-nhl-ice-hockey-player-3885.json",
+        "prompt": "Name an NHL ice hockey player.",
+        "pack": "sports",
+        "before": 492,
+        "after": 492,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 40,
+        "previouslyVerifiedGitSha256": "0872a83cfbc1c563a7423074d6cee50b7eed1905f4e9cf7d1f8305800a8115b5",
+        "currentGitSha256": "54161e4a4b68c719d8493a16aa77ec3959d47c8f8c13f6ad03ac23c7fa541208"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-wild-cat-species-1234.json",
+        "prompt": "Name a living wild cat species on the IUCN Cat Specialist Group’s 40-species checklist.",
+        "pack": "science",
+        "before": 40,
+        "after": 40,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 3,
+        "previouslyVerifiedGitSha256": "bfe90d944a63ec5aaa14b23668b8768ec6265c0e7fd9edcf689ea3f7047bdcf4",
+        "currentGitSha256": "11ea8bd0b5a229775a486d2723ccf75429267ee7251c80b8d7029d6e5ceb4acd"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-looney-tunes-character.json",
+        "prompt": "Name a Looney Tunes character.",
+        "pack": "cinema",
+        "before": 95,
+        "after": 95,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 9,
+        "previouslyVerifiedGitSha256": "1300d559381e0c0745537f8ae4e36a66041c1519748976ad57b6a2db045252e2",
+        "currentGitSha256": "c8a21bb30cf611557333ffc49df26409f9e4f2addf2795f9b4872afc65e574b0"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-african-country.json",
+        "prompt": "Name an African country that is a UN member state.",
+        "pack": "geography",
+        "before": 54,
+        "after": 54,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 3,
+        "previouslyVerifiedGitSha256": "73b8740b2c07172c65961aef29fdc583872833462b33af1c3963ed4128fc2398",
+        "currentGitSha256": "2e67822657b538a525ea1b74b23297c74eb8266ae0c2b6a2efb8f9953cda7fdf"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-reptile.json",
+        "prompt": "Name a reptile.",
+        "pack": "science",
+        "before": 526,
+        "after": 526,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 14,
+        "previouslyVerifiedGitSha256": "371016f954fa08d10c5eea028fb60288ce74804dca2bbf577956d3660e565136",
+        "currentGitSha256": "55fb291600cc5714333f2997847d1d87aa55a14312efaf04676d7c1c241ce3a1"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-type-of-bread.json",
+        "prompt": "Name a type of bread.",
+        "pack": "food",
+        "before": 180,
+        "after": 180,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 6,
+        "previouslyVerifiedGitSha256": "f56717ae61a46c43da1a1baa9691b606c7816e64962c0e147c480be919d43904",
+        "currentGitSha256": "5dcfc609ac5653d603164881c254301accc0599a7fc7035dc26f6ff1fef3095b"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-002-fruit.json",
+        "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
+        "pack": "food",
+        "before": 229,
+        "after": 229,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 5,
+        "previouslyVerifiedGitSha256": "2133cadaf41d421fcae1fbce914efc7d59e6cd68d94aa9fcdfda0f575dcea285",
+        "currentGitSha256": "05f978894c2784bcb263d9efc0f011cc8138fa658b579217e1b78e58404534d3"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-003-european-country.json",
+        "prompt": "Name a sovereign country in the UN’s Europe region.",
+        "pack": "geography",
+        "before": 44,
+        "after": 44,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 5,
+        "previouslyVerifiedGitSha256": "38d8823e7f3367d71253a1125f53654652642140972400742d5c0d62ceb38aed",
+        "currentGitSha256": "fe228947b9a677223db122f3ca29fdd985104787b50223cd26067c8df7adc7f7"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-008-pasta.json",
+        "prompt": "Name a type of pasta.",
+        "pack": "food",
+        "before": 110,
+        "after": 110,
+        "status": "independent rank revalidation pending",
+        "changedAnswerTiers": 9,
+        "previouslyVerifiedGitSha256": "ab82882815184be6686b212e76877a07fb4451d416d85b6db796dbeeb2bfaae7",
+        "currentGitSha256": "21964cc77a877ae67b6de5ca3ef24332ef0b93186060cef0ea82120a64e90060"
+      }
+    ],
+    "publicationKind": "scheduled changes and live verification reconciliation",
+    "independentlyVerified": 0,
+    "restorationPending": 10,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "scheduledTierReconciliation": {
+      "scheduledHead": "81ceb02fbfb23bcd0288460b72d0f495773cbd52",
+      "lastVerifiedHeadBeforeAutomation": "3378de3bd6ac2a729030a147697d86f2856846b4",
+      "task": "nightly_maintenance",
+      "step": "recalibrate_common_tiers",
+      "affectedPreviouslyVerified": 10,
+      "changedAnswerTiers": 165,
+      "pendingIndependentRankReview": 10,
+      "externalUnverifiedImports": 7
+    }
+  },
+  {
     "timestamp": "2026-12-28T07:14:29Z",
     "processed": 1,
     "autoPushedDev": 0,
