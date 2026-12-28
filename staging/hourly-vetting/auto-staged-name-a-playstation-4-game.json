@@ -1,7 +1,297 @@
 {
-  "prompt": "Name a PlayStation 4 game.",
+  "prompt": "Name a PS4 game listed on the UK PlayStation Hits page on December 28, 2026. Select the listed PS4 edition, including any bundle or remaster.",
   "pack": "gaming",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "The 44 game tiles in Sony’s UK PlayStation Hits “Available now” section as displayed on December 28, 2026. The listed PS4 title and edition count, whether originally distributed on disc or digitally. Listing membership applies even to a title that is now delisted from sale. Standalone bundle components, different platform editions, DLC, demos, and separate deluxes, sequels and remasters count only if they have their own eligible tile.",
+  "totalDistinct": 44,
+  "answers": [
+    {
+      "text": "The Last of Us Remastered",
+      "aliases": [
+        "The Last of Us (PS4 remaster)"
+      ],
+      "source": "https://www.playstation.com/en-us/games/the-last-of-us-remastered/",
+      "tier": "plankton"
+    },
+    {
+      "text": "God of War (Norse PS4 game, 2018)",
+      "aliases": [
+        "God of War (Kratos and Atreus, PS4)"
+      ],
+      "source": "https://www.playstation.com/en-gb/games/god-of-war/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Fallout 4 (PS4 standard edition)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/fallout-4/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "DOOM (PS4 reboot, 2016)",
+      "aliases": [
+        "2016 DOOM (PS4 reboot)"
+      ],
+      "source": "https://store.playstation.com/en-us/product/UP1003-CUSA02085_00-DOOMNORTHAMERICA",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Assassin’s Creed IV: Black Flag",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/assassins-creed-iv-black-flag/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Batman: Arkham Knight",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/batman-arkham-knight/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Uncharted 4: A Thief's End",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/uncharted-4-a-thiefs-end/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bloodborne",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/bloodborne/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Resident Evil 7 biohazard",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/resident-evil-7-biohazard/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horizon Zero Dawn: Complete Edition",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-us/product/UP9000-CUSA10237_00-HRZCE00000000000",
+      "tier": "schooler"
+    },
+    {
+      "text": "Street Fighter V (2016 PS4 game)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/street-fighter-v/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ratchet & Clank (2016 PS4 game)",
+      "aliases": [
+        "Ratchet and Clank (2016 PS4 game)"
+      ],
+      "source": "https://www.playstation.com/en-gb/games/ratchet-and-clank/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Until Dawn (2015 PS4 original)",
+      "aliases": [
+        "Until Dawn (Supermassive Games)"
+      ],
+      "source": "https://www.supermassivegames.com/games/until-dawn",
+      "tier": "schooler"
+    },
+    {
+      "text": "Watch_Dogs (original PS4 game, 2014)",
+      "aliases": [
+        "Watch Dogs (Aiden Pearce)"
+      ],
+      "source": "https://store.playstation.com/en-gb/product/EP0001-CUSA00016_00-B000000000000752",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mortal Kombat X (2015 PS4 game)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/mortal-kombat-x/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Metal Gear Solid V: The Definitive Experience",
+      "aliases": [],
+      "source": "https://www.konami.com/games/eu/en/topics/13916/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Plants vs. Zombies: Garden Warfare 2 (2016 PS4 standard edition)",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-us/product/UP0006-CUSA01975_00-PVZGW2BASEGAME00",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dragon Ball Xenoverse 2 (PS4, 2016)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/dragon-ball-xenoverse-2/",
+      "tier": "schooler"
+    },
+    {
+      "text": "LittleBigPlanet 3 (Sumo Digital, PS4)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/littlebigplanet-3/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gran Turismo Sport",
+      "aliases": [
+        "GT Sport"
+      ],
+      "source": "https://www.playstation.com/en-gb/games/gran-turismo-sport/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Yakuza 0 (PS4 original)",
+      "aliases": [
+        "Yakuza Zero (PS4 original)"
+      ],
+      "source": "https://games.sega.com/yakuza0/purchase.html",
+      "tier": "rare"
+    },
+    {
+      "text": "inFAMOUS Second Son",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/infamous-second-son/",
+      "tier": "rare"
+    },
+    {
+      "text": "Uncharted: The Nathan Drake Collection",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/uncharted-the-nathan-drake-collection/",
+      "tier": "rare"
+    },
+    {
+      "text": "Uncharted: The Lost Legacy",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/uncharted-the-lost-legacy/",
+      "tier": "rare"
+    },
+    {
+      "text": "Need for Speed Rivals (PlayStation Hits)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/need-for-speed-rivals/",
+      "tier": "rare"
+    },
+    {
+      "text": "Rayman Legends",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/rayman-legends/",
+      "tier": "rare"
+    },
+    {
+      "text": "Middle-earth: Shadow of Mordor",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/middle-earth-shadow-of-mordor/",
+      "tier": "rare"
+    },
+    {
+      "text": "God of War III Remastered (PS4, 2015)",
+      "aliases": [
+        "God of War 3: Remastered (PS4, 2015)"
+      ],
+      "source": "https://store.playstation.com/en-gb/product/EP9000-CUSA01715_00-0000GODOFWAR3PS4",
+      "tier": "rare"
+    },
+    {
+      "text": "Killzone Shadow Fall",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-gb/concept/202335",
+      "tier": "rare"
+    },
+    {
+      "text": "Dragon Ball Xenoverse (PS4, 2015)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/dragon-ball-xenoverse/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nioh (PlayStation Hits, 2017)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/nioh/",
+      "tier": "rare"
+    },
+    {
+      "text": "Need for Speed (2015 Ghost Games reboot)",
+      "aliases": [
+        "Need for Speed (Ghost Games)"
+      ],
+      "source": "https://news.ea.com/press-releases/press-releases-details/2015/Need-for-Speed-Takes-Back-the-Streets/default.aspx",
+      "tier": "rare"
+    },
+    {
+      "text": "The Evil Within (PS4 original, 2014)",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-gb/product/EP1003-CUSA00375_00-THEEVILWITHINROW",
+      "tier": "rare"
+    },
+    {
+      "text": "Dishonored 2 (Karnaca)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/dishonored-2/",
+      "tier": "rare"
+    },
+    {
+      "text": "Wolfenstein: The New Order",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-gb/product/EP1003-CUSA00320_00-WOLFENSTEIN00001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tales of Berseria",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-gb/product/EP0700-CUSA05105_00-PS4TOBERSERIA001",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Naruto Shippuden: Ultimate Ninja Storm 4 (2016 PS4 game)",
+      "aliases": [],
+      "source": "https://www.playstation.com/en-gb/games/naruto-shippuden-ultimate-ninja-storm-4/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Friday the 13th: The Game",
+      "aliases": [
+        "Friday the 13th: The Game (PS4)"
+      ],
+      "source": "https://www.playstation.com/en-gb/games/friday-the-13th-the-game/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "One Piece: Pirate Warriors 3 (2015 game, PS4 Hits)",
+      "aliases": [],
+      "source": "https://blog.playstation.com/archive/2015/03/30/one-piece-pirate-warriors-3-coming-ps4-ps3-ps-vita-summer/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "EA Sports UFC 2 (2016 PS4 game)",
+      "aliases": [],
+      "source": "https://news.ea.com/press-releases/press-releases-details/2016/Finish-the-Fight-in-EA-SPORTS-UFC-2-Available-Now/default.aspx",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Project CARS (PlayStation Hits, 2015)",
+      "aliases": [],
+      "source": "https://www.mobygames.com/game/72719/project-cars/releases/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gundam Versus",
+      "aliases": [],
+      "source": "https://www.bandainamcoent.com/games/gundam-versus",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dynasty Warriors 8: Xtreme Legends Complete Edition",
+      "aliases": [],
+      "source": "https://store.playstation.com/en-gb/product/EP4108-CUSA00365_00-DW8WXLGAMEEU0000/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Earth Defense Force 4.1: The Shadow of New Despair",
+      "aliases": [
+        "Earth Defense 4.1: The Shadow of New Despair"
+      ],
+      "source": "https://store.playstation.com/en-gb/product/EP4293-CUSA03467_00-EARTHDEFENSEFO41",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

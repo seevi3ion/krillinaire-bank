@@ -1,11 +1,1378 @@
 {
   "id": "v11-vetted-027-cheese",
-  "prompt": "Name a cheese.",
-  "pack": "food-brands",
-  "themeId": "food-brands",
+  "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
+  "pack": "food",
+  "themeId": "food",
   "flare": "",
   "remade": true,
   "doubleChecked": false,
-  "limitedScopeAtLimit": false,
-  "answers": []
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Feta",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013179",
+      "tier": "plankton"
+    },
+    {
+      "text": "Parmigiano Reggiano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012998",
+      "tier": "plankton"
+    },
+    {
+      "text": "Roquefort",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012914",
+      "tier": "plankton"
+    },
+    {
+      "text": "Halloumi",
+      "aliases": [
+        "Hellim"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000015984",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Hellim": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000015984"
+      }
+    },
+    {
+      "text": "Gorgonzola (Italian PDO)",
+      "aliases": [],
+      "source": "https://en.gorgonzola.com/the-gorgonzola/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Queso Manchego",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012963",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Camembert de Normandie",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012895",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Brie de Meaux",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012893",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Comté",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012899",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Blue Stilton cheese",
+      "aliases": [
+        "White Stilton cheese"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013112",
+      "tier": "tooclever",
+      "aliasSources": {
+        "White Stilton cheese": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013112"
+      }
+    },
+    {
+      "text": "Mozzarella di Bufala Campana",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012996",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pecorino Romano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012999",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Grana Padano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012993",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Asiago",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012983",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fontina",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012990",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Taleggio",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013007",
+      "tier": "tooclever"
+    },
+    {
+      "text": "West Country farmhouse Cheddar cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013113",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Reblochon",
+      "aliases": [
+        "Reblochon de Savoie"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012913",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Reblochon de Savoie": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012913"
+      }
+    },
+    {
+      "text": "Munster-Géromé",
+      "aliases": [],
+      "source": "https://www.gov.uk/protected-food-drink-names/munster-slash-munster-gerome",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Époisses",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012901",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cantal",
+      "aliases": [
+        "Fourme de Cantal"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012896",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Fourme de Cantal": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012896"
+      }
+    },
+    {
+      "text": "Saint-Nectaire",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012915",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Provolone Valpadana",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013003",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Morbier",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013494",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Valençay",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013290",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bleu d'Auvergne",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012981",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pont-l'Évêque",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012912",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Neufchâtel",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012909",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Noord-Hollandse Gouda",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013135",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Brie de Melun",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012894",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mont d'Or",
+      "aliases": [
+        "Vacherin du Haut-Doubs"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012907",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Vacherin du Haut-Doubs": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012907"
+      }
+    },
+    {
+      "text": "Ossau-Iraty",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012910",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cabrales",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012957",
+      "tier": "schooler"
+    },
+    {
+      "text": "Idiazabal",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012958",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beaufort",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012980",
+      "tier": "schooler"
+    },
+    {
+      "text": "Livarot",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012905",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fourme d'Ambert",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012902",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crottin de Chavignol",
+      "aliases": [
+        "Chavignol"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012900",
+      "tier": "schooler",
+      "aliasSources": {
+        "Chavignol": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012900"
+      }
+    },
+    {
+      "text": "Pecorino Sardo",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013000",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pecorino Toscano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013002",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kasseri",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013248",
+      "tier": "schooler"
+    },
+    {
+      "text": "Manouri (Greek whey cheese)",
+      "aliases": [],
+      "source": "https://www.kolios.gr/en/our_products/feta-pdo-white-cheeses/manouri-pdo/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Abondance",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012979",
+      "tier": "schooler"
+    },
+    {
+      "text": "Provolone del Monaco",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013658",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ossolano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000015870",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rocamadour",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013429",
+      "tier": "schooler"
+    },
+    {
+      "text": "Selles-sur-Cher",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012918",
+      "tier": "schooler"
+    },
+    {
+      "text": "Torta del Casar",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013522",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mahón-Menorca",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012959",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pecorino Siciliano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013001",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queijo Serra da Estrela",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013223",
+      "tier": "schooler"
+    },
+    {
+      "text": "Noord-Hollandse Edammer",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013136",
+      "tier": "schooler"
+    },
+    {
+      "text": "Piave",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013897",
+      "tier": "schooler"
+    },
+    {
+      "text": "Montasio",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012994",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bleu de Gex Haut-Jura",
+      "aliases": [
+        "Bleu de Septmoncel"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012892",
+      "tier": "schooler",
+      "aliasSources": {
+        "Bleu de Septmoncel": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012892"
+      }
+    },
+    {
+      "text": "Maroilles",
+      "aliases": [
+        "Marolles"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012906",
+      "tier": "schooler",
+      "aliasSources": {
+        "Marolles": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012906"
+      }
+    },
+    {
+      "text": "Allgäuer Emmentaler",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013262",
+      "tier": "schooler"
+    },
+    {
+      "text": "Caciocavallo Silano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012985",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chaource",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012897",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chabichou du Poitou",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012898",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queso Tetilla",
+      "aliases": [
+        "Queixo Tetilla"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012964",
+      "tier": "schooler",
+      "aliasSources": {
+        "Queixo Tetilla": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012964"
+      }
+    },
+    {
+      "text": "Queso Zamorano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012965",
+      "tier": "schooler"
+    },
+    {
+      "text": "Roncal",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012967",
+      "tier": "schooler"
+    },
+    {
+      "text": "Single Gloucester",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013115",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dovedale cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013126",
+      "tier": "schooler"
+    },
+    {
+      "text": "Swaledale cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013116",
+      "tier": "schooler"
+    },
+    {
+      "text": "Brocciu Corse",
+      "aliases": [
+        "Brocciu"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012919",
+      "tier": "schooler",
+      "aliasSources": {
+        "Brocciu": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012919"
+      }
+    },
+    {
+      "text": "Queso de Murcia al vino",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013513",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queso Majorero",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013442",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queijo de Azeitão",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013227",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queijo S. Jorge",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013102",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queso de La Serena",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012962",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queijo de Évora",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013087",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fiore Sardo",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012989",
+      "tier": "schooler"
+    },
+    {
+      "text": "San Simón da Costa",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013718",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kefalograviera",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013251",
+      "tier": "schooler"
+    },
+    {
+      "text": "Canestrato Pugliese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012986",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ragusano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013385",
+      "tier": "schooler"
+    },
+    {
+      "text": "Castelmagno (Piedmont cheese)",
+      "aliases": [],
+      "source": "https://www.piemonteagri.it/qualita/it/prodotti/formaggi/368-castelmagno",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pouligny-Saint-Pierre",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012911",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cebreiro",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013679",
+      "tier": "schooler"
+    },
+    {
+      "text": "Paški sir",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016179",
+      "tier": "schooler"
+    },
+    {
+      "text": "Graviera Naxou",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013184",
+      "tier": "schooler"
+    },
+    {
+      "text": "Graviera Kritis",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013258",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kopanisti",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013257",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kanterkaas",
+      "aliases": [
+        "Kanternagelkaas",
+        "Kanterkomijnekaas"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013276",
+      "tier": "schooler",
+      "aliasSources": {
+        "Kanternagelkaas": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013276",
+        "Kanterkomijnekaas": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013276"
+      }
+    },
+    {
+      "text": "Langres",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012904",
+      "tier": "schooler"
+    },
+    {
+      "text": "Laguiole",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012903",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mothais sur feuille",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000019879",
+      "tier": "schooler"
+    },
+    {
+      "text": "Squacquerone di Romagna",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013991",
+      "tier": "schooler"
+    },
+    {
+      "text": "Liptovská bryndza",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000020565",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oscypek",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013686",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bleu des Causses",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012982",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fourme de Montbrison",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013928",
+      "tier": "rare"
+    },
+    {
+      "text": "Bleu du Vercors-Sassenage",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013291",
+      "tier": "rare"
+    },
+    {
+      "text": "Bulgarsko byalo salamureno sirene",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000017826",
+      "tier": "rare"
+    },
+    {
+      "text": "Beacon Fell traditional Lancashire cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013114",
+      "tier": "rare"
+    },
+    {
+      "text": "Chevrotin",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013551",
+      "tier": "rare"
+    },
+    {
+      "text": "Bonchester cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013117",
+      "tier": "rare"
+    },
+    {
+      "text": "Monte Veronese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012995",
+      "tier": "rare"
+    },
+    {
+      "text": "Banon (Haute-Provence goat cheese)",
+      "aliases": [],
+      "source": "https://agriculture.gouv.fr/le-banon-aop-un-savoir-faire-ancestral-de-haute-provence",
+      "tier": "rare"
+    },
+    {
+      "text": "Charolais",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014300",
+      "tier": "rare"
+    },
+    {
+      "text": "Ezine Peyniri",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000019106",
+      "tier": "rare"
+    },
+    {
+      "text": "Ladotyri Mytilinis",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013252",
+      "tier": "rare"
+    },
+    {
+      "text": "Formaggio di Fossa di Sogliano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013648",
+      "tier": "rare"
+    },
+    {
+      "text": "Metsovone",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013183",
+      "tier": "rare"
+    },
+    {
+      "text": "Puzzone di Moena",
+      "aliases": [
+        "Spretz Tzaorì"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014297",
+      "tier": "rare",
+      "aliasSources": {
+        "Spretz Tzaorì": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014297"
+      }
+    },
+    {
+      "text": "Casciotta d'Urbino",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012987",
+      "tier": "rare"
+    },
+    {
+      "text": "Formai de Mut dell'Alta Valle Brembana",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012991",
+      "tier": "rare"
+    },
+    {
+      "text": "Bryndza Podhalańska",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013685",
+      "tier": "rare"
+    },
+    {
+      "text": "Bitto",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013382",
+      "tier": "rare"
+    },
+    {
+      "text": "Batzos",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013254",
+      "tier": "rare"
+    },
+    {
+      "text": "Brousse du Rove",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016625",
+      "tier": "rare"
+    },
+    {
+      "text": "Arzúa-Ulloa",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013653",
+      "tier": "rare"
+    },
+    {
+      "text": "Queijo do Pico",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013436",
+      "tier": "rare"
+    },
+    {
+      "text": "Tolminc",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013793",
+      "tier": "rare"
+    },
+    {
+      "text": "Katiki Domokou",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013259",
+      "tier": "rare"
+    },
+    {
+      "text": "Imokilly Regato",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013286",
+      "tier": "rare"
+    },
+    {
+      "text": "Bra",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012984",
+      "tier": "rare"
+    },
+    {
+      "text": "Sainte-Maure de Touraine",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012916",
+      "tier": "rare"
+    },
+    {
+      "text": "Valtellina Casera",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013383",
+      "tier": "rare"
+    },
+    {
+      "text": "Silter",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014559",
+      "tier": "rare"
+    },
+    {
+      "text": "Afuega'l Pitu",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013465",
+      "tier": "rare"
+    },
+    {
+      "text": "Gamonéu",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013466",
+      "tier": "rare"
+    },
+    {
+      "text": "Tiroler Bergkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013363",
+      "tier": "rare"
+    },
+    {
+      "text": "Picón Bejes-Tresviso",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012960",
+      "tier": "rare"
+    },
+    {
+      "text": "Vorarlberger Bergkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013364",
+      "tier": "rare"
+    },
+    {
+      "text": "Allgäuer Bergkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013263",
+      "tier": "rare"
+    },
+    {
+      "text": "Erzincan Tulum Peyniri",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000020078",
+      "tier": "rare"
+    },
+    {
+      "text": "Mohant",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014298",
+      "tier": "rare"
+    },
+    {
+      "text": "Salers",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012917",
+      "tier": "rare"
+    },
+    {
+      "text": "Pecorino Crotonese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014301",
+      "tier": "rare"
+    },
+    {
+      "text": "Picodon",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013124",
+      "tier": "rare"
+    },
+    {
+      "text": "Pélardon",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013589",
+      "tier": "rare"
+    },
+    {
+      "text": "Stelvio",
+      "aliases": [
+        "Stilfser"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013558",
+      "tier": "rare",
+      "aliasSources": {
+        "Stilfser": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013558"
+      }
+    },
+    {
+      "text": "Arseniko Naxou",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016975",
+      "tier": "rare"
+    },
+    {
+      "text": "Quartirolo Lombardo",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013004",
+      "tier": "rare"
+    },
+    {
+      "text": "Raschera",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013005",
+      "tier": "rare"
+    },
+    {
+      "text": "Toma Piemontese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013008",
+      "tier": "rare"
+    },
+    {
+      "text": "Spressa delle Giudicarie",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013556",
+      "tier": "rare"
+    },
+    {
+      "text": "Altenburger Ziegenkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013264",
+      "tier": "rare"
+    },
+    {
+      "text": "Galotyri",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013250",
+      "tier": "rare"
+    },
+    {
+      "text": "Salva Cremasco",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013950",
+      "tier": "rare"
+    },
+    {
+      "text": "Queso Nata de Cantabria",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012961",
+      "tier": "rare"
+    },
+    {
+      "text": "San Michali",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013182",
+      "tier": "rare"
+    },
+    {
+      "text": "Tsalafouti",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000019323",
+      "tier": "rare"
+    },
+    {
+      "text": "Strachitunt",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014299",
+      "tier": "rare"
+    },
+    {
+      "text": "Weißlacker",
+      "aliases": [
+        "Allgäuer Weißlacker"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014374",
+      "tier": "rare",
+      "aliasSources": {
+        "Allgäuer Weißlacker": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014374"
+      }
+    },
+    {
+      "text": "Telemea de Ibăneşti",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000015940",
+      "tier": "rare"
+    },
+    {
+      "text": "Anevato",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013247",
+      "tier": "rare"
+    },
+    {
+      "text": "Buxton blue (British PDO)",
+      "aliases": [],
+      "source": "https://www.gov.uk/protected-food-drink-names/buxton-blue",
+      "tier": "rare"
+    },
+    {
+      "text": "Sfela",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013246",
+      "tier": "rare"
+    },
+    {
+      "text": "Piacentinu Ennese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013836",
+      "tier": "rare"
+    },
+    {
+      "text": "Mâconnais",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013910",
+      "tier": "rare"
+    },
+    {
+      "text": "Robiola di Roccaverano",
+      "aliases": [
+        "Roccaverano"
+      ],
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R0335",
+      "tier": "rare",
+      "aliasSources": {
+        "Roccaverano": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R0335"
+      }
+    },
+    {
+      "text": "Nanoški sir",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013885",
+      "tier": "rare"
+    },
+    {
+      "text": "Queijo de Cabra Transmontano",
+      "aliases": [
+        "Queijo de Cabra Transmontano Velho"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013236",
+      "tier": "rare",
+      "aliasSources": {
+        "Queijo de Cabra Transmontano Velho": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013236"
+      }
+    },
+    {
+      "text": "Redykołka",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013644",
+      "tier": "rare"
+    },
+    {
+      "text": "Staffordshire Cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013714",
+      "tier": "rare"
+    },
+    {
+      "text": "Vastedda della valle del Belìce",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013806",
+      "tier": "rare"
+    },
+    {
+      "text": "Tiroler Almkäse",
+      "aliases": [
+        "Tiroler Alpkäse"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013367",
+      "tier": "rare",
+      "aliasSources": {
+        "Tiroler Alpkäse": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013367"
+      }
+    },
+    {
+      "text": "Quesucos de Liébana",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012966",
+      "tier": "rare"
+    },
+    {
+      "text": "Gailtaler Almkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013365",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pecorino di Filiano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013624",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Vorarlberger Alpkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013362",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Formaggella del Luinese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013850",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rigotte de Condrieu",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014295",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Allgäuer Sennalpkäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000015928",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Boeren-Leidse met sleutels",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013137",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Odenwälder Frühstückskäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013265",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pecorino di Picinisco",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014296",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Swaledale ewes' cheese",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013999",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Xygalo Siteias",
+      "aliases": [
+        "Xigalo Siteias"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013878",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Xigalo Siteias": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013878"
+      }
+    },
+    {
+      "text": "Nostrano Valtrompia",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013988",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Provola dei Nebrodi",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016176",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Murazzano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000012997",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queijo Serpa",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013095",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pichtogalo Chanion",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013180",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Formaella Arachovas Parnassou",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013181",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kalathaki Limnou",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013185",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queijo de Nisa",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013220",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queijo da Beira Baixa",
+      "aliases": [],
+      "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32020XC0923%2801%29",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queijo Terrincho",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013228",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queijo Rabaçal",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013231",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Xynomyzithra Kritis",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013255",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Graviera Agrafon",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013256",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Valle d'Aosta Fromadzo",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013384",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fromage de Herve",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013133",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tiroler Graukäse",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013366",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queso de Murcia",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013484",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queso Palmero",
+      "aliases": [
+        "Queso de la Palma"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013488",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Queso de la Palma": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013488"
+      }
+    },
+    {
+      "text": "Queso Ibores",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013563",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Casatella Trevigiana",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013713",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queso de Flor de Guía",
+      "aliases": [
+        "Queso de Media Flor de Guía",
+        "Queso de Guía (Gran Canaria)"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013918",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Queso de Media Flor de Guía": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013918",
+        "Queso de Guía (Gran Canaria)": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52009XC1223%2802%29"
+      }
+    },
+    {
+      "text": "Queso Casín",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013884",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queso Camerano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014020",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pecorino delle Balze Volterrane",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000014302",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pecorino del Monte Poro",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016178",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mozzarella di Gioia del Colle",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016033",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ennstaler Steirerkas",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000017177",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wrångebäcksost",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000016095",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queso de Acehúche",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000017472",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ġbejna tan-nagħaġ",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000019527",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kaffeost",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000019853",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Istarski ovčji sir",
+      "aliases": [
+        "Istrski ovčji sir"
+      ],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000018746",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Istrski ovčji sir": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000018746"
+      }
+    },
+    {
+      "text": "Fior di latte molisano",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000020679",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tome des Bauges",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013557",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bovški sir",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013997",
+      "tier": "krillion"
+    },
+    {
+      "text": "Queso de l'Alt Urgell y la Cerdanya",
+      "aliases": [],
+      "source": "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications/EUGI00000013305",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Use a registered PDO name in the EU eAmbrosia register under Cheese and curd (CN heading 0406) on December 28, 2026. Each registration scores once, including registered alternate names. Use the full designation where versions share a family name. PGIs, unregistered names, brands, dishes and food entries outside Cheese and curd are outside this roster.",
+  "totalDistinct": 209,
+  "source": "https://webgate.ec.europa.eu/eambrosia-api/"
 }

@@ -1,1 +1,486 @@
-{"prompt":"Name something that comes in pairs","pack":"general","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name sports gear designed to be used as a matched pair by one athlete.",
+  "pack": "sports",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "Skis",
+      "source": "https://www.rei.com/learn/expert-advice/downhill-skis.html",
+      "aliases": [
+        "Pair of skis",
+        "Ski"
+      ],
+      "tier": "plankton",
+      "aliasSources": {
+        "Pair of skis": "https://www.rei.com/learn/expert-advice/downhill-skis.html",
+        "Ski": "https://www.rei.com/learn/expert-advice/downhill-skis.html"
+      }
+    },
+    {
+      "text": "Boxing gloves",
+      "source": "https://worldboxing.org/wp-content/uploads/2025/09/World-Boxing-Competition-Rules-Nov-2024-Approved-4.pdf#page=44",
+      "aliases": [],
+      "tier": "plankton"
+    },
+    {
+      "text": "Football boots",
+      "source": "https://www.theifab.com/history/milestones/players-and-match-officials-equipment/",
+      "aliases": [
+        "Soccer cleats"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Soccer cleats": "https://www.underarmour.com/en-us/landing/playbooks/soccer/soccer-cleats-vs-football-cleats/"
+      }
+    },
+    {
+      "text": "Road running shoes",
+      "source": "https://www.worldathletics.org/en/news/world-athletics-launches-shoe-check-application",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Swimming fins",
+      "source": "https://www.cmas.org/finswimming/fun-facts.html",
+      "aliases": [
+        "Swim fins"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Swim fins": "https://www.cmas.org/finswimming/fun-facts.html"
+      }
+    },
+    {
+      "text": "Ski poles",
+      "source": "https://www.rei.com/learn/expert-advice/ski-poles.html",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Figure skates (toe-pick blades)",
+      "source": "https://www.isu-skating.com/en/figure-skating/news/different-sports-different-skates-these-boots-were-made-for-skating/",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Inline skates (single-row wheels)",
+      "source": "https://www.worldskate.org/artistic/about/regulations/category/875-artistic-skating-technical-rules-2022.html?download=5016%3Aofficial-regulation-artistic-general-2022#page=11",
+      "aliases": [
+        "Inline roller skates (single-row wheels)"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Inline roller skates (single-row wheels)": "https://www.worldskate.org/artistic/about/regulations/category/875-artistic-skating-technical-rules-2022.html?download=5016%3Aofficial-regulation-artistic-general-2022#page=11"
+      }
+    },
+    {
+      "text": "Quad roller skates (two axles)",
+      "source": "https://media.specialolympics.org/resources/sports-essentials/sport-rules/Sports-Essentials-Roller-Skating-Rules-2024.pdf#page=5",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ski boots",
+      "source": "https://www.rei.com/learn/expert-advice/alpine-ski-boots.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Alpine ski bindings",
+      "source": "https://www.rei.com/learn/expert-advice/alpine-ski-bindings.html",
+      "aliases": [
+        "Downhill ski bindings"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Downhill ski bindings": "https://www.rei.com/learn/expert-advice/alpine-ski-bindings.html"
+      }
+    },
+    {
+      "text": "Football goalkeeper gloves",
+      "source": "https://inside.fifa.com/news/the-great-glove-debate-2836173",
+      "aliases": [
+        "Soccer goalkeeper gloves"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Soccer goalkeeper gloves": "https://inside.fifa.com/news/the-great-glove-debate-2836173"
+      }
+    },
+    {
+      "text": "Soccer shin guards",
+      "source": "https://www.theifab.com/laws/latest/the-players-equipment/",
+      "aliases": [
+        "Football shinguards",
+        "Soccer shin pads"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Football shinguards": "https://www.theifab.com/laws/latest/the-players-equipment/",
+        "Soccer shin pads": "https://womenscompetitions.thefa.com/Article/FA-WNL-Feature-Portsmouth-Hannah-Haughton-20220831"
+      }
+    },
+    {
+      "text": "Ice hockey skates (curved blades)",
+      "source": "https://www.isu-skating.com/en/figure-skating/news/different-sports-different-skates-these-boots-were-made-for-skating/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Tennis court shoes",
+      "source": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html",
+      "aliases": [
+        "Tennis shoes"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Tennis shoes": "https://www.usta.com/en/home/improve/gear-up/national/when-is-it-time-to-buy-new-pair-of-tennis-shoes.html"
+      }
+    },
+    {
+      "text": "Basketball shoes",
+      "source": "https://www.nike.com/basketball/shoe-finder",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Snowshoes",
+      "source": "https://www.rei.com/learn/expert-advice/snowshoeing-first-steps.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Cycling shoes",
+      "source": "https://www.rei.com/learn/expert-advice/cycling-shoes.html",
+      "aliases": [
+        "Bike shoes"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Bike shoes": "https://www.rei.com/learn/expert-advice/cycling-shoes.html"
+      }
+    },
+    {
+      "text": "Baseball batting gloves",
+      "source": "https://www.mlb.com/reds/hall-of-fame/the-long-ball/artifact-spotlight",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Track spikes",
+      "source": "https://worldathletics.org/news/series/make-own-spikes-colour-in-craft-art",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Snowboard boots",
+      "source": "https://www.rei.com/learn/expert-advice/snowboard-boots.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Baseball cleats",
+      "source": "https://www.academy.com/expert-advice/different-types-of-cleats",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "American football cleats",
+      "source": "https://www.underarmour.com/en-us/landing/playbooks/soccer/soccer-cleats-vs-football-cleats/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rugby boots (studded boots)",
+      "source": "https://www.world.rugby/the-game/beginners-guide/equipment",
+      "aliases": [
+        "Rugby cleats"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Rugby cleats": "https://rugbynow.com/product-category/rugby-football-cleats/"
+      }
+    },
+    {
+      "text": "Rock climbing shoes",
+      "source": "https://www.rei.com/learn/expert-advice/rock-shoes.html",
+      "aliases": [
+        "Climbing shoes"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Climbing shoes": "https://www.rei.com/learn/expert-advice/rock-shoes.html"
+      }
+    },
+    {
+      "text": "Speed skates (ice racing)",
+      "source": "https://www.aip.org/inside-science/winter-olympics-science-notes-skate-blades",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Bowling shoes",
+      "source": "https://bowl.com/welcome/equipment-101",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Boxing shoes",
+      "source": "https://worldboxing.org/wp-content/uploads/2025/09/World-Boxing-Competition-Rules-Nov-2024-Approved-4.pdf#page=47",
+      "aliases": [
+        "Boxing shoes (light boxing boots)"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Boxing shoes (light boxing boots)": "https://worldboxing.org/wp-content/uploads/2025/09/World-Boxing-Competition-Rules-Nov-2024-Approved-4.pdf#page=47"
+      }
+    },
+    {
+      "text": "Wrestling shoes",
+      "source": "https://cdn.uww.org/2023-12/uniform_guidelines_2017.pdf#page=13",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Golf shoes",
+      "source": "https://www.usga.org/equipment-standards/equipment-rules-2019/equipment-rules/part-6-rule-4.html",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ice hockey gloves",
+      "source": "https://content-delivery-api.iihf.com/media/urwiu40k/iihf-official-rule-book-2026-27.pdf#page=35",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Ice hockey shin guards",
+      "source": "https://content-delivery-api.iihf.com/media/urwiu40k/iihf-official-rule-book-2026-27.pdf#page=177",
+      "aliases": [
+        "Ice hockey shin pads"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Ice hockey shin pads": "https://content-delivery-api.iihf.com/media/urwiu40k/iihf-official-rule-book-2026-27.pdf#page=177"
+      }
+    },
+    {
+      "text": "Ice hockey elbow pads",
+      "source": "https://content-delivery-api.iihf.com/media/urwiu40k/iihf-official-rule-book-2026-27.pdf#page=177",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cricket batting gloves",
+      "source": "https://www.southcanterburycricket.co.nz/coaching/Coaching%20a%20Cricket%20Team%20-%20Skills%20and%20Drills%20Batting.pdf#page=8",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Cricket batting pads",
+      "source": "https://www.serioussport.co.uk/cricket/blog/badger-zone/what-to-consider-when-buying-new-batting-pads",
+      "aliases": [
+        "Cricket batting leg guards"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Cricket batting leg guards": "https://www.serioussport.co.uk/cricket/blog/badger-zone/what-to-consider-when-buying-new-batting-pads"
+      }
+    },
+    {
+      "text": "Wicketkeeping gloves",
+      "source": "https://www.abc.net.au/news/2017-12-04/jonny-bairstow-fathers-wicket-keeping-gloves/9225306",
+      "aliases": [
+        "Wicket-keeper gloves"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Wicket-keeper gloves": "https://en.wikipedia.org/wiki/Wicket-keeper%27s_gloves"
+      }
+    },
+    {
+      "text": "Volleyball knee pads",
+      "source": "https://www.nike.com/t/vapor-elite-volleyball-kneepads-DsKJ78/N1002488-010",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Lacrosse gloves",
+      "source": "https://www.usalacrosse.com/magazine/laxcon-2021-understanding-lacrosse-equipment-standards",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sculling oars",
+      "source": "https://worldrowing.com/wp-content/uploads/2023/11/Learn-to-Row-Booklet_V2.pdf#page=4",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Weightlifting shoes",
+      "source": "https://www.usaweightlifting.org/news/features/2022/december/10/all-the-supplies-you-need-and-dont-need-for-weightlifting",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Skateboarding shoes",
+      "source": "https://skateboardgb.org/beginners/learn-to-skate-guide/",
+      "aliases": [
+        "Skateboard shoes"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Skateboard shoes": "https://skateboardgb.org/beginners/learn-to-skate-guide/"
+      }
+    },
+    {
+      "text": "Skateboarding wrist guards",
+      "source": "https://skateboardgb.org/about/faq/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Skateboarding elbow pads",
+      "source": "https://skateboardgb.org/about/faq/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "MMA gloves",
+      "source": "https://immaf.org/wp-content/uploads/2022/10/IMMAF-Rules-Document-as-of-Oct-2022.pdf#page=6",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Gymnastics still rings (apparatus)",
+      "source": "https://www.worldgymnastics.sport/publicdir/rules/files/en_Apparatus%20Norms.pdf#page=32",
+      "aliases": [
+        "Gymnastics rings (apparatus)"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Gymnastics rings (apparatus)": "https://www.worldgymnastics.sport/publicdir/rules/files/en_Apparatus%20Norms.pdf#page=32"
+      }
+    },
+    {
+      "text": "Nordic walking poles",
+      "source": "https://britishnordicwalking.org.uk/pages/kit-advice",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mountaineering crampons",
+      "source": "https://www.thebmc.co.uk/en/walking-boots-crampons-micro-spikes",
+      "aliases": [
+        "Crampons"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Crampons": "https://www.thebmc.co.uk/en/walking-boots-crampons-micro-spikes"
+      }
+    },
+    {
+      "text": "Boxing hand wraps",
+      "source": "https://www.ontario.ca/document/amateur-combative-sport-rules-boxing/part-iv-competition-requirements",
+      "aliases": [
+        "Boxing wraps"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Boxing wraps": "https://www.ontario.ca/document/amateur-combative-sport-rules-boxing/part-iv-competition-requirements"
+      }
+    },
+    {
+      "text": "Ice hockey goalie leg pads",
+      "source": "https://content-delivery-api.iihf.com/media/urwiu40k/iihf-official-rule-book-2026-27.pdf",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baseball catcher leg guards",
+      "source": "https://www.rawlings.com/product/MCHLG.html?dwvar_MCHLG_color=Black%2FWhite&dwvar_MCHLG_size=Adult",
+      "aliases": [
+        "Catcher's leg guards",
+        "Baseball catcher shin guards"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Catcher's leg guards": "https://www.rawlings.com/product/MCHLG.html?dwvar_MCHLG_color=Black%2FWhite&dwvar_MCHLG_size=Adult",
+        "Baseball catcher shin guards": "https://www.baseballmonkey.com/equipment/catchers-gear/baseball/shin-guards.html"
+      }
+    },
+    {
+      "text": "Snowboard bindings",
+      "source": "https://www.rei.com/learn/expert-advice/snowboard-bindings.html",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Clipless cycling pedals",
+      "source": "https://www.rei.com/c/bike-pedals/f/pd-clipless",
+      "aliases": [
+        "Clipless pedals"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Clipless pedals": "https://www.rei.com/c/bike-pedals/f/pd-clipless"
+      }
+    },
+    {
+      "text": "Taekwondo forearm guards",
+      "source": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Paris-2024/WorldTaekwondo.pdf#page=1",
+      "aliases": [
+        "Taekwondo arm guards"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Taekwondo arm guards": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Paris-2024/WorldTaekwondo.pdf#page=1"
+      }
+    },
+    {
+      "text": "Kickboxing foot protectors",
+      "source": "https://fairtexnordic.eu/en/fairtex-shin-and-foot-protectors-129",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gymnastics grips",
+      "source": "https://reisport.ch/en/",
+      "aliases": [
+        "Gymnastics hand grips"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Gymnastics hand grips": "https://reisport.ch/en/"
+      }
+    },
+    {
+      "text": "Swimming hand paddles",
+      "source": "https://www.sport-thieme.com/Swimming/Training-Equipment/Paddles/art%3D1140138",
+      "aliases": [
+        "Swim hand paddles",
+        "Swim paddles"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Swim hand paddles": "https://www.sport-thieme.com/Swimming/Training-Equipment/Paddles/art%3D1140138",
+        "Swim paddles": "https://www.swimoutlet.com/blogs/guides/how-to-put-on-swim-paddles"
+      }
+    },
+    {
+      "text": "Kendo kote gloves",
+      "source": "https://www.iksu.se/media/qsufondg/iksu-kendo_folder-a5_en_booklet_web.pdf#page=3",
+      "aliases": [
+        "Kendo kote"
+      ],
+      "tier": "krillion",
+      "aliasSources": {
+        "Kendo kote": "https://www.iksu.se/media/qsufondg/iksu-kendo_folder-a5_en_booklet_web.pdf#page=3"
+      }
+    }
+  ],
+  "scope": "Name a sport-specific equipment design whose two counterpart pieces are normally worn, handled or attached together by one participant. Recognized paired footwear, protective gear and implements count. Give the sport or design if the gear name is shared. A single piece used alone, two unrelated objects, a retail multipack, an item merely called a pair, everyday clothing, bodies, people, and events or actions are outside this scope. Representative selection.",
+  "limitedScopeAtLimit": false,
+  "totalDistinct": 57,
+  "source": "https://sportmedbc.com/article/sports-equipment-fit-and-function/"
+}

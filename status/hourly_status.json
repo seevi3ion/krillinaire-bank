@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T11:23:26Z",
+  "updatedAt": "2026-12-28T12:05:49Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T12:05:49Z",
+      "batchSize": 15,
+      "autoPushedOver10k": [],
+      "stagedNew": 3,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T11:23:26Z",
       "batchSize": 15,
@@ -263,7 +270,7 @@
     }
   ],
   "unapprovedIdeasCount": 207,
-  "stagedForVettingCount": 177,
+  "stagedForVettingCount": 180,
   "packCounts": {
     "brands": {
       "independentlyVerifiedChecking": 2,
@@ -287,10 +294,10 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 8,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 8,
-      "rawPopulatedChecking": 10,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 12,
       "rawPopulatedDev": 0
     },
     "food-brands": {
@@ -301,10 +308,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 4,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 4,
-      "rawPopulatedChecking": 4,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 7
     },
     "general": {
@@ -315,24 +322,24 @@
       "rawPopulatedDev": 10
     },
     "geography": {
-      "independentlyVerifiedChecking": 16,
+      "independentlyVerifiedChecking": 18,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 16,
-      "rawPopulatedChecking": 23,
+      "independentlyVerifiedTotal": 18,
+      "rawPopulatedChecking": 25,
       "rawPopulatedDev": 9
     },
     "history": {
-      "independentlyVerifiedChecking": 2,
+      "independentlyVerifiedChecking": 3,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 2,
-      "rawPopulatedChecking": 2,
+      "independentlyVerifiedTotal": 3,
+      "rawPopulatedChecking": 3,
       "rawPopulatedDev": 3
     },
     "music": {
-      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedChecking": 6,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 5,
-      "rawPopulatedChecking": 10,
+      "independentlyVerifiedTotal": 6,
+      "rawPopulatedChecking": 11,
       "rawPopulatedDev": 5
     },
     "science": {
@@ -343,36 +350,36 @@
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 10,
+      "independentlyVerifiedChecking": 11,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 10,
-      "rawPopulatedChecking": 12,
+      "independentlyVerifiedTotal": 11,
+      "rawPopulatedChecking": 13,
       "rawPopulatedDev": 3
     },
     "words": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 5,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 5,
+      "independentlyVerifiedTotal": 5,
+      "rawPopulatedChecking": 7,
       "rawPopulatedDev": 4
     }
   },
   "waveTotals": {
-    "wavesPublished": 5,
-    "latestWave": 5,
-    "latestBatch": 9,
+    "wavesPublished": 6,
+    "latestWave": 6,
+    "latestBatch": 10,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 85,
+    "independentlyVerifiedChecking": 100,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 85,
+    "independentlyVerifiedTotal": 100,
     "target": 1000,
-    "rawPopulatedChecking": 119,
+    "rawPopulatedChecking": 134,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 190,
-    "zeroAnswerStaging": 58,
-    "regularWavesPublished": 5,
+    "rawPopulatedTotal": 205,
+    "zeroAnswerStaging": 46,
+    "regularWavesPublished": 6,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -400,77 +407,17 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 5,
-      "batch": 9,
-      "rawCanonicalVerified": 1167,
-      "rawAliasesVerified": 852,
+      "wave": 6,
+      "batch": 10,
+      "rawCanonicalVerified": 1061,
+      "rawAliasesVerified": 443,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 14,
+      "scopeNotesUpdated": 15,
       "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
-      "belowDevProdTechnicalMinimum": [
-        {
-          "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
-          "answers": 18,
-          "technicalMinimum": 21
-        },
-        {
-          "file": "staging/hourly-vetting/remake-aircraft-model.json",
-          "answers": 7,
-          "technicalMinimum": 21
-        },
-        {
-          "file": "staging/hourly-vetting/remake-movie-with-a-one-word-title.json",
-          "answers": 20,
-          "technicalMinimum": 21
-        }
-      ],
-      "protectedFactualFollowups": [
-        {
-          "questionsCompared": 3,
-          "canonical": {
-            "supported": 2029,
-            "rejected": 140,
-            "unresolved": 199
-          },
-          "aliases": {
-            "supported": 16,
-            "rejected": 0,
-            "unresolved": 0
-          },
-          "fullyQaCleared": 0
-        },
-        {
-          "questionsCompared": 3,
-          "canonical": {
-            "supported": 567,
-            "rejected": 223,
-            "unresolved": 363
-          },
-          "aliases": {
-            "supported": 1,
-            "rejected": 0,
-            "unresolved": 0
-          },
-          "fullyQaCleared": 0
-        },
-        {
-          "questionsCompared": 3,
-          "canonical": {
-            "supported": 797,
-            "rejected": 248,
-            "unresolved": 7158
-          },
-          "aliases": {
-            "supported": 0,
-            "rejected": 0,
-            "unresolved": 0
-          },
-          "fullyQaCleared": 0
-        }
-      ]
+      "belowDevProdTechnicalMinimum": []
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,
@@ -572,16 +519,16 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 3,
+      "questionsCompared": 9,
       "canonical": {
-        "supported": 797,
-        "rejected": 248,
-        "unresolved": 7158
+        "supported": 8590,
+        "rejected": 273,
+        "unresolved": 18897
       },
       "aliases": {
-        "supported": 0,
-        "rejected": 0,
-        "unresolved": 0
+        "supported": 439,
+        "rejected": 3,
+        "unresolved": 9
       },
       "fullyQaCleared": 0
     },
@@ -591,9 +538,9 @@
       "historicalFlaggedQuestions": 205,
       "activeFlaggedQuestions": 181,
       "activeFlagsBySeverity": {
-        "MEDIUM": 109,
+        "MEDIUM": 108,
         "HIGH": 69,
-        "CRITICAL": 3
+        "CRITICAL": 4
       },
       "activeFlagsByStage": {
         "staging": 39,
@@ -651,6 +598,18 @@
           "severity": "HIGH",
           "previewPrompt": "Name a car model (like Honda Civic)",
           "reviewedBytesSha256": "8e6a5d981665792642467a327a7d5baf62bc617b1223f188ae55954742a94828"
+        },
+        {
+          "file": "source/dev/questions/307-idea-307.json",
+          "severity": "CRITICAL",
+          "previewPrompt": "Name a sci-fi TV series.",
+          "reviewedBytesSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d"
+        },
+        {
+          "file": "source/questions/v11-vetted-189-superhero-movie.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a superhero movie.",
+          "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -718,9 +677,9 @@
     "Protected Prod rock roster needs an owner scope decision. Geological review confirms 1,600 outside its scope, including all 25 Plankton and four Krillion. 6,664 remain unresolved.",
     "Protected Prod WWE has 235 confirmed ineligible non-individual labels, including all seven Plankton. The Australian town-or-city roster has six confirmed ineligible Plankton and a separate overlap. Its 21 Plankton and four Krillion fit the count bands.",
     "Protected bay/gulf, boxing champion, blues musician and sausage questions have additional supported factual and tier findings in the protected factual audit. They remain outside the verified Checking and Dev totals.",
-    "Known gameplay holds include programming languages f9bfce2a, Game Boy 11f5f451, European Car of the Year 461d28f5, original PlayStation 0a870f58, NBA Finals MVP 57282ad5, European Cup winners f95ccf28, Brazil capitals 9bf3a86e and NYC DOT plazas 6ba86d98.",
-    "Exoplanets 458b8fc6, the AFI musical ballot 1b72a906, Simpsons dd234ff0, shrimp e2cd6fd6 and spy films 55f62a1f have outstanding scoring holds. Salad 16195166 and breakfast ef499bd6 still award points to distinct food labels on concrete inputs.",
-    "The duplicate 1990s film and Tour de France drafts remain empty. The two card-game drafts are also held pending owner review of overlap. Novel, Italy, Canada, mountain, south-of-equator, palace, dinosaur, sports-movie, jazz, Star Wars and mountain-range holds remain separate.",
-    "Scoped Staging repairs, protected baseline reviews and active factory approvals are tracked independently."
+    "Known scoring holds include programming languages, Game Boy, European Car of the Year, original PlayStation, NBA Finals MVP, European Cup winners, Brazil capitals and NYC DOT plazas.",
+    "Exoplanets, AFI musical films, Simpsons characters, shrimp, spy films, salad and breakfast retain scoring holds. The numbered song, motorcycle and wearable suits trials still fail concrete real-input controls. The historical Navy losses draft is held for false scoring on an explicit wrong hull or year.",
+    "The standard-deck and 1990s remake paths are the chosen canonical drafts. Each broader duplicate remains the original empty file. The Tour de France pair remains held. Other exact held paths remain reserved.",
+    "Keep scoped Staging repairs and protected factual reviews outside independently verified Checking and Dev totals."
   ]
 }

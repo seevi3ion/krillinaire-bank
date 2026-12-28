@@ -1,1 +1,333 @@
-{"prompt":"Name a role-playing video game.","pack":"gaming","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a game or expansion nominated for Role-Playing Game of the Year at the D.I.C.E. Awards from 2018 through 2026.",
+  "pack": "gaming",
+  "flare": "remake (0 ans)",
+  "scope": "Use the Academy of Interactive Arts & Sciences role-playing award nominees at the 2018–2026 ceremonies, including the winners. Count each named finalist once. Separately nominated expansions, remakes and expanded game releases qualify. The jointly nominated Pokémon Sword and Pokémon Shield versions share one answer. Use the specific release title and choose its suggestion for similar names.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 45,
+  "answers": [
+    {
+      "text": "Elden Ring (2022 base game)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2023&idGameAwardType=123",
+      "tier": "plankton"
+    },
+    {
+      "text": "Cyberpunk 2077 (base game)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2021&idGameAwardType=123",
+      "tier": "plankton"
+    },
+    {
+      "text": "Baldur’s Gate 3 (2023 game)",
+      "aliases": [
+        "Baldur’s Gate III (2023 game)",
+        "BG3"
+      ],
+      "source": "https://www.interactive.org/awards/2024_27th_annual_dice_awards_93E8dk2_.asp?tab=cat",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pokémon Sword and Pokémon Shield",
+      "aliases": [
+        "Pokémon Sword",
+        "Pokémon Shield",
+        "Pokémon Sword and Shield",
+        "Pokémon Sword & Shield"
+      ],
+      "source": "https://www.interactive.org/awards/2020_23rd_annual_dice_awards.asp",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Final Fantasy VII Remake",
+      "aliases": [
+        "Final Fantasy 7 Remake",
+        "FFVII Remake",
+        "FF7 Remake"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2021&idGameAwardType=123",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Assassin's Creed Odyssey",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2019&idGameAwardType=123",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Diablo IV (Blizzard 2023 release)",
+      "aliases": [
+        "Diablo 4 (Blizzard 2023 release)"
+      ],
+      "source": "https://www.interactive.org/awards/2024_27th_annual_dice_awards_93E8dk2_.asp?tab=cat",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Clair Obscur: Expedition 33 (Sandfall RPG)",
+      "aliases": [
+        "Expedition 33 (Sandfall RPG)"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=123",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Final Fantasy VII Rebirth",
+      "aliases": [
+        "Final Fantasy 7 Rebirth",
+        "FFVII Rebirth",
+        "FF7 Rebirth"
+      ],
+      "source": "https://www.interactive.org/awards/2025_28th_annual_dice_awards.asp?tab=pub",
+      "tier": "schooler"
+    },
+    {
+      "text": "Persona 5 (original Atlus release)",
+      "aliases": [
+        "Persona 5 (2017 Western release)"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2018&idGameAwardType=121",
+      "tier": "schooler"
+    },
+    {
+      "text": "Persona 5 Royal (expanded Atlus edition)",
+      "aliases": [
+        "Persona 5 Royal"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2021&idGameAwardType=123",
+      "tier": "schooler"
+    },
+    {
+      "text": "Monster Hunter: World",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2019&idGameAwardType=123",
+      "tier": "schooler"
+    },
+    {
+      "text": "Monster Hunter Wilds",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=123",
+      "tier": "schooler"
+    },
+    {
+      "text": "Elden Ring: Shadow of the Erdtree",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/2025_28th_annual_dice_awards.asp?tab=pub",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Outer Worlds (base game)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/2020_23rd_annual_dice_awards.asp",
+      "tier": "schooler"
+    },
+    {
+      "text": "Final Fantasy XVI (Clive’s 2023 RPG)",
+      "aliases": [
+        "Final Fantasy 16 (Clive’s 2023 RPG)",
+        "FF16"
+      ],
+      "source": "https://www.interactive.org/awards/2024_27th_annual_dice_awards_93E8dk2_.asp?tab=cat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Starfield",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/2024_27th_annual_dice_awards_93E8dk2_.asp?tab=cat",
+      "tier": "schooler"
+    },
+    {
+      "text": "NieR:Automata",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2018&idGameAwardType=121",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kingdom Hearts III (Square Enix RPG)",
+      "aliases": [
+        "Kingdom Hearts 3 (Square Enix RPG)"
+      ],
+      "source": "https://www.interactive.org/awards/2020_23rd_annual_dice_awards.asp",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kingdom Come: Deliverance II (Warhorse 2025)",
+      "aliases": [
+        "Kingdom Come: Deliverance 2 (Warhorse 2025)",
+        "KCD2",
+        "KCD II"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=123",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Outer Worlds 2 (2025 game)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Dragon Quest XI: Echoes of an Elusive Age (original release)",
+      "aliases": [
+        "Dragon Quest 11: Echoes of an Elusive Age (original release)"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2019&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Disco Elysium (ZA/UM RPG)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/2020_23rd_annual_dice_awards.asp",
+      "tier": "rare"
+    },
+    {
+      "text": "Metaphor: ReFantazio",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/2025_28th_annual_dice_awards.asp?tab=pub",
+      "tier": "rare"
+    },
+    {
+      "text": "Cyberpunk 2077: Phantom Liberty",
+      "aliases": [
+        "Phantom Liberty"
+      ],
+      "source": "https://www.interactive.org/awards/2024_27th_annual_dice_awards_93E8dk2_.asp?tab=cat",
+      "tier": "rare"
+    },
+    {
+      "text": "Divinity: Original Sin 2 (2017 sequel)",
+      "aliases": [
+        "Divinity: Original Sin II (2017 sequel)"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2018&idGameAwardType=121",
+      "tier": "rare"
+    },
+    {
+      "text": "Yakuza: Like a Dragon",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2021&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Dragon Age: The Veilguard",
+      "aliases": [
+        "Dragon Age: Dreadwolf"
+      ],
+      "source": "https://www.interactive.org/awards/2025_28th_annual_dice_awards.asp?tab=pub",
+      "tier": "rare"
+    },
+    {
+      "text": "Final Fantasy XIV: Endwalker",
+      "aliases": [
+        "FFXIV Endwalker"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2022&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "World of Warcraft: Dragonflight",
+      "aliases": [
+        "WoW Dragonflight"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2023&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Tales of Arise (Bandai Namco RPG)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2022&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Like a Dragon: Infinite Wealth",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/2025_28th_annual_dice_awards.asp?tab=pub",
+      "tier": "rare"
+    },
+    {
+      "text": "Xenoblade Chronicles 3 (Monolith Soft 2022)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2023&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Middle-earth: Shadow of War",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2018&idGameAwardType=121",
+      "tier": "rare"
+    },
+    {
+      "text": "Shin Megami Tensei V (2021 game)",
+      "aliases": [
+        "Shin Megami Tensei 5 (2021 game)"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2022&idGameAwardType=123",
+      "tier": "rare"
+    },
+    {
+      "text": "Final Fantasy XIV: Shadowbringers",
+      "aliases": [
+        "FFXIV Shadowbringers"
+      ],
+      "source": "https://www.interactive.org/awards/2020_23rd_annual_dice_awards.asp",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pillars of Eternity II: Deadfire",
+      "aliases": [
+        "Pillars of Eternity 2: Deadfire"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2019&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ni no Kuni II: Revenant Kingdom",
+      "aliases": [
+        "Ni no Kuni 2: Revenant Kingdom"
+      ],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2019&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pathfinder: Wrath of the Righteous",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2022&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Citizen Sleeper (original game)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2023&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Citizen Sleeper 2: Starward Vector",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wasteland 3 (2020 inXile release)",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2021&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wildermyth",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2022&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Weird West",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2023&idGameAwardType=123",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Torment: Tides of Numenera",
+      "aliases": [],
+      "source": "https://www.interactive.org/awards/award_category_details.asp?idAward=2018&idGameAwardType=121",
+      "tier": "krillion"
+    }
+  ]
+}

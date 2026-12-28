@@ -1,0 +1,311 @@
+{
+  "prompt": "Name a Shakespeare play printed in the 1623 First Folio. Give the part number for Henry IV or Henry VI.",
+  "pack": "words",
+  "scope": "Use the 36 plays printed in the 1623 volume, including Troilus and Cressida. Established variants count for the same play. The Henry IV and Henry VI parts count separately. If titles are similar, select the Shakespeare edition from the suggestions.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 36,
+  "answers": [
+    {
+      "text": "Romeo and Juliet",
+      "aliases": [
+        "The Tragedy of Romeo and Juliet"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Hamlet (Prince of Denmark)",
+      "aliases": [
+        "The Tragedy of Hamlet, Prince of Denmark"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/hamlet/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Macbeth (Shakespeare's tragedy)",
+      "aliases": [
+        "The Tragedy of Macbeth"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/macbeth/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "A Midsummer Night's Dream",
+      "aliases": [
+        "A Midsommer Nights Dreame"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Othello (The Moor of Venice)",
+      "aliases": [
+        "The Tragedy of Othello, the Moor of Venice"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/othello/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Julius Caesar",
+      "aliases": [
+        "The Tragedy of Julius Caesar"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/julius-caesar/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Tempest",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-tempest/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "King Lear (Shakespeare's tragedy)",
+      "aliases": [
+        "The Tragedy of King Lear"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/king-lear/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Much Ado About Nothing",
+      "aliases": [
+        "Much Adoe About Nothing"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/much-ado-about-nothing/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Twelfth Night",
+      "aliases": [
+        "Twelfth Night, or What You Will",
+        "Twelfe Night, Or What You Will"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/twelfth-night/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Merchant of Venice",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-merchant-of-venice/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Taming of the Shrew (1623 First Folio)",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-taming-of-the-shrew/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Richard III (The Tragedy of Richard the Third)",
+      "aliases": [
+        "The Tragedy of Richard the Third",
+        "Richard 3 (The Tragedy of Richard the Third)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/richard-iii/",
+      "tier": "schooler"
+    },
+    {
+      "text": "As You Like It",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/as-you-like-it/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Henry V (The Fifth)",
+      "aliases": [
+        "The Life of Henry the Fifth",
+        "Henry 5 (The Fifth)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-v/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Antony and Cleopatra",
+      "aliases": [
+        "The Tragedy of Antony and Cleopatra"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/antony-and-cleopatra/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Comedy of Errors",
+      "aliases": [
+        "The Comedie of Errors"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-comedy-of-errors/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Richard II (Richard the Second)",
+      "aliases": [
+        "The Life and Death of King Richard the Second",
+        "Richard 2 (Richard the Second)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/richard-ii/",
+      "tier": "rare"
+    },
+    {
+      "text": "Henry IV, Part 1 (Henry the Fourth)",
+      "aliases": [
+        "The First Part of Henry the Fourth",
+        "Henry IV, Part One (Henry the Fourth)",
+        "Henry IV, Part I (Henry the Fourth)",
+        "Henry 4 Part 1 (Henry the Fourth)",
+        "1 Henry IV (Henry the Fourth)",
+        "The First Part of King Henry the Fourth"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-iv-part-1/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Winter's Tale",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-winters-tale/",
+      "tier": "rare"
+    },
+    {
+      "text": "Measure for Measure",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/measure-for-measure/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Merry Wives of Windsor",
+      "aliases": [
+        "The Merry Wiues of Windsor"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-merry-wives-of-windsor/",
+      "tier": "rare"
+    },
+    {
+      "text": "Titus Andronicus",
+      "aliases": [
+        "The Lamentable Tragedy of Titus Andronicus"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/titus-andronicus/",
+      "tier": "rare"
+    },
+    {
+      "text": "Coriolanus",
+      "aliases": [
+        "The Tragedy of Coriolanus"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/coriolanus/",
+      "tier": "rare"
+    },
+    {
+      "text": "Love's Labor's Lost",
+      "aliases": [
+        "Love's Labour's Lost"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/loves-labors-lost/",
+      "tier": "rare"
+    },
+    {
+      "text": "All's Well That Ends Well",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/alls-well-that-ends-well/",
+      "tier": "rare"
+    },
+    {
+      "text": "Henry IV, Part 2 (Henry the Fourth)",
+      "aliases": [
+        "The Second Part of Henry the Fourth",
+        "Henry IV, Part Two (Henry the Fourth)",
+        "Henry IV, Part II (Henry the Fourth)",
+        "Henry 4 Part 2 (Henry the Fourth)",
+        "2 Henry IV (Henry the Fourth)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-iv-part-2/",
+      "tier": "rare"
+    },
+    {
+      "text": "Cymbeline",
+      "aliases": [
+        "The Tragedy of Cymbeline"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/cymbeline/",
+      "tier": "rare"
+    },
+    {
+      "text": "Troilus and Cressida",
+      "aliases": [
+        "The Tragedy of Troilus and Cressida",
+        "The Tragedie of Troylus and Cressida"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/troilus-and-cressida/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Henry VIII (King Henry the Eighth, All Is True)",
+      "aliases": [
+        "The Famous History of the Life of King Henry the Eighth",
+        "Henry 8 (All Is True)",
+        "Henry VIII (All Is True)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-viii/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "King John",
+      "aliases": [
+        "The Life and Death of King John"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/king-john/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Timon of Athens",
+      "aliases": [
+        "The Life of Timon of Athens"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/timon-of-athens/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Henry VI, Part 1 (Henry the Sixth)",
+      "aliases": [
+        "The First Part of Henry the Sixth",
+        "Henry VI, Part One (Henry the Sixth)",
+        "Henry VI, Part I (Henry the Sixth)",
+        "Henry 6 Part 1 (Henry the Sixth)",
+        "1 Henry VI (Henry the Sixth)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-vi-part-1/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Henry VI, Part 2 (Henry the Sixth)",
+      "aliases": [
+        "The Second Part of Henry the Sixth",
+        "The First Part of the Contention Betwixt the Two Famous Houses of York and Lancaster",
+        "Henry VI, Part Two (Henry the Sixth)",
+        "Henry VI, Part II (Henry the Sixth)",
+        "Henry 6 Part 2 (Henry the Sixth)",
+        "2 Henry VI (Henry the Sixth)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-vi-part-2/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Two Gentlemen of Verona",
+      "aliases": [],
+      "source": "https://www.folger.edu/explore/shakespeares-works/the-two-gentlemen-of-verona/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Henry VI, Part 3 (Henry the Sixth)",
+      "aliases": [
+        "The Third Part of Henry the Sixth",
+        "The True Tragedy of Richard Duke of York",
+        "Henry VI, Part Three (Henry the Sixth)",
+        "Henry VI, Part III (Henry the Sixth)",
+        "Henry 6 Part 3 (Henry the Sixth)",
+        "3 Henry VI (Henry the Sixth)"
+      ],
+      "source": "https://www.folger.edu/explore/shakespeares-works/henry-vi-part-3/",
+      "tier": "krillion"
+    }
+  ]
+}

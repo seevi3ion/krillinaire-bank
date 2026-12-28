@@ -3124,18 +3124,25 @@
       "stage": "dev",
       "file": "source/dev/questions/307-idea-307.json",
       "prompt": "Name a sci-fi TV series.",
-      "severity": "MEDIUM",
+      "severity": "CRITICAL",
       "categories": [
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
-        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label."
+        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
+        "Independent source review confirmed 189 of 197 entries are outside the TV-series scope. The catalog stores episodes, seasons, and character names. Six series are supported and two entries remain unresolved.",
+        "Three of five Plankton entries and the sole Krillion, Green Eyed Monster, are outside scope."
       ],
       "sampleBadAnswers": [
         "Meleon Grayza / Mele on Grayza",
-        "Commandant Meleon / Commandant Mele on"
+        "Commandant Meleon / Commandant Mele on",
+        "Prayer",
+        "A Bug's Life",
+        "Sanctuary season 2",
+        "Green Eyed Monster"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
+      "recommendedAction": "Hold promotion pending a source-verified series roster and reassigned tiers.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -3146,8 +3153,67 @@
             "Meleon Grayza / Mele on Grayza",
             "Commandant Meleon / Commandant Mele on"
           ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "CRITICAL",
+          "issue": "Independent source review confirmed 189 of 197 entries are outside the TV-series scope. The catalog stores episodes, seasons, and character names. Six series are supported and two entries remain unresolved.",
+          "action": "Hold promotion pending a source-verified series roster and reassigned tiers.",
+          "samples": [
+            "Prayer",
+            "A Bug's Life",
+            "Sanctuary season 2",
+            "Green Eyed Monster"
+          ],
+          "sources": [
+            "https://www.henson.com/farscape/",
+            "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
+            "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
+            "https://www.fujitv.com/drama/orphan-black-7-genes/",
+            "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "CRITICAL",
+          "issue": "Three of five Plankton entries and the sole Krillion, Green Eyed Monster, are outside scope.",
+          "action": "Hold promotion pending a source-verified series roster and reassigned tiers.",
+          "samples": [
+            "Prayer",
+            "A Bug's Life",
+            "Sanctuary season 2",
+            "Green Eyed Monster"
+          ],
+          "sources": [
+            "https://www.henson.com/farscape/",
+            "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
+            "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
+            "https://www.fujitv.com/drama/orphan-black-7-genes/",
+            "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
+          ]
         }
-      ]
+      ],
+      "sources": [
+        "https://www.henson.com/farscape/",
+        "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
+        "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
+        "https://www.fujitv.com/drama/orphan-black-7-genes/",
+        "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 6,
+          "rejected": 189,
+          "unresolved": 2
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d",
+        "decisionLedgerSha256": "044d14e46f580525efb094e6497913a236797579e967af48c31de74182038b5a"
+      }
     },
     {
       "stage": "dev",
@@ -7762,14 +7828,23 @@
       "prompt": "Name a superhero movie.",
       "severity": "HIGH",
       "categories": [
-        "RANKING"
+        "RANKING",
+        "ANSWER_TEXT"
       ],
       "issues": [
         "plankton contains 107 of 1081; expected 5–18.",
-        "krillion contains 4 of 1081; expected 2–3."
+        "krillion contains 4 of 1081; expected 2–3.",
+        "Independent source review confirmed 80 of 1,081 entries are outside the released superhero-film scope, including character names, a soundtrack recording and a canceled film. 297 are supported and 704 remain unresolved.",
+        "Thirteen confirmed ineligible entries are Plankton and one is Krillion. The saved tier counts are 107 Plankton and four Krillion, above ceilings of 18 and three."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "sampleBadAnswers": [
+        "Elastigirl",
+        "Miles Morales",
+        "Hummingbird",
+        "Batgirl",
+        "Spasms"
+      ],
+      "recommendedAction": "Review the eligibility and tiers together in any owner-authorized correction.",
       "findings": [
         {
           "category": "RANKING",
@@ -7784,8 +7859,69 @@
           "issue": "krillion contains 4 of 1081; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Independent source review confirmed 80 of 1,081 entries are outside the released superhero-film scope, including character names, a soundtrack recording and a canceled film. 297 are supported and 704 remain unresolved.",
+          "action": "Review the eligibility and tiers together in any owner-authorized correction.",
+          "samples": [
+            "Elastigirl",
+            "Miles Morales",
+            "Hummingbird",
+            "Batgirl",
+            "Spasms"
+          ],
+          "sources": [
+            "https://www.dc.com/movies",
+            "https://www.disney.co.uk/movies/marvel",
+            "https://www.sonypictures.com/movies/spidermanbrandnewday",
+            "https://www.universalmusic.ca/2023/06/02/metro-boomin-presents-spider-man-across-the-spider-verse-soundtrack-from-and-inspired-by-the-motion-picture-out-now/",
+            "https://www.rottentomatoes.com/m/spasms"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Thirteen confirmed ineligible entries are Plankton and one is Krillion. The saved tier counts are 107 Plankton and four Krillion, above ceilings of 18 and three.",
+          "action": "Review the eligibility and tiers together in any owner-authorized correction.",
+          "samples": [
+            "Elastigirl",
+            "Miles Morales",
+            "Hummingbird",
+            "Batgirl",
+            "Spasms"
+          ],
+          "sources": [
+            "https://www.dc.com/movies",
+            "https://www.disney.co.uk/movies/marvel",
+            "https://www.sonypictures.com/movies/spidermanbrandnewday",
+            "https://www.universalmusic.ca/2023/06/02/metro-boomin-presents-spider-man-across-the-spider-verse-soundtrack-from-and-inspired-by-the-motion-picture-out-now/",
+            "https://www.rottentomatoes.com/m/spasms"
+          ]
         }
-      ]
+      ],
+      "sources": [
+        "https://www.dc.com/movies",
+        "https://www.disney.co.uk/movies/marvel",
+        "https://www.sonypictures.com/movies/spidermanbrandnewday",
+        "https://www.universalmusic.ca/2023/06/02/metro-boomin-presents-spider-man-across-the-spider-verse-soundtrack-from-and-inspired-by-the-motion-picture-out-now/",
+        "https://www.rottentomatoes.com/m/spasms"
+      ],
+      "factualReview": {
+        "canonical": {
+          "supported": 297,
+          "rejected": 80,
+          "unresolved": 704
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045",
+        "decisionLedgerSha256": "001895762a091490cb6c658e0c2aa061d25dc313da9a2d0ae1d5d5974b1dcf4b"
+      }
     },
     {
       "stage": "prod",
@@ -23419,6 +23555,259 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "027e70b5cf42a334c5b30dd6365b80eb96da4642",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 9,
+        "canonical": {
+          "supported": 8590,
+          "rejected": 273,
+          "unresolved": 18897
+        },
+        "aliases": {
+          "supported": 439,
+          "rejected": 3,
+          "unresolved": 9
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/307-idea-307.json",
+          "stage": "dev",
+          "prompt": "Name a sci-fi TV series.",
+          "reviewedBytesSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d",
+          "decisionLedgerSha256": "044d14e46f580525efb094e6497913a236797579e967af48c31de74182038b5a",
+          "note": "Six series identities supported, including the broadcast Farscape miniseries. 189 entries identify episodes, seasons, characters and other nonseries subjects. Two unresolved. Three Plankton and the sole Krillion are ineligible, even though the tier counts fit. Two literal collision groups involve character labels.",
+          "sources": [
+            "https://www.henson.com/farscape/",
+            "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
+            "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
+            "https://www.fujitv.com/drama/orphan-black-7-genes/",
+            "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 6,
+            "rejected": 189,
+            "unresolved": 2
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-172-field-of-science.json",
+          "stage": "prod",
+          "prompt": "Name a field of science",
+          "reviewedBytesSha256": "380f64ac0b3a606bc0c8710a64702ff7ab776de16242da6056985f4b01b4c4da",
+          "decisionLedgerSha256": "8b450ffcb56b8fcf39507c3e4579b00dbfa11e18bfff4c649da3808788420dd6",
+          "note": "597 formal, natural, applied or social-science fields supported by official discipline taxonomies. 8,207 unverified and no definite exclusions assigned. 880 Plankton exceeds the 50 limit and has 604 unresolved labels. Four Krillion fits the count band but all are unresolved.",
+          "sources": [
+            "https://vocabs.ardc.edu.au/viewById/316",
+            "https://ncses.nsf.gov/pubs/ncses23200/table/A-1",
+            "https://abms.org/member-boards/specialty-subspecialty-certificates/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 597,
+            "rejected": 0,
+            "unresolved": 8207
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-22-03.json",
+          "stage": "prod",
+          "prompt": "Name a publicly traded company",
+          "reviewedBytesSha256": "d1f5bee94d4a2e38383c7f95714b6d5f86855dce6a2fe3e0350f8db4343ac8d0",
+          "decisionLedgerSha256": "134bf8cfb1263ab51b5cd3f5045fe714e089ecbbc6cdc9c4cf45b5a7ab91ad51",
+          "note": "5,732 issuer equity or ADS records supported by US, Australian, Hong Kong, Indian, Canadian or Japanese exchange sources dated November 30 to December 28, 2026. No rejected and 7,763 unresolved. Seven normalized collisions include a duplicate issuer and three verified distinct issuer pairs. 37 of 40 Plankton and all four Krillion supported; tier counts fit. Market absence alone was not used as a rejection.",
+          "sources": [
+            "https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs",
+            "https://www.jpx.co.jp/english/markets/statistics-equities/misc/01.html",
+            "https://www.londonstockexchange.com/en/quote/equity/MTRO/metro-bank-plc",
+            "https://www.metrobank.com.ph/about-us/investor-relations",
+            "https://www.twse.com.tw/pdf/en/2630_en.pdf",
+            "https://investor.airasiagroup.com/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 5732,
+            "rejected": 0,
+            "unresolved": 7763
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/036-v11-expansion-036.json",
+          "stage": "dev",
+          "prompt": "Name a song with a color in its title.",
+          "reviewedBytesSha256": "c9c8cc9356ef539901ced869e9da4dfccfe61291dc65162d545894fac763ff75",
+          "decisionLedgerSha256": "aa3c10ee4416c360b23d7fadf9b07c4cded61ff613544da4afe6a17d1959db6e",
+          "note": "Confirmed labels via named release and chart metadata. Cyanide names a compound and True Colors names no specific color. Compound-word scope and 24 other canonical decisions remain unresolved. One title shorthand alias also unresolved. Both tier bands fit and the two household and two ultra entries are factually supported. Shared source URL failed and rarity provenance remains open.",
+          "sources": [
+            "https://www.coldplay.com/release/yellow/",
+            "https://www.officialcharts.com/songs/eiffel-65-blue-da-ba-dee/",
+            "https://www.officialcharts.com/songs/taylor-swift-lavender-haze/",
+            "https://www.u2.com/pages/song/ultra-violet-light-my-way"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 74,
+            "rejected": 2,
+            "unresolved": 24
+          },
+          "aliases": {
+            "supported": 4,
+            "rejected": 0,
+            "unresolved": 1
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-fighting-video-game.json",
+          "stage": "dev",
+          "prompt": "Name a fighting video game.",
+          "reviewedBytesSha256": "f72be1e0c8bb254570fd612e8aa2d2e10bc96061fb7edf60c747f0b4d1e466ac",
+          "decisionLedgerSha256": "5b503919e1d9d06f2b64388eba5e4c0906935235170d19cd8504b8f802846747",
+          "note": "Matched named competitive and platform fighting releases against publisher and platform catalogs. 28 identities remain unresolved, including hybrid Xenoverse titles, and the MK1 short alias is ambiguous across release years. Both tier counts fit and all nine household and ultra entries are supported. Rarity provenance remains open.",
+          "sources": [
+            "https://www.playstation.com/en-au/editorial/best-fighting-games-on-ps4-ps5/",
+            "https://en.bandainamcoent.eu/top-fighting-games",
+            "https://www.arcsystemworks.jp/35th/en/history/",
+            "https://game.capcom.com/manual/CFC/en/steam/page/4/1"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 264,
+            "rejected": 0,
+            "unresolved": 28
+          },
+          "aliases": {
+            "supported": 15,
+            "rejected": 0,
+            "unresolved": 1
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-189-superhero-movie.json",
+          "stage": "prod",
+          "prompt": "Name a superhero movie.",
+          "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045",
+          "decisionLedgerSha256": "001895762a091490cb6c658e0c2aa061d25dc313da9a2d0ae1d5d5974b1dcf4b",
+          "note": "Compared released superhero films including animated and TV films. 80 confirmed ineligible including 13 Plankton, with character names, a soundtrack recording and canceled Batgirl. Spasms is an ineligible horror film in Krillion. 704 unresolved include ambiguous genre, release and short-form cases. 107 Plankton exceeds 18 and 4 Krillion exceeds 3.",
+          "sources": [
+            "https://www.dc.com/movies",
+            "https://www.disney.co.uk/movies/marvel",
+            "https://www.sonypictures.com/movies/spidermanbrandnewday",
+            "https://www.universalmusic.ca/2023/06/02/metro-boomin-presents-spider-man-across-the-spider-verse-soundtrack-from-and-inspired-by-the-motion-picture-out-now/",
+            "https://www.rottentomatoes.com/m/spasms"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 297,
+            "rejected": 80,
+            "unresolved": 704
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-182-fairy-tale.json",
+          "stage": "dev",
+          "prompt": "Name a fairy tale.",
+          "reviewedBytesSha256": "066a2e33e4cc12f5323c81ebadf7d7836d337e0c2ade3e8837d3b686623da778",
+          "decisionLedgerSha256": "b8cac5f6f9afd589f978b6859ba86abea5639169cedc1c6e9ad4848b71af94b9",
+          "note": "Compared fairy tales to indexed editions and source-language originals. One canonical label embeds an editorial cross-reference. Three alias strings are unsupported as scoring labels, including Andersen's separate To Brødre work on the Grimm-linked owner. The two KHM26 rows share a work despite distinct literal scoring keys. Both rarity count bands fit and all eleven endpoint identities are supported. Treatment of distinct versions and rank evidence remains open.",
+          "sources": [
+            "https://sites.pitt.edu/~dash/grimmtales.html",
+            "https://www.gutenberg.org/files/5314/5314-h/5314-h.htm",
+            "https://andersen.sdu.dk/vaerk/register/eventyr_e.html",
+            "https://www.gutenberg.org/files/30580/30580-h/30580-h.htm",
+            "https://www.gutenberg.org/files/5615/5615-h/5615-h.htm"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 740,
+            "rejected": 1,
+            "unresolved": 16
+          },
+          "aliases": {
+            "supported": 374,
+            "rejected": 3,
+            "unresolved": 4
+          }
+        },
+        {
+          "file": "source/dev/questions/185-v11-expansion-185.json",
+          "stage": "dev",
+          "prompt": "Name a graphic novel.",
+          "reviewedBytesSha256": "65a2da98e60fd98ce258a8b5c02bf48bb895d1b0a9ef41e092a537db6fa86cfc",
+          "decisionLedgerSha256": "adb5ef474c71a184f91add41f4a0912eecb39bfc7f0d58b990507082ad29ea35",
+          "note": "Compared named graphic-novel works and specific book editions. Music of Heartstopper is soundtrack metadata and outside scope. Four Krillion exceeds the maximum three. Three Plankton need exact work identity across prose, franchise and graphic editions. Zero normalized collisions; 1,112 identities unresolved where catalog or source evidence is incomplete.",
+          "sources": [
+            "https://openlibrary.org/subjects/graphic_novels.json?limit=1000",
+            "https://www.ala.org/gncrt/awards-lists",
+            "https://www.comic-con.org/awards/eisner-awards/past-recipients/eisner-awards-2020s/",
+            "https://www.netflix.com/tudum/articles/heartstopper-season-2-music-soundtrack",
+            "https://www.penguinrandomhouse.com/books/600455/the-handmaids-tale-graphic-novel-by-margaret-atwood/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 191,
+            "rejected": 1,
+            "unresolved": 1112
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/remake-island.json",
+          "stage": "dev",
+          "prompt": "Name an island.",
+          "reviewedBytesSha256": "e6e9deb78467630331dc250dcdcf87730d14cae75d2c3ced8107ba78dbcb2edb",
+          "decisionLedgerSha256": "a6701daf6d976730fcda4165868eaf2b0cce43ae956597b5f70bbea984cdaded",
+          "note": "Official gazetteers and named location pages support 689 canonicals and 46 aliases. Geographic qualifiers, homonyms and archipelago-to-island relations leave 1,041 canonicals and three aliases unresolved. All twenty endpoint identities supported and both rarity count bands fit. Every stored reference is generic, and rank provenance remains open.",
+          "sources": [
+            "https://www.usgs.gov/us-board-on-geographic-names/download-gnis-data",
+            "https://geogratis.gc.ca/services/geoname/en/geonames.json?concise=ISL&num=1000",
+            "https://download.geonames.org/export/dump/",
+            "https://www.linz.govt.nz/our-work/new-zealand-geographic-board/place-name-stories/te-ika-maui-north-island-and-te-waipounamu-south-island",
+            "https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=111126",
+            "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-sao-sebastiao"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 689,
+            "rejected": 0,
+            "unresolved": 1041
+          },
+          "aliases": {
+            "supported": 46,
+            "rejected": 0,
+            "unresolved": 3
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -23979,9 +24368,9 @@
     "historicalFlaggedQuestions": 205,
     "activeFlaggedQuestions": 181,
     "activeFlagsBySeverity": {
-      "MEDIUM": 109,
+      "MEDIUM": 108,
       "HIGH": 69,
-      "CRITICAL": 3
+      "CRITICAL": 4
     },
     "activeFlagsByStage": {
       "staging": 39,
@@ -24039,6 +24428,18 @@
         "severity": "HIGH",
         "previewPrompt": "Name a car model (like Honda Civic)",
         "reviewedBytesSha256": "8e6a5d981665792642467a327a7d5baf62bc617b1223f188ae55954742a94828"
+      },
+      {
+        "file": "source/dev/questions/307-idea-307.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a sci-fi TV series.",
+        "reviewedBytesSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d"
+      },
+      {
+        "file": "source/questions/v11-vetted-189-superhero-movie.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a superhero movie.",
+        "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

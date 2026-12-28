@@ -987,6 +987,22 @@
     "scope": "Living species of true crabs and decapod anomurans commonly known as crabs, including king, hermit, porcelain and coconut crabs. Accepts established species-level names and scientific synonyms. Coverage is selective across marine, freshwater and terrestrial species. Use the scientific or a qualified species name for common names shared by multiple species."
   },
   {
+    "file": "v11-vetted-027-cheese.json",
+    "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
+    "pack": "food",
+    "totalDistinct": 209,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 29,
+      "schooler": 61,
+      "rare": 69,
+      "deepcut": 45,
+      "krillion": 2
+    },
+    "scope": "Use a registered PDO name in the EU eAmbrosia register under Cheese and curd (CN heading 0406) on December 28, 2026. Each registration scores once, including registered alternate names. Use the full designation where versions share a family name. PGIs, unregistered names, brands, dishes and food entries outside Cheese and curd are outside this roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-16-04.json",
     "prompt": "Name an illness you can catch from another person",
     "pack": "science",
@@ -1253,6 +1269,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-rock-band.json",
+    "prompt": "Name a rock band inducted as a Performer into the Rock & Roll Hall of Fame through 2026. For similar names, select the right band from the suggestions.",
+    "pack": "music",
+    "totalDistinct": 111,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 15,
+      "schooler": 32,
+      "rare": 36,
+      "deepcut": 24,
+      "krillion": 1
+    },
+    "scope": "Rock bands in the Rock & Roll Hall of Fame Performer category from the inaugural 1986 class through the completed 2026 class. Rock and roll, rockabilly, metal, punk, new wave and established rock fusions count. A group with a substantial documented period performing rock counts, including a named rock duo or backing group with its own qualifying credit. The qualifying credit is for the rock-performing band, duo or backing group. Vocal groups inducted for a singing lineup, separately backed R&B revues, acts with only incidental rock crossover, solo-only credits, other award categories and uninducted nominees fall outside this scope. A Hall credit that jointly names bands counts once. Use the named act or a qualified answer shown in the suggestions.",
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "v11-vetted-008-pasta.json",
     "prompt": "Name a type of pasta.",
     "pack": "food",
@@ -1266,6 +1298,22 @@
       "krillion": 2
     },
     "scope": "Open list of named shapes, filled pasta, soup pasta and documented regional forms. Distinct catalogue shapes are accepted separately, including Italian capellini and thinner capelli d’angelo and the two corkscrews fusilli and rotini. Macaroni accepts elbow macaroni in its usual English sense."
+  },
+  {
+    "file": "auto-staged-name-a-town-or-city-in-germany.json",
+    "prompt": "Name a German city listed as its own district (kreisfreie Stadt or Stadtkreis) in the federal register on December 31, 2025. Choose the full city if prompted.",
+    "pack": "geography",
+    "totalDistinct": 106,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 16,
+      "schooler": 29,
+      "rare": 35,
+      "deepcut": 21,
+      "krillion": 2
+    },
+    "scope": "The 106 municipalities in Destatis's GV-ISys register dated December 31, 2025 that were classified as a kreisfreie Stadt (municipality code type 61, district type 41) or Stadtkreis (municipality type 62, district type 42). Berlin, Hamburg, Bremen and Bremerhaven count as cities. Aachen, Göttingen, Hannover, Saarbrücken and other municipalities recorded within a separate district or regional association are outside this roster.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "krillion-io-2026-12-23-03.json",
@@ -1283,6 +1331,22 @@
     "scope": "krillion.io 2026-12-23",
     "updatedAt": "2026-12-23T07:05:00.908935+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "auto-staged-name-an-xbox-360-game.json",
+    "prompt": "Name an Xbox 360 game from Xbox One’s November 12, 2015 backward-compatibility launch list. Select the listed edition.",
+    "pack": "gaming",
+    "totalDistinct": 104,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 14,
+      "schooler": 30,
+      "rare": 34,
+      "deepcut": 22,
+      "krillion": 1
+    },
+    "scope": "All 104 Xbox 360 titles on Microsoft’s published first Xbox One backward-compatibility list for November 12, 2015. Listed Xbox 360 disc and digital releases count, including Xbox Live Arcade ports and collections. Each listed release or collection scores once. Later additions, standalone components without their own listing, and separate original Xbox, Xbox One, and Xbox Series editions are excluded. XBLA means Xbox Live Arcade. Use the exact subtitle or select the intended Xbox 360 edition when suggestions appear.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "auto-staged-name-a-type-of-non-prescription-drug.json",
@@ -1316,6 +1380,22 @@
     "scope": "krillion.io 2026-12-22",
     "updatedAt": "2026-12-22T05:46:53.355772+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-non-alcoholic-drink.json",
+    "prompt": "Name a non-alcoholic drink traditionally served hot. Give the specific preparation.",
+    "pack": "food",
+    "totalDistinct": 98,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 14,
+      "schooler": 29,
+      "rare": 33,
+      "deepcut": 19,
+      "krillion": 1
+    },
+    "scope": "Named drinks with an established hot serving tradition, including brewed tea, coffee, herbal and grain infusions, and prepared hot fruit, dairy or chocolate drinks. Distinct named preparations count. Drinks traditionally served hot or cold qualify through their hot preparation. Plain unprepared ingredients, brewing devices, brands, drinks served only cold, mocktail versions of alcoholic drinks, and alcohol-removed or alcoholic versions are outside this scope. Use a named preparation for a broad family or when the name also has an alcoholic meaning. Representative worldwide coverage.",
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-disney-animated-movie.json",
@@ -1431,6 +1511,23 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "auto-staged-name-a-booker-prize-winning-novel.json",
+    "prompt": "Name a book that won the main annual Booker Prize for Fiction (1969–2026). Select by author if needed.",
+    "pack": "words",
+    "totalDistinct": 61,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 17,
+      "rare": 20,
+      "deepcut": 13,
+      "krillion": 1
+    },
+    "scope": "Use the 58 completed annual Booker Prize for Fiction editions from 1969 through 2026, including the Man Booker naming period and both joint winners in 1974, 1992 and 2019. Count each awarded publication once. In a Free State is the original award-winning volume. International Booker winners, the retrospective Lost Man Booker, the Children’s Booker, anniversary contests and books that were only longlisted or shortlisted do not add entries.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-27-07.json",
     "prompt": "Name a country with no repeated letters in its name",
     "pack": "geography",
@@ -1446,6 +1543,22 @@
     "scope": "krillion.io 2026-12-27",
     "updatedAt": "2026-12-27T06:24:42.186978+00:00",
     "flare": "from krillion.io"
+  },
+  {
+    "file": "remake-name-something-that-comes-in-pairs.json",
+    "prompt": "Name sports gear designed to be used as a matched pair by one athlete.",
+    "pack": "sports",
+    "totalDistinct": 57,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 16,
+      "rare": 20,
+      "deepcut": 11,
+      "krillion": 1
+    },
+    "scope": "Name a sport-specific equipment design whose two counterpart pieces are normally worn, handled or attached together by one participant. Recognized paired footwear, protective gear and implements count. Give the sport or design if the gear name is shared. A single piece used alone, two unrelated objects, a retail multipack, an item merely called a pair, everyday clothing, bodies, people, and events or actions are outside this scope. Representative selection.",
+    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-mobile-phone-model.json",
@@ -1514,6 +1627,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "remake-playable-character-in-a-video-game.json",
+    "prompt": "Name a racer in Mario Kart 8 Deluxe, including the completed Booster Course Pass. Choose the matching suggestion if names are similar.",
+    "pack": "gaming",
+    "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 13,
+      "rare": 16,
+      "deepcut": 11,
+      "krillion": 1
+    },
+    "scope": "Use Nintendo’s 42 base-roster racers and the eight racers added by the completed Booster Course Pass through Wave 6 (version 3.0.0, November 2023). Every separately listed racer counts once, including the separate baby, metal, cat and Tanooki entries. Inkling Girl and Inkling Boy, and the boy and girl Villagers, remain separate choices even when grouped on the selection screen. Gold Mario shares Metal Mario’s entry, and Champion’s Tunic Link shares Link’s. Each Mii uses the same Mii entry regardless of body size or suit. Use the main roster name for color swaps and other costumes that share an entry. Racers from other games, item and scenery characters, and kart parts are outside the roster.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-board-game.json",
     "prompt": "Name a tabletop game that won the main Spiel des Jahres award from 1979 through 2026. Use the full title or pick a suggestion if needed.",
     "pack": "gaming",
@@ -1527,6 +1657,23 @@
       "krillion": 1
     },
     "scope": "One answer per tabletop game listed as the main Spiel des Jahres winner from 1979 through 2026. Card, dice, tile and party games count. A verified translation or renamed edition of the same base game counts once. Expansions, distinct sequels, video game adaptations, nominees and separate award categories are outside the roster. If a title is shared, try its subtitle, designer, publisher, or the matching suggestion.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-video-game-franchise.json",
+    "prompt": "Name a video game series with a title in the World Video Game Hall of Fame through 2026.",
+    "pack": "gaming",
+    "totalDistinct": 48,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 14,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "Use the 2015–2026 inductions at The Strong National Museum of Play. A series needs at least two distinct, officially released games, including any documented original spin-off. A port, remake, expansion, or shared character alone does not qualify. Series officially licensed as part of the same video game franchise count, such as the James Bond 007 games. Count separately named series such as Super Mario and Mario Kart separately. Type the series name and select its suggestion if the name is also a game title.",
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
@@ -1562,6 +1709,39 @@
     },
     "scope": "Men’s or women’s individual 100 metres athletics at the official Summer Olympics, from Athens 1896 through Paris 2024. Each athlete counts once. Use the final medal allocation, including any reallocations. The Sydney 2000 women’s gold was left vacant. Relays, hurdles, other distances, Youth Olympics, Paralympics and the 1906 Intercalated Games are outside this scope.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-role-playing-video-game.json",
+    "prompt": "Name a game or expansion nominated for Role-Playing Game of the Year at the D.I.C.E. Awards from 2018 through 2026.",
+    "pack": "gaming",
+    "totalDistinct": 45,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 15,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Use the Academy of Interactive Arts & Sciences role-playing award nominees at the 2018–2026 ceremonies, including the winners. Count each named finalist once. Separately nominated expansions, remakes and expanded game releases qualify. The jointly nominated Pokémon Sword and Pokémon Shield versions share one answer. Use the specific release title and choose its suggestion for similar names.",
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-playstation-4-game.json",
+    "prompt": "Name a PS4 game listed on the UK PlayStation Hits page on December 28, 2026. Select the listed PS4 edition, including any bundle or remaster.",
+    "pack": "gaming",
+    "totalDistinct": 44,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 14,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "The 44 game tiles in Sony’s UK PlayStation Hits “Available now” section as displayed on December 28, 2026. The listed PS4 title and edition count, whether originally distributed on disc or digitally. Listing membership applies even to a title that is now delisted from sale. Standalone bundle components, different platform editions, DLC, demos, and separate deluxes, sequels and remasters count only if they have their own eligible tile.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1681,6 +1861,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-shakespeare-play.json",
+    "prompt": "Name a Shakespeare play printed in the 1623 First Folio. Give the part number for Henry IV or Henry VI.",
+    "pack": "words",
+    "totalDistinct": 36,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 11,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use the 36 plays printed in the 1623 volume, including Troilus and Cressida. Established variants count for the same play. The Henry IV and Henry VI parts count separately. If titles are similar, select the Shakespeare edition from the suggestions.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-painting-held-in-a-museum-collection.json",
     "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
     "pack": "words",
@@ -1698,6 +1894,39 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-fortress-or-citadel.json",
+    "prompt": "Name a fort, fortress or citadel listed under its own name in Parks Canada’s National Historic Sites directory on December 28, 2026. Choose the full site if prompted.",
+    "pack": "history",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 5,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "The individually designated forts, fortresses and citadels named as such in the dated 171-entry Parks Canada directory. Historic names of the same designated site share an answer. Fort Lawrence has a separate designation despite its combined directory entry with Beaubassin. Collective fortification listings, battlefields, towns and components fall outside the roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-town-or-city-in-china-1170.json",
+    "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
+    "pack": "geography",
+    "totalDistinct": 31,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 8,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "The 31 province-level units covered by the National Bureau of Statistics 2024 mainland reporting boundary. Count the city seat of each of 22 provinces and five autonomous regions, plus Beijing, Shanghai, Chongqing and Tianjin as directly administered municipalities. Hong Kong, Macao and Taiwan are outside the statistical boundary used for this question.",
+    "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "approved-electronic-music-artist-or-dj-0836.json",
     "prompt": "Name a lead artist on a 1998–2026 Grammy winner for Best Dance Recording, now called Best Dance/Electronic Recording. Co-leads count. Artists billed after Featuring or With are guests.",
     "pack": "music",
@@ -1712,6 +1941,22 @@
     },
     "scope": "Use the Recording Academy’s lead artist credits for the winning tracks from 1998 through the completed 2026 awards, including when the category was called Best Dance Recording. Each co-headliner counts. A credit after “Featuring” or “With” is a guest credit for this question. Bands count under their billed name.",
     "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-pc-indie-game.json",
+    "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
+    "pack": "gaming",
+    "totalDistinct": 29,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "One per released game that won the main Independent Games Festival Grand Prize, now called the Seumas McNally Grand Prize, from the 1999 through 2026 awards. Both top categories count in the split 2004 and 2005 competitions. A full game must have been publicly released on Windows, macOS, classic Mac OS or Linux by December 28, 2026, even if its PC release followed the award. Use the winning base game’s title or a documented alternate title for its PC release. Qualifying PC reissues count under the same answer. The original Java Edition counts for Minecraft. Nominees, other award categories, demos, separate sequels, add-ons, bundles and console-only adaptations are outside the roster.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1977,21 +2222,6 @@
     "flare": "approved idea"
   },
   {
-    "file": "approved-town-or-city-in-china-1170.json",
-    "prompt": "Name a town or city in China.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
     "file": "auto-staged-name-a-1990s-movie.json",
     "prompt": "Name a 1990s movie.",
     "pack": "cinema",
@@ -2062,36 +2292,8 @@
     }
   },
   {
-    "file": "auto-staged-name-a-pc-indie-game.json",
-    "prompt": "Name a PC indie game.",
-    "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-playstation-2-game.json",
     "prompt": "Name a PlayStation 2 game.",
-    "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-playstation-4-game.json",
-    "prompt": "Name a PlayStation 4 game.",
     "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
@@ -2188,20 +2390,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-town-or-city-in-germany.json",
-    "prompt": "Name a town or city in Germany.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-town-or-city-in-italy.json",
     "prompt": "Name a town or city in Italy.",
     "pack": "geography",
@@ -2233,20 +2421,6 @@
     "file": "auto-staged-name-an-igneous-or-sedimentary-rock.json",
     "prompt": "Name an igneous or sedimentary rock.",
     "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-an-xbox-360-game.json",
-    "prompt": "Name an Xbox 360 game.",
-    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2498,36 +2672,6 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-name-something-that-comes-in-pairs.json",
-    "prompt": "Name something that comes in pairs",
-    "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-non-alcoholic-drink.json",
-    "prompt": "Name a non-alcoholic drink.",
-    "pack": "food-brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-novel-with-a-one-word-title.json",
     "prompt": "Name a novel with a one-word title.",
     "pack": "words",
@@ -2546,21 +2690,6 @@
     "file": "remake-planet-or-moon-in-our-solar-system.json",
     "prompt": "Name a planet or moon in our solar system.",
     "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-playable-character-in-a-video-game.json",
-    "prompt": "Name a playable character in a video game.",
-    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2606,36 +2735,6 @@
     "file": "remake-programming-language.json",
     "prompt": "Name a programming language.",
     "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-rock-band.json",
-    "prompt": "Name a rock band.",
-    "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-role-playing-video-game.json",
-    "prompt": "Name a role-playing video game.",
-    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2708,38 +2807,9 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-video-game-franchise.json",
-    "prompt": "Name a video game franchise.",
-    "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "v11-vetted-005-superhero.json",
     "prompt": "Name a superhero.",
     "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-027-cheese.json",
-    "prompt": "Name a cheese.",
-    "pack": "food-brands",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

@@ -1,1 +1,773 @@
-{"prompt":"Name a non-alcoholic drink.","pack":"food-brands","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a non-alcoholic drink traditionally served hot. Give the specific preparation.",
+  "pack": "food",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "Hot chocolate",
+      "source": "https://en.wikipedia.org/wiki/Hot_chocolate",
+      "aliases": [
+        "Hot cocoa"
+      ],
+      "tier": "plankton",
+      "aliasSources": {
+        "Hot cocoa": "https://en.wikipedia.org/wiki/Hot_chocolate"
+      }
+    },
+    {
+      "text": "Espresso coffee",
+      "source": "https://www.delonghi.com/en-us/e/r/what-is-espresso",
+      "aliases": [
+        "Expresso coffee"
+      ],
+      "tier": "plankton",
+      "aliasSources": {
+        "Expresso coffee": "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_26.pdf#page=17"
+      }
+    },
+    {
+      "text": "Hot cappuccino",
+      "source": "https://www.lavazzausa.com/en-us/recipes-and-coffee-hacks/what-are-the-most-popular-types-of-coffee-drinks-in-italy-lav00064.html",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Caffè latte",
+      "source": "https://fellowproducts.com/blogs/learn/types-of-espresso-drinks-a-guide-to-americanos-lattes-cappuccinos-more",
+      "aliases": [
+        "Latte"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Latte": "https://fellowproducts.com/blogs/learn/types-of-espresso-drinks-a-guide-to-americanos-lattes-cappuccinos-more"
+      }
+    },
+    {
+      "text": "Green tea",
+      "source": "https://english.shanghai.gov.cn/en-LearnChinese/20240119/5f39502078f84c65b9f31dc5e3cb26f5.html",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Black tea",
+      "source": "https://english.shanghai.gov.cn/en-LearnChinese/20240119/5f39502078f84c65b9f31dc5e3cb26f5.html",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Masala chai",
+      "source": "https://en.wikipedia.org/wiki/Masala_chai",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Matcha tea",
+      "source": "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Caffè americano",
+      "source": "https://fellowproducts.com/blogs/learn/types-of-espresso-drinks-a-guide-to-americanos-lattes-cappuccinos-more",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Caffè mocha",
+      "source": "https://en.wikipedia.org/wiki/Caff%C3%A8_mocha",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flat white",
+      "source": "https://www.bbcgoodfood.com/howto/guide/types-of-coffee",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Turkish coffee",
+      "source": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Earl Grey tea",
+      "source": "https://en.wikipedia.org/wiki/Earl_Grey_tea",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chamomile tea",
+      "source": "https://tea.co.uk/about/infusions/1000",
+      "aliases": [
+        "Camomile tea"
+      ],
+      "tier": "tooclever",
+      "aliasSources": {
+        "Camomile tea": "https://tea.co.uk/about/infusions/1000"
+      }
+    },
+    {
+      "text": "Peppermint tea",
+      "source": "https://tea.co.uk/about/infusions/1000",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "English breakfast tea",
+      "source": "https://en.wikipedia.org/wiki/English_breakfast_tea",
+      "aliases": [],
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ginger tea",
+      "source": "https://en.wikipedia.org/wiki/Ginger_tea",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Oolong tea",
+      "source": "https://english.shanghai.gov.cn/en-LearnChinese/20240119/5f39502078f84c65b9f31dc5e3cb26f5.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Yerba mate",
+      "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK543941/?report=reader",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café au lait",
+      "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_au_lait",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Espresso macchiato",
+      "source": "https://fellowproducts.com/blogs/learn/types-of-espresso-drinks-a-guide-to-americanos-lattes-cappuccinos-more",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Moroccan mint tea",
+      "source": "https://www.visitmorocco.com/en/travel-info/food-drinks",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Rooibos tea",
+      "source": "https://www.gov.uk/protected-food-drink-names/rooibos-slash-red-bush-slash-rooibostee-slash-rooibos-tea-slash-rooitee-slash-rooibosch",
+      "aliases": [
+        "Red bush tea",
+        "Rooibos"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Red bush tea": "https://www.gov.uk/protected-food-drink-names/rooibos-slash-red-bush-slash-rooibostee-slash-rooibos-tea-slash-rooitee-slash-rooibosch",
+        "Rooibos": "https://www.gov.uk/protected-food-drink-names/rooibos-slash-red-bush-slash-rooibostee-slash-rooibos-tea-slash-rooitee-slash-rooibosch"
+      }
+    },
+    {
+      "text": "Hot apple cider (unfermented)",
+      "source": "https://extension.umaine.edu/food-health/recipes/spiced-hot-apple-cider/",
+      "aliases": [
+        "Non-alcoholic hot apple cider"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Non-alcoholic hot apple cider": "https://www.bda.uk.com/static/e1fbd501-2893-4709-9fcdf00a28b70dd8/BDA200NonAlcoholicHotAppleCider.pdf#page=1"
+      }
+    },
+    {
+      "text": "White tea",
+      "source": "https://english.shanghai.gov.cn/en-LearnChinese/20240119/5f39502078f84c65b9f31dc5e3cb26f5.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Jasmine tea",
+      "source": "https://english.shanghai.gov.cn/en-LearnChinese/20241014/a8736c12aa5c42a89d66c60fdad57480.html",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Hibiscus tea",
+      "source": "https://en.wikipedia.org/wiki/Hibiscus_tea",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Pu'er tea",
+      "source": "https://eu.china-mission.gov.cn/eng/zgggfz/cega/202210/t20221028_10793522.htm",
+      "aliases": [
+        "Pu-erh tea"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Pu-erh tea": "https://www.bbcgoodfood.com/howto/guide/guide-tea-types"
+      }
+    },
+    {
+      "text": "Cortado",
+      "source": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-drinks-guide",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Latte macchiato",
+      "source": "https://en.wikipedia.org/wiki/Latte_macchiato",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café con leche",
+      "source": "https://perfectdailygrind.com/2020/09/what-is-a-cafe-con-leche/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Filter coffee",
+      "source": "https://www.bbcgoodfood.com/howto/guide/types-of-coffee",
+      "aliases": [
+        "Drip coffee"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Drip coffee": "https://en.wikipedia.org/wiki/Coffee_preparation"
+      }
+    },
+    {
+      "text": "French press coffee",
+      "source": "https://www.bbcgoodfood.com/howto/guide/types-of-coffee",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Moka pot coffee",
+      "source": "https://en.wikipedia.org/wiki/Moka_pot",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Ristretto",
+      "source": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-drinks-guide",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Lungo",
+      "source": "https://www.seattlecoffeegear.com/blogs/learning-center/espresso-drinks-guide",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Espresso con panna",
+      "source": "https://en.wikipedia.org/wiki/Espresso_con_panna",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café Cubano",
+      "source": "https://perfectdailygrind.com/2021/01/what-is-the-cafe-cubano/",
+      "aliases": [
+        "Cuban espresso"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Cuban espresso": "https://en.wikipedia.org/wiki/Cuban_espresso"
+      }
+    },
+    {
+      "text": "Café de olla",
+      "source": "https://perfectdailygrind.com/2021/01/what-is-the-cafe-de-olla/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café bombón",
+      "source": "https://perfectdailygrind.com/2020/04/what-is-a-spanish-latte/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Arabic coffee (Gulf tradition)",
+      "source": "https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-02111",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Vietnamese egg coffee",
+      "source": "https://vietnamtourism.gov.vn/en/post/18853",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Café Touba",
+      "source": "https://perfectdailygrind.com/2022/09/what-is-touba-coffee/",
+      "aliases": [
+        "Touba coffee"
+      ],
+      "tier": "schooler",
+      "aliasSources": {
+        "Touba coffee": "https://perfectdailygrind.com/2022/09/what-is-touba-coffee/"
+      }
+    },
+    {
+      "text": "Singapore kopi",
+      "source": "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/order-coffee-like-a-local/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Kopi tarik",
+      "source": "https://www.visitsingapore.com/things-to-do/dining/local-food-and-drinks/order-coffee-like-a-local/",
+      "aliases": [],
+      "tier": "schooler"
+    },
+    {
+      "text": "Teh tarik",
+      "source": "https://ebrochures.malaysia.travel/en/kuala-lumpur/45-49-eating-out/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Hong Kong-style milk tea",
+      "source": "https://www.news.gov.hk/eng/2019/04/20190401/20190401_123535_850.html",
+      "aliases": [
+        "Hong Kong milk tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Hong Kong milk tea": "https://en.wikipedia.org/wiki/Hong_Kong%E2%80%93style_milk_tea"
+      }
+    },
+    {
+      "text": "Yuenyeung",
+      "source": "https://en.wikipedia.org/wiki/Yuenyeung",
+      "aliases": [
+        "Yuanyang"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Yuanyang": "https://www.smefund.tid.gov.hk/english/tsf/deliverables/t19004001_industrydirectory.pdf#page=24"
+      }
+    },
+    {
+      "text": "Karak chai",
+      "source": "https://visitqatar.com/intl-en/things-to-do/get-inspired/karak-tea",
+      "aliases": [
+        "Karak tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Karak tea": "https://visitqatar.com/intl-en/things-to-do/get-inspired/karak-tea"
+      }
+    },
+    {
+      "text": "Tibetan butter tea",
+      "source": "https://www.knkx.org/2015-05-05/tea-tuesdays-butter-up-that-tea-tibetan-style",
+      "aliases": [
+        "Tibetan po cha"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Tibetan po cha": "https://www.yowangdu.com/tibetan-food/butter-tea"
+      }
+    },
+    {
+      "text": "Suutei tsai",
+      "source": "https://www.discovermongolia.mn/blogs/its-tea-time-different-tea-making-tips-from-different-ethnic-groups",
+      "aliases": [
+        "Mongolian milk tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Mongolian milk tea": "https://www.discovermongolia.mn/blogs/its-tea-time-different-tea-making-tips-from-different-ethnic-groups"
+      }
+    },
+    {
+      "text": "Noon chai",
+      "source": "https://villagesquare.in/be-in-the-pink-this-winter-with-kashmir-noon-chai/",
+      "aliases": [
+        "Nun chai",
+        "Kashmiri pink tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Nun chai": "https://www.outlookindia.com/national/in-kashmir-nun-chai-and-kehwa-are-more-than-beverages-news-197808",
+        "Kashmiri pink tea": "https://www.mirchitales.com/kashmiri-chai/"
+      }
+    },
+    {
+      "text": "Kashmiri kahwa",
+      "source": "https://fssai.gov.in/docs/knowledge-hub/books/Eat-Right-India-Thali-English.pdf#page=31",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Turkish çay",
+      "source": "https://yakegm.ktb.gov.tr/TR-345170/culture-of-cay-tea-a-symbol-of-identity-hospitality-and-social-interaction.html",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Sencha",
+      "source": "https://www.japan.travel/en/au/news-blog/demystifying-japanese-tea-from-matcha-to-sencha-to-mugicha/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Genmaicha",
+      "source": "https://www.maff.go.jp/j/shokusan/export/e_washoku_try/pdf/h220128.pdf#page=6",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Hōjicha",
+      "source": "https://www.japan.travel/en/au/news-blog/demystifying-japanese-tea-from-matcha-to-sencha-to-mugicha/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Gyokuro",
+      "source": "https://www.japan.travel/en/au/news-blog/demystifying-japanese-tea-from-matcha-to-sencha-to-mugicha/",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Roasted barley tea",
+      "source": "https://www.japan.travel/en/au/news-blog/demystifying-japanese-tea-from-matcha-to-sencha-to-mugicha/",
+      "aliases": [
+        "Barley tea",
+        "Mugicha",
+        "Korean boricha"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Barley tea": "https://www.japan.travel/en/au/news-blog/demystifying-japanese-tea-from-matcha-to-sencha-to-mugicha/",
+        "Mugicha": "https://www.japan.travel/en/au/news-blog/demystifying-japanese-tea-from-matcha-to-sencha-to-mugicha/",
+        "Korean boricha": "https://en.wikipedia.org/wiki/Barley_tea"
+      }
+    },
+    {
+      "text": "Longjing tea",
+      "source": "https://www.ezhejiang.gov.cn/zhoushan/2024-05/21/c_989036.htm",
+      "aliases": [
+        "Dragon Well tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Dragon Well tea": "https://en.wikipedia.org/wiki/Longjing_tea"
+      }
+    },
+    {
+      "text": "Tieguanyin tea",
+      "source": "https://en.wikipedia.org/wiki/Tieguanyin",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Da Hong Pao",
+      "source": "https://en.wikipedia.org/wiki/Da_Hong_Pao",
+      "aliases": [
+        "Big Red Robe tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Big Red Robe tea": "https://en.wikipedia.org/wiki/Da_Hong_Pao"
+      }
+    },
+    {
+      "text": "Lapsang souchong tea",
+      "source": "https://en.wikipedia.org/wiki/Lapsang_souchong",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Darjeeling tea",
+      "source": "https://en.wikipedia.org/wiki/Darjeeling_tea",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Assam tea",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Yellow tea",
+      "source": "https://english.shanghai.gov.cn/en-LearnChinese/20240119/5f39502078f84c65b9f31dc5e3cb26f5.html",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Irish breakfast tea",
+      "source": "https://en.wikipedia.org/wiki/Irish_breakfast_tea",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "London Fog tea latte",
+      "source": "https://sprudge.com/what-is-a-london-fog-202286.html",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Chrysanthemum tea",
+      "source": "https://en.wikipedia.org/wiki/Chrysanthemum_tea",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Fennel tea",
+      "source": "https://www.manorfarmherbs.co.uk/recipeinfo/fennel_tea",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Lemon balm tea",
+      "source": "https://tea.co.uk/about/infusions/1000",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Linden flower tea",
+      "source": "https://en.wikipedia.org/wiki/Tilia",
+      "aliases": [
+        "Linden tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Linden tea": "https://en.wikipedia.org/wiki/Tilia"
+      }
+    },
+    {
+      "text": "Honeybush tea",
+      "source": "https://cansa.org.za/files/2026/10/CANSA-Fact-Sheet-on-Honeybush-Tea-Dec-2025.pdf#page=7",
+      "aliases": [],
+      "tier": "rare"
+    },
+    {
+      "text": "Yuja tea",
+      "source": "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=212881",
+      "aliases": [
+        "Yujacha",
+        "Honey citron tea"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Yujacha": "https://en.wikipedia.org/wiki/Yuja_tea",
+        "Honey citron tea": "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=212881"
+      }
+    },
+    {
+      "text": "Jujube tea",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=181190",
+      "aliases": [
+        "Daechucha"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Daechucha": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=181190"
+      }
+    },
+    {
+      "text": "Ssanghwa tea",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=190662",
+      "aliases": [
+        "Ssanghwacha"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Ssanghwacha": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=190662"
+      }
+    },
+    {
+      "text": "Roasted corn tea",
+      "source": "https://en.wikipedia.org/wiki/Corn_tea",
+      "aliases": [
+        "Oksusu-cha"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Oksusu-cha": "https://en.wikipedia.org/wiki/Corn_tea"
+      }
+    },
+    {
+      "text": "Korean ginseng tea",
+      "source": "https://en.wikipedia.org/wiki/Ginseng_tea",
+      "aliases": [
+        "Insam-cha"
+      ],
+      "tier": "rare",
+      "aliasSources": {
+        "Insam-cha": "https://en.wikipedia.org/wiki/Ginseng_tea"
+      }
+    },
+    {
+      "text": "Turmeric milk",
+      "source": "https://www.vegrecipesofindia.com/turmeric-milk-recipe/",
+      "aliases": [
+        "Haldi doodh",
+        "Golden milk"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Haldi doodh": "https://www.vegrecipesofindia.com/turmeric-milk-recipe/",
+        "Golden milk": "https://www.vegrecipesofindia.com/turmeric-milk-recipe/"
+      }
+    },
+    {
+      "text": "Atole",
+      "source": "https://www.gob.mx/agricultura/articulos/maiz-la-raiz-de-las-bebidas-tradicionales-en-mexico?idiom=es",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mexican champurrado",
+      "source": "https://en.wikipedia.org/wiki/Champurrado",
+      "aliases": [
+        "Atole champurrado"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Atole champurrado": "https://www.kiwilimon.com/receta/bebidas/bebidas-calientes/atole-champurrado"
+      }
+    },
+    {
+      "text": "Aguapanela",
+      "source": "https://colombia.co/cultura-colombiana/gastronomia/bebidas-tipicas-de-colombia-que-son-una-tradicion",
+      "aliases": [
+        "Colombian agua de panela"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Colombian agua de panela": "https://colombia.co/cultura-colombiana/gastronomia/bebidas-tipicas-de-colombia-que-son-una-tradicion"
+      }
+    },
+    {
+      "text": "Saint Lucian cocoa tea",
+      "source": "https://moaslu.govt.lc/jus-cocoa-sticks/",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Salep",
+      "source": "https://en.wikipedia.org/wiki/Salep",
+      "aliases": [
+        "Sahlep",
+        "Sahlab"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Sahlep": "https://en.wikipedia.org/wiki/Salep",
+        "Sahlab": "https://en.wikipedia.org/wiki/Salep"
+      }
+    },
+    {
+      "text": "Bandrek",
+      "source": "https://www.indonesia.travel/id/id/travel-ideas/wellness/8-jenis-minuman-tradisional-indonesia-ini-punya-khasiat-bagus-untuk-jaga-kesehatan-saat-di-rumah-aja",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bajigur",
+      "source": "https://www.indonesia.travel/id/id/travel-ideas/wellness/8-jenis-minuman-tradisional-indonesia-ini-punya-khasiat-bagus-untuk-jaga-kesehatan-saat-di-rumah-aja",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wedang uwuh",
+      "source": "https://www.indonesia.travel/id/id/travel-ideas/wellness/8-jenis-minuman-tradisional-indonesia-ini-punya-khasiat-bagus-untuk-jaga-kesehatan-saat-di-rumah-aja",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wedang ronde",
+      "source": "https://food.detik.com/info-kuliner/d-2536421/di-malam-hari-ada-wedang-ronde-dan-bajigur-untuk-penghangat-badan",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sekoteng",
+      "source": "https://en.wikipedia.org/wiki/Sekoteng",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wedang secang",
+      "source": "https://kemlu.go.id/files-service/storage/repositori/72949/172785247866fcefbe088c1_20230103_Adiboga_Ebook.pdf#page=114",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rice-koji amazake",
+      "source": "https://www.maff.go.jp/e/policies/market/dento_syoku/bunrui/inryou.html",
+      "aliases": [
+        "Koji amazake"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Koji amazake": "https://www.maff.go.jp/e/policies/market/dento_syoku/bunrui/inryou.html"
+      }
+    },
+    {
+      "text": "Caffè d'orzo",
+      "source": "https://www.tasteatlas.com/caffe-dorzo",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coca tea (Andean leaf infusion)",
+      "source": "https://en.wikipedia.org/wiki/Coca_tea",
+      "aliases": [
+        "Mate de coca (Andean leaf infusion)"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Mate de coca (Andean leaf infusion)": "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/3.1.1_-coca-leaf.pdf#page=38"
+      }
+    },
+    {
+      "text": "Emoliente",
+      "source": "https://www.peru.travel/es/inspirate/cuales-son-las-bebidas-naturales-peruanas-mas-tradicionales",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Qishr",
+      "source": "https://www.yementourism.com/food-drinks/19-drinks/135-coffee",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kombu tea",
+      "source": "https://www.kikkoman.com/en/culture/assets/pdf/foodforum33-4.pdf#page=5",
+      "aliases": [],
+      "tier": "deepcut"
+    },
+    {
+      "text": "Buckwheat tea",
+      "source": "https://en.wikipedia.org/wiki/Buckwheat_tea",
+      "aliases": [
+        "Sobacha"
+      ],
+      "tier": "deepcut",
+      "aliasSources": {
+        "Sobacha": "https://en.wikipedia.org/wiki/Buckwheat_tea"
+      }
+    },
+    {
+      "text": "Ethiopian jebena coffee",
+      "source": "https://en.wikipedia.org/wiki/Coffee_ceremony",
+      "aliases": [],
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Named drinks with an established hot serving tradition, including brewed tea, coffee, herbal and grain infusions, and prepared hot fruit, dairy or chocolate drinks. Distinct named preparations count. Drinks traditionally served hot or cold qualify through their hot preparation. Plain unprepared ingredients, brewing devices, brands, drinks served only cold, mocktail versions of alcoholic drinks, and alcohol-removed or alcoholic versions are outside this scope. Use a named preparation for a broad family or when the name also has an alcoholic meaning. Representative worldwide coverage.",
+  "limitedScopeAtLimit": false,
+  "totalDistinct": 98,
+  "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK543941/?report=reader"
+}

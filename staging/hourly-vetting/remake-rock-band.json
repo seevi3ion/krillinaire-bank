@@ -1,1 +1,766 @@
-{"prompt":"Name a rock band.","pack":"music","flare":"remake (0 ans)","answers":[]}
+{
+  "prompt": "Name a rock band inducted as a Performer into the Rock & Roll Hall of Fame through 2026. For similar names, select the right band from the suggestions.",
+  "pack": "music",
+  "flare": "remake (0 ans)",
+  "answers": [
+    {
+      "text": "The Beatles",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/beatles/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Queen (Freddie Mercury)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/queen/",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Rolling Stones",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/rolling-stones/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Pink Floyd",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/pink-floyd/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Led Zeppelin (Jimmy Page and Robert Plant)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/led-zeppelin/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "AC/DC",
+      "aliases": [
+        "ACDC"
+      ],
+      "source": "https://rockhall.com/inductees/acdc/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Metallica",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/metallica/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nirvana (Kurt Cobain’s band)",
+      "aliases": [
+        "Nirvana (Seattle grunge)"
+      ],
+      "source": "https://rockhall.com/inductees/nirvana/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "U2",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/u2/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aerosmith",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/aerosmith/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Red Hot Chili Peppers",
+      "aliases": [
+        "RHCP"
+      ],
+      "source": "https://rockhall.com/inductees/red-hot-chili-peppers/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Guns N’ Roses (Axl Rose and Slash)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/guns-n-roses/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Green Day",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/green-day/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Cure (Robert Smith’s band)",
+      "aliases": [
+        "The Cure (Robert Smith)"
+      ],
+      "source": "https://rockhall.com/inductees/cure/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Oasis (Manchester band)",
+      "aliases": [
+        "Oasis (Liam and Noel Gallagher)"
+      ],
+      "source": "https://rockhall.com/inductees/oasis/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Radiohead",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/radiohead/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fleetwood Mac",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/fleetwood-mac/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Eagles (Don Henley and Glenn Frey)",
+      "aliases": [
+        "Eagles (California country rock)"
+      ],
+      "source": "https://rockhall.com/inductees/eagles/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Beach Boys",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/beach-boys/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Black Sabbath (Ozzy Osbourne and Tony Iommi)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/black-sabbath/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Foo Fighters",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/foo-fighters/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Van Halen",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/van-halen/",
+      "tier": "schooler"
+    },
+    {
+      "text": "KISS (New York rock band)",
+      "aliases": [
+        "KISS (Gene Simmons and Paul Stanley)"
+      ],
+      "source": "https://rockhall.com/inductees/kiss/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Duran Duran",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/duran-duran/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pearl Jam",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/pearl-jam/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bon Jovi",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/bon-jovi/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Deep Purple",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/deep-purple/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Iron Maiden",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/iron-maiden/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Doors",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/doors/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Police",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/police/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dire Straits",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/dire-straits/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blondie",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/blondie/",
+      "tier": "schooler"
+    },
+    {
+      "text": "R.E.M.",
+      "aliases": [
+        "REM"
+      ],
+      "source": "https://rockhall.com/inductees/rem/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Genesis (Peter Gabriel and Phil Collins)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/genesis/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Depeche Mode",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/depeche-mode/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Clash",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/clash/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ramones",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/ramones/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sex Pistols",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/sex-pistols/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Def Leppard",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/def-leppard/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rage Against the Machine",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/rage-against-the-machine/",
+      "tier": "schooler"
+    },
+    {
+      "text": "ZZ Top",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/zz-top/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rush",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/rush/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Creedence Clearwater Revival",
+      "aliases": [
+        "CCR"
+      ],
+      "source": "https://rockhall.com/inductees/creedence-clearwater-revival/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Who",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/who/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Heart (Ann and Nancy Wilson)",
+      "aliases": [
+        "Heart (Wilson sisters)"
+      ],
+      "source": "https://rockhall.com/inductees/heart/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Electric Light Orchestra (Jeff Lynne)",
+      "aliases": [
+        "ELO"
+      ],
+      "source": "https://rockhall.com/inductees/elo/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Soundgarden",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/soundgarden/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The White Stripes",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/white-stripes/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jefferson Airplane",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/jefferson-airplane/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Grateful Dead",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/grateful-dead/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tom Petty & the Heartbreakers",
+      "aliases": [
+        "Tom Petty and the Heartbreakers"
+      ],
+      "source": "https://rockhall.com/inductees/tom-petty-and-heartbreakers/",
+      "tier": "rare"
+    },
+    {
+      "text": "Cheap Trick",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/cheap-trick/",
+      "tier": "rare"
+    },
+    {
+      "text": "Santana",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/santana/",
+      "tier": "rare"
+    },
+    {
+      "text": "T. Rex (Marc Bolan)",
+      "aliases": [
+        "Tyrannosaurus Rex"
+      ],
+      "source": "https://rockhall.com/inductees/t-rex/",
+      "tier": "rare"
+    },
+    {
+      "text": "Steely Dan",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/steely-dan/",
+      "tier": "rare"
+    },
+    {
+      "text": "Cream (Clapton, Bruce and Baker)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/cream/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nine Inch Nails",
+      "aliases": [
+        "NIN"
+      ],
+      "source": "https://rockhall.com/inductees/nine-inch-nails/",
+      "tier": "rare"
+    },
+    {
+      "text": "Journey",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/journey/",
+      "tier": "rare"
+    },
+    {
+      "text": "Foreigner",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/foreigner/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Doobie Brothers",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/doobie-brothers/",
+      "tier": "rare"
+    },
+    {
+      "text": "Beastie Boys",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/beastie-boys/",
+      "tier": "rare"
+    },
+    {
+      "text": "Chicago",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/chicago/",
+      "tier": "rare"
+    },
+    {
+      "text": "Lynyrd Skynyrd",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/lynyrd-skynyrd/",
+      "tier": "rare"
+    },
+    {
+      "text": "Jimi Hendrix Experience",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/jimi-hendrix-experience/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Pretenders",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/pretenders/",
+      "tier": "rare"
+    },
+    {
+      "text": "Simon and Garfunkel",
+      "aliases": [
+        "Simon & Garfunkel"
+      ],
+      "source": "https://rockhall.com/inductees/simon-and-garfunkel/",
+      "tier": "rare"
+    },
+    {
+      "text": "Joy Division / New Order",
+      "aliases": [
+        "Joy Division",
+        "New Order (Manchester band)"
+      ],
+      "source": "https://rockhall.com/inductees/joy-division-new-order/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sly and the Family Stone",
+      "aliases": [
+        "Sly & the Family Stone"
+      ],
+      "source": "https://rockhall.com/inductees/sly-and-family-stone/",
+      "tier": "rare"
+    },
+    {
+      "text": "Talking Heads",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/talking-heads/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Cars",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/cars/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Kinks (Ray and Dave Davies)",
+      "aliases": [
+        "Kinks (Ray Davies)"
+      ],
+      "source": "https://rockhall.com/inductees/kinks/",
+      "tier": "rare"
+    },
+    {
+      "text": "The (Young) Rascals",
+      "aliases": [
+        "The Rascals"
+      ],
+      "source": "https://rockhall.com/inductees/young-rascals/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bee Gees",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/bee-gees/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Allman Brothers Band",
+      "aliases": [
+        "Allman Brothers"
+      ],
+      "source": "https://rockhall.com/inductees/allman-brothers-band/",
+      "tier": "rare"
+    },
+    {
+      "text": "Crosby, Stills and Nash",
+      "aliases": [
+        "Crosby, Stills & Nash",
+        "CSN"
+      ],
+      "source": "https://rockhall.com/inductees/crosby-stills-and-nash/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Band",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/band/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Mamas and the Papas",
+      "aliases": [
+        "The Mamas & the Papas"
+      ],
+      "source": "https://rockhall.com/inductees/mamas-and-papas/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Dave Clark Five",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/dave-clark-five/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hollies",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/hollies/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Byrds (Los Angeles folk rock)",
+      "aliases": [
+        "The Byrds (Roger McGuinn)"
+      ],
+      "source": "https://rockhall.com/inductees/byrds/",
+      "tier": "rare"
+    },
+    {
+      "text": "Yes",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/yes/",
+      "tier": "rare"
+    },
+    {
+      "text": "Roxy Music",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/roxy-music/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Zombies",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/zombies/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Moody Blues",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/moody-blues/",
+      "tier": "rare"
+    },
+    {
+      "text": "Buffalo Springfield",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/buffalo-springfield/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bad Company (Paul Rodgers’s band)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/bad-company/",
+      "tier": "rare"
+    },
+    {
+      "text": "Lovin’ Spoonful",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/lovin-spoonful/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Velvet Underground",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/velvet-underground/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dave Matthews Band",
+      "aliases": [
+        "DMB"
+      ],
+      "source": "https://rockhall.com/inductees/dave-matthews-band/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Alice Cooper (original band)",
+      "aliases": [
+        "Alice Cooper Band"
+      ],
+      "source": "https://rockhall.com/inductees/alice-cooper/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Elvis Costello & the Attractions",
+      "aliases": [
+        "Elvis Costello and the Attractions"
+      ],
+      "source": "https://rockhall.com/inductees/elvis-costello-attractions/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Joan Jett & The Blackhearts",
+      "aliases": [
+        "Joan Jett and the Blackhearts"
+      ],
+      "source": "https://rockhall.com/inductees/joan-jett-blackhearts/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Isley Brothers",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/isley-brothers/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Go-Go’s (Belinda Carlisle and Jane Wiedlin)",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/go-gos/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Yardbirds",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/yardbirds/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Ventures",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/ventures/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Animals",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/animals/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Traffic",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/traffic/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Parliament-Funkadelic",
+      "aliases": [
+        "P-Funk",
+        "Funkadelic",
+        "Parliament (George Clinton’s band)"
+      ],
+      "source": "https://rockhall.com/inductees/parliament-funkadelic/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pat Benatar & Neil Giraldo",
+      "aliases": [
+        "Pat Benatar and Neil Giraldo"
+      ],
+      "source": "https://rockhall.com/inductees/pat-benatar-neil-giraldo/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Eurythmics",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/eurythmics/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hall and Oates",
+      "aliases": [
+        "Hall & Oates",
+        "Daryl Hall & John Oates",
+        "Daryl Hall and John Oates"
+      ],
+      "source": "https://rockhall.com/inductees/hall-and-oates/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Stevie Ray Vaughan & Double Trouble",
+      "aliases": [
+        "Stevie Ray Vaughan and Double Trouble",
+        "Double Trouble (Stevie Ray Vaughan’s band)"
+      ],
+      "source": "https://rockhall.com/inductees/stevie-ray-vaughan-double-trouble/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Paul Butterfield Blues Band",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/paul-butterfield-blues-band/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Small Faces / Faces",
+      "aliases": [
+        "Small Faces",
+        "Faces"
+      ],
+      "source": "https://rockhall.com/inductees/small-faces-faces/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Stooges",
+      "aliases": [
+        "Iggy and the Stooges",
+        "Iggy & the Stooges"
+      ],
+      "source": "https://rockhall.com/inductees/stooges/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Four Seasons",
+      "aliases": [
+        "The 4 Seasons"
+      ],
+      "source": "https://rockhall.com/inductees/four-seasons/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Everly Brothers",
+      "aliases": [],
+      "source": "https://rockhall.com/inductees/everly-brothers/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Crickets",
+      "aliases": [
+        "Buddy Holly and the Crickets",
+        "Buddy Holly & the Crickets"
+      ],
+      "source": "https://rockhall.com/inductees/crickets/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Comets",
+      "aliases": [
+        "Bill Haley and His Comets",
+        "Bill Haley & His Comets",
+        "Bill Haley and the Comets",
+        "Bill Haley & the Comets"
+      ],
+      "source": "https://rockhall.com/inductees/comets/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Blue Caps",
+      "aliases": [
+        "Gene Vincent and the Blue Caps",
+        "Gene Vincent & the Blue Caps",
+        "Gene Vincent and His Blue Caps",
+        "Gene Vincent & His Blue Caps"
+      ],
+      "source": "https://rockhall.com/inductees/blue-caps/",
+      "tier": "krillion"
+    }
+  ],
+  "scope": "Rock bands in the Rock & Roll Hall of Fame Performer category from the inaugural 1986 class through the completed 2026 class. Rock and roll, rockabilly, metal, punk, new wave and established rock fusions count. A group with a substantial documented period performing rock counts, including a named rock duo or backing group with its own qualifying credit. The qualifying credit is for the rock-performing band, duo or backing group. Vocal groups inducted for a singing lineup, separately backed R&B revues, acts with only incidental rock crossover, solo-only credits, other award categories and uninducted nominees fall outside this scope. A Hall credit that jointly names bands counts once. Use the named act or a qualified answer shown in the suggestions.",
+  "totalDistinct": 111,
+  "limitedScopeAtLimit": false
+}

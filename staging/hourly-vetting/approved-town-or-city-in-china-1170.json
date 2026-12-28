@@ -1,7 +1,228 @@
 {
+  "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
   "pack": "geography",
-  "prompt": "Name a town or city in China.",
+  "scope": "The 31 province-level units covered by the National Bureau of Statistics 2024 mainland reporting boundary. Count the city seat of each of 22 provinces and five autonomous regions, plus Beijing, Shanghai, Chongqing and Tianjin as directly administered municipalities. Hong Kong, Macao and Taiwan are outside the statistical boundary used for this question.",
   "proposedAt": "2026-12-07T00:32:19+02:00",
   "flare": "approved idea",
-  "answers": []
+  "source": "https://www.stats.gov.cn/english/PressRelease/202502/t20250228_1958822.html",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 31,
+  "answers": [
+    {
+      "text": "Beijing (municipality)",
+      "aliases": [
+        "Peking (municipality)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "plankton"
+    },
+    {
+      "text": "Shanghai (municipality)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "plankton"
+    },
+    {
+      "text": "Guangzhou (Guangdong capital)",
+      "aliases": [
+        "Canton (Guangdong capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wuhan (Hubei capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chongqing (municipality)",
+      "aliases": [
+        "Chungking (municipality)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chengdu (Sichuan capital)",
+      "aliases": [
+        "Chengtu (Sichuan capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Xi'an (Shaanxi capital)",
+      "aliases": [
+        "Sian (Shaanxi capital)",
+        "Xi An (Shaanxi capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nanjing (Jiangsu capital)",
+      "aliases": [
+        "Nanking (Jiangsu capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tianjin (municipality)",
+      "aliases": [
+        "Tientsin (municipality)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hangzhou (Zhejiang capital)",
+      "aliases": [
+        "Hangchow (Zhejiang capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lhasa (Tibet Autonomous Region capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Harbin (Heilongjiang capital)",
+      "aliases": [
+        "Ha'erbin (Heilongjiang capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kunming (Yunnan capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shenyang (Liaoning capital)",
+      "aliases": [
+        "Mukden (Liaoning capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Changsha (Hunan capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ürümqi (Xinjiang capital)",
+      "aliases": [
+        "Urumchi (Xinjiang capital)",
+        "Wulumuqi (Xinjiang capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Fuzhou (Fujian capital)",
+      "aliases": [
+        "Foochow (Fujian capital)"
+      ],
+      "source": "https://wb.fujian.gov.cn/English/aboutfujian/202405/t20240514_6448577.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Zhengzhou (Henan capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Jinan (Shandong capital)",
+      "aliases": [
+        "Tsinan (Shandong capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Changchun (Jilin capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Hohhot (Inner Mongolia capital)",
+      "aliases": [
+        "Huhhot (Inner Mongolia capital)"
+      ],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Haikou (Hainan capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Nanning (Guangxi capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Lanzhou (Gansu capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Guiyang (Guizhou capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "rare"
+    },
+    {
+      "text": "Taiyuan (Shanxi capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hefei (Anhui capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nanchang (Jiangxi capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shijiazhuang (Hebei capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Xining (Qinghai capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yinchuan (Ningxia capital)",
+      "aliases": [],
+      "source": "https://cs.edb.edcity.hk/file/teachers/pt_course_materials/knowledge_enrichment/2021/20210630/20210630_1.pdf#page=44",
+      "tier": "krillion"
+    }
+  ]
 }

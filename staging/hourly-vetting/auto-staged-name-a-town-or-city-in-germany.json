@@ -1,7 +1,699 @@
 {
-  "prompt": "Name a town or city in Germany.",
+  "prompt": "Name a German city listed as its own district (kreisfreie Stadt or Stadtkreis) in the federal register on December 31, 2025. Choose the full city if prompted.",
   "pack": "geography",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "The 106 municipalities in Destatis's GV-ISys register dated December 31, 2025 that were classified as a kreisfreie Stadt (municipality code type 61, district type 41) or Stadtkreis (municipality type 62, district type 42). Berlin, Hamburg, Bremen and Bremerhaven count as cities. Aachen, Göttingen, Hannover, Saarbrücken and other municipalities recorded within a separate district or regional association are outside this roster.",
+  "totalDistinct": 106,
+  "answers": [
+    {
+      "text": "Berlin (German capital)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "plankton"
+    },
+    {
+      "text": "München",
+      "aliases": [
+        "Munich",
+        "Muenchen"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "plankton"
+    },
+    {
+      "text": "Hamburg (Free and Hanseatic City)",
+      "aliases": [
+        "Freie und Hansestadt Hamburg",
+        "Hamburg, Freie und Hansestadt"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "plankton"
+    },
+    {
+      "text": "Frankfurt am Main",
+      "aliases": [
+        "Frankfurt on the Main",
+        "Frankfurt (Main), Hesse"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Köln",
+      "aliases": [
+        "Cologne",
+        "Koeln (Cologne)"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Stuttgart",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Düsseldorf (state capital)",
+      "aliases": [
+        "Duesseldorf (state capital)"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dresden",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nürnberg",
+      "aliases": [
+        "Nuremberg",
+        "Nuernberg"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bremen",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Leipzig",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dortmund",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bonn",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Heidelberg (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Potsdam",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Essen (Ruhr)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wolfsburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Baden-Baden",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Freiburg im Breisgau",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mainz",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lübeck",
+      "aliases": [
+        "Luebeck"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Augsburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mannheim (Stadtkreis)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bielefeld",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Duisburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kiel",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Münster (Westphalia)",
+      "aliases": [
+        "Muenster (Westphalia)"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Leverkusen",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bochum (Ruhr)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Karlsruhe",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wuppertal",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Regensburg (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kassel (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Trier",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Erfurt",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rostock",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Magdeburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ulm",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gelsenkirchen (Ruhr)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Weimar (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Würzburg",
+      "aliases": [
+        "Wuerzburg"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bamberg (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koblenz (Rhine and Moselle)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ingolstadt (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wiesbaden",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Darmstadt",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Braunschweig",
+      "aliases": [
+        "Brunswick"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Halle (Saale), independent city",
+      "aliases": [
+        "Halle an der Saale"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "schooler"
+    },
+    {
+      "text": "Schwerin (Mecklenburg)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Jena",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Bayreuth",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Chemnitz",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Osnabrück",
+      "aliases": [
+        "Osnabrueck"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Bremerhaven",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Mönchengladbach",
+      "aliases": [
+        "Moenchengladbach"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Kaiserslautern",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Cottbus/Chóśebuz",
+      "aliases": [
+        "Cottbus",
+        "Chóśebuz"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Gera",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Passau (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Flensburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Oldenburg (Oldb)",
+      "aliases": [
+        "Oldenburg (Oldenburg)"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Ludwigshafen am Rhein",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Herne (Ruhr)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Krefeld",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Pforzheim",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Heilbronn (Stadtkreis)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Solingen (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Oberhausen (Ruhr)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Kempten (Allgäu)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Frankfurt (Oder), Brandenburg",
+      "aliases": [
+        "Frankfurt (Oder)",
+        "Frankfurt an der Oder",
+        "Frankfurt on the Oder"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Landshut",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Memmingen (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Rosenheim (Upper Bavaria)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Coburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Fürth (Middle Franconia)",
+      "aliases": [
+        "Fuerth (Middle Franconia)"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Hagen (Westphalia)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Worms",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Speyer",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Remscheid",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Brandenburg an der Havel",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Hamm (Westphalia)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Hof (Upper Franconia)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Bottrop",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "rare"
+    },
+    {
+      "text": "Dessau-Roßlau",
+      "aliases": [
+        "Dessau-Rosslau"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Offenbach am Main",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Schweinfurt",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wilhelmshaven",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Erlangen",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Salzgitter",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Aschaffenburg",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mülheim an der Ruhr",
+      "aliases": [
+        "Muelheim an der Ruhr"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Emden (East Frisia)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Neumünster",
+      "aliases": [
+        "Neumuenster"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Delmenhorst (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Straubing",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Amberg (Upper Palatinate)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ansbach (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Landau in der Pfalz",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Neustadt an der Weinstraße",
+      "aliases": [
+        "Neustadt an der Weinstrasse"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Weiden i.d.OPf.",
+      "aliases": [
+        "Weiden in der Oberpfalz"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Suhl",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Schwabach (independent city)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kaufbeuren",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Frankenthal (Pfalz)",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pirmasens",
+      "aliases": [],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "krillion"
+    },
+    {
+      "text": "Zweibrücken",
+      "aliases": [
+        "Zweibruecken"
+      ],
+      "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

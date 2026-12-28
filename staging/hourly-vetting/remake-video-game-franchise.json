@@ -1,6 +1,320 @@
 {
-  "prompt": "Name a video game franchise.",
+  "prompt": "Name a video game series with a title in the World Video Game Hall of Fame through 2026.",
   "pack": "gaming",
   "flare": "remake (0 ans)",
-  "answers": []
+  "scope": "Use the 2015–2026 inductions at The Strong National Museum of Play. A series needs at least two distinct, officially released games, including any documented original spin-off. A port, remake, expansion, or shared character alone does not qualify. Series officially licensed as part of the same video game franchise count, such as the James Bond 007 games. Count separately named series such as Super Mario and Mario Kart separately. Type the series name and select its suggestion if the name is also a game title.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 48,
+  "answers": [
+    {
+      "text": "Pokémon (main game series)",
+      "aliases": [
+        "Pocket Monsters (main game series)"
+      ],
+      "source": "https://www.museumofplay.org/games/pokemon-red-and-green/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Super Mario (platform series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/super-mario-bros/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Minecraft (Mojang franchise)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/minecraft/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Grand Theft Auto (Rockstar series)",
+      "aliases": [
+        "GTA (Rockstar series)"
+      ],
+      "source": "https://www.museumofplay.org/games/grand-theft-auto-iii/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tetris (game franchise)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/tetris/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Legend of Zelda series",
+      "aliases": [
+        "Zelda (Nintendo game series)"
+      ],
+      "source": "https://www.museumofplay.org/games/the-legend-of-zelda/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sonic the Hedgehog (SEGA franchise)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/sonic-the-hedgehog/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pac-Man (Bandai Namco series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/pac-man/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mario Kart (racing series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/super-mario-kart/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Angry Birds (Rovio series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/angry-birds/",
+      "tier": "schooler"
+    },
+    {
+      "text": "EA Sports FIFA",
+      "aliases": [
+        "FIFA (EA Sports)"
+      ],
+      "source": "https://www.museumofplay.org/games/fifa-international-soccer/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resident Evil (Capcom series)",
+      "aliases": [
+        "Biohazard (Capcom series)"
+      ],
+      "source": "https://www.museumofplay.org/games/resident-evil/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Final Fantasy (Square Enix series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/final-fantasy-vii/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Street Fighter (Capcom series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/street-fighter-ii/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Sims (Maxis series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/the-sims/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mortal Kombat (fighting series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/mortal-kombat/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Halo (Xbox game series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/halo-combat-evolved/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tomb Raider (game series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/tomb-raider/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Donkey Kong (Nintendo series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/donkey-kong/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Animal Crossing series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/animal-crossing/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Warcraft (Blizzard franchise)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/world-of-warcraft/",
+      "tier": "schooler"
+    },
+    {
+      "text": "DOOM (id Software series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/doom/",
+      "tier": "schooler"
+    },
+    {
+      "text": "James Bond 007 (licensed video games)",
+      "aliases": [
+        "James Bond games (Danjaq)",
+        "007 video game series",
+        "Bond game series (Danjaq 007)"
+      ],
+      "source": "https://www.museumofplay.org/games/goldeneye-007/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Last of Us series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/the-last-of-us/",
+      "tier": "rare"
+    },
+    {
+      "text": "Silent Hill (Konami series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/silent-hill/",
+      "tier": "rare"
+    },
+    {
+      "text": "Wii Sports series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/wii-sports/",
+      "tier": "rare"
+    },
+    {
+      "text": "Madden NFL series",
+      "aliases": [
+        "Madden Football series"
+      ],
+      "source": "https://www.museumofplay.org/games/john-madden-football/",
+      "tier": "rare"
+    },
+    {
+      "text": "Tamagotchi series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/tamagotchi/",
+      "tier": "rare"
+    },
+    {
+      "text": "Dragon Quest (Square Enix series)",
+      "aliases": [
+        "Dragon Warrior (Enix series)"
+      ],
+      "source": "https://www.museumofplay.org/games/dragon-quest/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pong (Atari game series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/pong/",
+      "tier": "rare"
+    },
+    {
+      "text": "Space Invaders (Taito series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/space-invaders/",
+      "tier": "rare"
+    },
+    {
+      "text": "SimCity (Maxis series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/simcity/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sid Meier’s Civilization series",
+      "aliases": [
+        "Civilization (Sid Meier)"
+      ],
+      "source": "https://www.museumofplay.org/games/sid-meiers-civilization/",
+      "tier": "rare"
+    },
+    {
+      "text": "Dance Dance Revolution series",
+      "aliases": [
+        "DDR (Konami series)"
+      ],
+      "source": "https://www.museumofplay.org/games/dance-dance-revolution/",
+      "tier": "rare"
+    },
+    {
+      "text": "StarCraft (Blizzard series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/starcraft/",
+      "tier": "rare"
+    },
+    {
+      "text": "Quake (id Software series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/quake/",
+      "tier": "rare"
+    },
+    {
+      "text": "Microsoft Flight Simulator series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/microsoft-flight-simulator/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Oregon Trail series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/the-oregon-trail/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Myst (Cyan series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/myst/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carmen Sandiego (game series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/where-in-the-world-is-carmen-sandiego/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bejeweled (PopCap series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/bejeweled/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Asteroids (Atari series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/asteroids/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Centipede (Atari series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/centipede/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ultima (Origin series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/ultima/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "King’s Quest (Sierra series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/kings-quest/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Defender (Williams arcade series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/defender/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barbie Fashion Designer series",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/barbie-fashion-designer/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Computer Space (Nutting arcade series)",
+      "aliases": [],
+      "source": "https://www.museumofplay.org/games/computer-space/",
+      "tier": "krillion"
+    }
+  ]
 }

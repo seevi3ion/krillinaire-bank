@@ -1,7 +1,647 @@
 {
-  "prompt": "Name an Xbox 360 game.",
+  "prompt": "Name an Xbox 360 game from Xbox One’s November 12, 2015 backward-compatibility launch list. Select the listed edition.",
   "pack": "gaming",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All 104 Xbox 360 titles on Microsoft’s published first Xbox One backward-compatibility list for November 12, 2015. Listed Xbox 360 disc and digital releases count, including Xbox Live Arcade ports and collections. Each listed release or collection scores once. Later additions, standalone components without their own listing, and separate original Xbox, Xbox One, and Xbox Series editions are excluded. XBLA means Xbox Live Arcade. Use the exact subtitle or select the intended Xbox 360 edition when suggestions appear.",
+  "totalDistinct": 104,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Sonic the Hedgehog (Xbox Live Arcade port)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sonic%20The%20Hedgehog",
+      "tier": "plankton"
+    },
+    {
+      "text": "DOOM (Xbox Live Arcade port)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2006/09/27/doom-on-xbox-live-arcade/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Plants vs. Zombies (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Plants%20vs.%20Zombies",
+      "tier": "plankton"
+    },
+    {
+      "text": "Fallout 3 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Fallout%203",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Assassin’s Creed II (Xbox 360 original, 2009)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Assassin%E2%80%99s%20Creed%20II",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gears of War (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Gears%20of%20War",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mass Effect (Xbox 360 original, 2007)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Mass%20Effect",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Borderlands (Xbox 360 original, 2009)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Borderlands",
+      "tier": "tooclever"
+    },
+    {
+      "text": "LEGO Star Wars: The Complete Saga",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=LEGO%20Star%20Wars%3A%20The%20Complete%20Saga",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gears of War 3 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Gears%20of%20War%203",
+      "tier": "tooclever"
+    },
+    {
+      "text": "South Park: The Stick of Truth (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=South%20Park%3A%20The%20Stick%20of%20Truth",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Super Meat Boy (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Super%20Meat%20Boy",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Castle Crashers (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Castle%20Crashers",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sonic the Hedgehog 2 (Xbox Live Arcade port)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sonic%20The%20Hedgehog%202",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mirror’s Edge (Xbox 360 original)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Mirror%E2%80%99s%20Edge",
+      "tier": "tooclever"
+    },
+    {
+      "text": "DOOM II (Xbox Live Arcade port)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Doom%20II",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fable II (Xbox 360, 2008)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Fable%20II",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Halo: Spartan Assault (Xbox 360 edition)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2014/01/30/games-spartan-assault-xbox-360/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gears of War 2 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Gears%20of%20War%202",
+      "tier": "schooler"
+    },
+    {
+      "text": "Just Cause 2 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Just%20Cause%202",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sonic the Hedgehog 3 (Xbox Live Arcade port)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sonic%20The%20Hedgehog%203",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crazy Taxi (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Crazy%20Taxi",
+      "tier": "schooler"
+    },
+    {
+      "text": "Banjo-Kazooie (XBLA)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Banjo-Kazooie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sonic CD (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sonic%20CD",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beyond Good & Evil HD (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Beyond%20Good%20%26%20Evil%20HD",
+      "tier": "schooler"
+    },
+    {
+      "text": "DiRT 3 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=DiRT%203",
+      "tier": "schooler"
+    },
+    {
+      "text": "Viva Piñata (Xbox 360 original)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Viva%20Pi%C3%B1ata",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wolfenstein 3D (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Wolfenstein%203D",
+      "tier": "schooler"
+    },
+    {
+      "text": "Perfect Dark (XBLA)",
+      "aliases": [],
+      "source": "https://www.xbox.com/en-US/games/store/perfect-dark/C0SWGV4560W1/0001",
+      "tier": "schooler"
+    },
+    {
+      "text": "Call of Juarez Gunslinger",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Call%20of%20Juarez%20Gunslinger",
+      "tier": "schooler"
+    },
+    {
+      "text": "BattleBlock Theater",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=BattleBlock%20Theater",
+      "tier": "schooler"
+    },
+    {
+      "text": "Golden Axe (standalone Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://www.xbox.com/en-US/games/store/golden-axe/bvgjmj5xqvjk",
+      "tier": "schooler"
+    },
+    {
+      "text": "LEGO Pirates of the Caribbean: The Video Game",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=LEGO%20Pirates%20of%20the%20Caribbean%3A%20The%20Video%20Game",
+      "tier": "schooler"
+    },
+    {
+      "text": "Prince of Persia Classic (Xbox Live Arcade)",
+      "aliases": [
+        "Prince of Persia Classic"
+      ],
+      "source": "https://news.xbox.com/en-us/2007/06/13/arcade-prince-of-persia-classic/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pac-Man Championship Edition (XBLA)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Pac-Man%3A%20Championship%20Edition",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Secret of Monkey Island: Special Edition",
+      "aliases": [
+        "Monkey Island: Special Edition"
+      ],
+      "source": "https://news.xbox.com/en-us/2009/07/15/arcade-the-secret-of-monkey-island-special-edition/",
+      "tier": "schooler"
+    },
+    {
+      "text": "NBA JAM: On Fire Edition",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=NBA%20JAM%3A%20On%20Fire%20Edition",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rayman 3 HD",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Rayman%203%20HD",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tom Clancy’s Rainbow Six Vegas (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Tom%20Clancy%E2%80%99s%20Rainbow%20Six%20Vegas",
+      "tier": "schooler"
+    },
+    {
+      "text": "Banjo-Tooie (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Banjo-Tooie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gears of War: Judgment (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Gears%20of%20War%3A%20Judgment",
+      "tier": "schooler"
+    },
+    {
+      "text": "NiGHTS into Dreams… (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=NiGHTS%20into%20dreams%E2%80%A6",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tom Clancy’s Rainbow Six Vegas 2 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Tom%20Clancy%E2%80%99s%20Rainbow%20Six%20Vegas%202",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ikaruga (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Ikaruga",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zuma",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Zuma",
+      "tier": "schooler"
+    },
+    {
+      "text": "Banjo-Kazooie: Nuts & Bolts",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Banjo-Kazooie%3A%20Nuts%20%26%20Bolts",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shadow Complex (Xbox Live Arcade original)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Shadow%20Complex",
+      "tier": "schooler"
+    },
+    {
+      "text": "Torchlight (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Torchlight",
+      "tier": "rare"
+    },
+    {
+      "text": "Monkey Island 2 Special Edition: LeChuck’s Revenge",
+      "aliases": [
+        "Monkey Island 2: Special Edition"
+      ],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Monkey%20Island%202%3A%20Special%20Edition",
+      "tier": "rare"
+    },
+    {
+      "text": "Metal Slug XX (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2010/05/17/this-week-on-xbla-metal-slug-xxx-and-aqua/",
+      "tier": "rare"
+    },
+    {
+      "text": "Metal Slug 3 (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Metal%20Slug%203",
+      "tier": "rare"
+    },
+    {
+      "text": "Perfect Dark Zero (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Perfect%20Dark%20Zero",
+      "tier": "rare"
+    },
+    {
+      "text": "Jetpac Refuelled",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Jetpac%20Refuelled",
+      "tier": "rare"
+    },
+    {
+      "text": "Kameo: Elements of Power",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Kameo%3A%20Elements%20of%20Power",
+      "tier": "rare"
+    },
+    {
+      "text": "Might & Magic Clash of Heroes",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Might%20%26%20Magic%20Clash%20of%20Heroes",
+      "tier": "rare"
+    },
+    {
+      "text": "Bejeweled 2 (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Bejeweled%202",
+      "tier": "rare"
+    },
+    {
+      "text": "Pac-Man Championship Edition DX+ (XBLA)",
+      "aliases": [],
+      "source": "https://www.xbox.com/en-US/games/store/pac-man-ce-dx%2B/BWBS3291305L",
+      "tier": "rare"
+    },
+    {
+      "text": "Earthworm Jim HD (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Earthworm%20Jim%20HD",
+      "tier": "rare"
+    },
+    {
+      "text": "DiRT Showdown",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=DiRT%20Showdown",
+      "tier": "rare"
+    },
+    {
+      "text": "Sega Vintage Collection: Streets of Rage",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sega%20Vintage%20Collection%3A%20Streets%20of%20Rage",
+      "tier": "rare"
+    },
+    {
+      "text": "Toy Soldiers (XBLA)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Toy%20Soldiers",
+      "tier": "rare"
+    },
+    {
+      "text": "Sega Vintage Collection: Alex Kidd & Co.",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sega%20Vintage%20Collection%3A%20Alex%20Kidd%20%26%20Co.",
+      "tier": "rare"
+    },
+    {
+      "text": "Viva Piñata: Trouble In Paradise",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Viva%20Pi%C3%B1ata%3A%20Trouble%20In%20Paradise",
+      "tier": "rare"
+    },
+    {
+      "text": "Defense Grid: The Awakening",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Defense%20Grid%3A%20The%20Awakening",
+      "tier": "rare"
+    },
+    {
+      "text": "Monday Night Combat",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Monday%20Night%20Combat",
+      "tier": "rare"
+    },
+    {
+      "text": "Operation Flashpoint: Dragon Rising",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Operation%20Flashpoint%3A%20Dragon%20Rising",
+      "tier": "rare"
+    },
+    {
+      "text": "Dungeon Siege III (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Dungeon%20Siege%20III",
+      "tier": "rare"
+    },
+    {
+      "text": "Supreme Commander 2 (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Supreme%20Commander%202",
+      "tier": "rare"
+    },
+    {
+      "text": "Condemned: Criminal Origins",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Condemned%3A%20Criminal%20Origins",
+      "tier": "rare"
+    },
+    {
+      "text": "LUMINES LIVE!",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=LUMINES%20LIVE!",
+      "tier": "rare"
+    },
+    {
+      "text": "Hexic HD",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Hexic%20HD",
+      "tier": "rare"
+    },
+    {
+      "text": "Missile Command (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Missile%20Command",
+      "tier": "rare"
+    },
+    {
+      "text": "Heavy Weapon",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Heavy%20Weapon",
+      "tier": "rare"
+    },
+    {
+      "text": "Centipede & Millipede",
+      "aliases": [],
+      "source": "https://www.xbox.com/en-ca/games/store/centipede-millipede/c1383q07xcxj",
+      "tier": "rare"
+    },
+    {
+      "text": "Asteroids & Deluxe (Xbox Live Arcade collection)",
+      "aliases": [
+        "Asteroids and Asteroids Deluxe"
+      ],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Asteroids%20%26%20Deluxe",
+      "tier": "rare"
+    },
+    {
+      "text": "Feeding Frenzy 2: Shipwreck Showdown",
+      "aliases": [
+        "Feeding Frenzy 2"
+      ],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Feeding%20Frenzy%202%3A%20Shipwreck%20Showdown",
+      "tier": "rare"
+    },
+    {
+      "text": "Feeding Frenzy",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Feeding%20Frenzy",
+      "tier": "rare"
+    },
+    {
+      "text": "A Kingdom for Keflings (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=A%20Kingdom%20for%20Keflings",
+      "tier": "rare"
+    },
+    {
+      "text": "A World of Keflings (Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=A%20World%20of%20Keflings",
+      "tier": "rare"
+    },
+    {
+      "text": "Ms. Splosion Man",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Ms.%20Splosion%20Man",
+      "tier": "rare"
+    },
+    {
+      "text": "N+ (Metanet’s N Plus)",
+      "aliases": [
+        "N Plus"
+      ],
+      "source": "https://news.xbox.com/en-us/2008/02/20/arcade-n/",
+      "tier": "rare"
+    },
+    {
+      "text": "Toy Soldiers: Cold War",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Toy%20Soldiers%3A%20Cold%20War",
+      "tier": "deepcut"
+    },
+    {
+      "text": "CastleStorm",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=CastleStorm",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pinball FX (2007 Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Pinball%20FX",
+      "tier": "deepcut"
+    },
+    {
+      "text": "R-Type Dimensions",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=R-Type%20Dimensions",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sega Vintage Collection: Golden Axe",
+      "aliases": [],
+      "source": "https://www.xbox.com/en-us/games/store/Sega-Vintage-Collection-Golden-Axe/BRMVLDRVRTJ9",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sega Vintage Collection: Monster World",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sega%20Vintage%20Collection%3A%20Monster%20World",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lode Runner (2009 Xbox Live Arcade)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Lode%20Runner",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Alien Hominid HD",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Alien%20Hominid%20HD",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tron: Evolution",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Tron%3A%20Evolution",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Discs of Tron",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Discs%20of%20Tron",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Joy Ride Turbo",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Joy%20Ride%20Turbo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Phantom Breaker: Battle Grounds (Xbox 360)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Phantom%20Breaker%3A%20Battle%20Grounds",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tales from Space: Mutant Blobs Attack",
+      "aliases": [
+        "Mutant Blobs Attack!!!"
+      ],
+      "source": "https://news.xbox.com/en-us/2014/06/18/arcade-tales-from-space-mutant-blobs-attack/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "BloodRayne: Betrayal",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=BloodRayne%3A%20Betrayal",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sacred Citadel",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Sacred%20Citadel",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Putty Squad (Xbox 360 remake)",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Putty%20Squad",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Deadliest Warrior: Legends",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Deadliest%20Warrior%3A%20Legends",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bellator: MMA Onslaught",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Bellator%3A%20MMA%20Onslaught",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blood of the Werewolf",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Blood%20of%20the%20Werewolf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hardwood Backgammon",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Hardwood%20Backgammon",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hardwood Hearts",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Hardwood%20Hearts",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hardwood Spades",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/#:~:text=Hardwood%20Spades",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ugly Americans: Apocalypsegeddon",
+      "aliases": [],
+      "source": "https://news.xbox.com/en-us/2011/08/31/four-xbox-live-arcade-titles-release-today/amp/",
+      "tier": "krillion"
+    }
+  ]
 }

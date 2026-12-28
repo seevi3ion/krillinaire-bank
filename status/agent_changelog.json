@@ -1,5 +1,537 @@
 [
   {
+    "timestamp": "2026-12-28T12:05:49Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a rock band inducted as a Performer into the Rock & Roll Hall of Fame through 2026. For similar names, select the right band from the suggestions.",
+        "pack": "music",
+        "before": 0,
+        "after": 111,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-rock-band.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "d2f5a22e1cffae6ab4756e617b54bb2f211b9b2c6f7609d0e37f750173911265",
+          "reviewedGitBytesSha256": "d2f5a22e1cffae6ab4756e617b54bb2f211b9b2c6f7609d0e37f750173911265",
+          "payloadFingerprint": "dcb5de01611c69226b09693cc6e8737c13d61228e0a006580b3a5a2d6ab8d327",
+          "canonicalVerified": 111,
+          "aliasesVerified": 53,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 15,
+            "schooler": 32,
+            "rare": 36,
+            "deepcut": 24,
+            "krillion": 1
+          },
+          "verification": "Independent Hall archive review verifies 111 named rock-band Performer lineup credits and 53 source-backed aliases. All 164 stored keys score, with 173 inherited and 25 focused exclusions passing. Distinguishes the original Electric Light Orchestra and separately released album or later lineups. Sourced singer-and-band full names score the correct group while solo guesses receive no direct credit. Both caps 3. Delta evidence SHA-256 f0e89e0654caed7ba6da6e9006005d13a6f5fa42b0a55061be238401de472d6b.",
+          "sources": [
+            "https://rockhall.com/inductees/elo/",
+            "https://rockhall.com/inductees/stooges/",
+            "https://rockhall.com/inductees/crickets/",
+            "https://rockhall.com/inductees/comets/",
+            "https://rockhall.com/inductees/blue-caps/",
+            "https://rockhall.com/inductees/beastie-boys/"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a rock band."
+      },
+      {
+        "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
+        "pack": "food",
+        "before": 0,
+        "after": 209,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/v11-vetted-027-cheese.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "7ff97b2bebd617201422a31138843504437e51510c977401fb8194605ec35ac4",
+          "reviewedGitBytesSha256": "7ff97b2bebd617201422a31138843504437e51510c977401fb8194605ec35ac4",
+          "payloadFingerprint": "8f4a2aac18d1afa31cc877c34aece189cfe5355442fff1d25d19bb35d19c94c8",
+          "canonicalVerified": 209,
+          "aliasesVerified": 23,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 29,
+            "schooler": 61,
+            "rare": 69,
+            "deepcut": 45,
+            "krillion": 2
+          },
+          "verification": "Independent EU eAmbrosia reconstruction verifies the complete 209 legally registered PDO cheese and curd identities and 23 aliases. All 232 stored forms score intended owners and tier. Bare Manchego preserves a correct qualified selectable route while distinct Mexican cheeses reject. Retired Cantalet rejects and Cantal/Fourme de Cantal remain direct. 2,291 noncohort designations miss. Both caps pass. Evidence SHA-256 05b67e21525a5bc68265387b002bdf47fc44e04c5c2a61a5e5747d1582b6d45e.",
+          "sources": [
+            "https://webgate.ec.europa.eu/eambrosia-api/",
+            "https://eur-lex.europa.eu/eli/reg_impl/2020/861/oj/eng",
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202503216"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands",
+        "previousPrompt": "Name a cheese."
+      },
+      {
+        "prompt": "Name a German city listed as its own district (kreisfreie Stadt or Stadtkreis) in the federal register on December 31, 2025. Choose the full city if prompted.",
+        "pack": "geography",
+        "before": 0,
+        "after": 106,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-germany.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "ab549080b13d65ca3e8dd5f32ae6724992e4765214f43485f803c70566563f07",
+          "reviewedGitBytesSha256": "ab549080b13d65ca3e8dd5f32ae6724992e4765214f43485f803c70566563f07",
+          "payloadFingerprint": "4422dd7423058eac985491a9215505b46be35b7dc3018199ae4e92f7bf488e19",
+          "canonicalVerified": 106,
+          "aliasesVerified": 31,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 16,
+            "schooler": 29,
+            "rare": 35,
+            "deepcut": 21,
+            "krillion": 2
+          },
+          "verification": "Independent Destatis municipal and district register join verifies all 106 city districts in the 31 December 2025 roster. All 137 saved labels, 148 ordinary routes and 147 targeted controls pass. Official Hamburg forms and Frankfurt on the Oder score as intended. Independent 74,733 outsider inputs yield no wrong credit. Both caps 3. Evidence SHA-256 6845c5468c0625afe99798e2554a1989de36a542319187254472a562325bd9f5.",
+          "sources": [
+            "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.html?nn=368526",
+            "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GV100ADJ/GV100AD_31122025.html",
+            "https://www.kleist-museum.de/en/easy-language/your-visit"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a town or city in Germany."
+      },
+      {
+        "prompt": "Name a PS4 game listed on the UK PlayStation Hits page on December 28, 2026. Select the listed PS4 edition, including any bundle or remaster.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 44,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-playstation-4-game.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "0c8e6f1f3b5d504d6bb1d2582c7a22564e68d778c800118c14e7fba67bfca12f",
+          "reviewedGitBytesSha256": "0c8e6f1f3b5d504d6bb1d2582c7a22564e68d778c800118c14e7fba67bfca12f",
+          "payloadFingerprint": "05cad6d135d57660965bc8ebfa6c6395f536cdb48d29a98ce38285344f4b0559",
+          "canonicalVerified": 44,
+          "aliasesVerified": 12,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 14,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independently reproduced all 44 current-section games of the dated UK PlayStation Hits PS4 page and checked 12 same-edition aliases. All 56 saved keys match owners and tier; 82 intended title routes and 316 exclusions pass. Real Xenoverse 3 and God of War II remaster cases receive zero credit with no suggestions. All 44 official printed titles have correct direct or first-choice routes. Both caps 2. Evidence SHA-256 838e015505c2ded5bd8f6e3d49e747df02ab8e02a25c55540e4bad6d6c2c042c.",
+          "sources": [
+            "https://www.playstation.com/en-gb/games/playstation-hits/",
+            "https://blog.playstation.com/2026/04/20/dragon-ball-xenoverse-3-announced-coming-to-ps5-next-year",
+            "https://blog.playstation.com/?p=38561"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a PlayStation 4 game."
+      },
+      {
+        "prompt": "Name a video game series with a title in the World Video Game Hall of Fame through 2026.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 48,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-video-game-franchise.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "cfc9a22c322af99b413dcf06baf7898f0576b2febcb2db2d73f3a76f41ddb42e",
+          "reviewedGitBytesSha256": "cfc9a22c322af99b413dcf06baf7898f0576b2febcb2db2d73f3a76f41ddb42e",
+          "payloadFingerprint": "7dc86e434463122ba1367262f99f4e883a84adf755a24c9a69477bb14a82ea71",
+          "canonicalVerified": 48,
+          "aliasesVerified": 12,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 14,
+            "deepcut": 10,
+            "krillion": 1
+          },
+          "verification": "Writer crosswalk 5cf9fd944dd8d7062fb8a2d8989f87c75458066b9e726ed11dfba1606aacf484 and independent matcher 6f0f7b59d8805f09e191b0c77ef40eace114d45087030677d7e5a903f5abcb31. Verified 53 inductions, 3 exclusions and 2 shared series credits. The licensed James Bond series has a named 2025 inductee and a distinct original release. All 60 exact keys, 57 first eligible routes and 454 exclusion probes pass.",
+          "sources": [
+            "https://www.museumofplay.org/exhibits/world-video-game-hall-of-fame/inducted-games/",
+            "https://www.museumofplay.org/games/goldeneye-007/",
+            "https://www.007.com/007-first-light-game-launches-globally/"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a video game franchise."
+      },
+      {
+        "prompt": "Name a non-alcoholic drink traditionally served hot. Give the specific preparation.",
+        "pack": "food",
+        "before": 0,
+        "after": 98,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-non-alcoholic-drink.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "c14160a0134a8178c9c3cae5ff5f65a183f96e88e215289deca1eb43c69147a4",
+          "reviewedGitBytesSha256": "c14160a0134a8178c9c3cae5ff5f65a183f96e88e215289deca1eb43c69147a4",
+          "payloadFingerprint": "c9302aebd82820095d5fb72f898188e807f7aa9ae6e083e9abf0bc7aa67f5db0",
+          "canonicalVerified": 98,
+          "aliasesVerified": 39,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 14,
+            "schooler": 29,
+            "rare": 33,
+            "deepcut": 19,
+            "krillion": 1
+          },
+          "verification": "Independent exact proof d5198b55f19c3a6086e8a7c546ce5b06166952a391cfa5331f6f3872dc2d5b5a. All 137 exact forms and inherited evidence passed. Four distinct coconut/cacao variants and 19 additional inputs miss. The Andean coca, Gulf Arabic coffee and Saint Lucian cocoa routes remain correct selections.",
+          "sources": [
+            "https://ich.unesco.org/en/RL/arabic-coffee-a-symbol-of-generosity-02111",
+            "https://moaslu.govt.lc/jus-cocoa-sticks/",
+            "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/3.1.1_-coca-leaf.pdf#page=38",
+            "https://www.mspbs.gov.py/portal/23413/covid-19-y-la-nueva-forma-de-tomar-mate.html"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "previousPack": "food-brands",
+        "previousPrompt": "Name a non-alcoholic drink."
+      },
+      {
+        "prompt": "Name an Xbox 360 game from Xbox One’s November 12, 2015 backward-compatibility launch list. Select the listed edition.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 104,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-xbox-360-game.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewedBytesSha256": "52c905a3c1ef143566c73145ee8a9d5d4121af6770ef209e00ee23433cef54c0",
+          "reviewedGitBytesSha256": "52c905a3c1ef143566c73145ee8a9d5d4121af6770ef209e00ee23433cef54c0",
+          "payloadFingerprint": "0fb1084e1a9c60d37944cb9949231e051db38e7777f8067c0e8df456a28d4936",
+          "canonicalVerified": 104,
+          "aliasesVerified": 7,
+          "tierCounts": {
+            "plankton": 3,
+            "tooclever": 14,
+            "schooler": 30,
+            "rare": 34,
+            "deepcut": 22,
+            "krillion": 1
+          },
+          "verification": "Independent exact membership and scoring review, successor ledger 2575053a60baf6d92f88d73ac4984cc0070916b354992a2c488ed456a4d80fc5. Both 104-title Xbox Wire launch rosters agree. All 111 exact keys and 104 printed title routes verified, including N Plus for printed N+. Feeding Frenzy 2 now scores its own row and four distinct wrong sequels miss. Literal N+ has no suggestion, but N Plus scores.",
+          "sources": [
+            "https://news.xbox.com/en-us/2015/11/09/introducing-your-first-104-xbox-one-backward-compatibility-games/",
+            "https://news.xbox.com/en-us/2015/11/09/the-list-of-xbox-one-backward-compatibility-games-is-now-available/",
+            "https://www.xbox.com/en-us/games/store/feeding-frenzy-2/BQ192SFB694X",
+            "https://news.xbox.com/en-us/2017/10/06/incredible-journey-n-n/"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name an Xbox 360 game."
+      },
+      {
+        "prompt": "Name a racer in Mario Kart 8 Deluxe, including the completed Booster Course Pass. Choose the matching suggestion if names are similar.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 50,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-playable-character-in-a-video-game.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "2a4f0dfb966648b363860fefe18f306af90a9facc4fedb9694d6e2f5680a438e",
+          "reviewedGitBytesSha256": "2a4f0dfb966648b363860fefe18f306af90a9facc4fedb9694d6e2f5680a438e",
+          "payloadFingerprint": "1daf12e162565270dd641c523c5bc86dcc34eefdf7a0226f6da2c0e28ed063f5",
+          "canonicalVerified": 50,
+          "aliasesVerified": 19,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 13,
+            "rare": 16,
+            "deepcut": 11,
+            "krillion": 1
+          },
+          "verification": "Independent Nintendo roster and history  a7c7a384e79c66ff1a3e73720ee1cf743e79121400fe7b81e0ff372ed9fd899a, actual scorer 6a122c69cfa5d9f61d0619b3e99280dcb746a9b3588a201caf6b6f21a8c98aaf. 42 base and eight Booster Course Pass racer identities, 69 exact forms, all 50 official ordinary routes (30 direct, 20 first choice), 294 pinned exclusions and 366 independent controls with zero wrong credit, both caps checked.",
+          "sources": [
+            "https://www.nintendo.com/ph/switch/aabp/sp/character/index.html",
+            "https://mariokart8.nintendo.com/en_CA/booster-course-pass/",
+            "https://en-americas-support.nintendo.com/app/answers/detail/a_id/26098/p/897/c/950"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a playable character in a video game."
+      },
+      {
+        "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
+        "pack": "geography",
+        "before": 0,
+        "after": 31,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-town-or-city-in-china-1170.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "533467a9453d59177b24c24873248c4551823856994e1eccd49c0f8262e28ced",
+          "reviewedGitBytesSha256": "533467a9453d59177b24c24873248c4551823856994e1eccd49c0f8262e28ced",
+          "payloadFingerprint": "821969f376878324f9f9b361aa8d34d8f50a3898a42440fe455546c2b255dda5",
+          "canonicalVerified": 31,
+          "aliasesVerified": 16,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 8,
+            "rare": 10,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "31 exact verified mainland provincial-level seats (22 provincial, five autonomous-region, four municipalities). Ledger ec5d01799b1b07a534c9e281830fdf1fee879781d5a6cbecd818f41e40c5ec9c and actual matcher proof 1dcb4374e4504f5c2e8bac371caeaa9a48003e2e1e7b1cbd891d01c483a2224c. All 47 stored and 95 practical first routes pass, 149 negative controls plus independent known homonym probes. Original broad town scope overlap flag retained, and all 31 names intersect the broad China-or-Russia question under a distinct dated role predicate.",
+          "sources": [
+            "https://www.stats.gov.cn/english/PressRelease/202502/t20250228_1958822.html",
+            "https://us.mofcom.gov.cn/AboutChina/art/2020/art_e9b327704a0545d890e33793e4c3309a.html",
+            "https://www.zxinc.org/gb2260-2024.htm",
+            "https://www.loc.gov/catdir/cpso/china.html"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPrompt": "Name a town or city in China."
+      },
+      {
+        "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 29,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-pc-indie-game.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "cf90e8b49fa6abc86992657d1255c8882054f662b2f2a7cdf77526544fe9bacf",
+          "reviewedGitBytesSha256": "cf90e8b49fa6abc86992657d1255c8882054f662b2f2a7cdf77526544fe9bacf",
+          "payloadFingerprint": "93d35eacc3b5203ee44efb42fa722e312194fb31d3f61bb7f084f24b1d7d03fe",
+          "canonicalVerified": 29,
+          "aliasesVerified": 12,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent exact audit, ledger b9bfcc5d5bd5f02074240fb2c0319adef66269196cb4ff711fc3b36fb84b7c3d and fixture 085361d8b6ae47b345e17436f08a5550e440639d4d177af1dc29483acf6f440f. 29 eligible official IGF awards out of 30, including divided categories and the unreleased exclusion. 41 unique exact keys, 84 pinned negatives, 41 first selections and 10 independent probes. Darwinia+ earns no direct credit and can offer explicitly qualified PC choice. Correct Weird Autumn PC edition scores exactly.",
+          "sources": [
+            "https://igf.com/awards",
+            "https://news.xbox.com/en-us/2010/02/10/arcade-darwinia/",
+            "https://finji.co/news/2017/10/30/nitw-weird-autumn-edition-coming-dec-13-night.html"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "previousPrompt": "Name a PC indie game."
+      },
+      {
+        "prompt": "Name a game or expansion nominated for Role-Playing Game of the Year at the D.I.C.E. Awards from 2018 through 2026.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 45,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-role-playing-video-game.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "1e01728c2f5f52c8a2254ace2e85c9483592cd62ae392b20e1238bc2641c3c62",
+          "reviewedGitBytesSha256": "1e01728c2f5f52c8a2254ace2e85c9483592cd62ae392b20e1238bc2641c3c62",
+          "payloadFingerprint": "c9d1f07a3e073280ac5ab568ee99b65ca150d30be0e67f40f878b8407f3a3273",
+          "canonicalVerified": 45,
+          "aliasesVerified": 32,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 15,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independent award roster and delta proof 79e82099fb308c53cb942d3e74c29e8c577c12a9fb2b1fbf588ee0eb36813062, independently replayed matcher 4e42d3c6ab4bf9fa5dd100e8cd365ec66216a1871768c635356e2d2f7a846d61. 45 finalists and nine winners. 77 exact, 90 ordinary routes, 305 exclusions. Separate Persona 5, both sequel owners, and original Dragon Quest XI verified in the released app.",
+          "sources": [
+            "https://www.interactive.org/awards/2019_22nd_annual_dice_awards.asp",
+            "https://www.interactive.org/awards/award_category_details.asp?idAward=2026&idGameAwardType=123",
+            "https://atlus.com/persona-5-royal-launch-faq/",
+            "https://dq11.jp/s/pf/faq/en.html"
+          ],
+          "reviewer": "krillionaire-11"
+        },
+        "previousPrompt": "Name a role-playing video game."
+      },
+      {
+        "prompt": "Name a book that won the main annual Booker Prize for Fiction (1969–2026). Select by author if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 61,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-booker-prize-winning-novel.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "b9cea1242aa00fd876b44c041f5c0627eedfffa6fbf92fa8983f2b382099a53c",
+          "reviewedGitBytesSha256": "b9cea1242aa00fd876b44c041f5c0627eedfffa6fbf92fa8983f2b382099a53c",
+          "payloadFingerprint": "448234df7ac3a5c4092c89a1a5a31b5ae352eb8c9d3303be80008748087719dd",
+          "canonicalVerified": 61,
+          "aliasesVerified": 47,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 17,
+            "rare": 20,
+            "deepcut": 13,
+            "krillion": 1
+          },
+          "verification": "Exact verified 58 award years, 61 officially recorded winning books, all 47 aliases and exact selection rules. Proof 038298f859822d23012a9a54472105d5d30d5a8f50f49e969927ffb3a5b61676. 108 stored keys, 61 ordinary title routes, 506 nonwinning nominees and 832 author negative cases checked. Annual 2026 result announced November 9. Original Idea date retained in metadata.",
+          "sources": [
+            "https://thebookerprizes.com/the-booker-library/features/full-list-of-booker-prize-winners-shortlisted-and-longlisted-authors",
+            "https://thebookerprizes.com/the-booker-library/books/the-end-of-everything"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a Booker Prize-winning novel.",
+          "pack": "words",
+          "proposedAt": "2026-12-07T00:32:19+02:00"
+        },
+        "previousPrompt": "Name a Booker Prize-winning novel."
+      },
+      {
+        "prompt": "Name a Shakespeare play printed in the 1623 First Folio. Give the part number for Henry IV or Henry VI.",
+        "pack": "words",
+        "before": 0,
+        "after": 36,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-shakespeare-play.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewedBytesSha256": "1781282d968d513afccb6974e082bc8b7944fe4c8371556ae9120baf77c7dad6",
+          "reviewedGitBytesSha256": "1781282d968d513afccb6974e082bc8b7944fe4c8371556ae9120baf77c7dad6",
+          "payloadFingerprint": "b63cf700c99a1ac24859eee7299319d869cee4afb73eaca72cc416b43f7c69e1",
+          "canonicalVerified": 36,
+          "aliasesVerified": 58,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 11,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Complete 36-play First Folio catalog, including Troilus. Independent exact label refinement checked against ledger f6cfc368ae8e3a4d372718008bd99d6fea63bbf77a4c2e8bd808b5a46f77f4a4. 94 exact and singular keys, 65 first routes, 61 writer exclusions and 36 distinct-work probes pass. The bare Henry VI suggestion leads with a Henry VI part and Henry VIII remains independently reachable.",
+          "sources": [
+            "https://www.folger.edu/explore/shakespeare-in-print/first-folio/",
+            "https://www.folger.edu/explore/shakespeares-works/troilus-and-cressida/",
+            "https://oll.libertyfund.org/titles/shakespeare-the-first-part-of-king-henry-the-fourth-facs-1st-folio-1623"
+          ],
+          "reviewer": "krillionaire-13"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a Shakespeare play.",
+          "pack": "words"
+        },
+        "previousPrompt": "Name a Shakespeare play."
+      },
+      {
+        "prompt": "Name sports gear designed to be used as a matched pair by one athlete.",
+        "pack": "sports",
+        "before": 0,
+        "after": 57,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/remake-name-something-that-comes-in-pairs.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "a9baf81dce61bd29a332159e8a9be3a5c1f559578157fb2175b951291efeb6d8",
+          "reviewedGitBytesSha256": "a9baf81dce61bd29a332159e8a9be3a5c1f559578157fb2175b951291efeb6d8",
+          "payloadFingerprint": "149198cedf025886c7e29f837d728d8c72eebcb56c6cf5ad3231131e1dc0610e",
+          "canonicalVerified": 57,
+          "aliasesVerified": 29,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 16,
+            "rare": 20,
+            "deepcut": 11,
+            "krillion": 1
+          },
+          "verification": "Exact final footwear correction and inherited facts verified. Ledger 06c59533d1c5a2dac5a0f88180e5ead74d1e9d491c78e65685c2bbe4c6219462. All 57 qualifying gear designs and 29 aliases. 86 exact keys, 62 positive/selectable and 287 exclusions all pass. Boxing, bowling and rugby footwear stay distinct, and nearby bout inputs miss.",
+          "sources": [
+            "https://worldboxing.org/wp-content/uploads/2025/09/World-Boxing-Competition-Rules-Nov-2024-Approved-4.pdf#page=47",
+            "https://www.world.rugby/the-game/beginners-guide/equipment?lang=es",
+            "https://content-delivery-api.iihf.com/media/urwiu40k/iihf-official-rule-book-2026-27.pdf#page=177",
+            "https://www.worldgymnastics.sport/publicdir/rules/files/en_Apparatus%20Norms.pdf#page=32"
+          ],
+          "reviewer": "krillionaire-12"
+        },
+        "previousPack": "general",
+        "previousPrompt": "Name something that comes in pairs"
+      },
+      {
+        "prompt": "Name a fort, fortress or citadel listed under its own name in Parks Canada’s National Historic Sites directory on December 28, 2026. Choose the full site if prompted.",
+        "pack": "history",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-fortress-or-citadel.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewedBytesSha256": "2b9fd197670b3a1d111a496d1cd2f23547d90682bb3205b4a09307f805403aeb",
+          "reviewedGitBytesSha256": "2b9fd197670b3a1d111a496d1cd2f23547d90682bb3205b4a09307f805403aeb",
+          "payloadFingerprint": "2e5cb78f2f45a310d4b03ac3f1ba3f63fe66dfcd4b563ba60db67ef1cb37be50",
+          "canonicalVerified": 32,
+          "aliasesVerified": 53,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 5,
+            "schooler": 9,
+            "rare": 10,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent exact 171-card Parks Canada join verified all 32 historic site identities and 53 same-site aliases. Membership a210a546b986bc544bd82636bc09686087dc15a798a050080a2e47df32d9d0a1 and matcher 67a6c2c7551e2110f0aacd5a5da53c8346e7fddebd2b1ab7f9a832402738308a. All 85 unique keys, 129 ordinary routes, 111 real controls, 415 out-of-scope cards, 10 ambiguity cases and 125 further independent probes checked. Rarity checked independently.",
+          "sources": [
+            "https://parks.canada.ca/lhn-nhs",
+            "https://open.canada.ca/data/en/dataset/1e2bd6b2-d6c7-415b-8c95-f5f6b2459759"
+          ],
+          "reviewer": "krillionaire-2"
+        },
+        "ideaOrigin": {
+          "prompt": "Name a fortress or citadel.",
+          "pack": "history",
+          "proposedAt": "2026-12-13T06:01:28+02:00"
+        },
+        "previousPrompt": "Name a fortress or citadel."
+      }
+    ],
+    "wave": 6,
+    "batch": 10,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 134,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": [],
+    "ownerFacingFlagUpdates": [
+      {
+        "file": "source/dev/questions/307-idea-307.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a sci-fi TV series.",
+        "reviewedBytesSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d"
+      },
+      {
+        "file": "source/questions/v11-vetted-189-superhero-movie.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a superhero movie.",
+        "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T11:23:26Z",
     "processed": 15,
     "autoPushedDev": 0,
