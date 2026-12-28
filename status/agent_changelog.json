@@ -1,5 +1,57 @@
 [
   {
+    "timestamp": "2026-12-28T07:03:01Z",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a Looney Tunes character.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 95,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-looney-tunes-character.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewedBytesSha256": "1300d559381e0c0745537f8ae4e36a66041c1519748976ad57b6a2db045252e2",
+          "payloadFingerprint": "4d54e19a5d21b04cd746163c33bcf6c9bd109553cfe733aa529d3428adbcbeb8",
+          "canonicalVerified": 95,
+          "aliasesVerified": 58,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 12,
+            "schooler": 25,
+            "rare": 33,
+            "deepcut": 18,
+            "krillion": 2
+          },
+          "verification": "The independent review supports all 95 named screen characters and 58 aliases. The exact sole correction removes the Cicero Pig alias from the Pinky record and reconciles it with the independent review of the preceding 95-character snapshot. Five individual Space Jam Nerdlucks and documented Marc Anthony and Marc Antony spellings are supported. The scoped set covers 39 of 40 editorial ranked entries in full and one member of the paired 40th entry. Remaining one-off and spinoff characters, including Spike of the Spike and Chester pair, are residual open coverage.",
+          "sources": [
+            "https://www.spacejam.com/1996/cmp/jamcentral/prodnotes.html",
+            "https://www.bcdb.com/cartoon/23612-space-jam",
+            "https://chuckjones.com/characters/marc-anthony/",
+            "https://cartoonresearch.com/index.php/hit-the-beach-part-3/",
+            "https://www.comics.org/issue/12697/",
+            "https://www.avclub.com/looney-tunes-best-characters-ranked-1850290213"
+          ],
+          "reviewer": "krillionaire-13",
+          "repairs": [
+            "Removed the Cicero Pig alias from Pinky after the production and comics name comparison."
+          ]
+        }
+      }
+    ],
+    "afterRegularWave": 1,
+    "batch": 4,
+    "publicationKind": "immediate verified follow-on",
+    "independentlyVerified": 1,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 51,
+    "rawPopulatedDev": 71,
+    "redundantUnapprovedIdeasRemoved": []
+  },
+  {
     "timestamp": "2026-12-28T06:11:59Z",
     "processed": 1,
     "autoPushedDev": 0,

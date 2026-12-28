@@ -1,7 +1,682 @@
 {
   "prompt": "Name a Looney Tunes character.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Individually named fictional characters from Warner Bros. Looney Tunes and Merrie Melodies shorts and original Looney Tunes films and television series. Covers the franchise cast and named supporting characters. Distinct characters who appear in pairs count individually.",
+  "totalDistinct": 95,
+  "answers": [
+    {
+      "text": "Bugs Bunny",
+      "aliases": [
+        "Bugs"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+      "tier": "plankton"
+    },
+    {
+      "text": "Daffy Duck",
+      "aliases": [
+        "Daffy"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Daffy_Duck",
+      "tier": "plankton"
+    },
+    {
+      "text": "Tweety",
+      "aliases": [
+        "Tweety Bird",
+        "Tweety Pie"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tweety",
+      "tier": "plankton"
+    },
+    {
+      "text": "Tasmanian Devil",
+      "aliases": [
+        "Taz",
+        "Taz the Tasmanian Devil"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tasmanian_Devil_(Looney_Tunes)",
+      "tier": "plankton"
+    },
+    {
+      "text": "Porky Pig",
+      "aliases": [
+        "Porky"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Porky_Pig",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Road Runner",
+      "aliases": [
+        "Roadrunner"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Wile E. Coyote",
+      "aliases": [
+        "Wile Coyote",
+        "Wile E."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sylvester the Cat",
+      "aliases": [
+        "Sylvester",
+        "Sylvester J. Pussycat Sr."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sylvester_the_Cat",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Elmer Fudd",
+      "aliases": [
+        "Elmer"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Elmer_Fudd",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Yosemite Sam",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Yosemite_Sam",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lola Bunny",
+      "aliases": [
+        "Lola"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lola_Bunny",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Marvin the Martian",
+      "aliases": [
+        "Marvin"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Marvin_the_Martian",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Speedy Gonzales",
+      "aliases": [
+        "Speedy",
+        "Speedy Gonzalez"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Speedy_Gonzales",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Foghorn Leghorn",
+      "aliases": [
+        "Foghorn"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Foghorn_Leghorn",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pepé Le Pew",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Pep%C3%A9_Le_Pew",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Granny",
+      "aliases": [
+        "Emma Webster"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Granny_(Looney_Tunes)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gossamer",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Gossamer_(Looney_Tunes)",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Michigan J. Frog",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Michigan_J._Frog",
+      "tier": "schooler"
+    },
+    {
+      "text": "Petunia Pig",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Petunia_Pig",
+      "tier": "schooler"
+    },
+    {
+      "text": "Henery Hawk",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Henery_Hawk",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cecil Turtle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cecil_Turtle",
+      "tier": "schooler"
+    },
+    {
+      "text": "Witch Hazel",
+      "aliases": [
+        "Witch Lezah"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Witch_Hazel_(Looney_Tunes)",
+      "tier": "schooler"
+    },
+    {
+      "text": "Penelope Pussycat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Penelope_Pussycat",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sylvester Jr.",
+      "aliases": [
+        "Sylvester Junior"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sylvester_Jr.",
+      "tier": "schooler"
+    },
+    {
+      "text": "Slowpoke Rodriguez",
+      "aliases": [
+        "José Rodríguez",
+        "Slowpoke"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Slowpoke_Rodriguez",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sam Sheepdog",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ralph_Wolf_and_Sam_Sheepdog",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ralph Wolf",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Ralph_Wolf_and_Sam_Sheepdog",
+      "tier": "schooler"
+    },
+    {
+      "text": "Barnyard Dawg",
+      "aliases": [
+        "Barnyard Dog",
+        "George P. Dog"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Barnyard_Dawg",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bosko",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bosko",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hector the Bulldog",
+      "aliases": [
+        "Hector Bulldog"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Hector_the_Bulldog",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tina Russo",
+      "aliases": [
+        "Tina Russo Duck"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show#Characters",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miss Prissy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Miss_Prissy",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hugo the Abominable Snowman",
+      "aliases": [
+        "Hugo the Snowman"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Hugo_the_Abominable_Snowman",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beaky Buzzard",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Beaky_Buzzard",
+      "tier": "schooler"
+    },
+    {
+      "text": "K-9",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#K-9",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mr. Swackhammer",
+      "aliases": [
+        "Swackhammer"
+      ],
+      "source": "https://www.spacejam.com/1996/cmp/jamcentral/prodnotes.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rocky",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Rocky_and_Mugsy",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mugsy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Rocky_and_Mugsy",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pete Puma",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Pete_Puma",
+      "tier": "schooler"
+    },
+    {
+      "text": "Charlie Dog",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Charlie_Dog",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hubie",
+      "aliases": [
+        "Hubie Mouse"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hubie_and_Bertie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bertie",
+      "aliases": [
+        "Bertie Mouse"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hubie_and_Bertie",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pound",
+      "aliases": [
+        "Nerdluck Pound",
+        "Monstar Pound"
+      ],
+      "source": "https://www.imdb.com/title/tt0117705/fullcredits/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bang",
+      "aliases": [
+        "Nerdluck Bang",
+        "Monstar Bang"
+      ],
+      "source": "https://www.imdb.com/title/tt0117705/fullcredits/",
+      "tier": "rare"
+    },
+    {
+      "text": "Blanko",
+      "aliases": [
+        "Nerdluck Blanko",
+        "Monstar Blanko"
+      ],
+      "source": "https://www.imdb.com/title/tt0117705/fullcredits/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bupkus",
+      "aliases": [
+        "Nerdluck Bupkus",
+        "Monstar Bupkus"
+      ],
+      "source": "https://www.imdb.com/title/tt0117705/fullcredits/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nawt",
+      "aliases": [
+        "Nerdluck Nawt",
+        "Monstar Nawt"
+      ],
+      "source": "https://www.imdb.com/title/tt0117705/fullcredits/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sniffles",
+      "aliases": [
+        "Sniffles the Mouse"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Sniffles_(Merrie_Melodies)",
+      "tier": "rare"
+    },
+    {
+      "text": "Cool Cat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Cool_Cat_(Looney_Tunes)",
+      "tier": "rare"
+    },
+    {
+      "text": "Egghead Jr.",
+      "aliases": [
+        "Egghead Junior"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Miss_Prissy",
+      "tier": "rare"
+    },
+    {
+      "text": "Claude Cat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Claude_Cat",
+      "tier": "rare"
+    },
+    {
+      "text": "Marc Anthony",
+      "aliases": [
+        "Marc Antony",
+        "Marc Antony the Bulldog"
+      ],
+      "source": "https://chuckjones.com/characters/marc-anthony/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pussyfoot",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Marc_Antony_and_Pussyfoot",
+      "tier": "rare"
+    },
+    {
+      "text": "Mac",
+      "aliases": [
+        "Mac the Goofy Gopher"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Goofy_Gophers",
+      "tier": "rare"
+    },
+    {
+      "text": "Tosh",
+      "aliases": [
+        "Tosh the Goofy Gopher"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Goofy_Gophers",
+      "tier": "rare"
+    },
+    {
+      "text": "Melissa Duck",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Melissa_Duck",
+      "tier": "rare"
+    },
+    {
+      "text": "Foxy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Foxy_(Merrie_Melodies)",
+      "tier": "rare"
+    },
+    {
+      "text": "Buddy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Buddy_(Looney_Tunes)",
+      "tier": "rare"
+    },
+    {
+      "text": "Gabby Goat",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Gabby_Goat",
+      "tier": "rare"
+    },
+    {
+      "text": "Count Bloodcount",
+      "aliases": [
+        "Count Blood Count"
+      ],
+      "source": "https://chuckjones.com/blog/image-of-the-day-transylvania-6-5000/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nasty Canasta",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Character_table",
+      "tier": "rare"
+    },
+    {
+      "text": "Blacque Jacque Shellacque",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Blacque_Jacque_Shellacque",
+      "tier": "rare"
+    },
+    {
+      "text": "Playboy Penguin",
+      "aliases": [
+        "Playboy the Penguin"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Character_table",
+      "tier": "rare"
+    },
+    {
+      "text": "Clyde Bunny",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+      "tier": "rare"
+    },
+    {
+      "text": "Honey",
+      "aliases": [
+        "Honey (Bosko)"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Bosko",
+      "tier": "rare"
+    },
+    {
+      "text": "Inki",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Inki",
+      "tier": "rare"
+    },
+    {
+      "text": "The Minah Bird",
+      "aliases": [
+        "The Mynah Bird"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Inki",
+      "tier": "rare"
+    },
+    {
+      "text": "Henry Bear",
+      "aliases": [
+        "Papa Bear"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Three_Bears_(Looney_Tunes)",
+      "tier": "rare"
+    },
+    {
+      "text": "Mama Bear",
+      "aliases": [
+        "Ma Bear"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Three_Bears_(Looney_Tunes)",
+      "tier": "rare"
+    },
+    {
+      "text": "Junyer Bear",
+      "aliases": [
+        "Junyer"
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Three_Bears_(Looney_Tunes)",
+      "tier": "rare"
+    },
+    {
+      "text": "Merlin the Magic Mouse",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Merlin_the_Magic_Mouse",
+      "tier": "rare"
+    },
+    {
+      "text": "Second Banana",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Merlin_the_Magic_Mouse",
+      "tier": "rare"
+    },
+    {
+      "text": "Chester the Terrier",
+      "aliases": [
+        "Chester"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Chester_the_Terrier",
+      "tier": "rare"
+    },
+    {
+      "text": "Colonel Shuffle",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Colonel_Shuffle",
+      "tier": "rare"
+    },
+    {
+      "text": "Colonel Rimfire",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Character_table",
+      "tier": "rare"
+    },
+    {
+      "text": "The Crusher",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Bunny_Hugged",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Giovanni Jones",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Long-Haired_Hare",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ralph Phillips",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/From_A_to_Z-Z-Z-Z",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Yoyo Dodo",
+      "aliases": [
+        "Yoyo Dodo Bird",
+        "The Dodo"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Yoyo_Dodo",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pinky",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Petunia_Pig",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cottontail Smith",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Super-Rabbit",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Professor Cannafraz",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Super-Rabbit",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Walter Bunny",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show#Characters",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Patricia Bunny",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show#Characters",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rodney Rabbit",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show#Characters",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Farmer Jim",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Day_the_Earth_Blew_Up#Voice_cast",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Invader",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/The_Day_the_Earth_Blew_Up#Voice_cast",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dr. Lorre",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Dr._Lorre",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bunny",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Bunny_and_Claude",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Claude",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Bunny_and_Claude",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Piggy",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Character_table",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hatta Mari",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Character_table",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Angus MacRory",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Character_table",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sam Cat",
+      "aliases": [
+        "Sam the Cat"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Looney_Tunes_and_Merrie_Melodies_characters#Sam_Cat",
+      "tier": "krillion",
+      "note": "The character first appeared opposite Sylvester in the 1951 short Putty Tat Trouble."
+    },
+    {
+      "text": "Fluffnums",
+      "aliases": [],
+      "source": "https://en.wikipedia.org/wiki/Petunia_Pig",
+      "tier": "krillion",
+      "note": "Petunia Pig had a Pekingese called Fluffnums in her early appearances."
+    }
+  ]
 }

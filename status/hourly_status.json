@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T06:11:59Z",
+  "updatedAt": "2026-12-28T07:03:01Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T07:03:01Z",
+      "batchSize": 1,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T06:11:59Z",
       "batchSize": 1,
@@ -182,10 +189,10 @@
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 1,
+      "independentlyVerifiedChecking": 2,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 1,
-      "rawPopulatedChecking": 1,
+      "independentlyVerifiedTotal": 2,
+      "rawPopulatedChecking": 2,
       "rawPopulatedDev": 7
     },
     "daily": {
@@ -269,18 +276,18 @@
   "waveTotals": {
     "wavesPublished": 1,
     "latestWave": 1,
-    "latestBatch": 3,
+    "latestBatch": 4,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 23,
+    "independentlyVerifiedChecking": 24,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 23,
+    "independentlyVerifiedTotal": 24,
     "target": 1000,
-    "rawPopulatedChecking": 50,
+    "rawPopulatedChecking": 51,
     "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 121,
-    "zeroAnswerStaging": 120,
+    "rawPopulatedTotal": 122,
+    "zeroAnswerStaging": 119,
     "regularWavesPublished": 1,
     "starterVerified": 8,
     "starterBatches": [
@@ -288,7 +295,8 @@
       3
     ],
     "standardWaveTargetMin": 15,
-    "standardWaveTargetMax": 25
+    "standardWaveTargetMax": 25,
+    "latestBatchVerified": 1
   },
   "qaSummary": {
     "baselineStatus": "completed",
@@ -393,6 +401,18 @@
       "cumulativeFollowOnScopedRepairs": 19,
       "fullyQaCleared": 0,
       "baselineFlagTotal": 205
+    },
+    "latestImmediateFollowOn": {
+      "wave": 1,
+      "batch": 4,
+      "rawCanonicalVerified": 95,
+      "rawAliasesVerified": 58,
+      "questionsVerified": 1,
+      "canonicalOrAliasContradictionsInPublishedBatch": 0,
+      "dedupeRemovals": 0,
+      "scopeNotesUpdated": 0,
+      "redundantIdeasReconciled": 0,
+      "olderVerifiedFingerprintsAbsentOnCurrentBase": 0
     }
   },
   "activeBlockers": [

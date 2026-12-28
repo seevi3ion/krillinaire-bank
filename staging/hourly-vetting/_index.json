@@ -703,6 +703,21 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "auto-staged-name-a-looney-tunes-character.json",
+    "prompt": "Name a Looney Tunes character.",
+    "pack": "cinema",
+    "totalDistinct": 95,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 12,
+      "schooler": 25,
+      "rare": 33,
+      "deepcut": 18,
+      "krillion": 2
+    },
+    "scope": "Individually named fictional characters from Warner Bros. Looney Tunes and Merrie Melodies shorts and original Looney Tunes films and television series. Covers the franchise cast and named supporting characters. Distinct characters who appear in pairs count individually."
+  },
+  {
     "file": "krillion-io-2026-12-25-07.json",
     "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
     "pack": "geography",
@@ -1111,20 +1126,6 @@
   {
     "file": "auto-staged-name-a-kaiju-or-giant-monster-movie.json",
     "prompt": "Name a kaiju or giant monster movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-looney-tunes-character.json",
-    "prompt": "Name a Looney Tunes character.",
     "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {
