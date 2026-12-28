@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-28T13:00:51Z",
+    "type": "Protected factual review and owner flags",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/v11-vetted-177-television-game-show.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a television game show.",
+        "reviewedBytesSha256": "af4ea6a5ae80e2bb4d2b9d090a68306ba80d594f787e66cf1aa60801fb3dee08"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-07.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an app or product by Google, Microsoft or Adobe",
+        "reviewedBytesSha256": "ab2a092609086ac27e82e81707396e48b09a76a38ba7357c9607377ad816969e"
+      },
+      {
+        "file": "source/questions/030-v11-expansion-030.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a movie featuring time travel.",
+        "reviewedBytesSha256": "538d836449cbbcb38d7e5d92ebd057101df5bf20f3ee30ac78e62f888191b277"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 105,
+      "HIGH": 71,
+      "CRITICAL": 6
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 552,
+        "rejected": 965,
+        "unresolved": 4256
+      },
+      "aliases": {
+        "supported": 2,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-28T12:55:30Z",
     "processed": 15,
     "autoPushedDev": 0,

@@ -3656,12 +3656,13 @@
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 3338 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3338 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "The audit comparison key collapses the distinct Microsoft releases Windows 1.0 and Windows 10. The checked-in compiler and released app normalize them to distinct keys. The factual review supports 271 named product identities, rejects three including an unrelated toy in Krillion, and leaves 3,064 unresolved. Tier counts fit. All 3,338 stored links are generic, and product and component boundaries need source-backed review."
       ],
       "sampleBadAnswers": [
         "Windows 10 / Windows 1.0"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Establish source-specific product scope and review the rejected rank slot before promotion.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3692,7 +3693,28 @@
           "issue": "All 3338 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "The audit comparison key collapses the distinct Microsoft releases Windows 1.0 and Windows 10. The checked-in compiler and released app normalize them to distinct keys. The factual review supports 271 named product identities, rejects three including an unrelated toy in Krillion, and leaves 3,064 unresolved. Tier counts fit. All 3,338 stored links are generic, and product and component boundaries need source-backed review.",
+          "action": "Establish source-specific product scope and review the rejected rank slot before promotion.",
+          "samples": [],
+          "sources": [
+            "https://learn.microsoft.com/en-us/lifecycle/products/export/",
+            "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+            "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985",
+            "https://cloud.google.com/products",
+            "https://www.adobe.com/products/catalog.html"
+          ]
         }
+      ],
+      "sources": [
+        "https://learn.microsoft.com/en-us/lifecycle/products/export/",
+        "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+        "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985",
+        "https://cloud.google.com/products",
+        "https://www.adobe.com/products/catalog.html"
       ]
     },
     {
@@ -5023,7 +5045,7 @@
       "stage": "dev",
       "file": "source/dev/questions/v11-vetted-177-television-game-show.json",
       "prompt": "Name a television game show.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
         "ANSWER_TEXT",
         "RANKING"
@@ -5031,13 +5053,14 @@
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "1 normalized alias key(s) accept more than one distinct canonical answer.",
-        "krillion contains 4 of 1426; expected 2–3."
+        "krillion contains 4 of 1426; expected 2–3.",
+        "465 names confirmed outside the television game-show predicate, including five Plankton people. The sole Nekkoya label is theme music metadata rather than a programme and is one of four Krillion; cap is three. The shared normalized Master Minds and The Price Is Right keys span distinct or unresolved owners. Named format and localized series boundaries still require owner decisions. 279 titles and both stored aliases have factual support."
       ],
       "sampleBadAnswers": [
         "Master Minds / Masterminds",
         "thepriceisright → The Price Is Right / The Price Is Right (U.S.)"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence. Rebuild eligibility by named television format and localized edition, disambiguate alternate owners and re-rank before promotion.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5063,7 +5086,28 @@
           "issue": "krillion contains 4 of 1426; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "465 names confirmed outside the television game-show predicate, including five Plankton people. The sole Nekkoya label is theme music metadata rather than a programme and is one of four Krillion; cap is three. The shared normalized Master Minds and The Price Is Right keys span distinct or unresolved owners. Named format and localized series boundaries still require owner decisions. 279 titles and both stored aliases have factual support.",
+          "action": "Rebuild eligibility by named television format and localized edition, disambiguate alternate owners and re-rank before promotion.",
+          "samples": [],
+          "sources": [
+            "https://www.ukgameshows.com/ukgs/Main_Page",
+            "https://www.gameshownetwork.com/master-minds",
+            "https://www.nymasterminds.com/general/downloads/MasterMindsbrochure1.pdf",
+            "https://www.woestijnvis.be/en/productions/de-mol",
+            "https://www.cbs.com/shows/the_price_is_right/"
+          ]
         }
+      ],
+      "sources": [
+        "https://www.ukgameshows.com/ukgs/Main_Page",
+        "https://www.gameshownetwork.com/master-minds",
+        "https://www.nymasterminds.com/general/downloads/MasterMindsbrochure1.pdf",
+        "https://www.woestijnvis.be/en/productions/de-mol",
+        "https://www.cbs.com/shows/the_price_is_right/"
       ]
     },
     {
@@ -5193,20 +5237,21 @@
       "stage": "prod",
       "file": "source/questions/030-v11-expansion-030.json",
       "prompt": "Name a movie featuring time travel.",
-      "severity": "MEDIUM",
+      "severity": "CRITICAL",
       "categories": [
         "ANSWER_TEXT",
         "RANKING"
       ],
       "issues": [
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "krillion contains 4 of 1009; expected 2–3."
+        "krillion contains 4 of 1009; expected 2–3.",
+        "The populated time-travel film roster contains a Doctor Who catalogue spillover. All ten Plankton and all four Krillion are confirmed outside the movie predicate, including TV episodes, characters, an audio range and a magazine. Four Krillion also exceeds the maximum of three. Two features are verified, 497 rows excluded and 510 unresolved. Classic serial spellings and character aliases produce same-identity scoring groups."
       ],
       "sampleBadAnswers": [
         "100,000 BC / 100,000 B.C.",
         "Kandyman / Kandy Man"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence. Rebuild the qualifying time-travel film roster from exact individual film and plot records and re-rank before a separately authorized payload change.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5224,7 +5269,28 @@
           "issue": "krillion contains 4 of 1009; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "CRITICAL",
+          "issue": "The populated time-travel film roster contains a Doctor Who catalogue spillover. All ten Plankton and all four Krillion are confirmed outside the movie predicate, including TV episodes, characters, an audio range and a magazine. Four Krillion also exceeds the maximum of three. Two features are verified, 497 rows excluded and 510 unresolved. Classic serial spellings and character aliases produce same-identity scoring groups.",
+          "action": "Rebuild the qualifying time-travel film roster from exact individual film and plot records and re-rank before a separately authorized payload change.",
+          "samples": [],
+          "sources": [
+            "https://www.independentcinemaoffice.org.uk/films/dr-who-and-the-daleks/",
+            "https://player.bfi.org.uk/rentals/film/watch-daleks-invasion-earth-2150-ad-1966-online",
+            "https://www.doctorwho.tv/stories/an-unearthly-child",
+            "https://www.doctorwho.tv/stories/the-pilot",
+            "https://www.bigfinish.com/hubs/v/doctor-who"
+          ]
         }
+      ],
+      "sources": [
+        "https://www.independentcinemaoffice.org.uk/films/dr-who-and-the-daleks/",
+        "https://player.bfi.org.uk/rentals/film/watch-daleks-invasion-earth-2150-ad-1966-online",
+        "https://www.doctorwho.tv/stories/an-unearthly-child",
+        "https://www.doctorwho.tv/stories/the-pilot",
+        "https://www.bigfinish.com/hubs/v/doctor-who"
       ]
     },
     {
@@ -24294,6 +24360,105 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "c09cc7842de05282d8ce812a8ba9881e424314ac",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 552,
+          "rejected": 965,
+          "unresolved": 4256
+        },
+        "aliases": {
+          "supported": 2,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/v11-vetted-177-television-game-show.json",
+          "stage": "dev",
+          "prompt": "Name a television game show.",
+          "reviewedBytesSha256": "af4ea6a5ae80e2bb4d2b9d090a68306ba80d594f787e66cf1aa60801fb3dee08",
+          "decisionLedgerSha256": "abeb3354ceb80b90eefcc4ab7e1892280877dc63b3da9d43a4ebbfdd9fa269e6",
+          "note": "465 names confirmed outside the television game-show predicate, including five Plankton people. The sole Nekkoya label is theme music metadata rather than a programme and is one of four Krillion; cap is three. The shared normalized Master Minds and The Price Is Right keys span distinct or unresolved owners. Named format and localized series boundaries still require owner decisions. 279 titles and both stored aliases have factual support.",
+          "sources": [
+            "https://www.ukgameshows.com/ukgs/Main_Page",
+            "https://www.gameshownetwork.com/master-minds",
+            "https://www.nymasterminds.com/general/downloads/MasterMindsbrochure1.pdf",
+            "https://www.woestijnvis.be/en/productions/de-mol",
+            "https://www.cbs.com/shows/the_price_is_right/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 279,
+            "rejected": 465,
+            "unresolved": 682
+          },
+          "aliases": {
+            "supported": 2,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-20-07.json",
+          "stage": "dev",
+          "prompt": "Name an app or product by Google, Microsoft or Adobe",
+          "reviewedBytesSha256": "ab2a092609086ac27e82e81707396e48b09a76a38ba7357c9607377ad816969e",
+          "decisionLedgerSha256": "926fc5fc42297ae329a9db28c243a521da531ecd29cd614f1aa6d4a1348ed3e8",
+          "note": "The audit comparison key collapses the distinct Microsoft releases Windows 1.0 and Windows 10. The checked-in compiler and released app normalize them to distinct keys. The factual review supports 271 named product identities, rejects three including an unrelated toy in Krillion, and leaves 3,064 unresolved. Tier counts fit. All 3,338 stored links are generic, and product and component boundaries need source-backed review.",
+          "sources": [
+            "https://learn.microsoft.com/en-us/lifecycle/products/export/",
+            "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro",
+            "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985",
+            "https://cloud.google.com/products",
+            "https://www.adobe.com/products/catalog.html"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 271,
+            "rejected": 3,
+            "unresolved": 3064
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/questions/030-v11-expansion-030.json",
+          "stage": "prod",
+          "prompt": "Name a movie featuring time travel.",
+          "reviewedBytesSha256": "538d836449cbbcb38d7e5d92ebd057101df5bf20f3ee30ac78e62f888191b277",
+          "decisionLedgerSha256": "76f02f1240b70abf85d89de992271c577f03cc60716441b0198a75dc22979e38",
+          "note": "The populated time-travel film roster contains a Doctor Who catalogue spillover. All ten Plankton and all four Krillion are confirmed outside the movie predicate, including TV episodes, characters, an audio range and a magazine. Four Krillion also exceeds the maximum of three. Two features are verified, 497 rows excluded and 510 unresolved. Classic serial spellings and character aliases produce same-identity scoring groups.",
+          "sources": [
+            "https://www.independentcinemaoffice.org.uk/films/dr-who-and-the-daleks/",
+            "https://player.bfi.org.uk/rentals/film/watch-daleks-invasion-earth-2150-ad-1966-online",
+            "https://www.doctorwho.tv/stories/an-unearthly-child",
+            "https://www.doctorwho.tv/stories/the-pilot",
+            "https://www.bigfinish.com/hubs/v/doctor-who"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 2,
+            "rejected": 497,
+            "unresolved": 510
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -24854,9 +25019,9 @@
     "historicalFlaggedQuestions": 205,
     "activeFlaggedQuestions": 182,
     "activeFlagsBySeverity": {
-      "MEDIUM": 107,
-      "HIGH": 70,
-      "CRITICAL": 5
+      "MEDIUM": 105,
+      "HIGH": 71,
+      "CRITICAL": 6
     },
     "activeFlagsByStage": {
       "staging": 39,
@@ -24956,6 +25121,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a TV channel for kids",
         "reviewedBytesSha256": "f2e1857e0e5e2bdc15c29011105d7c1a7e09a5a9b0cee09bd77084b37f01ded0"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-177-television-game-show.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a television game show.",
+        "reviewedBytesSha256": "af4ea6a5ae80e2bb4d2b9d090a68306ba80d594f787e66cf1aa60801fb3dee08"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-07.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an app or product by Google, Microsoft or Adobe",
+        "reviewedBytesSha256": "ab2a092609086ac27e82e81707396e48b09a76a38ba7357c9607377ad816969e"
+      },
+      {
+        "file": "source/questions/030-v11-expansion-030.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a movie featuring time travel.",
+        "reviewedBytesSha256": "538d836449cbbcb38d7e5d92ebd057101df5bf20f3ee30ac78e62f888191b277"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
