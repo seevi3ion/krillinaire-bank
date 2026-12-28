@@ -1,5 +1,58 @@
 [
   {
+    "timestamp": "2026-12-28T07:26:40Z",
+    "processed": 2,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "prompt": "Name a type of non-prescription drug",
+        "pack": "science",
+        "before": 100,
+        "after": 100,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Replaced the bare Robitussin alias with the exact dextromethorphan product label Robitussin Long-Acting CoughGels. Added the exact doxylamine product alias Unisom SleepTabs and removed the bare Rolaids alias from calcium carbonate because the cited product lists two ingredients represented by separate answers. The geographic market rules and remaining formulations, eligibility and ranks remain open.",
+        "sources": [
+          "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472c5c1f-eb5a-444b-a17e-f0d71007fb15",
+          "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ae32d74-76a0-47e2-9e5c-812426413c4e",
+          "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28d9b359-ae44-2c87-e063-6394a90a22f0",
+          "https://www.robitussin.ca/products/adult-robitussin/robitussin-mucus-phlegm-extra-strength/"
+        ],
+        "beforeSha256": "fc3e804b985a2368b1b5ca41e71b25ed1472b80920711b5d6cf0a7481a77245c",
+        "reviewedBytesSha256": "4e1fa10e47c0544e4a4a997a5c726e0911204e86f944c3dad807ffd89fa5ce64",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-05.json",
+        "prompt": "Name a job where you wear gloves",
+        "pack": "general",
+        "before": 1421,
+        "after": 1421,
+        "status": "scoped baseline repair verified",
+        "severity": "HIGH",
+        "change": "Moved NDRF rescuer from krillion to deepcut to resolve the four-entry recorded-count tie and bring the tail within its cap. Official work-glove training guidance and public operation coverage support the role's eligibility and comparative visibility. The general pack assignment, broader membership and familiarity ranking remain open.",
+        "sources": [
+          "https://www.ndrf.gov.in/en/operations/silkyara-tunnel-collapse.html",
+          "https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2023/Dec/M202312161.pdf#page=10",
+          "https://www.reutersconnect.com/item/ndrf-personnel-stands-at-the-site-of-a-landslide-at-malin-village/dGFnOnJldXRlcnMuY29tLDIwMTQ6bmV3c21sX0dNMUVBODExS0NRMDE",
+          "https://ndrf.gov.in/sites/default/files/CSSR%20Instructor%27s%20Guide%20-%20Lesson%207%20-%20Tools%2C%20Equipment%20and%20Accessories.pdf#page=6"
+        ],
+        "beforeSha256": "277467605d57b3c0f40b3c67d63f1134470d46e2c172a1297ce2b42c21ea614b",
+        "reviewedBytesSha256": "6fbe637b5fefcc9614ff63b449e3f01fa713ac66bf68dd5e32b038425b46ef00",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      }
+    ],
+    "publicationKind": "baseline scoped repair follow-on",
+    "independentlyVerified": 0,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T07:24:06Z",
     "processed": 10,
     "autoPushedDev": 0,
