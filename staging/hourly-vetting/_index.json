@@ -228,8 +228,8 @@
       "tooclever": 183,
       "schooler": 393,
       "rare": 449,
-      "deepcut": 288,
-      "krillion": 4
+      "deepcut": 289,
+      "krillion": 3
     },
     "scope": "krillion.io 2026-12-15",
     "updatedAt": "2026-12-16T03:00:07.410294+00:00",
@@ -470,10 +470,10 @@
     "file": "krillion-io-2026-12-15-01.json",
     "prompt": "Name something designed to spray water",
     "pack": "general",
-    "totalDistinct": 642,
+    "totalDistinct": 640,
     "tierCounts": {
-      "plankton": 6,
-      "tooclever": 88,
+      "plankton": 5,
+      "tooclever": 87,
       "schooler": 189,
       "rare": 217,
       "deepcut": 139,
@@ -814,22 +814,6 @@
     "scope": "Individually named fictional characters of the SpongeBob SquarePants franchise, covering the original series, animated films, spin-offs and documented originals from licensed franchise stories and games."
   },
   {
-    "file": "auto-staged-name-a-metal-band.json",
-    "prompt": "Name a metal band",
-    "pack": "music",
-    "totalDistinct": 229,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 31,
-      "schooler": 65,
-      "rare": 77,
-      "deepcut": 49,
-      "krillion": 1
-    },
-    "scope": "Heavy metal, thrash, death, black, power, progressive, and nu metal bands",
-    "flare": "submitted by elirobmce14"
-  },
-  {
     "file": "v11-vetted-002-fruit.json",
     "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
     "pack": "food",
@@ -843,6 +827,22 @@
       "krillion": 2
     },
     "scope": "Open coverage of commonly eaten fruits around the world, including familiar culinary fruits and edible fruits also used as vegetables."
+  },
+  {
+    "file": "auto-staged-name-a-metal-band.json",
+    "prompt": "Name a metal band",
+    "pack": "music",
+    "totalDistinct": 227,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 29,
+      "schooler": 65,
+      "rare": 77,
+      "deepcut": 49,
+      "krillion": 1
+    },
+    "scope": "Heavy metal, thrash, death, black, power, progressive, and nu metal bands",
+    "flare": "submitted by elirobmce14"
   },
   {
     "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",

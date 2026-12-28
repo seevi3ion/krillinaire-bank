@@ -1,5 +1,73 @@
 [
   {
+    "timestamp": "2026-12-28T08:13:21Z",
+    "processed": 3,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-metal-band.json",
+        "prompt": "Name a metal band",
+        "pack": "music",
+        "before": 229,
+        "after": 227,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Removed two solo-performer names from the bands-only pool. The exact 227 surviving rows and recorded tiers remain. Broader band membership and rank remain open.",
+        "sources": [
+          "https://rockhall.com/inductees/ozzy-osbourne/",
+          "https://www.allmusic.com/artist/rob-zombie-mn0000235169/biography"
+        ],
+        "beforeSha256": "ec8b94e837cac43de890539e0c4f6c6315f0329ca4d64e9bf51c548e9a443ca9",
+        "reviewedBytesSha256": "308fc0da4d47611c154b72f05c06a225b1c51efd15cbc6d1cd24679004257fe6",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-01.json",
+        "prompt": "Name something designed to spray water",
+        "pack": "general",
+        "before": 642,
+        "after": 640,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Removed only the whale and dolphin blowholes from the designed-to-spray-water prompt. Blowholes are respiratory openings and the visible plume occurs during exhalation. Existing general pack and remaining eligibility stay open.",
+        "sources": [
+          "https://uk.whales.org/whales-dolphins/how-do-whales-and-dolphins-breathe/",
+          "https://wwhandbook.iwc.int/en/downloadable-resources/glossary-of-ww-terms"
+        ],
+        "beforeSha256": "fc84247733e6ad93716418f8848a019fec1159be6156ce2b8cafdf3233c3a908",
+        "reviewedBytesSha256": "424ce0e4f4aba3fbc6e0e0f0c9d10a758b176877d8769073c2177f34d559b44e",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-07.json",
+        "prompt": "Name something that physically retracts",
+        "pack": "general",
+        "before": 1330,
+        "after": 1330,
+        "status": "scoped baseline repair verified",
+        "severity": "MEDIUM",
+        "change": "Moved Webcam privacy shutter one tier to deepcut as a documented household-hardware tie-break among tied ultra-slim rows. Preserved all existing source counts, answers and remaining tiers. Full membership and pack judgment stay open.",
+        "sources": [
+          "https://www.logitech.com/en-us/shop/p/brio-100-webcam",
+          "https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/ideapad-d-series-laptops/d330-10igl/troubleshoot/ssts100026",
+          "https://www.nia.org/publications/old_familiar_strains/OFS%201998_12%20vol%205%20no%206.pdf#page=10"
+        ],
+        "beforeSha256": "f24a0081d422998d7b1fd4cdf72430c4652c568db209bfb72bba25f9a5b69564",
+        "reviewedBytesSha256": "9bdf8ec7a92814d3f376da5d0aae0de9dc22ce2bfcad81e1bcb24ac4d5467ad2",
+        "writer": "krillionaire-14",
+        "independentlyQaCleared": false
+      }
+    ],
+    "publicationKind": "baseline scoped repair follow-on",
+    "independentlyVerified": 0,
+    "rawPopulatedChecking": 74,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T08:05:01Z",
     "processed": 15,
     "autoPushedDev": 0,
