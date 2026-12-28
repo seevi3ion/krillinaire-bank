@@ -1,5 +1,129 @@
 [
   {
+    "timestamp": "2026-12-28T07:30:29Z",
+    "processed": 2,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/approved-wild-cat-species-1234.json",
+        "prompt": "Name a living wild cat species on the IUCN Cat Specialist Group’s 40-species checklist.",
+        "pack": "science",
+        "before": 40,
+        "after": 40,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewedBytesSha256": "3b3d9dba400d9b0dbcd81472253b1b683ccceefaa521639bcc3f8abf9bf2fe7a",
+          "payloadFingerprint": "6b87ed38c5147cca31aea54bb3e50eadc13d9337bc7207c86d59515d1ba730c4",
+          "canonicalVerified": 40,
+          "aliasesVerified": 71,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 11,
+            "rare": 12,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "All 40 IUCN CatSG portrait identities matched. All 71 aliases checked across portraits and cited secondary references, including two exact alias omissions resolved before intake. Three familiar species lead and the geographically restricted bay cat is krillion. Checklist boundary is explicit.",
+          "sources": [
+            "https://www.catsg.org/cats/livingspecies",
+            "https://www.catsg.org/classification",
+            "https://www.avespress.com/uploads/downloads/263/file/ZB_7_1_PDFA.pdf#page=55"
+          ],
+          "originalReviewedBytesSha256": "3a60e8ad2b1ee2ba540ce0f5b99432cd3c9ac996c176beb58a02ce69068286d7",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "bfe90d944a63ec5aaa14b23668b8768ec6265c0e7fd9edcf689ea3f7047bdcf4",
+            "externallyRecalibratedGitSha256": "11ea8bd0b5a229775a486d2723ccf75429267ee7251c80b8d7029d6e5ceb4acd",
+            "nightlyPlanktonCap": 2,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Cheetah",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-12",
+            "basis": "All 40 names, 71 aliases, sources and row order unchanged from the last approved payload. Tiger and Lion are the defensible household pair. Cheetah alone moves to tooclever; restores the verified Bobcat and European wildcat tiers changed externally. Deployed cap 2, all six counts valid."
+          }
+        }
+      },
+      {
+        "file": "staging/hourly-vetting/remake-reptile.json",
+        "prompt": "Name a reptile.",
+        "pack": "science",
+        "before": 526,
+        "after": 526,
+        "status": "independent QA restored after scheduled tier changes",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewedBytesSha256": "eff695c1dbd2357b231dad4368d2bb44fcaded94866a96f4aa921a9a733d7bad",
+          "payloadFingerprint": "737a176e0b6a06e0553018c4bbf45c0e5fc9e55afa481c3ca5df873992cd5bbf",
+          "canonicalVerified": 526,
+          "aliasesVerified": 262,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 77,
+            "schooler": 154,
+            "rare": 174,
+            "deepcut": 113,
+            "krillion": 3
+          },
+          "verification": "Independent registry comparison verified 482 living species across each of the 94 families in the October 2026 Reptile Database and 44 documented groups and fossils. All 262 aliases checked against accepted scientific names, synonym exports and named sources. Ten common household anchors plus registry-supported deeper bands. Most extant species and further fossil lineages remain outside this representative open list.",
+          "sources": [
+            "https://www.reptile-database.org/data/index.html",
+            "https://www.nhm.ac.uk/discover/what-are-dinosaurs.html",
+            "https://www.nature.com/articles/d44151-024-00196-3"
+          ],
+          "reviewer": "krillionaire-12",
+          "originalReviewedBytesSha256": "371016f954fa08d10c5eea028fb60288ce74804dca2bbf577956d3660e565136",
+          "rankReverification": {
+            "oldVerifiedGitSha256": "371016f954fa08d10c5eea028fb60288ce74804dca2bbf577956d3660e565136",
+            "externallyRecalibratedGitSha256": "55fb291600cc5714333f2997847d1d87aa55a14312efaf04676d7c1c241ce3a1",
+            "nightlyPlanktonCap": 5,
+            "rankChangesFromReviewedSnapshot": [
+              [
+                "Tortoise",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Chameleon",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Gecko",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Iguana",
+                "plankton",
+                "tooclever"
+              ],
+              [
+                "Tyrannosaurus rex",
+                "plankton",
+                "tooclever"
+              ]
+            ],
+            "reviewer": "krillionaire-12",
+            "basis": "All 526 names, 262 aliases, sources and row order unchanged from the last approved payload. The broad labels Snake, Lizard, Turtle, Crocodile and Alligator form a defensible set of five household anchors; only the five named prior anchors move one tier. Deployed cap 5, all six counts valid."
+          }
+        }
+      }
+    ],
+    "publicationKind": "independent rank verification restored after scheduled tier changes",
+    "independentlyVerified": 0,
+    "restoredIndependentVerification": 2,
+    "restorationPending": 8,
+    "rawPopulatedChecking": 59,
+    "rawPopulatedDev": 71,
+    "dedupeRemovals": 0
+  },
+  {
     "timestamp": "2026-12-28T07:28:59Z",
     "processed": 1,
     "autoPushedDev": 0,

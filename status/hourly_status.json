@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T07:28:59Z",
+  "updatedAt": "2026-12-28T07:30:29Z",
   "devCount": 71,
   "prodDay": 10,
   "prodDateKey": "2026-12-28",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-28T07:30:29Z",
+      "batchSize": 2,
+      "autoPushedOver10k": [],
+      "stagedNew": 0,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T07:28:59Z",
       "batchSize": 1,
@@ -280,9 +287,9 @@
       "rawPopulatedDev": 5
     },
     "science": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 5,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
+      "independentlyVerifiedTotal": 5,
       "rawPopulatedChecking": 9,
       "rawPopulatedDev": 9
     },
@@ -308,9 +315,9 @@
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 15,
+    "independentlyVerifiedChecking": 17,
     "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 15,
+    "independentlyVerifiedTotal": 17,
     "target": 1000,
     "rawPopulatedChecking": 59,
     "rawPopulatedDev": 71,
@@ -449,12 +456,14 @@
       "step": "recalibrate_common_tiers",
       "affectedPreviouslyVerified": 10,
       "changedAnswerTiers": 165,
-      "pendingIndependentRankReview": 10,
-      "externalUnverifiedImports": 7
+      "pendingIndependentRankReview": 8,
+      "externalUnverifiedImports": 7,
+      "fullyVerifiedRankRestorations": 2,
+      "lastRestorationBase": "9498a0690681e099b404c5c5b0190327642a35a3"
     }
   },
   "activeBlockers": [
-    "Nightly maintenance changed tiers on 10 previously verified Checking questions. Independently review compatible exact rank revisions before restoring their verified status.",
+    "Nightly maintenance changed tiers on 8 previously verified Checking questions still awaiting independent rank revalidation.",
     "The next wave is in independent factual, alias, scope and familiarity review. Active findings include India’s current settlement identities, pastry eligibility and aliases, and exact film and taxonomy revisions.",
     "Prior baseline flags remain recorded, including the protected Critical Day 10 Prod answer eligibility finding. Remaining song eligibility and familiarity tiers are still under review."
   ]
