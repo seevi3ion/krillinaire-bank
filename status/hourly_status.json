@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T12:49:25Z",
+  "updatedAt": "2026-12-29T13:09:09Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -554,16 +554,16 @@
       "lastRestorationBase": "db4b716889f107ff6b505dea6bb331993ac498b2"
     },
     "latestProtectedFactualFollowup": {
-      "questionsCompared": 3,
+      "questionsCompared": 1,
       "canonical": {
-        "supported": 211,
+        "supported": 115,
         "rejected": 0,
-        "unresolved": 18548
+        "unresolved": 2903
       },
       "aliases": {
         "supported": 0,
         "rejected": 0,
-        "unresolved": 0
+        "unresolved": 1127
       },
       "fullyQaCleared": 0
     },
@@ -1089,6 +1089,12 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name a sea, gulf or bay",
           "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7"
+        },
+        {
+          "file": "source/questions/v11-vetted-184-city-in-china-or-russia-towns-count-too.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a city in China or Russia (towns count too)",
+          "reviewedBytesSha256": "72c8f7106955b9fedbbcf101c8b199e9ff7013aecb6558780766fd7906589c6c"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1268,6 +1274,7 @@
     "The protected red app icon, flat-and-round object, and trim-target questions still require row eligibility and rank evidence. The red app icon compiler suppresses two rows with exact duplicate scoring keys.",
     "The protected smaller-than-grape food, hand-swung object, and jurisdiction comparison questions still require exact row eligibility and rank evidence. The hand-swung object question has four Krillion entries above the maximum of three.",
     "The protected five-country settlement, three-game franchise and non-human Disney or Pixar questions still require row-level eligibility and rank evidence. The documented Checking overlaps remain excluded from this factual review.",
-    "The protected yogurt or cheese, three-country settlement and named sea questions still require exact row eligibility and rank evidence. The named sea compiler suppresses one row outside the scoped factual comparison."
+    "The protected yogurt or cheese, three-country settlement and named sea questions still require exact row eligibility and rank evidence. The named sea compiler suppresses one row outside the scoped factual comparison.",
+    "The protected China or Russia settlements question retains 301 Plankton against a cap of 50. The Russia-only audit found 1,115 empty alias scoring keys. Rank and factual holds remain."
   ]
 }

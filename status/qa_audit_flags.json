@@ -10345,14 +10345,17 @@
       "severity": "HIGH",
       "categories": [
         "RANKING",
-        "PROMPT"
+        "PROMPT",
+        "ANSWER_TEXT"
       ],
       "issues": [
         "plankton contains 301 of 3018; expected 10–50.",
-        "The mainland China scope overlaps the China portion of the published China or Russia question."
+        "The mainland China scope overlaps the China portion of the published China or Russia question.",
+        "UN city-proper records and a separate current UN name comparison support 115 stored Russia entries. Another 2,903 canonical rows and all 1,127 aliases remain unresolved. The compiler produces empty scoring keys for 1,115 stored aliases and retains all 3,018 canonicals. The China branch, overlaps with Checking and the prior locality audit, and contested or ambiguous labels were outside this review.",
+        "The stored 301 Plankton exceed the cap of 50 by 251. Sixty-four of those entries have factual support under this scope, which does not establish their familiarity tier. All four Krillion remain unresolved and the rank hold remains."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Choose the canonical question with the owner or document distinct eligible answer sets.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Choose the canonical question with the owner or document distinct eligible answer sets. Keep the Russia evidence bounded to unambiguous city-proper identity and verify aliases independently. Review the empty alias keys and ranking hold before promotion.",
       "findings": [
         {
           "category": "RANKING",
@@ -10370,10 +10373,53 @@
           "relatedFiles": [
             "staging/hourly-vetting/approved-town-or-city-in-china-1170.json"
           ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "UN city-proper records and a separate current UN name comparison support 115 stored Russia entries. Another 2,903 canonical rows and all 1,127 aliases remain unresolved. The compiler produces empty scoring keys for 1,115 stored aliases and retains all 3,018 canonicals. The China branch, overlaps with Checking and the prior locality audit, and contested or ambiguous labels were outside this review.",
+          "action": "Keep the Russia evidence bounded to unambiguous city-proper identity and verify aliases independently. Review the empty alias keys and ranking hold before promotion.",
+          "samples": [],
+          "sources": [
+            "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table08.xls",
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The stored 301 Plankton exceed the cap of 50 by 251. Sixty-four of those entries have factual support under this scope, which does not establish their familiarity tier. All four Krillion remain unresolved and the rank hold remains.",
+          "action": "Keep the Russia evidence bounded to unambiguous city-proper identity and verify aliases independently. Review the empty alias keys and ranking hold before promotion.",
+          "samples": [],
+          "sources": [
+            "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table08.xls",
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/approved-town-or-city-in-china-1170.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "72c8f7106955b9fedbbcf101c8b199e9ff7013aecb6558780766fd7906589c6c",
+        "decisionLedgerSha256": "1e96e41e21f650c7df0eb6c8754b1e2bdeea4559cc38db8b5188f04fe55bf763",
+        "decisionVectorSha256": "d52c213a77dc3f7404802bd0915e0950e550efb2e40445803778fa0f3b3c6350",
+        "aliasDecisionVectorSha256": "712bb047456536e792522f63c608eff4171df9ac73c27d12c7524d3a2ae90c0c",
+        "sourceIndexSha256": "ee9b5c1f1f141d9e86dd50ae34bda34e316901e3759921ad64bed5daae5c098a",
+        "canonical": {
+          "supported": 115,
+          "rejected": 0,
+          "unresolved": 2903
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 1127
+        }
+      },
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table08.xls",
+        "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
       ]
     },
     {
@@ -33931,6 +33977,107 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "f4bfa4052477f29d6b534bda19d81aa758a87085",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "f74c61a22a191bcd559c4b6ca57147e40c44a9611a7225a0e275ba1a2165234e",
+      "summary": {
+        "questionsCompared": 1,
+        "canonical": {
+          "supported": 115,
+          "rejected": 0,
+          "unresolved": 2903
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 1127
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/v11-vetted-184-city-in-china-or-russia-towns-count-too.json",
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "stage": "prod",
+          "reviewedGitBlob": "273e95b3e087ddbfe5d64ef02ae68d1345ba314b",
+          "reviewedBytesSha256": "72c8f7106955b9fedbbcf101c8b199e9ff7013aecb6558780766fd7906589c6c",
+          "decisionLedgerSha256": "1e96e41e21f650c7df0eb6c8754b1e2bdeea4559cc38db8b5188f04fe55bf763",
+          "decisionVectorSha256": "d52c213a77dc3f7404802bd0915e0950e550efb2e40445803778fa0f3b3c6350",
+          "aliasDecisionVectorSha256": "712bb047456536e792522f63c608eff4171df9ac73c27d12c7524d3a2ae90c0c",
+          "sourceIndexSha256": "ee9b5c1f1f141d9e86dd50ae34bda34e316901e3759921ad64bed5daae5c098a",
+          "canonical": {
+            "supported": 115,
+            "rejected": 0,
+            "unresolved": 2903
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 1127
+          },
+          "tierCounts": {
+            "deepcut": 482,
+            "krillion": 4,
+            "plankton": 301,
+            "rare": 783,
+            "schooler": 846,
+            "tooclever": 602
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 301,
+              "passes": false
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            },
+            "plankton": {
+              "supported": 64,
+              "rejected": 0,
+              "unresolved": 237
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "acceptedUnambiguousAliasKeys": 12,
+            "aliasRowsOnSuppressedOwners": 0,
+            "aliasShadowedByOtherCanonicalRows": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "compilerRetainedCanonicalRows": 3018,
+            "emptyAliasKeys": 1115,
+            "emptyCanonicalKeys": 0,
+            "exactCanonicalGroups": 0,
+            "exactMultiOwnerAliasKeys": 0,
+            "exactMultiOwnerAliasRows": 0,
+            "looseOnlyCanonicalGroups": 0,
+            "sameOwnerAliases": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "UN city-proper records and a separate current UN name comparison support 115 stored Russia entries. Another 2,903 canonical rows and all 1,127 aliases remain unresolved. The compiler produces empty scoring keys for 1,115 stored aliases and retains all 3,018 canonicals. The China branch, overlaps with Checking and the prior locality audit, and contested or ambiguous labels were outside this review.",
+          "sources": [
+            "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table08.xls",
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -35007,6 +35154,12 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a sea, gulf or bay",
         "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7"
+      },
+      {
+        "file": "source/questions/v11-vetted-184-city-in-china-or-russia-towns-count-too.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a city in China or Russia (towns count too)",
+        "reviewedBytesSha256": "72c8f7106955b9fedbbcf101c8b199e9ff7013aecb6558780766fd7906589c6c"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
