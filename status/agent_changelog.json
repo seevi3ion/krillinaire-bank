@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T10:58:23Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-04.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+        "reviewedBytesSha256": "fa099e0f0ffc52bd45915679408e6161fa941e19a426cef87fc6d2c2a9899a07"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-06.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name something people get removed by a doctor or dentist (no external objects)",
+        "reviewedBytesSha256": "e1f76ec35795035115abb6bb2b08b6bd78d75cc8cbea1d73d969f2d535a0879f"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-15-05.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an animal with spots or stripes",
+        "reviewedBytesSha256": "f94c0da271de900fed19cc66037cb984d1b56d3dc306f89c96d3729563c13145"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 293,
+        "rejected": 0,
+        "unresolved": 25573
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T10:48:22Z",
     "type": "protected factual QA metadata",
     "processed": 0,

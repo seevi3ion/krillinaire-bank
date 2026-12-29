@@ -4141,14 +4141,17 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "The prompt joins unrelated meanings of bar across open-ended product, object, place and language domains.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "21 normalized canonical collision group(s), covering 42 records. Distinct entities can share a label.",
-        "All 10484 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 10484 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Lexical and food reference records support 55 named kinds of bar. Another 10,429 entries remain unresolved. The compiler suppresses one duplicate row, and the broader text comparison finds 21 groups. Four prior candy scoring overlaps supply no membership evidence for this question.",
+        "The numeric tier bands pass. Seven of 31 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Rebar / Re:Bar",
@@ -4158,7 +4161,7 @@
         "Desk bar / Deskbar",
         "Fly bar / Flybar"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose one meaning with a verifiable membership rule. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose one meaning with a verifiable membership rule. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact noun sense or established kind of bar before reviewing ranks. A phrase containing the word alone is insufficient.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4201,7 +4204,52 @@
           "issue": "All 10484 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Lexical and food reference records support 55 named kinds of bar. Another 10,429 entries remain unresolved. The compiler suppresses one duplicate row, and the broader text comparison finds 21 groups. Four prior candy scoring overlaps supply no membership evidence for this question.",
+          "action": "Verify the exact noun sense or established kind of bar before reviewing ranks. A phrase containing the word alone is insufficient.",
+          "samples": [],
+          "sources": [
+            "https://en-word.net/",
+            "https://dictionary.cambridge.org/dictionary/english/bar",
+            "https://fdc.nal.usda.gov/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. Seven of 31 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact noun sense or established kind of bar before reviewing ranks. A phrase containing the word alone is insufficient.",
+          "samples": [],
+          "sources": [
+            "https://en-word.net/",
+            "https://dictionary.cambridge.org/dictionary/english/bar",
+            "https://fdc.nal.usda.gov/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "fa099e0f0ffc52bd45915679408e6161fa941e19a426cef87fc6d2c2a9899a07",
+        "decisionLedgerSha256": "87f9c93d6cce3a172a4954fabee7bc60da60898bf9b45227424e90641403feef",
+        "decisionVectorSha256": "7f7e7803da5c4c71e80cbd57386859e7f9a25657870d414be263d3ce0f8e6074",
+        "sourceIndexSha256": "9622f2acffc1c32cf4a0e273384a4905c2224e6476c21fa32bb56f0d0c13983c",
+        "canonical": {
+          "supported": 55,
+          "rejected": 0,
+          "unresolved": 10429
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://en-word.net/",
+        "https://dictionary.cambridge.org/dictionary/english/bar",
+        "https://fdc.nal.usda.gov/"
       ]
     },
     {
@@ -4499,17 +4547,20 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'science').",
         "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 3674 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3674 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "The CMS classification and MedlinePlus support 216 stored names as internal body parts or endogenous material. The remaining 3,458 entries are unresolved. The compiler suppresses two duplicate rows.",
+        "The numeric tier bands pass. Four of 11 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Self-harm scar"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact named target against public terminology and keep procedure and device terms outside that comparison. Retain the existing scope hold.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4533,7 +4584,49 @@
           "issue": "All 3674 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The CMS classification and MedlinePlus support 216 stored names as internal body parts or endogenous material. The remaining 3,458 entries are unresolved. The compiler suppresses two duplicate rows.",
+          "action": "Verify the exact named target against public terminology and keep procedure and device terms outside that comparison. Retain the existing scope hold.",
+          "samples": [],
+          "sources": [
+            "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+            "https://medlineplus.gov/surgery.html"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. Four of 11 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact named target against public terminology and keep procedure and device terms outside that comparison. Retain the existing scope hold.",
+          "samples": [],
+          "sources": [
+            "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+            "https://medlineplus.gov/surgery.html"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "e1f76ec35795035115abb6bb2b08b6bd78d75cc8cbea1d73d969f2d535a0879f",
+        "decisionLedgerSha256": "fac6112438028d932fcc20e682822356747a2784c347e44b3337117c752e3cd4",
+        "decisionVectorSha256": "adccc41abc38fd91d762e25ad8426f1f207f72248db1837b4c259550f4f2f21b",
+        "sourceIndexSha256": "b4977a2b6f9ca46552208f0666d6c85ebcdce1c38c70da5031d94efe773ee4c7",
+        "canonical": {
+          "supported": 216,
+          "rejected": 0,
+          "unresolved": 3458
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+        "https://medlineplus.gov/surgery.html"
       ]
     },
     {
@@ -6272,14 +6365,17 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'science').",
-        "All 11708 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 11708 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Zoo and fisheries descriptions support 22 named animals with ordinary spots or stripes. Another 11,686 entries remain unresolved. The compiler finds no canonical collisions.",
+        "The numeric tier bands pass. One of 35 Plankton meets the factual test, and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact animal and directly described markings, including any age, sex or morph restriction, then review ranks separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6294,7 +6390,52 @@
           "issue": "All 11708 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Zoo and fisheries descriptions support 22 named animals with ordinary spots or stripes. Another 11,686 entries remain unresolved. The compiler finds no canonical collisions.",
+          "action": "Verify the exact animal and directly described markings, including any age, sex or morph restriction, then review ranks separately.",
+          "samples": [],
+          "sources": [
+            "https://nationalzoo.si.edu/animals",
+            "https://animals.sandiegozoo.org/animals",
+            "https://www.fisheries.noaa.gov/species-directory"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. One of 35 Plankton meets the factual test, and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact animal and directly described markings, including any age, sex or morph restriction, then review ranks separately.",
+          "samples": [],
+          "sources": [
+            "https://nationalzoo.si.edu/animals",
+            "https://animals.sandiegozoo.org/animals",
+            "https://www.fisheries.noaa.gov/species-directory"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "f94c0da271de900fed19cc66037cb984d1b56d3dc306f89c96d3729563c13145",
+        "decisionLedgerSha256": "676b28c1ef072916b5b62203d7d92d583adb9f6fe8fe2bafa12edfc6f1aac459",
+        "decisionVectorSha256": "e3b8332b1a990ade6c65ad204ed7c422bc3c7453aaec983b61aaac631f5e5c7c",
+        "sourceIndexSha256": "f4055af7ec80bb447bca0531473ea39a425015472050a6e4af8c3a748618c5da",
+        "canonical": {
+          "supported": 22,
+          "rejected": 0,
+          "unresolved": 11686
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://nationalzoo.si.edu/animals",
+        "https://animals.sandiegozoo.org/animals",
+        "https://www.fisheries.noaa.gov/species-directory"
       ]
     },
     {
@@ -29928,6 +30069,354 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "22ab9d2ed85445c2c9ef0e5b35a1cd668f2ece5a",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "4a0dddbd41a888d5d2063a449c80ed787baeb355a68bab139d6ba233c76bd2c6",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 293,
+          "rejected": 0,
+          "unresolved": 25573
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-23-04.json",
+          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+          "stage": "dev",
+          "reviewedGitBlob": "e002cef627b686abf09f1358a23a1e4f2fca8a84",
+          "reviewedBytesSha256": "fa099e0f0ffc52bd45915679408e6161fa941e19a426cef87fc6d2c2a9899a07",
+          "decisionLedgerSha256": "87f9c93d6cce3a172a4954fabee7bc60da60898bf9b45227424e90641403feef",
+          "decisionVectorSha256": "7f7e7803da5c4c71e80cbd57386859e7f9a25657870d414be263d3ce0f8e6074",
+          "sourceIndexSha256": "9622f2acffc1c32cf4a0e273384a4905c2224e6476c21fa32bb56f0d0c13983c",
+          "canonical": {
+            "supported": 55,
+            "rejected": 0,
+            "unresolved": 10429
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 31,
+            "tooclever": 1462,
+            "schooler": 3134,
+            "rare": 3555,
+            "deepcut": 2298,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 31,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 7,
+              "rejected": 0,
+              "unresolved": 24
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "d037c700e20452ae691e3e930f26f1de24b3b29cea0eaa3c3c1d3822b487bdcf": [
+              1195,
+              8469
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "6112b742a77f125f4e953b48d94dd8f624fb0937690d0038caa353d2f80f56f5": [
+              17,
+              654
+            ],
+            "e878b5219508b0e1c9fe35b958585514a93d41bbcf2fc597fef356d7a65b254a": [
+              276,
+              7612
+            ],
+            "cf785bfcf498e11ac7f883d2ddb12ef27e908caab7b7e3571ee00474e251ffaa": [
+              319,
+              2238
+            ],
+            "727246d2f8cec508dadcfda3c871f30fc002967ed5e5f62952bf87defb2779c6": [
+              364,
+              735
+            ],
+            "850016e508347193e50a64d33a7c20267c954cb7b88df4ac7b089e4ef6dc03e1": [
+              829,
+              3590
+            ],
+            "c7c222e093e5959d118ba92b46f71bf0e5c2572dea19a9b4cce6a03a61ae3381": [
+              986,
+              4253
+            ],
+            "6fdbaea13c06bf4fc4d3530f7c809e1c2c9ffa9a65b1d3b809c6a7ad5a04fa1a": [
+              1002,
+              1651
+            ],
+            "ab78ee45a4f786525540b1ac815165d779fe0d8484e019785c94dd650ab04dff": [
+              1186,
+              4356
+            ],
+            "2ab93752aecd403f04d6ea3ec23fd25227f14a8915701b2ba08707fedabd2040": [
+              1466,
+              3284
+            ],
+            "93f95f7cc6cc11b68a538b5f277fddbe89e5860a3dffd48267807b972681b935": [
+              1544,
+              3273
+            ],
+            "7e3803e85465bae40e7587a29d9a06683030c96c0d3a3d4dbbdb3476a0392408": [
+              1821,
+              9057
+            ],
+            "6c751b68cfb52a041c8918134c293102f316363e5cf3754384446abc30530ff4": [
+              2066,
+              8254
+            ],
+            "76ec3782c7fff98f61b3fe91c2c772c71d3da66d99c77a8e1961ee3777773a61": [
+              2095,
+              7845
+            ],
+            "e303ce0bd0f4c1fdfe4cc1e837d7391241e2e047df10fa6101733dc120675dfe": [
+              2431,
+              3629
+            ],
+            "6569b915089e5d8a114b948f3a0dc33c64a42ff55b1bcafe24836e3113e8f304": [
+              3032,
+              5464
+            ],
+            "4b8ec048a6531c598c8adad9637ac59c2b0fd953c67dfbe86f704aed950aadbf": [
+              3134,
+              5910
+            ],
+            "da5eb0eb0790646e786009f899b5d3ddb77d856d3d85aa0994b95244273ea98b": [
+              3166,
+              5466
+            ],
+            "442a85bdfa0690abbb8d79a106de76a1428aa9261dcc0f302b83b9ecd5fed06e": [
+              4358,
+              5074
+            ],
+            "1da3b94ceb7aef0468cedd3f23529d229718eb13977e99c0da9b6f140a382d02": [
+              4963,
+              8215
+            ],
+            "00002ae194114e44c87cf67f49595954b4331adcc3effbd477c260452d41c3f4": [
+              6316,
+              9207
+            ],
+            "82eac0921b5cc734f563381449385df275b9d7aa170fe118f84c8c864af2f256": [
+              6985,
+              7005
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 1,
+            "canonicalCollisionRows": 2,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 1,
+            "canonicalRowsRetainedByCompiler": 10483,
+            "looseCanonicalGroups": 21,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Lexical and food reference records support 55 named kinds of bar. Another 10,429 entries remain unresolved. The compiler suppresses one duplicate row, and the broader text comparison finds 21 groups. Four prior candy scoring overlaps supply no membership evidence for this question.",
+          "sources": [
+            "https://en-word.net/",
+            "https://dictionary.cambridge.org/dictionary/english/bar",
+            "https://fdc.nal.usda.gov/"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-25-06.json",
+          "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+          "stage": "dev",
+          "reviewedGitBlob": "baa0286c26550f2f86fb4310c6fa434002e45944",
+          "reviewedBytesSha256": "e1f76ec35795035115abb6bb2b08b6bd78d75cc8cbea1d73d969f2d535a0879f",
+          "decisionLedgerSha256": "fac6112438028d932fcc20e682822356747a2784c347e44b3337117c752e3cd4",
+          "decisionVectorSha256": "adccc41abc38fd91d762e25ad8426f1f207f72248db1837b4c259550f4f2f21b",
+          "sourceIndexSha256": "b4977a2b6f9ca46552208f0666d6c85ebcdce1c38c70da5031d94efe773ee4c7",
+          "canonical": {
+            "supported": 216,
+            "rejected": 0,
+            "unresolved": 3458
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 11,
+            "tooclever": 512,
+            "schooler": 1097,
+            "rare": 1246,
+            "deepcut": 804,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 11,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 4,
+              "rejected": 0,
+              "unresolved": 7
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "69dca7c91b2b34825785118a08f945770ad7fb50a910b5d349ec7300659f1261": [
+              879,
+              986
+            ],
+            "1bb319c122f7f3622a2bb8b1cb37f905f26eddbf8b804057a978b7f9b683566d": [
+              1318,
+              1678
+            ]
+          },
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 2,
+            "canonicalCollisionRows": 4,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 2,
+            "canonicalRowsRetainedByCompiler": 3672,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "The CMS classification and MedlinePlus support 216 stored names as internal body parts or endogenous material. The remaining 3,458 entries are unresolved. The compiler suppresses two duplicate rows.",
+          "sources": [
+            "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
+            "https://medlineplus.gov/surgery.html"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-15-05.json",
+          "prompt": "Name an animal with spots or stripes",
+          "stage": "prod",
+          "reviewedGitBlob": "7f3c5cc5badb710035e56c471208090fd94c4e21",
+          "reviewedBytesSha256": "f94c0da271de900fed19cc66037cb984d1b56d3dc306f89c96d3729563c13145",
+          "decisionLedgerSha256": "676b28c1ef072916b5b62203d7d92d583adb9f6fe8fe2bafa12edfc6f1aac459",
+          "decisionVectorSha256": "e3b8332b1a990ade6c65ad204ed7c422bc3c7453aaec983b61aaac631f5e5c7c",
+          "sourceIndexSha256": "f4055af7ec80bb447bca0531473ea39a425015472050a6e4af8c3a748618c5da",
+          "canonical": {
+            "supported": 22,
+            "rejected": 0,
+            "unresolved": 11686
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 35,
+            "tooclever": 1633,
+            "schooler": 3500,
+            "rare": 3969,
+            "deepcut": 2567,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 35,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 34
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 11708,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Zoo and fisheries descriptions support 22 named animals with ordinary spots or stripes. Another 11,686 entries remain unresolved. The compiler finds no canonical collisions.",
+          "sources": [
+            "https://nationalzoo.si.edu/animals",
+            "https://animals.sandiegozoo.org/animals",
+            "https://www.fisheries.noaa.gov/species-directory"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -30842,6 +31331,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name an object with a hinge",
         "reviewedBytesSha256": "f9ba24283bd7d62b9a5b0972bee30050edeac5df63f7c125e11bb7f00a0470db"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-04.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+        "reviewedBytesSha256": "fa099e0f0ffc52bd45915679408e6161fa941e19a426cef87fc6d2c2a9899a07"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-06.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name something people get removed by a doctor or dentist (no external objects)",
+        "reviewedBytesSha256": "e1f76ec35795035115abb6bb2b08b6bd78d75cc8cbea1d73d969f2d535a0879f"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-15-05.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an animal with spots or stripes",
+        "reviewedBytesSha256": "f94c0da271de900fed19cc66037cb984d1b56d3dc306f89c96d3729563c13145"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
