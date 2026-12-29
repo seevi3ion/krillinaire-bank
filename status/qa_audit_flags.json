@@ -7377,16 +7377,19 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "No rule defines which adaptations, relationships, or pair-label formats count as fictional couples.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 14049 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 14049 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public cultural and publisher records support 34 named fictional couples as romantic pairings in the same work or adaptation. A further 14,015 entries remain unresolved. The pinned compiler finds no exact canonical key collisions.",
+        "The numeric tier bands pass. Five of 42 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Define relationship and adaptation criteria, with structured aliases for both orders. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Define relationship and adaptation criteria, with structured aliases for both orders. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm both fictional names and their relationship in the same work or adaptation before resolving remaining pairs and saved ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7415,7 +7418,52 @@
           "issue": "All 14049 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public cultural and publisher records support 34 named fictional couples as romantic pairings in the same work or adaptation. A further 14,015 entries remain unresolved. The pinned compiler finds no exact canonical key collisions.",
+          "action": "Confirm both fictional names and their relationship in the same work or adaptation before resolving remaining pairs and saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://www.folger.edu/blogs/folger-spotlight/dramaturgs-notes-as-you-like-it/",
+            "https://janeaustens.house/jane-austen/novels/pride-and-prejudice/",
+            "https://www.penguinrandomhouse.com/books/292674/wuthering-heights-by-emily-bronte/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Five of 42 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Confirm both fictional names and their relationship in the same work or adaptation before resolving remaining pairs and saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://www.folger.edu/blogs/folger-spotlight/dramaturgs-notes-as-you-like-it/",
+            "https://janeaustens.house/jane-austen/novels/pride-and-prejudice/",
+            "https://www.penguinrandomhouse.com/books/292674/wuthering-heights-by-emily-bronte/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "4f7a90a35a517c33510edb84f83f95b950190fd8e576d3ba662485cedea61282",
+        "decisionLedgerSha256": "918a5b1c85e50efb28e507bcc71a8accd769ca70d3fcb10852160654be77a130",
+        "decisionVectorSha256": "44e498ddf551b728e5069b8c808cfe3816bb62cda67c4bc663ba6403149b0b44",
+        "sourceIndexSha256": "698ee3ab4f3401f9e75af0147ee42a4cda0ded5348b900939af831e2951889e3",
+        "canonical": {
+          "supported": 34,
+          "rejected": 0,
+          "unresolved": 14015
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.folger.edu/blogs/folger-spotlight/dramaturgs-notes-as-you-like-it/",
+        "https://janeaustens.house/jane-austen/novels/pride-and-prejudice/",
+        "https://www.penguinrandomhouse.com/books/292674/wuthering-heights-by-emily-bronte/"
       ]
     },
     {
@@ -7495,19 +7543,22 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "All 7333 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 7333 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public science and material references support 26 exact entries with physical layers. A further 7,307 entries remain unresolved. Two groups covering four rows match under the broader punctuation comparison. The pinned compiler finds no exact scoring-key collisions or suppressions.",
+        "The numeric tier bands pass. Six of 22 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Rainbow jello / Rainbow Jell-O",
         "Re.al / REAL"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify that the source documents layers for the exact named entry. Check the broader spelling groups for possible naming ambiguity when reviewing remaining membership and saved ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7539,7 +7590,52 @@
           "issue": "All 7333 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public science and material references support 26 exact entries with physical layers. A further 7,307 entries remain unresolved. Two groups covering four rows match under the broader punctuation comparison. The pinned compiler finds no exact scoring-key collisions or suppressions.",
+          "action": "Verify that the source documents layers for the exact named entry. Check the broader spelling groups for possible naming ambiguity when reviewing remaining membership and saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://science.nasa.gov/earth/facts/",
+            "https://pubs.usgs.gov/gip/fossils/rocks-layers.html",
+            "https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Six of 22 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify that the source documents layers for the exact named entry. Check the broader spelling groups for possible naming ambiguity when reviewing remaining membership and saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://science.nasa.gov/earth/facts/",
+            "https://pubs.usgs.gov/gip/fossils/rocks-layers.html",
+            "https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "29011a9992daa7d70580fb1de4c4645160c3ab115b20d68e2408429a676f3e55",
+        "decisionLedgerSha256": "2aca8c335d7398af1e0c378ea289939bb8201d77e7b51694a46c41f77573b514",
+        "decisionVectorSha256": "7b49453f0b5bb2fb9fb136750ebac37659a1a9218930f7be2ef71ea7778ced9b",
+        "sourceIndexSha256": "bca0c555dc1a6665b4fc020012d4cb2cc692273af5245286a658eeb12fc9bb69",
+        "canonical": {
+          "supported": 26,
+          "rejected": 0,
+          "unresolved": 7307
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://science.nasa.gov/earth/facts/",
+        "https://pubs.usgs.gov/gip/fossils/rocks-layers.html",
+        "https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/"
       ]
     },
     {
@@ -10299,10 +10395,12 @@
         "All 1316 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 4 of 1316; expected 2–3.",
         "The food/drinks exclusion and restaurant-service boundary are clear for ordinary items but open to one-off scenarios.",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
+        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
+        "Published table-service evidence supports 12 named non-food and non-drink items. Another 1,304 entries remain unresolved. The hospitality catalog establishes Sandwich plate as serviceware. Hot pot can mean either the vessel or the food, so its unqualified entry remains unresolved. The compiler finds no exact canonical key collisions.",
+        "Five of 13 Plankton have factual support. The four saved Krillion entries exceed the two-to-three numeric band, and all four remain factually unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Define normal dining service and reject unusual cases without evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Define normal dining service and reject unusual cases without evidence. Confirm owner-intended category before a future promotion or publication. Verify the exact non-food item and documented role in ordinary table service. Resolve ambiguous senses before reviewing the saved rankings.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -10331,7 +10429,52 @@
           "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Published table-service evidence supports 12 named non-food and non-drink items. Another 1,304 entries remain unresolved. The hospitality catalog establishes Sandwich plate as serviceware. Hot pot can mean either the vessel or the food, so its unqualified entry remains unresolved. The compiler finds no exact canonical key collisions.",
+          "action": "Verify the exact non-food item and documented role in ordinary table service. Resolve ambiguous senses before reviewing the saved rankings.",
+          "samples": [],
+          "sources": [
+            "https://training.gov.au/Training/Details/SITHFAB034",
+            "https://pro.villeroy-boch.com/fileadmin/user_upload/Tischkultur/ebooks/epaper-Artesano/page25.html",
+            "https://nchm.gov.in/sites/default/files/2025-12/International%20Cuisine%20I_0.pdf#page=36"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Five of 13 Plankton have factual support. The four saved Krillion entries exceed the two-to-three numeric band, and all four remain factually unresolved. Rank provenance remains held.",
+          "action": "Verify the exact non-food item and documented role in ordinary table service. Resolve ambiguous senses before reviewing the saved rankings.",
+          "samples": [],
+          "sources": [
+            "https://training.gov.au/Training/Details/SITHFAB034",
+            "https://pro.villeroy-boch.com/fileadmin/user_upload/Tischkultur/ebooks/epaper-Artesano/page25.html",
+            "https://nchm.gov.in/sites/default/files/2025-12/International%20Cuisine%20I_0.pdf#page=36"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "8b4f46be18f194b9c3d015eef822745fb7e6f5dae168bc6dee780ea8d61cb0d7",
+        "decisionLedgerSha256": "520e5379beee4db33b37c8cf841e2f7f0a439e9a915f4cc5783c421376693725",
+        "decisionVectorSha256": "6256f9619d2f21caf4f1ed5379808d97e519c55df33e4d38b5775e519263982b",
+        "sourceIndexSha256": "5f2f02b5c2361e51d61e42d3bfb6a245213212af46bb1e762e3405f688488c6d",
+        "canonical": {
+          "supported": 12,
+          "rejected": 0,
+          "unresolved": 1304
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://training.gov.au/Training/Details/SITHFAB034",
+        "https://pro.villeroy-boch.com/fileadmin/user_upload/Tischkultur/ebooks/epaper-Artesano/page25.html",
+        "https://nchm.gov.in/sites/default/files/2025-12/International%20Cuisine%20I_0.pdf#page=36"
       ]
     },
     {
@@ -31683,6 +31826,265 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "c952104f8b6ef53d468ba64a72e67c2cb7cb31ac",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "e3f6b264fc503eeb88472b58b5f0c83da1acf2a687c5501d8dd0eac1b441efbf",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 72,
+          "rejected": 0,
+          "unresolved": 22626
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/v11-vetted-196-name-something-a-waiter-brings-to-your-table-oth.json",
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "stage": "prod",
+          "reviewedGitBlob": "f9a24cb1efe62da97ec4192bb41c29659a97d18d",
+          "reviewedBytesSha256": "8b4f46be18f194b9c3d015eef822745fb7e6f5dae168bc6dee780ea8d61cb0d7",
+          "decisionLedgerSha256": "520e5379beee4db33b37c8cf841e2f7f0a439e9a915f4cc5783c421376693725",
+          "decisionVectorSha256": "6256f9619d2f21caf4f1ed5379808d97e519c55df33e4d38b5775e519263982b",
+          "sourceIndexSha256": "5f2f02b5c2361e51d61e42d3bfb6a245213212af46bb1e762e3405f688488c6d",
+          "canonical": {
+            "supported": 12,
+            "rejected": 0,
+            "unresolved": 1304
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 13,
+            "tooclever": 181,
+            "schooler": 389,
+            "rare": 444,
+            "deepcut": 285,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 5,
+              "maximum": 18,
+              "stored": 13,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 2,
+              "maximum": 3,
+              "stored": 4,
+              "passes": false
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 8
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 1316,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Published table-service evidence supports 12 named non-food and non-drink items. Another 1,304 entries remain unresolved. The hospitality catalog establishes Sandwich plate as serviceware. Hot pot can mean either the vessel or the food, so its unqualified entry remains unresolved. The compiler finds no exact canonical key collisions.",
+          "sources": [
+            "https://training.gov.au/Training/Details/SITHFAB034",
+            "https://pro.villeroy-boch.com/fileadmin/user_upload/Tischkultur/ebooks/epaper-Artesano/page25.html",
+            "https://nchm.gov.in/sites/default/files/2025-12/International%20Cuisine%20I_0.pdf#page=36"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-22-06.json",
+          "prompt": "Name something that has layers",
+          "stage": "prod",
+          "reviewedGitBlob": "b8888eba6222b41170d32c1ca2eb524a4aad3631",
+          "reviewedBytesSha256": "29011a9992daa7d70580fb1de4c4645160c3ab115b20d68e2408429a676f3e55",
+          "decisionLedgerSha256": "2aca8c335d7398af1e0c378ea289939bb8201d77e7b51694a46c41f77573b514",
+          "decisionVectorSha256": "7b49453f0b5bb2fb9fb136750ebac37659a1a9218930f7be2ef71ea7778ced9b",
+          "sourceIndexSha256": "bca0c555dc1a6665b4fc020012d4cb2cc692273af5245286a658eeb12fc9bb69",
+          "canonical": {
+            "supported": 26,
+            "rejected": 0,
+            "unresolved": 7307
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 22,
+            "tooclever": 1022,
+            "schooler": 2192,
+            "rare": 2486,
+            "deepcut": 1607,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 22,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 6,
+              "rejected": 0,
+              "unresolved": 16
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "22c3738b54d5f94d7e51119f814c704a8b3364ea67f4d8c26bac886ea72fe285": [
+              592,
+              4678
+            ],
+            "aa33996d60e89311b4d1a920dae03c6d7fa3ae1956c52662e273aad4683e577f": [
+              2528,
+              4682
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 7333,
+            "looseCanonicalGroups": 2,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public science and material references support 26 exact entries with physical layers. A further 7,307 entries remain unresolved. Two groups covering four rows match under the broader punctuation comparison. The pinned compiler finds no exact scoring-key collisions or suppressions.",
+          "sources": [
+            "https://science.nasa.gov/earth/facts/",
+            "https://pubs.usgs.gov/gip/fossils/rocks-layers.html",
+            "https://www.apawood.org/engineered-wood-products/plywood-osb/plywood/"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-22-02.json",
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "stage": "prod",
+          "reviewedGitBlob": "1aa6f8db01513381c8cb107cb3f057e1355ced61",
+          "reviewedBytesSha256": "4f7a90a35a517c33510edb84f83f95b950190fd8e576d3ba662485cedea61282",
+          "decisionLedgerSha256": "918a5b1c85e50efb28e507bcc71a8accd769ca70d3fcb10852160654be77a130",
+          "decisionVectorSha256": "44e498ddf551b728e5069b8c808cfe3816bb62cda67c4bc663ba6403149b0b44",
+          "sourceIndexSha256": "698ee3ab4f3401f9e75af0147ee42a4cda0ded5348b900939af831e2951889e3",
+          "canonical": {
+            "supported": 34,
+            "rejected": 0,
+            "unresolved": 14015
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 42,
+            "tooclever": 1960,
+            "schooler": 4200,
+            "rare": 4763,
+            "deepcut": 3080,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 42,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 37
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 14049,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public cultural and publisher records support 34 named fictional couples as romantic pairings in the same work or adaptation. A further 14,015 entries remain unresolved. The pinned compiler finds no exact canonical key collisions.",
+          "sources": [
+            "https://www.folger.edu/blogs/folger-spotlight/dramaturgs-notes-as-you-like-it/",
+            "https://janeaustens.house/jane-austen/novels/pride-and-prejudice/",
+            "https://www.penguinrandomhouse.com/books/292674/wuthering-heights-by-emily-bronte/"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -32669,6 +33071,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a chewy candy",
         "reviewedBytesSha256": "5a666216aba8523f159792464f6b6a581311fb3ec49769baea35056426e23416"
+      },
+      {
+        "file": "source/questions/v11-vetted-196-name-something-a-waiter-brings-to-your-table-oth.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something a waiter brings to your table other than food or drinks",
+        "reviewedBytesSha256": "8b4f46be18f194b9c3d015eef822745fb7e6f5dae168bc6dee780ea8d61cb0d7"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-22-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something that has layers",
+        "reviewedBytesSha256": "29011a9992daa7d70580fb1de4c4645160c3ab115b20d68e2408429a676f3e55"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-22-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a fictional couple (like Romeo and Juliet)",
+        "reviewedBytesSha256": "4f7a90a35a517c33510edb84f83f95b950190fd8e576d3ba662485cedea61282"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

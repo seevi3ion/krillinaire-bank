@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T11:55:06Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/v11-vetted-196-name-something-a-waiter-brings-to-your-table-oth.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something a waiter brings to your table other than food or drinks",
+        "reviewedBytesSha256": "8b4f46be18f194b9c3d015eef822745fb7e6f5dae168bc6dee780ea8d61cb0d7"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-22-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something that has layers",
+        "reviewedBytesSha256": "29011a9992daa7d70580fb1de4c4645160c3ab115b20d68e2408429a676f3e55"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-22-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a fictional couple (like Romeo and Juliet)",
+        "reviewedBytesSha256": "4f7a90a35a517c33510edb84f83f95b950190fd8e576d3ba662485cedea61282"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 72,
+        "rejected": 0,
+        "unresolved": 22626
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T11:39:10Z",
     "type": "protected factual QA metadata",
     "processed": 0,
