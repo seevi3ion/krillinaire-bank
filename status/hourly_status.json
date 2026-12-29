@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T11:59:38Z",
+  "updatedAt": "2026-12-29T12:06:33Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 72,
+        "supported": 36,
         "rejected": 0,
-        "unresolved": 22626
+        "unresolved": 33345
       },
       "aliases": {
         "supported": 0,
@@ -580,8 +580,8 @@
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
-        "dev": 51,
-        "prod": 69
+        "dev": 50,
+        "prod": 70
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -1017,6 +1017,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name a fictional couple (like Romeo and Juliet)",
           "reviewedBytesSha256": "4f7a90a35a517c33510edb84f83f95b950190fd8e576d3ba662485cedea61282"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-25-02.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name an app with red in its icon",
+          "reviewedBytesSha256": "389aadbd70f03ff524441c30c527445c504c6e2957fa0b742ff542ac6a86ac3b"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-27-01.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something that is flat and round",
+          "reviewedBytesSha256": "e59ffc8bedd4080c2898fd3437abbfe65fa85b3b2c57a78360be4c0128920dd7"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-23-02.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something you trim",
+          "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1192,6 +1210,7 @@
     "The protected film cohort requires permitted dated vote evidence, and the manufactured-object and brush-material cohorts still need exact membership and rank evidence. The objects cohort has four Krillion against a maximum of three.",
     "The protected repeated-letter animal, round-object and Christmas food cohorts still need exact membership and rank evidence. The animal review found two failures of the literal adjacent-letter rule.",
     "The protected electric/non-electric product, fictional venue, and chewy candy questions still need exact membership and rank evidence. The fictional venue compiler suppresses one duplicate scoring key.",
-    "The protected waiter-item, layered-thing, and fictional-couple questions still require exact membership and rank evidence. The waiter question also has four Krillion entries above the maximum of three."
+    "The protected waiter-item, layered-thing, and fictional-couple questions still require exact membership and rank evidence. The waiter question also has four Krillion entries above the maximum of three.",
+    "The protected red app icon, flat-and-round object, and trim-target questions still require row eligibility and rank evidence. The red app icon compiler suppresses two rows with exact duplicate scoring keys."
   ]
 }

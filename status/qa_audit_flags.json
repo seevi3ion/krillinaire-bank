@@ -5189,22 +5189,25 @@
       ]
     },
     {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-27-01.json",
+      "stage": "prod",
+      "file": "source/questions/krillion-io-2026-12-27-01.json",
       "prompt": "Name something that is flat and round",
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "“Flat and round” admits nearly unlimited shapes, product variations and descriptions.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 8535 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 8535 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public definitions and product-format references support 15 exact objects that are ordinarily both flat and round. Another 8,520 entries remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The pinned compiler finds no exact canonical key collisions.",
+        "The numeric tier bands pass. Seven of 26 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Define whether objects must be typically disk-shaped and constrain the answer unit. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Define whether objects must be typically disk-shaped and constrain the answer unit. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify that both shape properties apply to the specified object before resolving remaining membership or rank.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5233,7 +5236,49 @@
           "issue": "All 8535 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public definitions and product-format references support 15 exact objects that are ordinarily both flat and round. Another 8,520 entries remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The pinned compiler finds no exact canonical key collisions.",
+          "action": "Verify that both shape properties apply to the specified object before resolving remaining membership or rank.",
+          "samples": [],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/disc?topic=spherical-circular-and-annular-objects",
+            "https://www.loc.gov/static/programs/national-recording-preservation-plan/publications-and-reports/documents/pub137.pdf#page=7"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Seven of 26 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify that both shape properties apply to the specified object before resolving remaining membership or rank.",
+          "samples": [],
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/disc?topic=spherical-circular-and-annular-objects",
+            "https://www.loc.gov/static/programs/national-recording-preservation-plan/publications-and-reports/documents/pub137.pdf#page=7"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "e59ffc8bedd4080c2898fd3437abbfe65fa85b3b2c57a78360be4c0128920dd7",
+        "decisionLedgerSha256": "fb0f839a15741d68ffff9e27923a9fa9aa5cd694382a0eda3d281eb010fb7bd5",
+        "decisionVectorSha256": "66f4053e52190f6e03981647932fe059b11bd457414c7ce67437c904d14169c8",
+        "sourceIndexSha256": "134700579572e13b543e6617a48286344533c32755108343174e60e9acb9e3e1",
+        "canonical": {
+          "supported": 15,
+          "rejected": 0,
+          "unresolved": 8520
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/disc?topic=spherical-circular-and-annular-objects",
+        "https://www.loc.gov/static/programs/national-recording-preservation-plan/publications-and-reports/documents/pub137.pdf#page=7"
       ]
     },
     {
@@ -7645,19 +7690,22 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "All 7140 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 7140 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Conventional names and documented ordinary uses support 17 exact things people trim. Another 7,123 entries remain unresolved. Two broader comparison groups cover four rows. The pinned compiler finds no exact scoring-key collisions.",
+        "The numeric tier bands pass. Seven of 21 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Pig tails / Pigtails",
         "Pipe stem / Pipestem"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact named target and its ordinary trim sense. Carry alternative meanings as unresolved where evidence is incomplete.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7689,7 +7737,52 @@
           "issue": "All 7140 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Conventional names and documented ordinary uses support 17 exact things people trim. Another 7,123 entries remain unresolved. Two broader comparison groups cover four rows. The pinned compiler finds no exact scoring-key collisions.",
+          "action": "Verify the exact named target and its ordinary trim sense. Carry alternative meanings as unresolved where evidence is incomplete.",
+          "samples": [],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/trim?topic=clean-and-tidy",
+            "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pruning-trees-and-shrubs",
+            "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/trim-a-clip.html"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Seven of 21 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact named target and its ordinary trim sense. Carry alternative meanings as unresolved where evidence is incomplete.",
+          "samples": [],
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/trim?topic=clean-and-tidy",
+            "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pruning-trees-and-shrubs",
+            "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/trim-a-clip.html"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf",
+        "decisionLedgerSha256": "d128bd6894dd5b18b788a21c68f145ca427f5b70943f397b3dae50994c1ab827",
+        "decisionVectorSha256": "8ab13cc90a6006f548eafbf82fb385b58743d887293c5ca9ea515beb0553b2a1",
+        "sourceIndexSha256": "534f08e7de99c8d942ac045b9eff0073acb91a8091091e660870c7c2b0baaa18",
+        "canonical": {
+          "supported": 17,
+          "rejected": 0,
+          "unresolved": 7123
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://dictionary.cambridge.org/us/dictionary/english/trim?topic=clean-and-tidy",
+        "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pruning-trees-and-shrubs",
+        "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/trim-a-clip.html"
       ]
     },
     {
@@ -8171,14 +8264,17 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "App icon colors can change by platform, release and theme.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
         "13 normalized canonical collision group(s), covering 26 records. Distinct entities can share a label.",
-        "All 17706 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 17706 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Pinned U.S. Android marketplace identities and dated text describing default icon colors support four rows across three exact app IDs. Another 17,702 rows remain unresolved. The compiler suppresses two rows across two exact scoring-key groups. The looser comparison finds the 13 historical groups across 26 rows.",
+        "The numeric tier bands pass. One of 50 Plankton has factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "AutoTrader / Auto Trader",
@@ -8188,7 +8284,7 @@
         "PRIME Wire / PrimeWire",
         "GT World / GTWorld"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a platform and asset date, and define minimum visible color coverage. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a platform and asset date, and define minimum visible color coverage. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Require exact app identity, region, platform, dated default icon, and documented visible red. Preserve uncertainty when theme, version, or appearance is ambiguous. Review collisions before ranked use.",
       "findings": [
         {
           "category": "PROMPT",
@@ -8231,7 +8327,52 @@
           "issue": "All 17706 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Pinned U.S. Android marketplace identities and dated text describing default icon colors support four rows across three exact app IDs. Another 17,702 rows remain unresolved. The compiler suppresses two rows across two exact scoring-key groups. The looser comparison finds the 13 historical groups across 26 rows.",
+          "action": "Require exact app identity, region, platform, dated default icon, and documented visible red. Preserve uncertainty when theme, version, or appearance is ambiguous. Review collisions before ranked use.",
+          "samples": [],
+          "sources": [
+            "https://design.google/library/youtube-new-red-color",
+            "https://www.todoist.com/help/todoist/features/change-your-todoist-app-icon-OKOgdhG9",
+            "https://vivaldi.com/blog/vivaldi-on-mobile-8-1/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. One of 50 Plankton has factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Require exact app identity, region, platform, dated default icon, and documented visible red. Preserve uncertainty when theme, version, or appearance is ambiguous. Review collisions before ranked use.",
+          "samples": [],
+          "sources": [
+            "https://design.google/library/youtube-new-red-color",
+            "https://www.todoist.com/help/todoist/features/change-your-todoist-app-icon-OKOgdhG9",
+            "https://vivaldi.com/blog/vivaldi-on-mobile-8-1/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "389aadbd70f03ff524441c30c527445c504c6e2957fa0b742ff542ac6a86ac3b",
+        "decisionLedgerSha256": "ca88caa395b6e42c5bb8e6f4df2276566d487412fdf2b6245d0e0f419221217d",
+        "decisionVectorSha256": "7fc9af37f706451f7c1e69d436c997a181d0fee6a7e076690e90135436751fcc",
+        "sourceIndexSha256": "de7c13c675166813115242606654d9e99a8afbfd5eeaf3760d871dc30a21f8ae",
+        "canonical": {
+          "supported": 4,
+          "rejected": 0,
+          "unresolved": 17702
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://design.google/library/youtube-new-red-color",
+        "https://www.todoist.com/help/todoist/features/change-your-todoist-app-icon-OKOgdhG9",
+        "https://vivaldi.com/blog/vivaldi-on-mobile-8-1/"
       ]
     },
     {
@@ -32085,6 +32226,327 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "3db954263ab3c360f3c3e31ded9b8f8e9e6f697b",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "087cc91570c1aa000992aa5cca2f8fc7dbf550c422d03e1943f22dda48be00e2",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 36,
+          "rejected": 0,
+          "unresolved": 33345
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-25-02.json",
+          "prompt": "Name an app with red in its icon",
+          "stage": "prod",
+          "reviewedGitBlob": "a156daff33333b918d5dd6ba7efa9a78e8e27071",
+          "reviewedBytesSha256": "389aadbd70f03ff524441c30c527445c504c6e2957fa0b742ff542ac6a86ac3b",
+          "decisionLedgerSha256": "ca88caa395b6e42c5bb8e6f4df2276566d487412fdf2b6245d0e0f419221217d",
+          "decisionVectorSha256": "7fc9af37f706451f7c1e69d436c997a181d0fee6a7e076690e90135436751fcc",
+          "sourceIndexSha256": "de7c13c675166813115242606654d9e99a8afbfd5eeaf3760d871dc30a21f8ae",
+          "canonical": {
+            "supported": 4,
+            "rejected": 0,
+            "unresolved": 17702
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 50,
+            "tooclever": 2471,
+            "schooler": 5295,
+            "rare": 6003,
+            "deepcut": 3883,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 50,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 49
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "c530fec4d701952c3f628a9acc74aed99b08ffdd08f76a67f41a979434b64655": [
+              982,
+              4218
+            ],
+            "a46e5d2bbe2d3b05b2d28b6054d98c18046bce28893d04e050724168116d5587": [
+              1177,
+              17158
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "2843463fa8e5c6c86849be20569c67a24ddd825586eb369a29bc3ea963758a37": [
+              569,
+              1044
+            ],
+            "ee25d46da84293686ee7e609e16861a3eb85a36649ab4890cd94f31d941e2991": [
+              2095,
+              4971
+            ],
+            "a10f61879625138b74d39d1575a4bf2744fe3c322c4951cbcf7d65945ea73356": [
+              2262,
+              14590
+            ],
+            "b4789c2c83427dbf27fa312fdd3aacc8581f0c42f3de310f4f0c0b3435d5ab68": [
+              2913,
+              10615
+            ],
+            "50432c220d6a37e1845f6949a35b94cd6bf78adc173eea04452e30a0425cfb43": [
+              3201,
+              16546
+            ],
+            "28780a3cd242408c72876ba3fdbba4044875334b10eef93c9201b55d4f98dd63": [
+              6706,
+              9244
+            ],
+            "ab58f01ee0e3b8a0175f2abfdfaad90b197f69c3fb9c263481e45679fc7f9fca": [
+              7265,
+              15679
+            ],
+            "35866f61594fd3e0741c2ec9fce087ed76c0713e29cc078daad7eddfa5877c7b": [
+              8079,
+              13748
+            ],
+            "52b7403048940cf146524a237c1fae3aef2f21b4954793dee56f8e5d6f6b2fb4": [
+              8570,
+              10703
+            ],
+            "e938859c9f91c794fea5f06c07ac4ddc939adea742c78501a6ade326274c888f": [
+              8573,
+              15780
+            ],
+            "d794f459e29aad884431bc6896525c874095ad6f222e6b328187c796f1bf6066": [
+              10442,
+              15116
+            ],
+            "22b395e35a83f77ed8033e654c568c86c911d02c0c31b5212d715ef8a7e4d706": [
+              16434,
+              16437
+            ],
+            "597e9b1f44d523628329d77ca1584eb860c1ef3b2461027d8280e39e49965eed": [
+              17104,
+              17115
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 2,
+            "canonicalCollisionRows": 4,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 2,
+            "canonicalRowsRetainedByCompiler": 17704,
+            "looseCanonicalGroups": 13,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Pinned U.S. Android marketplace identities and dated text describing default icon colors support four rows across three exact app IDs. Another 17,702 rows remain unresolved. The compiler suppresses two rows across two exact scoring-key groups. The looser comparison finds the 13 historical groups across 26 rows.",
+          "sources": [
+            "https://design.google/library/youtube-new-red-color",
+            "https://www.todoist.com/help/todoist/features/change-your-todoist-app-icon-OKOgdhG9",
+            "https://vivaldi.com/blog/vivaldi-on-mobile-8-1/"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-27-01.json",
+          "prompt": "Name something that is flat and round",
+          "stage": "prod",
+          "reviewedGitBlob": "65ffd683b4dfbcee53b509de913f472d0a60887e",
+          "reviewedBytesSha256": "e59ffc8bedd4080c2898fd3437abbfe65fa85b3b2c57a78360be4c0128920dd7",
+          "decisionLedgerSha256": "fb0f839a15741d68ffff9e27923a9fa9aa5cd694382a0eda3d281eb010fb7bd5",
+          "decisionVectorSha256": "66f4053e52190f6e03981647932fe059b11bd457414c7ce67437c904d14169c8",
+          "sourceIndexSha256": "134700579572e13b543e6617a48286344533c32755108343174e60e9acb9e3e1",
+          "canonical": {
+            "supported": 15,
+            "rejected": 0,
+            "unresolved": 8520
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 26,
+            "tooclever": 1190,
+            "schooler": 2551,
+            "rare": 2893,
+            "deepcut": 1871,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 26,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 7,
+              "rejected": 0,
+              "unresolved": 19
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 8535,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public definitions and product-format references support 15 exact objects that are ordinarily both flat and round. Another 8,520 entries remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The pinned compiler finds no exact canonical key collisions.",
+          "sources": [
+            "https://dictionary.cambridge.org/dictionary/english/disc?topic=spherical-circular-and-annular-objects",
+            "https://www.loc.gov/static/programs/national-recording-preservation-plan/publications-and-reports/documents/pub137.pdf#page=7"
+          ],
+          "auditedFile": "source/dev/questions/krillion-io-2026-12-27-01.json"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-23-02.json",
+          "prompt": "Name something you trim",
+          "stage": "prod",
+          "reviewedGitBlob": "d0e47cd0399f6fb62f61b75aabf89f9cb5c4d104",
+          "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf",
+          "decisionLedgerSha256": "d128bd6894dd5b18b788a21c68f145ca427f5b70943f397b3dae50994c1ab827",
+          "decisionVectorSha256": "8ab13cc90a6006f548eafbf82fb385b58743d887293c5ca9ea515beb0553b2a1",
+          "sourceIndexSha256": "534f08e7de99c8d942ac045b9eff0073acb91a8091091e660870c7c2b0baaa18",
+          "canonical": {
+            "supported": 17,
+            "rejected": 0,
+            "unresolved": 7123
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 21,
+            "tooclever": 996,
+            "schooler": 2134,
+            "rare": 2420,
+            "deepcut": 1565,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 21,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 7,
+              "rejected": 0,
+              "unresolved": 14
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "4ba730f849078398bcc71528acaf4b16267cced0bc9077ed1593cc57075eb6df": [
+              1508,
+              3038
+            ],
+            "2a5021abad571515b4d5df6363a37994cfd432885775683cfec5e18fc76ef608": [
+              6575,
+              6576
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 7140,
+            "looseCanonicalGroups": 2,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Conventional names and documented ordinary uses support 17 exact things people trim. Another 7,123 entries remain unresolved. Two broader comparison groups cover four rows. The pinned compiler finds no exact scoring-key collisions.",
+          "sources": [
+            "https://dictionary.cambridge.org/us/dictionary/english/trim?topic=clean-and-tidy",
+            "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pruning-trees-and-shrubs",
+            "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/trim-a-clip.html"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -32652,8 +33114,8 @@
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
-      "dev": 51,
-      "prod": 69
+      "dev": 50,
+      "prod": 70
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -33089,6 +33551,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a fictional couple (like Romeo and Juliet)",
         "reviewedBytesSha256": "4f7a90a35a517c33510edb84f83f95b950190fd8e576d3ba662485cedea61282"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-25-02.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name an app with red in its icon",
+        "reviewedBytesSha256": "389aadbd70f03ff524441c30c527445c504c6e2957fa0b742ff542ac6a86ac3b"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-27-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something that is flat and round",
+        "reviewedBytesSha256": "e59ffc8bedd4080c2898fd3437abbfe65fa85b3b2c57a78360be4c0128920dd7"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-23-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something you trim",
+        "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

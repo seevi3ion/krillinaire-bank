@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T12:06:33Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/krillion-io-2026-12-25-02.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name an app with red in its icon",
+        "reviewedBytesSha256": "389aadbd70f03ff524441c30c527445c504c6e2957fa0b742ff542ac6a86ac3b"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-27-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something that is flat and round",
+        "reviewedBytesSha256": "e59ffc8bedd4080c2898fd3437abbfe65fa85b3b2c57a78360be4c0128920dd7"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-23-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something you trim",
+        "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 36,
+        "rejected": 0,
+        "unresolved": 33345
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T11:59:38Z",
     "processed": 15,
     "autoPushedDev": 0,
