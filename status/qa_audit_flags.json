@@ -4645,14 +4645,17 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'science').",
-        "All 6519 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 6519 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Municipal wildlife profiles and repeated public observations within verified city limits support 295 animal labels. The documented evidence establishes recurring presence. Another 6,224 labels remain unresolved. The compiler finds no canonical scoring-key collisions.",
+        "The numeric tier bands pass. Six Plankton meet the factual test, and 14 Plankton and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify documented free-living occurrence in the city for the exact animal identity, then review rank independently.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4667,7 +4670,49 @@
           "issue": "All 6519 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Municipal wildlife profiles and repeated public observations within verified city limits support 295 animal labels. The documented evidence establishes recurring presence. Another 6,224 labels remain unresolved. The compiler finds no canonical scoring-key collisions.",
+          "action": "Verify documented free-living occurrence in the city for the exact animal identity, then review rank independently.",
+          "samples": [],
+          "sources": [
+            "https://www.nycgovparks.org/programs/wildlife-management",
+            "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Six Plankton meet the factual test, and 14 Plankton and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify documented free-living occurrence in the city for the exact animal identity, then review rank independently.",
+          "samples": [],
+          "sources": [
+            "https://www.nycgovparks.org/programs/wildlife-management",
+            "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "bef0a25d570ac7a3b611c24678de48c098c003df3f3eb13b32d4f654276e7a2a",
+        "decisionLedgerSha256": "2fc59983acbd9b0f441f70d8369eccb7d91cb2f8965ef1bff0556a3f40de3dcb",
+        "decisionVectorSha256": "713798c396868309c305820428e19c4e4890fb6e757d522d7946131a0704bad5",
+        "sourceIndexSha256": "47ede0eb98587f90f8ec8aada7c0e5187dde750bfb3b1efd75576fe76d9e8359",
+        "canonical": {
+          "supported": 295,
+          "rejected": 0,
+          "unresolved": 6224
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.nycgovparks.org/programs/wildlife-management",
+        "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
       ]
     },
     {
@@ -6536,19 +6581,22 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
         "2 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 8197 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 8197 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public seafood catalogs and prepared-dish descriptions support 43 named seafood dishes. The review leaves 8,154 entries unresolved, including ingredient-only and geographically ambiguous labels. The compiler finds no canonical scoring-key collisions.",
+        "The numeric tier bands pass. Five Plankton meet the factual test, and 20 Plankton and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Sopa de rape",
         "Arroz con rape"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact named preparation against a published source that identifies the seafood ingredient, then assess ranks separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6580,7 +6628,49 @@
           "issue": "All 8197 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Public seafood catalogs and prepared-dish descriptions support 43 named seafood dishes. The review leaves 8,154 entries unresolved, including ingredient-only and geographically ambiguous labels. The compiler finds no canonical scoring-key collisions.",
+          "action": "Verify the exact named preparation against a published source that identifies the seafood ingredient, then assess ranks separately.",
+          "samples": [],
+          "sources": [
+            "https://www.fisheries.noaa.gov/topic/seafood",
+            "https://ncseagrant.ncsu.edu/mariners-menu/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. Five Plankton meet the factual test, and 20 Plankton and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact named preparation against a published source that identifies the seafood ingredient, then assess ranks separately.",
+          "samples": [],
+          "sources": [
+            "https://www.fisheries.noaa.gov/topic/seafood",
+            "https://ncseagrant.ncsu.edu/mariners-menu/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "372dd8c1b0ac2e2d23ce2264a96b08f721833abc9aef5e660d3bf9c73c25be3a",
+        "decisionLedgerSha256": "7e866941d662f157faad2b2ceebc73ca663a1e35aafc80f4dbdcedb267abd1ce",
+        "decisionVectorSha256": "dfe90a2f9f6090715b61fa06f11532d20943365f21388f38ea234c9f2378282f",
+        "sourceIndexSha256": "b591c716e6e2bde4fcf26a748be4f7a712c2441e8c191f0776c665832f5df33d",
+        "canonical": {
+          "supported": 43,
+          "rejected": 0,
+          "unresolved": 8154
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.fisheries.noaa.gov/topic/seafood",
+        "https://ncseagrant.ncsu.edu/mariners-menu/"
       ]
     },
     {
@@ -9732,18 +9822,21 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 3869 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3869 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public museum and maker records confirm four ordinary objects with documented functional hinges. This bounded review leaves 3,865 unresolved where records did not establish a functional hinge on the exact object. One loose-text group does not collide under compiler keys.",
+        "The numeric tier bands pass. All 12 Plankton and four Krillion remain factually unresolved, and rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Mouse Trap / Mousetrap"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact object identity and the documented hinge separately, then assess the saved ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -9774,7 +9867,49 @@
           "issue": "All 3869 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public museum and maker records confirm four ordinary objects with documented functional hinges. This bounded review leaves 3,865 unresolved where records did not establish a functional hinge on the exact object. One loose-text group does not collide under compiler keys.",
+          "action": "Verify the exact object identity and the documented hinge separately, then assess the saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://collections.vam.ac.uk/",
+            "https://www.metmuseum.org/art/collection"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. All 12 Plankton and four Krillion remain factually unresolved, and rank provenance remains held.",
+          "action": "Verify the exact object identity and the documented hinge separately, then assess the saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://collections.vam.ac.uk/",
+            "https://www.metmuseum.org/art/collection"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "f9ba24283bd7d62b9a5b0972bee30050edeac5df63f7c125e11bb7f00a0470db",
+        "decisionLedgerSha256": "28733351474a095b38ff373747e4238ee8e077dc04c2977b4e6aa69413f0377c",
+        "decisionVectorSha256": "b1d06a0fcc51f32bd8726fbcc4ec388b6d27e09282c4b09503edf9c60c7a3c76",
+        "sourceIndexSha256": "df1a52376bc92055b37866c75146ce0c7e85edee9c3c9499c4c2b64b1d373107",
+        "canonical": {
+          "supported": 4,
+          "rejected": 0,
+          "unresolved": 3865
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://collections.vam.ac.uk/",
+        "https://www.metmuseum.org/art/collection"
       ]
     },
     {
@@ -29541,6 +29676,258 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "3e3a44b76c90eec0e1c3864fa8ab0ef1be7b2f16",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "ae94fbb7b2603aa3c2956bedfce1a04df0f73fb45c24de7ae564a4069c8ed704",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 342,
+          "rejected": 0,
+          "unresolved": 18243
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-04.json",
+          "prompt": "Name a wild animal that lives in cities",
+          "stage": "dev",
+          "reviewedGitBlob": "2552dde4c066c88ddb1129639b4f7a0c6cf769e4",
+          "reviewedBytesSha256": "bef0a25d570ac7a3b611c24678de48c098c003df3f3eb13b32d4f654276e7a2a",
+          "decisionLedgerSha256": "2fc59983acbd9b0f441f70d8369eccb7d91cb2f8965ef1bff0556a3f40de3dcb",
+          "decisionVectorSha256": "713798c396868309c305820428e19c4e4890fb6e757d522d7946131a0704bad5",
+          "sourceIndexSha256": "47ede0eb98587f90f8ec8aada7c0e5187dde750bfb3b1efd75576fe76d9e8359",
+          "canonical": {
+            "supported": 295,
+            "rejected": 0,
+            "unresolved": 6224
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 20,
+            "tooclever": 909,
+            "schooler": 1948,
+            "rare": 2210,
+            "deepcut": 1428,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 20,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 6,
+              "rejected": 0,
+              "unresolved": 14
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 6519,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Municipal wildlife profiles and repeated public observations within verified city limits support 295 animal labels. The documented evidence establishes recurring presence. Another 6,224 labels remain unresolved. The compiler finds no canonical scoring-key collisions.",
+          "sources": [
+            "https://www.nycgovparks.org/programs/wildlife-management",
+            "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-20-01.json",
+          "prompt": "Name a seafood dish",
+          "stage": "prod",
+          "reviewedGitBlob": "b3852b377a65f8b8a4d22f02ec05b05e9760378b",
+          "reviewedBytesSha256": "372dd8c1b0ac2e2d23ce2264a96b08f721833abc9aef5e660d3bf9c73c25be3a",
+          "decisionLedgerSha256": "7e866941d662f157faad2b2ceebc73ca663a1e35aafc80f4dbdcedb267abd1ce",
+          "decisionVectorSha256": "dfe90a2f9f6090715b61fa06f11532d20943365f21388f38ea234c9f2378282f",
+          "sourceIndexSha256": "b591c716e6e2bde4fcf26a748be4f7a712c2441e8c191f0776c665832f5df33d",
+          "canonical": {
+            "supported": 43,
+            "rejected": 0,
+            "unresolved": 8154
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 25,
+            "tooclever": 1143,
+            "schooler": 2450,
+            "rare": 2779,
+            "deepcut": 1796,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 25,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 20
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 8197,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public seafood catalogs and prepared-dish descriptions support 43 named seafood dishes. The review leaves 8,154 entries unresolved, including ingredient-only and geographically ambiguous labels. The compiler finds no canonical scoring-key collisions.",
+          "sources": [
+            "https://www.fisheries.noaa.gov/topic/seafood",
+            "https://ncseagrant.ncsu.edu/mariners-menu/"
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-198-object-with-a-hinge.json",
+          "prompt": "Name an object with a hinge",
+          "stage": "prod",
+          "reviewedGitBlob": "beb2add6d97b15b4a3dfc031d3825a9609e50fa3",
+          "reviewedBytesSha256": "f9ba24283bd7d62b9a5b0972bee30050edeac5df63f7c125e11bb7f00a0470db",
+          "decisionLedgerSha256": "28733351474a095b38ff373747e4238ee8e077dc04c2977b4e6aa69413f0377c",
+          "decisionVectorSha256": "b1d06a0fcc51f32bd8726fbcc4ec388b6d27e09282c4b09503edf9c60c7a3c76",
+          "sourceIndexSha256": "df1a52376bc92055b37866c75146ce0c7e85edee9c3c9499c4c2b64b1d373107",
+          "canonical": {
+            "supported": 4,
+            "rejected": 0,
+            "unresolved": 3865
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 12,
+            "tooclever": 539,
+            "schooler": 1155,
+            "rare": 1312,
+            "deepcut": 847,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 12,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 12
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "faa0f3a6670032a88f2f64e1f2be036a14e1d16c0ed0eff88728537dcee2e370": [
+              45,
+              87
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 3869,
+            "looseCanonicalGroups": 1,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public museum and maker records confirm four ordinary objects with documented functional hinges. This bounded review leaves 3,865 unresolved where records did not establish a functional hinge on the exact object. One loose-text group does not collide under compiler keys.",
+          "sources": [
+            "https://collections.vam.ac.uk/",
+            "https://www.metmuseum.org/art/collection"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -30437,6 +30824,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a makeup or haircare brand",
         "reviewedBytesSha256": "b358ea8533505ed62a8410140237345f717f2009e412762dd27459cd1d91c62b"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-04.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a wild animal that lives in cities",
+        "reviewedBytesSha256": "bef0a25d570ac7a3b611c24678de48c098c003df3f3eb13b32d4f654276e7a2a"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-20-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a seafood dish",
+        "reviewedBytesSha256": "372dd8c1b0ac2e2d23ce2264a96b08f721833abc9aef5e660d3bf9c73c25be3a"
+      },
+      {
+        "file": "source/questions/v11-vetted-198-object-with-a-hinge.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an object with a hinge",
+        "reviewedBytesSha256": "f9ba24283bd7d62b9a5b0972bee30050edeac5df63f7c125e11bb7f00a0470db"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

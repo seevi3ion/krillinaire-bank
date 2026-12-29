@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T10:48:22Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-04.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a wild animal that lives in cities",
+        "reviewedBytesSha256": "bef0a25d570ac7a3b611c24678de48c098c003df3f3eb13b32d4f654276e7a2a"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-20-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a seafood dish",
+        "reviewedBytesSha256": "372dd8c1b0ac2e2d23ce2264a96b08f721833abc9aef5e660d3bf9c73c25be3a"
+      },
+      {
+        "file": "source/questions/v11-vetted-198-object-with-a-hinge.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an object with a hinge",
+        "reviewedBytesSha256": "f9ba24283bd7d62b9a5b0972bee30050edeac5df63f7c125e11bb7f00a0470db"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 342,
+        "rejected": 0,
+        "unresolved": 18243
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T10:37:21Z",
     "type": "protected factual QA metadata",
     "processed": 0,
