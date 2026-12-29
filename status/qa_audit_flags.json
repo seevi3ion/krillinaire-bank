@@ -5130,20 +5130,23 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'gaming').",
         "Franchises with at least three games are a subset of the unrestricted franchise prompt.",
         "3 normalized canonical collision group(s), covering 6 records. Distinct entities can share a label.",
-        "All 6187 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 6187 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Publisher catalogues support 12 named franchises with three distinct releases. Another 6,175 entries remain unresolved, including 44 possible matches to the separate Hall of Fame cohort. Three looser label groups cause no exact scoring-key suppression.",
+        "All 19 Plankton and four Krillion remain factually unresolved. The numeric bands pass. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Dream World / Dreamworld",
         "El Dorado Gate / Eldorado Gate",
         "One Night / Onenight"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm three distinct original titles from the same named franchise. Preserve the separate Hall of Fame classification and leave ambiguous title or series matches unresolved.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5179,10 +5182,52 @@
           "issue": "All 6187 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Publisher catalogues support 12 named franchises with three distinct releases. Another 6,175 entries remain unresolved, including 44 possible matches to the separate Hall of Fame cohort. Three looser label groups cause no exact scoring-key suppression.",
+          "action": "Confirm three distinct original titles from the same named franchise. Preserve the separate Hall of Fame classification and leave ambiguous title or series matches unresolved.",
+          "samples": [],
+          "sources": [
+            "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
+            "https://persona.atlus.com/series/portal/us/sp/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "All 19 Plankton and four Krillion remain factually unresolved. The numeric bands pass. Rank provenance remains held.",
+          "action": "Confirm three distinct original titles from the same named franchise. Preserve the separate Hall of Fame classification and leave ambiguous title or series matches unresolved.",
+          "samples": [],
+          "sources": [
+            "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
+            "https://persona.atlus.com/series/portal/us/sp/"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/remake-video-game-franchise.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "2732a9673302b4979dc100844cd9b7c16ca2acb98d5da5c0ba55476d7f867796",
+        "decisionLedgerSha256": "b5bf5c8acd8aa965bc67c7fdd779f396d05496b9dbfe9c2ae034de8aa2ee3632",
+        "decisionVectorSha256": "8b0f0546c00bd8ff8c37b332516ae24e065cd26c3eaa67a9fe09ab4dd168026a",
+        "sourceIndexSha256": "4ff4f04f059885a449694f7f6159ed937be770cf8b03d16c4f2ee20ef6161efd",
+        "canonical": {
+          "supported": 12,
+          "rejected": 0,
+          "unresolved": 6175
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
+        "https://persona.atlus.com/series/portal/us/sp/"
       ]
     },
     {
@@ -5465,15 +5510,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'cinema').",
         "The Pixar character draft overlaps the Pixar portion of the Disney/Pixar non-human character question.",
-        "All 3250 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3250 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Walt Disney Animation and official public character references support 51 named non-human feature characters. Another 3,199 entries remain unresolved, including 346 possible overlaps with the separate Pixar question. The compiler finds no exact scoring-key collisions.",
+        "Three of 10 Plankton have factual support and all four Krillion remain unresolved. The numeric bands pass. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm the character’s official name, non-human identity and qualifying released Walt Disney Animation film. Preserve the Pixar cohort and leave shared names unresolved.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5498,10 +5546,52 @@
           "issue": "All 3250 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Walt Disney Animation and official public character references support 51 named non-human feature characters. Another 3,199 entries remain unresolved, including 346 possible overlaps with the separate Pixar question. The compiler finds no exact scoring-key collisions.",
+          "action": "Confirm the character’s official name, non-human identity and qualifying released Walt Disney Animation film. Preserve the Pixar cohort and leave shared names unresolved.",
+          "samples": [],
+          "sources": [
+            "https://disneyanimation.com/films/",
+            "https://movies.disney.com/big-hero-6/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Three of 10 Plankton have factual support and all four Krillion remain unresolved. The numeric bands pass. Rank provenance remains held.",
+          "action": "Confirm the character’s official name, non-human identity and qualifying released Walt Disney Animation film. Preserve the Pixar cohort and leave shared names unresolved.",
+          "samples": [],
+          "sources": [
+            "https://disneyanimation.com/films/",
+            "https://movies.disney.com/big-hero-6/"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/auto-staged-name-a-pixar-character.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "2a2218b5a1d7b7931ec0fe391d1c428de084480fcaaa3ff95e760d7941db4612",
+        "decisionLedgerSha256": "19f71ae66d00f09b9b81cdde353f818de7b3cd2c041bfc3d06019be605c6371c",
+        "decisionVectorSha256": "01e438e3bbc34031747f84f9ef419747afe0f2602fd4fbab14657e089ec20401",
+        "sourceIndexSha256": "d96f6d8b042a0df19871f571b446dfc37aa4d41e8d0f7bd51e5abf6308ad227c",
+        "canonical": {
+          "supported": 51,
+          "rejected": 0,
+          "unresolved": 3199
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://disneyanimation.com/films/",
+        "https://movies.disney.com/big-hero-6/"
       ]
     },
     {
@@ -6540,13 +6630,16 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'geography').",
         "France, Germany and Spain drafts are subsets of the published five-country question.",
         "44 normalized canonical collision group(s), covering 88 records. Distinct entities can share a label.",
-        "All 43063 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 43063 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Official locality and municipality records support 692 Austrian and 69 Swiss entries. Another 42,302 entries remain unresolved, including 192 ambiguous names and 114 overlapping Checking labels. The 44 looser comparison groups are not scoring-key collisions or proof that places share an identity.",
+        "Five of 50 Plankton have factual support and all four Krillion remain unresolved. The numeric bands pass. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Laguardia / La Guardia",
@@ -6556,7 +6649,7 @@
         "Leval / Le Val",
         "La Tour / Latour"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the named settlement, country, official locality type and municipality identity before deciding eligibility. Preserve the existing overlap with the French, German and Spanish Checking questions.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6597,12 +6690,57 @@
           "issue": "All 43063 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Official locality and municipality records support 692 Austrian and 69 Swiss entries. Another 42,302 entries remain unresolved, including 192 ambiguous names and 114 overlapping Checking labels. The 44 looser comparison groups are not scoring-key collisions or proof that places share an identity.",
+          "action": "Verify the named settlement, country, official locality type and municipality identity before deciding eligibility. Preserve the existing overlap with the French, German and Spanish Checking questions.",
+          "samples": [],
+          "sources": [
+            "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue242122972000-04/package",
+            "https://www.statistik.at/fileadmin/pages/453/RegGemVz2026.ods",
+            "https://www.statistik.at/fileadmin/pages/405/Bev_Ortschaften_2026.ods"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Five of 50 Plankton have factual support and all four Krillion remain unresolved. The numeric bands pass. Rank provenance remains held.",
+          "action": "Verify the named settlement, country, official locality type and municipality identity before deciding eligibility. Preserve the existing overlap with the French, German and Spanish Checking questions.",
+          "samples": [],
+          "sources": [
+            "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue242122972000-04/package",
+            "https://www.statistik.at/fileadmin/pages/453/RegGemVz2026.ods",
+            "https://www.statistik.at/fileadmin/pages/405/Bev_Ortschaften_2026.ods"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
         "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-germany.json",
         "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-spain.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "846bf9eb9439cd1804af9fb9d4d2ae02e078b1a4b57d32a898ecc7024d59bdba",
+        "decisionLedgerSha256": "9685faacd905057d21821adcdc28266543cf3ad066faaa2b9a7514c5d67422e0",
+        "decisionVectorSha256": "be9832c15dcf29f6eacf7d96b5da51b6d51b5d9c44161c1200cee6be6de50888",
+        "sourceIndexSha256": "c6a05e9a74d19c27e6c57bb2721a304a12d5bb67ff72b581a9dc8e614f8027ab",
+        "canonical": {
+          "supported": 761,
+          "rejected": 0,
+          "unresolved": 42302
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue242122972000-04/package",
+        "https://www.statistik.at/fileadmin/pages/453/RegGemVz2026.ods",
+        "https://www.statistik.at/fileadmin/pages/405/Bev_Ortschaften_2026.ods"
       ]
     },
     {
@@ -32934,6 +33072,444 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "a2c3ff7b444bd3487795cd0e5160729759096a00",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "e2f382a2a1a7b212d8b328108b649d4b94052e48a53da3e48137772c9c01dc57",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 824,
+          "rejected": 0,
+          "unresolved": 51676
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-14-04.json",
+          "prompt": "Name a city or town in France, Spain, Germany, Switzerland, or Austria",
+          "stage": "prod",
+          "reviewedGitBlob": "4dfa1450aae3c392b047542ec943dbf00012e8a5",
+          "reviewedBytesSha256": "846bf9eb9439cd1804af9fb9d4d2ae02e078b1a4b57d32a898ecc7024d59bdba",
+          "decisionLedgerSha256": "9685faacd905057d21821adcdc28266543cf3ad066faaa2b9a7514c5d67422e0",
+          "decisionVectorSha256": "be9832c15dcf29f6eacf7d96b5da51b6d51b5d9c44161c1200cee6be6de50888",
+          "sourceIndexSha256": "c6a05e9a74d19c27e6c57bb2721a304a12d5bb67ff72b581a9dc8e614f8027ab",
+          "canonical": {
+            "supported": 761,
+            "rejected": 0,
+            "unresolved": 42302
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 50,
+            "tooclever": 6021,
+            "schooler": 12902,
+            "rare": 14625,
+            "deepcut": 9461,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 50,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 45
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "1bfe269c61f023e01fac0c9f4621d95578ed28b680f06542405ef1e23ba882d4": [
+              1555,
+              3358
+            ],
+            "a17e3cbfcd88e79554ffcda958bc10c9b98269c7bf467fe758b05090b5bad75d": [
+              1849,
+              2937
+            ],
+            "7b6f5dbc9447d88af5623990591def6e6346c00fc5f4bb0eccd7c035a4bf569b": [
+              2404,
+              30710
+            ],
+            "5772c779e2f09b566e387e0aa7ddb3c1c19e6b3fa6452fa91575f588d5b00940": [
+              2412,
+              15207
+            ],
+            "bdcb30dfb334ee9ba137920719bd2eb12fb0c4c58ece451be661d9b0c3d48d7c": [
+              2467,
+              3674
+            ],
+            "5e522f5e87d82c4956dd5605cc1876ed91a51d6431f1268891b038c4b50927f5": [
+              2637,
+              16978
+            ],
+            "94b22471e6f5c2ac7dce8e6d28bcfb24a371e8b860f6996a3b1240f4608a7299": [
+              3326,
+              7310
+            ],
+            "f2dec3525e02987deee4e7a359cae4ee9a85446daf1174ef5e13f4f705c0ac84": [
+              4468,
+              15203
+            ],
+            "a64a3cd442c550082fd25fe5ae036422192cae55e49519438fe267b857c853f2": [
+              5240,
+              11572
+            ],
+            "7292e5b6256f6c3df6de01d51b52228ce3556ce3c7238ae941158b39a21f3b61": [
+              5462,
+              26219
+            ],
+            "2d77c0451633219ff60e12cc8ba6fbd8b198bfa8bf2b582322ef92d12eff22e8": [
+              6370,
+              38051
+            ],
+            "36aaae0a598a0c96f58b5d55fd5d34a1f8b5f6ea96d87c8a032b428d38ad4975": [
+              6373,
+              9905
+            ],
+            "0d26488d2ad2d7a5926d5cf5bcfc110656d9c67fdae6add78fb5a4d1af7b64fe": [
+              6915,
+              37712
+            ],
+            "89d8a64a78947df38fb6168159276f0333a3f1d8d47fa07092887d8ae0a7c115": [
+              7157,
+              13548
+            ],
+            "ddf506763cd2d0802840a4b3602585ab58a7e6a30f10e0ca368771d6f5721ac6": [
+              7710,
+              21299
+            ],
+            "8e664f28e2f986b4d1c8b2882319c70c44ca78448d7a4254a3a3e85c1c64731a": [
+              7839,
+              17096
+            ],
+            "50a8f2d9ecce2784c04fc00dc3a08f6190b23b2c917b4846a902f3cc757f963b": [
+              8241,
+              19430
+            ],
+            "30b6f5d31dd0b572fc43af17446b33c310d16f527a801ffd6d1672efbe260505": [
+              8348,
+              14284
+            ],
+            "a44d68f3d4012b5ff5338d0874d93795a59463610fb1aa56981cb7acc130a8f8": [
+              8535,
+              16964
+            ],
+            "edc0e6d2e2f3ce7cbd1ff992fb70cbe708fa7a170835f1cd1bebd73febb81469": [
+              8539,
+              21112
+            ],
+            "7cbdeb5c2f975288e14e7989a8a6f8e87afb0b3e19053d86d4d608b1cbb899cb": [
+              8696,
+              37831
+            ],
+            "b3a28e4d6b1ead3e45b5e97afac88e285d372a0edc219c38c9d5aafebbf435f0": [
+              10147,
+              30643
+            ],
+            "9023a419bf4a50d9a1b110bef1e89c7e45c1d8a914d6650b31b200ed75da9031": [
+              11237,
+              16043
+            ],
+            "3af6f023e4a1327c68fb9ea5720c6b18991436766019c7b82ed98913dde738be": [
+              11241,
+              26275
+            ],
+            "e9a3256a26ed1fdda506705ac97a8df6c088085ee9d772f75619a629b4af8c55": [
+              12780,
+              30560
+            ],
+            "c20c8329e4384b276949463796c96d33180547409d310a338926d9b31e684cb3": [
+              13224,
+              23267
+            ],
+            "cd211bd14552c7c50ed9966c946f070382d758d295e30b1217956fd913f2244a": [
+              13238,
+              23230
+            ],
+            "bbb4d899cfeb77e44d706db52f97b7e471cda13bfb54a3bdff42850e65d04336": [
+              13784,
+              26251
+            ],
+            "f5ab8a6123fda1ac04ae3db50f080385576aa5ba99a386445636494407141e51": [
+              14388,
+              17934
+            ],
+            "be23da2fadb67b04fc8b14b2407eb245b3e72567d6806a26efe38a94bee412cb": [
+              14453,
+              21069
+            ],
+            "b83627bc6fa22db028a3b48585f5809ed74154672d70c623d76c7acd10ac3137": [
+              15231,
+              23340
+            ],
+            "2008fc40aed2643acf5a0f61d1d9fd27a86f874ee96688fcfa32a00e5ca9db95": [
+              15305,
+              38774
+            ],
+            "eb71802f11a1b3ec1632d38097032eff59a102e4107583bc85e07a2195f32fee": [
+              16948,
+              26217
+            ],
+            "b805769717b5a4b66e09622daec702622b657884f8df0032c6f6baf76ff55c09": [
+              18060,
+              26228
+            ],
+            "43a61c67c666cb229e0c734586d4054ff6354115adb85c73fa943cbd420094ad": [
+              18070,
+              30565
+            ],
+            "6d92492b19fcfa80e625922e3314e28c6048a32ebf01d7d058ab1339f9bb5219": [
+              24321,
+              33156
+            ],
+            "dec4f3fb9b69a955cae3144991cfaff6ff8c404206fee37dbff57b0a1efd69a6": [
+              30556,
+              37682
+            ],
+            "e6303f613a2677422fb35c199bf6043a8644dcd1c5a0ae67ca93f99ddb30a056": [
+              30571,
+              37700
+            ],
+            "bf9121c3a65777c2208571ef94bffbd21fae24bbc223b5ed5d1de7dd566c5a45": [
+              30700,
+              37498
+            ],
+            "c17d4e1e7a423b389630218abb71e47a5d7674bc8d723cf2084f5daeaeb44c7b": [
+              30921,
+              38016
+            ],
+            "6ff9902de6a9601773d7c1f2d9eb654f8ffce0789f9a75ca6a077adfcc6333a8": [
+              37449,
+              37683
+            ],
+            "79751fa67cd9f0497faffbf1b80c1d10f847307519d277e04ff210507d9572c1": [
+              37459,
+              37694
+            ],
+            "9b93824c457bbbf505c52c778568e653fbe5a9b1c3318dd5aed14b7ae6b174d9": [
+              37463,
+              37702
+            ],
+            "3b4fa6356f5ce3698cbdd71666e3ff2c48f842c2acb395cf7487c04b5af92c65": [
+              37512,
+              37719
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 43063,
+            "looseCanonicalGroups": 44,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Official locality and municipality records support 692 Austrian and 69 Swiss entries. Another 42,302 entries remain unresolved, including 192 ambiguous names and 114 overlapping Checking labels. The 44 looser comparison groups are not scoring-key collisions or proof that places share an identity.",
+          "sources": [
+            "https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue242122972000-04/package",
+            "https://www.statistik.at/fileadmin/pages/453/RegGemVz2026.ods",
+            "https://www.statistik.at/fileadmin/pages/405/Bev_Ortschaften_2026.ods"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-06.json",
+          "prompt": "Name a video game franchise with at least three games",
+          "stage": "dev",
+          "reviewedGitBlob": "2af0cbc381298d2edb8debd81faadeb1e50e2527",
+          "reviewedBytesSha256": "2732a9673302b4979dc100844cd9b7c16ca2acb98d5da5c0ba55476d7f867796",
+          "decisionLedgerSha256": "b5bf5c8acd8aa965bc67c7fdd779f396d05496b9dbfe9c2ae034de8aa2ee3632",
+          "decisionVectorSha256": "8b0f0546c00bd8ff8c37b332516ae24e065cd26c3eaa67a9fe09ab4dd168026a",
+          "sourceIndexSha256": "4ff4f04f059885a449694f7f6159ed937be770cf8b03d16c4f2ee20ef6161efd",
+          "canonical": {
+            "supported": 12,
+            "rejected": 0,
+            "unresolved": 6175
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 19,
+            "tooclever": 862,
+            "schooler": 1849,
+            "rare": 2097,
+            "deepcut": 1356,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 19,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 19
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "176612968697bc81f8b8ea4af7651beaa259ef94b3749058305d116d42bd399d": [
+              2232,
+              3270
+            ],
+            "37c6999a2e8e81595a6090da81af396616895c2a5b56b26241dade58fa2aca0d": [
+              3651,
+              4633
+            ],
+            "0201013f735be305e695c5727d7ec58b738fb543bb1e824ee73bb2a8a68ff423": [
+              3892,
+              3893
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 6187,
+            "looseCanonicalGroups": 3,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Publisher catalogues support 12 named franchises with three distinct releases. Another 6,175 entries remain unresolved, including 44 possible matches to the separate Hall of Fame cohort. Three looser label groups cause no exact scoring-key suppression.",
+          "sources": [
+            "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
+            "https://persona.atlus.com/series/portal/us/sp/"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-27-05.json",
+          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "stage": "dev",
+          "reviewedGitBlob": "9d55e009c45196f23b64f6dbc71d94ccf3a82d8c",
+          "reviewedBytesSha256": "2a2218b5a1d7b7931ec0fe391d1c428de084480fcaaa3ff95e760d7941db4612",
+          "decisionLedgerSha256": "19f71ae66d00f09b9b81cdde353f818de7b3cd2c041bfc3d06019be605c6371c",
+          "decisionVectorSha256": "01e438e3bbc34031747f84f9ef419747afe0f2602fd4fbab14657e089ec20401",
+          "sourceIndexSha256": "d96f6d8b042a0df19871f571b446dfc37aa4d41e8d0f7bd51e5abf6308ad227c",
+          "canonical": {
+            "supported": 51,
+            "rejected": 0,
+            "unresolved": 3199
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 453,
+            "schooler": 970,
+            "rare": 1102,
+            "deepcut": 711,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 10,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 3,
+              "rejected": 0,
+              "unresolved": 7
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 3250,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Walt Disney Animation and official public character references support 51 named non-human feature characters. Another 3,199 entries remain unresolved, including 346 possible overlaps with the separate Pixar question. The compiler finds no exact scoring-key collisions.",
+          "sources": [
+            "https://disneyanimation.com/films/",
+            "https://movies.disney.com/big-hero-6/"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -33974,6 +34550,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
         "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-14-04.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a city or town in France, Spain, Germany, Switzerland, or Austria",
+        "reviewedBytesSha256": "846bf9eb9439cd1804af9fb9d4d2ae02e078b1a4b57d32a898ecc7024d59bdba"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a video game franchise with at least three games",
+        "reviewedBytesSha256": "2732a9673302b4979dc100844cd9b7c16ca2acb98d5da5c0ba55476d7f867796"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-05.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a non-human character from a Disney animation or Pixar movie",
+        "reviewedBytesSha256": "2a2218b5a1d7b7931ec0fe391d1c428de084480fcaaa3ff95e760d7941db4612"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T12:18:14Z",
+  "updatedAt": "2026-12-29T12:34:07Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 24,
-        "rejected": 1,
-        "unresolved": 15186
+        "supported": 824,
+        "rejected": 0,
+        "unresolved": 51676
       },
       "aliases": {
         "supported": 0,
@@ -1053,6 +1053,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
           "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-14-04.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a city or town in France, Spain, Germany, Switzerland, or Austria",
+          "reviewedBytesSha256": "846bf9eb9439cd1804af9fb9d4d2ae02e078b1a4b57d32a898ecc7024d59bdba"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-06.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a video game franchise with at least three games",
+          "reviewedBytesSha256": "2732a9673302b4979dc100844cd9b7c16ca2acb98d5da5c0ba55476d7f867796"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-27-05.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "reviewedBytesSha256": "2a2218b5a1d7b7931ec0fe391d1c428de084480fcaaa3ff95e760d7941db4612"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1230,6 +1248,7 @@
     "The protected electric/non-electric product, fictional venue, and chewy candy questions still need exact membership and rank evidence. The fictional venue compiler suppresses one duplicate scoring key.",
     "The protected waiter-item, layered-thing, and fictional-couple questions still require exact membership and rank evidence. The waiter question also has four Krillion entries above the maximum of three.",
     "The protected red app icon, flat-and-round object, and trim-target questions still require row eligibility and rank evidence. The red app icon compiler suppresses two rows with exact duplicate scoring keys.",
-    "The protected smaller-than-grape food, hand-swung object, and jurisdiction comparison questions still require exact row eligibility and rank evidence. The hand-swung object question has four Krillion entries above the maximum of three."
+    "The protected smaller-than-grape food, hand-swung object, and jurisdiction comparison questions still require exact row eligibility and rank evidence. The hand-swung object question has four Krillion entries above the maximum of three.",
+    "The protected five-country settlement, three-game franchise and non-human Disney or Pixar questions still require row-level eligibility and rank evidence. The documented Checking overlaps remain excluded from this factual review."
   ]
 }
