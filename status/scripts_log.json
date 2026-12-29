@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-29T03:07:38Z",
+  "updatedAt": "2026-12-29T12:59:14Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-29T12:59:14Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 2.86,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (245) & dev _index.json (78).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (245) & dev _index.json (78).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-29T12:59:11Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 5.42,
+      "output": "krillion-io-2026-12-29-01.json: 7,205 answers | [general] scope=krillion.io 2026-12-29 | Name something that gives off light without electricity\n  krillion-io-2026-12-29-02.json: 60,016 answers | [food-brands] scope=krillion.io 2026-12-29 | Name an international brand based in Europe\n  krillion-io-2026-12-29-03.json: 1,878 answers | [general] scope=krillion.io 2026-12-29 | Name a mental health condition\n  krillion-io-2026-12-29-04.json: 8,120 answers | [food-brands] scope=krillion.io 2026-12-29 | Name a pro sports team with yellow in its logo\n  krillion-io-2026-12-29-05.json: 11,726 answers | [food-brands] scope=krillion.io 2026-12-29 | Name a restaurant chain that serves burgers\n  krillion-io-2026-12-29-06.json: 92 answers | [science] scope=krillion.io 2026-12-29 | Name a chemical element with 7 or more letters\n  krillion-io-2026-12-29-07.json: 51 answers | [geography] scope=krillion.io 2026-12-29 | Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-01.json\", \"answers\": 7205, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 22, \"tooclever\": 1005, \"schooler\": 2153, \"rare\": 2442, \"deepcut\": 1579, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-02.json\", \"answers\": 60016, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 50, \"tooclever\": 8394, \"schooler\": 17988, \"rare\": 20389, \"deepcut\": 13191, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-03.json\", \"answers\": 1878, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 18, \"tooclever\": 259, \"schooler\": 556, \"rare\": 633, \"deepcut\": 408, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-04.json\", \"answers\": 8120, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 24, \"tooclever\": 1132, \"schooler\": 2427, \"rare\": 2753, \"deepcut\": 1780, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-05.json\", \"answers\": 11726, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 35, \"tooclever\": 1636, \"schooler\": 3506, \"rare\": 3974, \"deepcut\": 2571, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-06.json\", \"answers\": 92, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 2, \"tooclever\": 12, \"schooler\": 26, \"rare\": 32, \"deepcut\": 19, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-29-07.json\", \"answers\": 51, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 2, \"tooclever\": 6, \"schooler\": 14, \"rare\": 18, \"deepcut\": 10, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (245) & dev _index.json (78).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-29!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
