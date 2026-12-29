@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T08:52:19Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/v11-vetted-159-actor-who-played-a-protagonist-in-a-movie-releas.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+        "reviewedBytesSha256": "d322f8cbe49efd7b5672812082de69cf8c1aef8b0b3be166230dfb5b6afcc952"
+      },
+      {
+        "file": "source/questions/v11-vetted-114-type-of-cookie.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a type of cookie.",
+        "reviewedBytesSha256": "2c76cad2362516f491131600c85b2585c7454fe315bc393ee5a7a02fe0623742"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a dish made with potatoes.",
+        "reviewedBytesSha256": "e43a8b1aab263ef32db5c67f69f8a526fea3e68204228659e7d13fe1f4ac9eac"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 102,
+      "HIGH": 76,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 306,
+        "rejected": 123,
+        "unresolved": 3530
+      },
+      "aliases": {
+        "supported": 15,
+        "rejected": 2,
+        "unresolved": 16
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T08:28:07Z",
     "type": "protected factual QA metadata",
     "processed": 0,
