@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T09:33:04Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name something designed to be used once and thrown away",
+        "reviewedBytesSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a living bird smaller than a chicken",
+        "reviewedBytesSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc"
+      },
+      {
+        "file": "source/questions/v11-vetted-173-fizzy-drink.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a fizzy drink",
+        "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 100,
+      "HIGH": 78,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 2186,
+        "rejected": 3,
+        "unresolved": 12982
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T09:15:02Z",
     "type": "protected factual QA metadata",
     "processed": 0,

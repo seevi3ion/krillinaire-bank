@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T09:15:02Z",
+  "updatedAt": "2026-12-29T09:33:04Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -542,9 +542,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 600,
-        "rejected": 27,
-        "unresolved": 4433
+        "supported": 2186,
+        "rejected": 3,
+        "unresolved": 12982
       },
       "aliases": {
         "supported": 0,
@@ -805,6 +805,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a Christmas film",
           "reviewedBytesSha256": "6fff91ac444487e27507d0431bea6b0f0091ebe55b9631c74018f8c50abf6756"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name something designed to be used once and thrown away",
+          "reviewedBytesSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a living bird smaller than a chicken",
+          "reviewedBytesSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc"
+        },
+        {
+          "file": "source/questions/v11-vetted-173-fizzy-drink.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a fizzy drink",
+          "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -963,6 +981,7 @@
     "Protected hospital-area and -ing sport inventories have 2,462 and 3,136 unresolved labels respectively. Country singer has 14 confirmed media or group substitutions and four unresolved Krillion entries.",
     "Protected movie sequels have 11 confirmed out-of-scope labels and 3,224 unresolved titles. The single-word parts roster includes Yacht in Krillion, and garment styles retain an ineligible collar and one excess Krillion slot.",
     "The protected cookie roster has four bank compiler collisions and falls below its Krillion floor. The protected potato-dish roster has 103 ineligible entries, including four Plankton and two Krillion. The protected 2026 film actor roster has 2,654 unresolved role or theatrical release entries.",
-    "The protected stew roster has 23 ineligible labels, including four of five Plankton, and its Krillion count is below the required range. The protected Christmas film roster has one current compiler collision between separately supported films. The brown or black condiment roster has 773 unresolved color or use checks."
+    "The protected stew roster has 23 ineligible labels, including four of five Plankton, and its Krillion count is below the required range. The protected Christmas film roster has one current compiler collision between separately supported films. The brown or black condiment roster has 773 unresolved color or use checks.",
+    "The protected fizzy-drink roster has 864 Plankton against a ceiling of 50 and two unresolved entries sharing one compiler key. The single-use design and small-bird rosters retain open membership and rank checks."
   ]
 }

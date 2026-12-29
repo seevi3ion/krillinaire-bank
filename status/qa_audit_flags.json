@@ -3660,18 +3660,21 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 2913 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 2913 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "The review supports 49 items documented as designed for single use and leaves 2,864 unresolved. The sources distinguish intentional single-use design from disposing of a normally reusable article. The existing flagged context review remains open.",
+        "Nine of ten Plankton meet the membership test, and the remaining Plankton and all four Krillion remain unresolved. Both numeric size bands pass, with rank evidence still pending."
       ],
       "sampleBadAnswers": [
         "Sexual assault kit"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify one-use design and check the separately flagged context on the exact stored material before any payload decision.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3702,7 +3705,52 @@
           "issue": "All 2913 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The review supports 49 items documented as designed for single use and leaves 2,864 unresolved. The sources distinguish intentional single-use design from disposing of a normally reusable article. The existing flagged context review remains open.",
+          "action": "Verify one-use design and check the separately flagged context on the exact stored material before any payload decision.",
+          "samples": [],
+          "sources": [
+            "https://www.fda.gov/media/164194/download#page=39",
+            "https://eur-lex.europa.eu/eli/dir/2019/904",
+            "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Nine of ten Plankton meet the membership test, and the remaining Plankton and all four Krillion remain unresolved. Both numeric size bands pass, with rank evidence still pending.",
+          "action": "Verify one-use design and check the separately flagged context on the exact stored material before any payload decision.",
+          "samples": [],
+          "sources": [
+            "https://www.fda.gov/media/164194/download#page=39",
+            "https://eur-lex.europa.eu/eli/dir/2019/904",
+            "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e",
+        "decisionLedgerSha256": "1db17ced0c540d869909a7e0c2a58c650563bb01ecec02af31ab03de56364be9",
+        "decisionVectorSha256": "e0f703735941e472df4cd4cf392dbc4f81af02fc5eb6bcd8f18ad63f70cbf59f",
+        "sourceIndexSha256": "868b46c187162a3c58ea6a760326d7e6db97db51dda6728e2e286a1e2d216849",
+        "canonical": {
+          "supported": 49,
+          "rejected": 0,
+          "unresolved": 2864
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.fda.gov/media/164194/download#page=39",
+        "https://eur-lex.europa.eu/eli/dir/2019/904",
+        "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
       ]
     },
     {
@@ -3826,14 +3874,17 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'science').",
-        "All 3608 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3608 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "The review supports 1,861 extant bird species with exact taxonomy and documented mean adult mass below 300 g, a conservative cutoff below the cited adult Serama hen reference. A further 1,747 entries remain unresolved, including missing exact taxon or trait joins, ambiguous size evidence and uncertain conservation status.",
+        "One of eleven Plankton and all four Krillion meet the factual test. Ten Plankton remain unresolved. Both numeric size bands pass, with rank evidence still pending."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify living species identity and adult body mass separately under a stated chicken reference, and review the category and rank evidence.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3848,7 +3899,55 @@
           "issue": "All 3608 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "The review supports 1,861 extant bird species with exact taxonomy and documented mean adult mass below 300 g, a conservative cutoff below the cited adult Serama hen reference. A further 1,747 entries remain unresolved, including missing exact taxon or trait joins, ambiguous size evidence and uncertain conservation status.",
+          "action": "Verify living species identity and adult body mass separately under a stated chicken reference, and review the category and rank evidence.",
+          "samples": [],
+          "sources": [
+            "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+            "https://doi.org/10.1111/ele.13898",
+            "https://scnaonline.org/traditional-serama-standard/",
+            "https://searchforlostbirds.org/birds"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "One of eleven Plankton and all four Krillion meet the factual test. Ten Plankton remain unresolved. Both numeric size bands pass, with rank evidence still pending.",
+          "action": "Verify living species identity and adult body mass separately under a stated chicken reference, and review the category and rank evidence.",
+          "samples": [],
+          "sources": [
+            "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+            "https://doi.org/10.1111/ele.13898",
+            "https://scnaonline.org/traditional-serama-standard/",
+            "https://searchforlostbirds.org/birds"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc",
+        "decisionLedgerSha256": "965a4deee07afbf1544e2f4f315f20a9a83bcb62f423c32d36b582d620f1d10a",
+        "decisionVectorSha256": "e32caf15f43bae100de11c69a81874de485a158db1a0b94b54844d571efad36e",
+        "sourceIndexSha256": "4530410a1fbcaa75ee504f47f77327d6378bc23bb9f4fb8d0f24f12d60eb60f6",
+        "canonical": {
+          "supported": 1861,
+          "rejected": 0,
+          "unresolved": 1747
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+        "https://doi.org/10.1111/ele.13898",
+        "https://scnaonline.org/traditional-serama-standard/",
+        "https://searchforlostbirds.org/birds"
       ]
     },
     {
@@ -8221,13 +8320,18 @@
       "issues": [
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
         "All 8650 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "plankton contains 864 of 8650; expected 10–50."
+        "plankton contains 864 of 8650; expected 10–50.",
+        "The review supports 276 confirmed carbonated preparations and products, rejects three identified producer names and leaves 8,371 unresolved. Rows 466 and 3373 share the current compiler key dr and both remain unresolved. Two older loose-text groups do not collide in the current compiler.",
+        "The file has 864 Plankton, exceeding the numeric ceiling of 50 by 814. The factual check supports 139 Plankton and leaves 725 Plankton and all four Krillion unresolved. The Krillion count passes and rank evidence remains pending."
       ],
       "sampleBadAnswers": [
         "Lemon soda / Lemonsoda",
-        "Feldschlösschen / Feldschlößchen"
+        "Feldschlösschen / Feldschlößchen",
+        "Skagen Bryghus",
+        "Svaneke Bryghus",
+        "Thisted Bryghus"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Verify exact carbonated products and classes by maker, variant and market as needed. Resolve the shared compiler key and tier excess in a separately authorized payload repair.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -8252,7 +8356,56 @@
           "issue": "plankton contains 864 of 8650; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The review supports 276 confirmed carbonated preparations and products, rejects three identified producer names and leaves 8,371 unresolved. Rows 466 and 3373 share the current compiler key dr and both remain unresolved. Two older loose-text groups do not collide in the current compiler.",
+          "action": "Verify exact carbonated products and classes by maker, variant and market as needed. Resolve the shared compiler key and tier excess in a separately authorized payload repair.",
+          "samples": [
+            "Skagen Bryghus",
+            "Svaneke Bryghus",
+            "Thisted Bryghus"
+          ],
+          "sources": [
+            "https://fdc.nal.usda.gov/download-datasets/",
+            "https://bryggeriforeningen.dk/foreningen/",
+            "https://lemonsoda.it/lemonsoda/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The file has 864 Plankton, exceeding the numeric ceiling of 50 by 814. The factual check supports 139 Plankton and leaves 725 Plankton and all four Krillion unresolved. The Krillion count passes and rank evidence remains pending.",
+          "action": "Verify exact carbonated products and classes by maker, variant and market as needed. Resolve the shared compiler key and tier excess in a separately authorized payload repair.",
+          "samples": [],
+          "sources": [
+            "https://fdc.nal.usda.gov/download-datasets/",
+            "https://bryggeriforeningen.dk/foreningen/",
+            "https://lemonsoda.it/lemonsoda/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349",
+        "decisionLedgerSha256": "6841655bfea1235e19b873db82d6782f4005d41b3f754c51d2297c94532b6d63",
+        "decisionVectorSha256": "096bd4205c9a309252b30ba09f5bdfc6093937abeb449a84944f4cecae08e0e8",
+        "sourceIndexSha256": "a7e0e4de95e72337d9eb8643c914d077ed8cafa7b0b3e4dbc6b424022bfc4408",
+        "canonical": {
+          "supported": 276,
+          "rejected": 3,
+          "unresolved": 8371
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://fdc.nal.usda.gov/download-datasets/",
+        "https://bryggeriforeningen.dk/foreningen/",
+        "https://lemonsoda.it/lemonsoda/"
       ]
     },
     {
@@ -27113,6 +27266,256 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "3b063b97a6a3943349d60229a8fd06eee646dd77",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 2186,
+          "rejected": 3,
+          "unresolved": 12982
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
+          "prompt": "Name something designed to be used once and thrown away",
+          "stage": "dev",
+          "reviewedGitBlob": "9187fe5f4edc5cc98cc56758cd6bf03293623ccd",
+          "reviewedBytesSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e",
+          "decisionLedgerSha256": "1db17ced0c540d869909a7e0c2a58c650563bb01ecec02af31ab03de56364be9",
+          "decisionVectorSha256": "e0f703735941e472df4cd4cf392dbc4f81af02fc5eb6bcd8f18ad63f70cbf59f",
+          "sourceIndexSha256": "868b46c187162a3c58ea6a760326d7e6db97db51dda6728e2e286a1e2d216849",
+          "canonical": {
+            "supported": 49,
+            "rejected": 0,
+            "unresolved": 2864
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 405,
+            "schooler": 869,
+            "rare": 988,
+            "deepcut": 637,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 10,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 9,
+              "rejected": 0,
+              "unresolved": 1
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [],
+          "fullyQaCleared": false,
+          "note": "The review supports 49 items documented as designed for single use and leaves 2,864 unresolved. The sources distinguish intentional single-use design from disposing of a normally reusable article. The existing flagged context review remains open.",
+          "sources": [
+            "https://www.fda.gov/media/164194/download#page=39",
+            "https://eur-lex.europa.eu/eli/dir/2019/904",
+            "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
+          "prompt": "Name a living bird smaller than a chicken",
+          "stage": "dev",
+          "reviewedGitBlob": "4880af262f47de1908193e9fdd490b0967b8037d",
+          "reviewedBytesSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc",
+          "decisionLedgerSha256": "965a4deee07afbf1544e2f4f315f20a9a83bcb62f423c32d36b582d620f1d10a",
+          "decisionVectorSha256": "e32caf15f43bae100de11c69a81874de485a158db1a0b94b54844d571efad36e",
+          "sourceIndexSha256": "4530410a1fbcaa75ee504f47f77327d6378bc23bb9f4fb8d0f24f12d60eb60f6",
+          "canonical": {
+            "supported": 1861,
+            "rejected": 0,
+            "unresolved": 1747
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 11,
+            "tooclever": 503,
+            "schooler": 1077,
+            "rare": 1223,
+            "deepcut": 790,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 11,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 10
+            },
+            "krillion": {
+              "supported": 4,
+              "rejected": 0,
+              "unresolved": 0
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [],
+          "fullyQaCleared": false,
+          "note": "The review supports 1,861 extant bird species with exact taxonomy and documented mean adult mass below 300 g, a conservative cutoff below the cited adult Serama hen reference. A further 1,747 entries remain unresolved, including missing exact taxon or trait joins, ambiguous size evidence and uncertain conservation status.",
+          "sources": [
+            "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+            "https://doi.org/10.1111/ele.13898",
+            "https://scnaonline.org/traditional-serama-standard/",
+            "https://searchforlostbirds.org/birds"
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-173-fizzy-drink.json",
+          "prompt": "Name a fizzy drink",
+          "stage": "prod",
+          "reviewedGitBlob": "c617395185bd22a03b992bf3866b17b72b9f5f04",
+          "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349",
+          "decisionLedgerSha256": "6841655bfea1235e19b873db82d6782f4005d41b3f754c51d2297c94532b6d63",
+          "decisionVectorSha256": "096bd4205c9a309252b30ba09f5bdfc6093937abeb449a84944f4cecae08e0e8",
+          "sourceIndexSha256": "a7e0e4de95e72337d9eb8643c914d077ed8cafa7b0b3e4dbc6b424022bfc4408",
+          "canonical": {
+            "supported": 276,
+            "rejected": 3,
+            "unresolved": 8371
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 864,
+            "tooclever": 1729,
+            "schooler": 2423,
+            "rare": 2247,
+            "deepcut": 1383,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 864,
+              "passes": false
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 139,
+              "rejected": 0,
+              "unresolved": 725
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "dr": [
+              {
+                "row": 465,
+                "label": "The Dr."
+              },
+              {
+                "row": 3372,
+                "label": "Dr. A+"
+              }
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "lemonsoda": [
+              {
+                "row": 188,
+                "label": "Lemon soda"
+              },
+              {
+                "row": 824,
+                "label": "Lemonsoda"
+              }
+            ],
+            "dr": [
+              {
+                "row": 465,
+                "label": "The Dr."
+              },
+              {
+                "row": 3372,
+                "label": "Dr. A+"
+              }
+            ]
+          },
+          "zeroBasedRejectedCanonicalRows": [
+            8432,
+            8490,
+            8516
+          ],
+          "fullyQaCleared": false,
+          "note": "The review supports 276 confirmed carbonated preparations and products, rejects three identified producer names and leaves 8,371 unresolved. Rows 466 and 3373 share the current compiler key dr and both remain unresolved. Two older loose-text groups do not collide in the current compiler.",
+          "sources": [
+            "https://fdc.nal.usda.gov/download-datasets/",
+            "https://bryggeriforeningen.dk/foreningen/",
+            "https://lemonsoda.it/lemonsoda/"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -27919,6 +28322,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a Christmas film",
         "reviewedBytesSha256": "6fff91ac444487e27507d0431bea6b0f0091ebe55b9631c74018f8c50abf6756"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name something designed to be used once and thrown away",
+        "reviewedBytesSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a living bird smaller than a chicken",
+        "reviewedBytesSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc"
+      },
+      {
+        "file": "source/questions/v11-vetted-173-fizzy-drink.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a fizzy drink",
+        "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
