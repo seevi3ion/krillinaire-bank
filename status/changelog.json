@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "id": "upd-v11-79-polish",
+      "date": "2026-12-29T12:35:00.000Z",
+      "audience": "player",
+      "badge": "GAME UPDATE",
+      "version": "v11.79",
+      "title": "Top-3 Podium Rewards, Theme Rotation & Friend Gifting!",
+      "summary": "Smoother zero-flicker menus, rotating Ocean Themes, Friend Chest gifting on Leaderboards, and big Daily Top-3 prizes!",
+      "notify": true,
+      "highlights": [
+        {
+          "icon": "trophy",
+          "title": "Daily Top-3 Leaderboard Prizes",
+          "body": "Finish #1, #2, or #3 on the Daily Dive to win up to +1,000 ◉ Pearls and a FREE Legendary, Epic, or Rare Chest!"
+        },
+        {
+          "icon": "palette",
+          "title": "Themes Join the Daily & Weekly Shop",
+          "body": "Ocean Themes now rotate daily with a -20% Daily Deal — and you can still Try any Vaulted theme live for 5s!"
+        },
+        {
+          "icon": "friends",
+          "title": "Gift Chests Right From Leaderboards",
+          "body": "Send FREE Rare Chests directly to friends inside the Friends Leaderboard tab alongside 1-tap Nudges."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Visual Achievement Badges & Score Cards",
+          "body": "Every Achievement now features pixel-art emblems, plus share a visual PNG Score Card after any dive!"
+        }
+      ],
+      "addedSkins": [],
+      "addedThemes": [],
+      "updatedSkins": [],
+      "removedSkins": [],
+      "fixes": [
+        "Fixed UI flicker and animation resets when tapping buttons",
+        "Calmed the floating skin drift during Daily Dive questions",
+        "Unified pixel font across all input boxes & upgraded onboarding spacing"
+      ]
+    },
+    {
       "id": "upd-v11-78-dynamic-store",
       "date": "2026-12-29T08:20:00.000Z",
       "audience": "player",
