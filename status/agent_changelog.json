@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T10:12:49Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/v11-vetted-200-app-that-shows-your-location-on-a-map.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name an app that shows your location on a map",
+        "reviewedBytesSha256": "a677b082ee97ea854e149e4bd4ec9d05c9830e10f391345ec165e5dbbc61c534"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an expense that comes with owning or driving a car",
+        "reviewedBytesSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef"
+      },
+      {
+        "file": "source/questions/v11-vetted-185-manga-series.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a manga series.",
+        "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 1138,
+        "rejected": 0,
+        "unresolved": 26061
+      },
+      "aliases": {
+        "supported": 389,
+        "rejected": 2,
+        "unresolved": 18092
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T10:05:07Z",
     "processed": 15,
     "autoPushedDev": 0,

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T10:05:07Z",
+  "updatedAt": "2026-12-29T10:12:49Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,14 +556,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 288,
-        "rejected": 1,
-        "unresolved": 13098
+        "supported": 1138,
+        "rejected": 0,
+        "unresolved": 26061
       },
       "aliases": {
-        "supported": 0,
-        "rejected": 0,
-        "unresolved": 0
+        "supported": 389,
+        "rejected": 2,
+        "unresolved": 18092
       },
       "fullyQaCleared": 0
     },
@@ -855,6 +855,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a video game where you can fish",
           "reviewedBytesSha256": "6a3c78cdf99fdf2a337c3ee2424cfe3fcfbdf1a072a15213a6be1d45697d8673"
+        },
+        {
+          "file": "source/questions/v11-vetted-200-app-that-shows-your-location-on-a-map.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name an app that shows your location on a map",
+          "reviewedBytesSha256": "a677b082ee97ea854e149e4bd4ec9d05c9830e10f391345ec165e5dbbc61c534"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name an expense that comes with owning or driving a car",
+          "reviewedBytesSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef"
+        },
+        {
+          "file": "source/questions/v11-vetted-185-manga-series.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a manga series.",
+          "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1021,6 +1039,7 @@
     "The protected cookie roster has four bank compiler collisions and falls below its Krillion floor. The protected potato-dish roster has 103 ineligible entries, including four Plankton and two Krillion. The protected 2026 film actor roster has 2,654 unresolved role or theatrical release entries.",
     "The protected stew roster has 23 ineligible labels, including four of five Plankton, and its Krillion count is below the required range. The protected Christmas film roster has one current compiler collision between separately supported films. The brown or black condiment roster has 773 unresolved color or use checks.",
     "The protected fizzy-drink roster has 864 Plankton against a ceiling of 50 and two unresolved entries sharing one compiler key. The single-use design and small-bird rosters retain open membership and rank checks.",
-    "The protected fishing-game roster gives a tier to the Roblox platform and has six compiler collision groups. The one-word dessert and in-home service rosters still need more exact membership and rank evidence."
+    "The protected fishing-game roster gives a tier to the Roblox platform and has six compiler collision groups. The one-word dessert and in-home service rosters still need more exact membership and rank evidence.",
+    "The protected mapping-app and manga questions exceed their Plankton caps. Manga also has canonical and alias compiler omissions. All three Batch 27 cohorts still require fuller membership and rank evidence."
   ]
 }

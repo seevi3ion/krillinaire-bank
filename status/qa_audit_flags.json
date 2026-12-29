@@ -4963,15 +4963,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 4123 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 4123 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Published expenditure classifications and documented service and fee categories support 62 expense identities. This bounded review leaves 4,061 unresolved, including optional, geographic or indirect costs lacking exact support.",
+        "The numeric tier bands pass. Nine Plankton meet the factual test, and three Plankton and all four Krillion remain unresolved. Rank provenance remains open."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the named expense and its documented ownership or driving context, then review ranking separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4993,7 +4996,49 @@
           "issue": "All 4123 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Published expenditure classifications and documented service and fee categories support 62 expense identities. This bounded review leaves 4,061 unresolved, including optional, geographic or indirect costs lacking exact support.",
+          "action": "Verify the named expense and its documented ownership or driving context, then review ranking separately.",
+          "samples": [],
+          "sources": [
+            "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
+            "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Nine Plankton meet the factual test, and three Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
+          "action": "Verify the named expense and its documented ownership or driving context, then review ranking separately.",
+          "samples": [],
+          "sources": [
+            "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
+            "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef",
+        "decisionLedgerSha256": "092a2f619ac4bd4f722518bdf2a4b31f99ce3dbcaaa4c172e36c5c2754f590bd",
+        "decisionVectorSha256": "68455595fb24bb3abc2ebae62a196a70abb0810f57d615a87aa27eb5d962fef7",
+        "sourceIndexSha256": "ae4a990f8c4b9003bd6ea6a8c1c802266fc2a2b10aefa6abdecfd0671a65d5f1",
+        "canonical": {
+          "supported": 62,
+          "rejected": 0,
+          "unresolved": 4061
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
+        "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
       ]
     },
     {
@@ -8859,13 +8904,16 @@
       "prompt": "Name a manga series.",
       "severity": "HIGH",
       "categories": [
-        "RANKING"
+        "RANKING",
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "plankton contains 1399 of 14000; expected 10–50."
+        "plankton contains 1399 of 14000; expected 10–50.",
+        "Bibliographic records support 1,057 manga series and 389 aliases. Two aliases identify different series by independently documented authors. Both already have empty compiler keys. A further 12,943 canonical entries and 18,092 aliases remain unresolved. The compiler suppresses five duplicate canonical rows and two rows with empty keys. It counts 11,277 empty alias keys and omits 751 alias entries across 138 keys claimed by multiple series.",
+        "1,399 Plankton exceed the upper limit of 50 by 1,349. 181 Plankton meet the factual test, and 1,218 Plankton and all four Krillion remain unresolved. Rank provenance remains open."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Verify exact series and alias identities against bibliography and publisher records. Handle compiler omissions and excess Plankton through a separate authorized payload review.",
       "findings": [
         {
           "category": "RANKING",
@@ -8873,7 +8921,55 @@
           "issue": "plankton contains 1399 of 14000; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Bibliographic records support 1,057 manga series and 389 aliases. Two aliases identify different series by independently documented authors. Both already have empty compiler keys. A further 12,943 canonical entries and 18,092 aliases remain unresolved. The compiler suppresses five duplicate canonical rows and two rows with empty keys. It counts 11,277 empty alias keys and omits 751 alias entries across 138 keys claimed by multiple series.",
+          "action": "Verify exact series and alias identities against bibliography and publisher records. Handle compiler omissions and excess Plankton through a separate authorized payload review.",
+          "samples": [],
+          "sources": [
+            "https://mediag.bunka.go.jp/madb_lab/lod/download/",
+            "https://www.viz.com/manga-books",
+            "https://sevenseasentertainment.com/series-list/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "1,399 Plankton exceed the upper limit of 50 by 1,349. 181 Plankton meet the factual test, and 1,218 Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
+          "action": "Verify exact series and alias identities against bibliography and publisher records. Handle compiler omissions and excess Plankton through a separate authorized payload review.",
+          "samples": [],
+          "sources": [
+            "https://mediag.bunka.go.jp/madb_lab/lod/download/",
+            "https://www.viz.com/manga-books",
+            "https://sevenseasentertainment.com/series-list/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c",
+        "decisionLedgerSha256": "4f86d5424054bfce82f08fe480fd8e18b2a9e979c497be9525cc18b8658abe1f",
+        "decisionVectorSha256": "d264b380c91dba25f3eb51e830b21115b84e524315395b2ac49deb70b12ecdc9",
+        "sourceIndexSha256": "8a049363f50ccafc87b02b28574b7587b5940cdeb77b68eb910de8297507b867",
+        "canonical": {
+          "supported": 1057,
+          "rejected": 0,
+          "unresolved": 12943
+        },
+        "aliases": {
+          "supported": 389,
+          "rejected": 2,
+          "unresolved": 18092
+        },
+        "aliasDecisionVectorSha256": "3da791fc9a26dcb05436a5586a74b4ac57e628e5ecc71ee3b3617b77c9cd329d",
+        "aliasSourceIndexSha256": "869d1f7ec5dc955db4efba2233ff07090dcdd52c4326b68bd5d966c53a6b3a72",
+        "combinedDecisionLedgerSha256": "8553901c3730dea08c4187e6e3dca14392967f66ebc7cb5fb3f0cb46fe687ceb"
+      },
+      "sources": [
+        "https://mediag.bunka.go.jp/madb_lab/lod/download/",
+        "https://www.viz.com/manga-books",
+        "https://sevenseasentertainment.com/series-list/"
       ]
     },
     {
@@ -9499,12 +9595,14 @@
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "All 9076 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "plankton contains 907 of 9076; expected 10–50.",
-        "Showing a location on a map describes software. The geography assignment is misleading."
+        "Showing a location on a map describes software. The geography assignment is misleading.",
+        "Public documentation supports 19 specifically identified released apps that display the device user's own location on a map. This bounded review leaves 9,057 unresolved. Tracking, sharing and navigation references alone do not establish self-location display. One loose-text pair does not collide in the compiler.",
+        "907 Plankton exceed the upper limit of 50 by 857. Twelve Plankton meet the factual test, and 895 Plankton and all four Krillion remain unresolved. Rank provenance remains open."
       ],
       "sampleBadAnswers": [
         "BIKEGO / Bike & Go"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the appropriate app or general pack before a future authorized change.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Review the appropriate app or general pack before a future authorized change. Verify exact app releases and self-location documentation, then review the stored Plankton count and rank evidence separately.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -9535,7 +9633,49 @@
           "issue": "Showing a location on a map describes software. The geography assignment is misleading.",
           "action": "Review the appropriate app or general pack before a future authorized change.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Public documentation supports 19 specifically identified released apps that display the device user's own location on a map. This bounded review leaves 9,057 unresolved. Tracking, sharing and navigation references alone do not establish self-location display. One loose-text pair does not collide in the compiler.",
+          "action": "Verify exact app releases and self-location documentation, then review the stored Plankton count and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://f-droid.org/en/categories/navigation/",
+            "https://support.google.com/maps/answer/2839911"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "907 Plankton exceed the upper limit of 50 by 857. Twelve Plankton meet the factual test, and 895 Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
+          "action": "Verify exact app releases and self-location documentation, then review the stored Plankton count and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://f-droid.org/en/categories/navigation/",
+            "https://support.google.com/maps/answer/2839911"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "a677b082ee97ea854e149e4bd4ec9d05c9830e10f391345ec165e5dbbc61c534",
+        "decisionLedgerSha256": "94222ecf4c3bb871f71210fc193191d39f76e3a86eeff43a601b6f183af694db",
+        "decisionVectorSha256": "9c9b53ac28515b781c3a8112b003d452367cf2bd30ca700d3446c10322aea0c7",
+        "sourceIndexSha256": "d37a4bcf9c405ecbd9534d1848d3b52a49a57ee4e8911ba4a385e4f4709cec99",
+        "canonical": {
+          "supported": 19,
+          "rejected": 0,
+          "unresolved": 9057
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://f-droid.org/en/categories/navigation/",
+        "https://support.google.com/maps/answer/2839911"
       ]
     },
     {
@@ -27970,6 +28110,299 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "2cb0daa8dc10d088570638c8326fb1964bf6321b",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "334cd524e6c83d6c2de1c00359568e65824b74fea8bc45741a9cfcc92c73756f",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 1138,
+          "rejected": 0,
+          "unresolved": 26061
+        },
+        "aliases": {
+          "supported": 389,
+          "rejected": 2,
+          "unresolved": 18092
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/v11-vetted-200-app-that-shows-your-location-on-a-map.json",
+          "prompt": "Name an app that shows your location on a map",
+          "stage": "prod",
+          "reviewedGitBlob": "b82f71c1a19720023b393e537cd36af4e772f117",
+          "reviewedBytesSha256": "a677b082ee97ea854e149e4bd4ec9d05c9830e10f391345ec165e5dbbc61c534",
+          "decisionLedgerSha256": "94222ecf4c3bb871f71210fc193191d39f76e3a86eeff43a601b6f183af694db",
+          "decisionVectorSha256": "9c9b53ac28515b781c3a8112b003d452367cf2bd30ca700d3446c10322aea0c7",
+          "sourceIndexSha256": "d37a4bcf9c405ecbd9534d1848d3b52a49a57ee4e8911ba4a385e4f4709cec99",
+          "canonical": {
+            "supported": 19,
+            "rejected": 0,
+            "unresolved": 9057
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 907,
+            "tooclever": 1814,
+            "schooler": 2542,
+            "rare": 2358,
+            "deepcut": 1451,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 907,
+              "passes": false
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 12,
+              "rejected": 0,
+              "unresolved": 895
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "7f33364d3ea35f17f808e31807aeeebea2afba9e2684920dbb0e3927053b1bcd": [
+              2844,
+              5893
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 9076,
+            "looseCanonicalGroups": 1,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public documentation supports 19 specifically identified released apps that display the device user's own location on a map. This bounded review leaves 9,057 unresolved. Tracking, sharing and navigation references alone do not establish self-location display. One loose-text pair does not collide in the compiler.",
+          "sources": [
+            "https://f-droid.org/en/categories/navigation/",
+            "https://support.google.com/maps/answer/2839911"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
+          "prompt": "Name an expense that comes with owning or driving a car",
+          "stage": "dev",
+          "reviewedGitBlob": "769809f41ec029ae80b330237592238160d39fc2",
+          "reviewedBytesSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef",
+          "decisionLedgerSha256": "092a2f619ac4bd4f722518bdf2a4b31f99ce3dbcaaa4c172e36c5c2754f590bd",
+          "decisionVectorSha256": "68455595fb24bb3abc2ebae62a196a70abb0810f57d615a87aa27eb5d962fef7",
+          "sourceIndexSha256": "ae4a990f8c4b9003bd6ea6a8c1c802266fc2a2b10aefa6abdecfd0671a65d5f1",
+          "canonical": {
+            "supported": 62,
+            "rejected": 0,
+            "unresolved": 4061
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 12,
+            "tooclever": 574,
+            "schooler": 1232,
+            "rare": 1398,
+            "deepcut": 903,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 12,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 9,
+              "rejected": 0,
+              "unresolved": 3
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 4123,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Published expenditure classifications and documented service and fee categories support 62 expense identities. This bounded review leaves 4,061 unresolved, including optional, geographic or indirect costs lacking exact support.",
+          "sources": [
+            "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
+            "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-185-manga-series.json",
+          "prompt": "Name a manga series.",
+          "stage": "prod",
+          "reviewedGitBlob": "98c2ef24d30540f54e51f1b65c9f5b7da9931521",
+          "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c",
+          "decisionLedgerSha256": "4f86d5424054bfce82f08fe480fd8e18b2a9e979c497be9525cc18b8658abe1f",
+          "decisionVectorSha256": "d264b380c91dba25f3eb51e830b21115b84e524315395b2ac49deb70b12ecdc9",
+          "sourceIndexSha256": "8a049363f50ccafc87b02b28574b7587b5940cdeb77b68eb910de8297507b867",
+          "canonical": {
+            "supported": 1057,
+            "rejected": 0,
+            "unresolved": 12943
+          },
+          "aliases": {
+            "supported": 389,
+            "rejected": 2,
+            "unresolved": 18092
+          },
+          "aliasDecisionVectorSha256": "3da791fc9a26dcb05436a5586a74b4ac57e628e5ecc71ee3b3617b77c9cd329d",
+          "aliasSourceIndexSha256": "869d1f7ec5dc955db4efba2233ff07090dcdd52c4326b68bd5d966c53a6b3a72",
+          "combinedDecisionLedgerSha256": "8553901c3730dea08c4187e6e3dca14392967f66ebc7cb5fb3f0cb46fe687ceb",
+          "tierCounts": {
+            "plankton": 1399,
+            "tooclever": 2799,
+            "schooler": 3921,
+            "rare": 3638,
+            "deepcut": 2239,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 1399,
+              "passes": false
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 181,
+              "rejected": 0,
+              "unresolved": 1218
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "4c95538022f8a2eaa5cf3a4ac8919e873fa40725a8978953104959f37bc796f6": [
+              223,
+              3395
+            ],
+            "6dde1f50b88ec615303970326dbfb0df05fc033f90bb23c95a9a7aa81f478182": [
+              1976,
+              13231
+            ],
+            "82c25e8085e163bc9c11d8de24608545f4e0d24709a844b5259f76c476bdd316": [
+              3468,
+              12560
+            ],
+            "9ea36a3930a60f92b75654ad4099ba31d910e1864a53f6e7facc2fe7849edd08": [
+              3798,
+              8350
+            ],
+            "1e1d17000a20ffb999ae8c0a483e00552c360384fe6dd34f68c58dc1c1614a6c": [
+              5911,
+              10756
+            ]
+          },
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 5,
+            "canonicalCollisionRows": 10,
+            "exactEmptyCanonicalKeys": 2,
+            "canonicalRowsSuppressedForDuplication": 5,
+            "canonicalRowsRetainedByCompiler": 13993,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {
+              "empty-score-key": 11277,
+              "equals-own-canonical": 227,
+              "shadowed-by-other-canonical": 178,
+              "parent-suppressed": 8,
+              "eligible-unique-alias-owner": 6042,
+              "omitted-ambiguous-alias-owners": 751
+            },
+            "omittedAmbiguousAliasGroups": 138,
+            "repeatedOwnAliasGroups": 17
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [
+            [
+              333,
+              0
+            ],
+            [
+              5503,
+              0
+            ]
+          ],
+          "fullyQaCleared": false,
+          "note": "Bibliographic records support 1,057 manga series and 389 aliases. Two aliases identify different series by independently documented authors. Both already have empty compiler keys. A further 12,943 canonical entries and 18,092 aliases remain unresolved. The compiler suppresses five duplicate canonical rows and two rows with empty keys. It counts 11,277 empty alias keys and omits 751 alias entries across 138 keys claimed by multiple series.",
+          "sources": [
+            "https://mediag.bunka.go.jp/madb_lab/lod/download/",
+            "https://www.viz.com/manga-books",
+            "https://sevenseasentertainment.com/series-list/"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -28812,6 +29245,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a video game where you can fish",
         "reviewedBytesSha256": "6a3c78cdf99fdf2a337c3ee2424cfe3fcfbdf1a072a15213a6be1d45697d8673"
+      },
+      {
+        "file": "source/questions/v11-vetted-200-app-that-shows-your-location-on-a-map.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name an app that shows your location on a map",
+        "reviewedBytesSha256": "a677b082ee97ea854e149e4bd4ec9d05c9830e10f391345ec165e5dbbc61c534"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an expense that comes with owning or driving a car",
+        "reviewedBytesSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef"
+      },
+      {
+        "file": "source/questions/v11-vetted-185-manga-series.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a manga series.",
+        "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
