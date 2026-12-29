@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T12:06:33Z",
+  "updatedAt": "2026-12-29T12:18:14Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 36,
-        "rejected": 0,
-        "unresolved": 33345
+        "supported": 24,
+        "rejected": 1,
+        "unresolved": 15186
       },
       "aliases": {
         "supported": 0,
@@ -1035,6 +1035,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name something you trim",
           "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-07.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+          "reviewedBytesSha256": "566ad4f8cdc1b5257ca8cb202ce205624099d79eb9cda6b60388552786863fe0"
+        },
+        {
+          "file": "source/questions/v11-vetted-197-name-something-designed-to-be-swung-by-hand.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something designed to be swung by hand",
+          "reviewedBytesSha256": "03f76dc221daba8270a6b71c15a27402b5529294a45d3999c8bec9033b78deb6"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-05.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+          "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1211,6 +1229,7 @@
     "The protected repeated-letter animal, round-object and Christmas food cohorts still need exact membership and rank evidence. The animal review found two failures of the literal adjacent-letter rule.",
     "The protected electric/non-electric product, fictional venue, and chewy candy questions still need exact membership and rank evidence. The fictional venue compiler suppresses one duplicate scoring key.",
     "The protected waiter-item, layered-thing, and fictional-couple questions still require exact membership and rank evidence. The waiter question also has four Krillion entries above the maximum of three.",
-    "The protected red app icon, flat-and-round object, and trim-target questions still require row eligibility and rank evidence. The red app icon compiler suppresses two rows with exact duplicate scoring keys."
+    "The protected red app icon, flat-and-round object, and trim-target questions still require row eligibility and rank evidence. The red app icon compiler suppresses two rows with exact duplicate scoring keys.",
+    "The protected smaller-than-grape food, hand-swung object, and jurisdiction comparison questions still require exact row eligibility and rank evidence. The hand-swung object question has four Krillion entries above the maximum of three."
   ]
 }

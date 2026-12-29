@@ -5045,15 +5045,18 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'geography').",
         "Legal status varies by jurisdiction, date, use and exceptions. The large uncurated answer list also needs the promised “no violence or abuse” review.",
-        "All 6040 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 6040 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "All 6,040 stored entries remain unresolved. The comparative records checked do not establish both opposite legal treatments for any exact saved activity under matching circumstances. The subject-specific owner scope remains active. The compiler finds no exact scoring-key collisions.",
+        "The numeric tier bands pass. All 18 Plankton and four Krillion remain factually unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Require at least two dated jurisdiction-specific references per answer and a safety review before promotion. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Require at least two dated jurisdiction-specific references per answer and a safety review before promotion. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Require dated official sources for the exact activity, actors, circumstances and each named jurisdiction before resolving membership or rank.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5075,7 +5078,49 @@
           "issue": "All 6040 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "All 6,040 stored entries remain unresolved. The comparative records checked do not establish both opposite legal treatments for any exact saved activity under matching circumstances. The subject-specific owner scope remains active. The compiler finds no exact scoring-key collisions.",
+          "action": "Require dated official sources for the exact activity, actors, circumstances and each named jurisdiction before resolving membership or rank.",
+          "samples": [],
+          "sources": [
+            "https://www.legislation.gov.au/C1918A00027/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+            "https://questions-statements.parliament.uk/written-questions/detail/2025-07-04/hl9123"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. All 18 Plankton and four Krillion remain factually unresolved. Rank provenance remains held.",
+          "action": "Require dated official sources for the exact activity, actors, circumstances and each named jurisdiction before resolving membership or rank.",
+          "samples": [],
+          "sources": [
+            "https://www.legislation.gov.au/C1918A00027/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+            "https://questions-statements.parliament.uk/written-questions/detail/2025-07-04/hl9123"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f",
+        "decisionLedgerSha256": "4458b9333144fee090199a0e3a2d2847ecd7b494186d812739fc8afc1046792a",
+        "decisionVectorSha256": "53044a1661d9cd6c7e22e6439067313b1a37480b3086355d092172f0936fe45c",
+        "sourceIndexSha256": "2c3197dbcffc638eeb72b8ad956dd46a0a24814c2ef3e28b25a13ad16a526dd3",
+        "canonical": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 6040
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.legislation.gov.au/C1918A00027/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://questions-statements.parliament.uk/written-questions/detail/2025-07-04/hl9123"
       ]
     },
     {
@@ -5147,16 +5192,19 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Grapes and candidate foods vary in size, making a unit comparison ambiguous.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 7577 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 7577 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public size references support 13 named whole food forms under the documented table-grape grade comparator. The Split lentil entry fails the explicit whole-piece wording. Another 7,563 entries remain unresolved. The audit used a bounded commercial grade comparator because grape varieties vary in size.",
+        "The numeric tier bands pass. Four of 23 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Specify a size convention or use a stable comparison. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Specify a size convention or use a stable comparison. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify dimensions for the exact uncut food and dated documented grape comparator. Leave overlapping sizes and unspecified forms unresolved.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5185,7 +5233,49 @@
           "issue": "All 7577 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public size references support 13 named whole food forms under the documented table-grape grade comparator. The Split lentil entry fails the explicit whole-piece wording. Another 7,563 entries remain unresolved. The audit used a bounded commercial grade comparator because grape varieties vary in size.",
+          "action": "Verify dimensions for the exact uncut food and dated documented grape comparator. Leave overlapping sizes and unspecified forms unresolved.",
+          "samples": [],
+          "sources": [
+            "https://www.ams.usda.gov/grades-standards/table-grapeseuropean-or-vinifera-type-grades-and-standards",
+            "https://inspection.canada.ca/en/plant-health/seeds/seed-inspection-procedures/swi-142-1-2-7"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Four of 23 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify dimensions for the exact uncut food and dated documented grape comparator. Leave overlapping sizes and unspecified forms unresolved.",
+          "samples": [],
+          "sources": [
+            "https://www.ams.usda.gov/grades-standards/table-grapeseuropean-or-vinifera-type-grades-and-standards",
+            "https://inspection.canada.ca/en/plant-health/seeds/seed-inspection-procedures/swi-142-1-2-7"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "566ad4f8cdc1b5257ca8cb202ce205624099d79eb9cda6b60388552786863fe0",
+        "decisionLedgerSha256": "a78831d8360e205dd26a3caadd12b8716d66e0d5a2e9177a15375e262e2d5e92",
+        "decisionVectorSha256": "acc59092f06c81bd48bcef33c51faea2fdf2967def58cd8a1a850d83122936ea",
+        "sourceIndexSha256": "548a098b22c0b8d2297a8c4e295766094f5d043326e2f8e1493e37f464dc7a57",
+        "canonical": {
+          "supported": 13,
+          "rejected": 1,
+          "unresolved": 7563
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.ams.usda.gov/grades-standards/table-grapeseuropean-or-vinifera-type-grades-and-standards",
+        "https://inspection.canada.ca/en/plant-health/seeds/seed-inspection-procedures/swi-142-1-2-7"
       ]
     },
     {
@@ -10631,10 +10721,12 @@
       "issues": [
         "All 1594 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 4 of 1594; expected 2–3.",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
+        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+        "Public sports equipment references support 11 ordinary objects with a documented intended hand-swung role. A further 1,583 entries remain unresolved. The compiler finds no exact scoring-key collisions.",
+        "Three of 16 Plankton have factual support. Four saved Krillion exceed the two-to-three band and all four remain factually unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication. Require evidence of the exact object's intended hand-swung role and resolve the saved upper-tier count during rank review.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -10656,7 +10748,52 @@
           "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public sports equipment references support 11 ordinary objects with a documented intended hand-swung role. A further 1,583 entries remain unresolved. The compiler finds no exact scoring-key collisions.",
+          "action": "Require evidence of the exact object's intended hand-swung role and resolve the saved upper-tier count during rank review.",
+          "samples": [],
+          "sources": [
+            "https://www.mlb.com/glossary/rules/bat",
+            "https://www.itftennis.com/media/7221/2025-rules-of-tennis-english.pdf#page=25",
+            "https://lawsofcricket.lords.org/laws-of-cricket/appendices/definitions-and-explanations-of-words-or-phrases-not-defined-in-the-text"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Three of 16 Plankton have factual support. Four saved Krillion exceed the two-to-three band and all four remain factually unresolved. Rank provenance remains held.",
+          "action": "Require evidence of the exact object's intended hand-swung role and resolve the saved upper-tier count during rank review.",
+          "samples": [],
+          "sources": [
+            "https://www.mlb.com/glossary/rules/bat",
+            "https://www.itftennis.com/media/7221/2025-rules-of-tennis-english.pdf#page=25",
+            "https://lawsofcricket.lords.org/laws-of-cricket/appendices/definitions-and-explanations-of-words-or-phrases-not-defined-in-the-text"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "03f76dc221daba8270a6b71c15a27402b5529294a45d3999c8bec9033b78deb6",
+        "decisionLedgerSha256": "af43eaf846e00c50c9d5c5850aa9cd148bd21330ab7f17f7ec17d398e125a720",
+        "decisionVectorSha256": "3f5a257c5ac43d19984c258cb384d233125fad265cf1dbf0cc259524411f3f68",
+        "sourceIndexSha256": "196f39092eb602f48e248c2333c2aa26f8261bab74d32419ed1a541df5156bd7",
+        "canonical": {
+          "supported": 11,
+          "rejected": 0,
+          "unresolved": 1583
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.mlb.com/glossary/rules/bat",
+        "https://www.itftennis.com/media/7221/2025-rules-of-tennis-english.pdf#page=25",
+        "https://lawsofcricket.lords.org/laws-of-cricket/appendices/definitions-and-explanations-of-words-or-phrases-not-defined-in-the-text"
       ]
     },
     {
@@ -32547,6 +32684,256 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "9e72873019c60fc82d9c14531ca78875d4461adc",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "534e0f7d09d32fb2553033849fee428a8f54c5f85a8e20688873a6022d8eb002",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 24,
+          "rejected": 1,
+          "unresolved": 15186
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-07.json",
+          "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+          "stage": "dev",
+          "reviewedGitBlob": "abe8cd7c844d925763afbdff8dea4322447bdf07",
+          "reviewedBytesSha256": "566ad4f8cdc1b5257ca8cb202ce205624099d79eb9cda6b60388552786863fe0",
+          "decisionLedgerSha256": "a78831d8360e205dd26a3caadd12b8716d66e0d5a2e9177a15375e262e2d5e92",
+          "decisionVectorSha256": "acc59092f06c81bd48bcef33c51faea2fdf2967def58cd8a1a850d83122936ea",
+          "sourceIndexSha256": "548a098b22c0b8d2297a8c4e295766094f5d043326e2f8e1493e37f464dc7a57",
+          "canonical": {
+            "supported": 13,
+            "rejected": 1,
+            "unresolved": 7563
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 23,
+            "tooclever": 1057,
+            "schooler": 2265,
+            "rare": 2567,
+            "deepcut": 1661,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 23,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 4,
+              "rejected": 0,
+              "unresolved": 19
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 7577,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [
+            2924
+          ],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public size references support 13 named whole food forms under the documented table-grape grade comparator. The Split lentil entry fails the explicit whole-piece wording. Another 7,563 entries remain unresolved. The audit used a bounded commercial grade comparator because grape varieties vary in size.",
+          "sources": [
+            "https://www.ams.usda.gov/grades-standards/table-grapeseuropean-or-vinifera-type-grades-and-standards",
+            "https://inspection.canada.ca/en/plant-health/seeds/seed-inspection-procedures/swi-142-1-2-7"
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-197-name-something-designed-to-be-swung-by-hand.json",
+          "prompt": "Name something designed to be swung by hand",
+          "stage": "prod",
+          "reviewedGitBlob": "3cfeff1012c558168d720335bdf8e51ea2d304b6",
+          "reviewedBytesSha256": "03f76dc221daba8270a6b71c15a27402b5529294a45d3999c8bec9033b78deb6",
+          "decisionLedgerSha256": "af43eaf846e00c50c9d5c5850aa9cd148bd21330ab7f17f7ec17d398e125a720",
+          "decisionVectorSha256": "3f5a257c5ac43d19984c258cb384d233125fad265cf1dbf0cc259524411f3f68",
+          "sourceIndexSha256": "196f39092eb602f48e248c2333c2aa26f8261bab74d32419ed1a541df5156bd7",
+          "canonical": {
+            "supported": 11,
+            "rejected": 0,
+            "unresolved": 1583
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 16,
+            "tooclever": 220,
+            "schooler": 472,
+            "rare": 536,
+            "deepcut": 346,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 5,
+              "maximum": 18,
+              "stored": 16,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 2,
+              "maximum": 3,
+              "stored": 4,
+              "passes": false
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 3,
+              "rejected": 0,
+              "unresolved": 13
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 1594,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public sports equipment references support 11 ordinary objects with a documented intended hand-swung role. A further 1,583 entries remain unresolved. The compiler finds no exact scoring-key collisions.",
+          "sources": [
+            "https://www.mlb.com/glossary/rules/bat",
+            "https://www.itftennis.com/media/7221/2025-rules-of-tennis-english.pdf#page=25",
+            "https://lawsofcricket.lords.org/laws-of-cricket/appendices/definitions-and-explanations-of-words-or-phrases-not-defined-in-the-text"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-26-05.json",
+          "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+          "stage": "dev",
+          "reviewedGitBlob": "022aeddbd475fede574d5a7063d374bf94e353a5",
+          "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f",
+          "decisionLedgerSha256": "4458b9333144fee090199a0e3a2d2847ecd7b494186d812739fc8afc1046792a",
+          "decisionVectorSha256": "53044a1661d9cd6c7e22e6439067313b1a37480b3086355d092172f0936fe45c",
+          "sourceIndexSha256": "2c3197dbcffc638eeb72b8ad956dd46a0a24814c2ef3e28b25a13ad16a526dd3",
+          "canonical": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 6040
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 18,
+            "tooclever": 842,
+            "schooler": 1805,
+            "rare": 2048,
+            "deepcut": 1323,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 18,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 18
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 6040,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "All 6,040 stored entries remain unresolved. The comparative records checked do not establish both opposite legal treatments for any exact saved activity under matching circumstances. The subject-specific owner scope remains active. The compiler finds no exact scoring-key collisions.",
+          "sources": [
+            "https://www.legislation.gov.au/C1918A00027/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+            "https://questions-statements.parliament.uk/written-questions/detail/2025-07-04/hl9123"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -33569,6 +33956,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name something you trim",
         "reviewedBytesSha256": "b51be81664b30b832123d69691020bb787c68dc27b2d2e044531f2790167b4cf"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-07.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+        "reviewedBytesSha256": "566ad4f8cdc1b5257ca8cb202ce205624099d79eb9cda6b60388552786863fe0"
+      },
+      {
+        "file": "source/questions/v11-vetted-197-name-something-designed-to-be-swung-by-hand.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something designed to be swung by hand",
+        "reviewedBytesSha256": "03f76dc221daba8270a6b71c15a27402b5529294a45d3999c8bec9033b78deb6"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-05.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+        "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

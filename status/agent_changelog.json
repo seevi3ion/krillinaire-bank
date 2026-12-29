@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T12:18:14Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-07.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+        "reviewedBytesSha256": "566ad4f8cdc1b5257ca8cb202ce205624099d79eb9cda6b60388552786863fe0"
+      },
+      {
+        "file": "source/questions/v11-vetted-197-name-something-designed-to-be-swung-by-hand.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something designed to be swung by hand",
+        "reviewedBytesSha256": "03f76dc221daba8270a6b71c15a27402b5529294a45d3999c8bec9033b78deb6"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-05.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+        "reviewedBytesSha256": "133c680fc7d3f007a7997b831cb4ebce9d3e4a791ad5a0f06cc64314008c348f"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 24,
+        "rejected": 1,
+        "unresolved": 15186
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T12:06:33Z",
     "type": "protected factual QA metadata",
     "processed": 0,
