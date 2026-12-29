@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T11:25:06Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/krillion-io-2026-12-14-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
+        "reviewedBytesSha256": "9695aabbb8f62330e2c92f0b140d944327d6cf5f09ce1187531e5aea6409a60d"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-16-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something round with a hole through the middle",
+        "reviewedBytesSha256": "fe4cc2c2680be64a1d74f39c968df536f432ce782b2cdb268f5cb01cdfbbe59c"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+        "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 553,
+        "rejected": 2,
+        "unresolved": 11595
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T11:10:44Z",
     "type": "protected factual QA metadata",
     "processed": 0,

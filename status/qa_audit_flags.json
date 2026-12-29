@@ -3573,20 +3573,23 @@
       ]
     },
     {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-14-06.json",
+      "stage": "prod",
+      "file": "source/questions/krillion-io-2026-12-14-06.json",
       "prompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'science').",
-        "All 3144 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3144 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public animal-name references and the spelling rule support 508 stored entries. Two confirmed entries lack an adjacent repeated letter and 2,634 remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The compiler finds no canonical collisions.",
+        "The numeric tier bands pass. All ten Plankton meet the factual rule and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the animal identity and exact stored spelling together before resolving the remaining membership and ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3601,7 +3604,49 @@
           "issue": "All 3144 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public animal-name references and the spelling rule support 508 stored entries. Two confirmed entries lack an adjacent repeated letter and 2,634 remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The compiler finds no canonical collisions.",
+          "action": "Verify the animal identity and exact stored spelling together before resolving the remaining membership and ranks.",
+          "samples": [],
+          "sources": [
+            "https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation",
+            "https://www.gbif.org/species/search"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. All ten Plankton meet the factual rule and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the animal identity and exact stored spelling together before resolving the remaining membership and ranks.",
+          "samples": [],
+          "sources": [
+            "https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation",
+            "https://www.gbif.org/species/search"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "9695aabbb8f62330e2c92f0b140d944327d6cf5f09ce1187531e5aea6409a60d",
+        "decisionLedgerSha256": "51fb9bf474d4386f31e133d183a380271376d7d5f667a2923566debfb0a9205d",
+        "decisionVectorSha256": "3b3b4510ad34b6885395654f54bfb2ce5e4a0eafa18a63c1dc487b338230104f",
+        "sourceIndexSha256": "8dc9bf672123da13cb11e3f2144275e6bc2511b330d2b8d6ca0c578520a41a1e",
+        "canonical": {
+          "supported": 508,
+          "rejected": 2,
+          "unresolved": 2634
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation",
+        "https://www.gbif.org/species/search"
       ]
     },
     {
@@ -4585,16 +4630,19 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Christmas food is a substantial subset of the broadly defined festival-food question.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 6169 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 6169 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public cultural references support 38 named foods or drinks with an established Christmas tradition. Another 6,131 entries remain unresolved. The current festival-food question explicitly excludes Christmas, and its earlier overlap supplied no row evidence.",
+        "The numeric tier bands pass. Two of 19 Plankton have factual support, and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact food or drink and its documented Christmas role before adjudicating the remaining entries and ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4626,10 +4674,52 @@
           "issue": "All 6169 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public cultural references support 38 named foods or drinks with an established Christmas tradition. Another 6,131 entries remain unresolved. The current festival-food question explicitly excludes Christmas, and its earlier overlap supplied no row evidence.",
+          "action": "Verify the exact food or drink and its documented Christmas role before adjudicating the remaining entries and ranks.",
+          "samples": [],
+          "sources": [
+            "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
+            "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Two of 19 Plankton have factual support, and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact food or drink and its documented Christmas role before adjudicating the remaining entries and ranks.",
+          "samples": [],
+          "sources": [
+            "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
+            "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/user-sub-festival-food.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833",
+        "decisionLedgerSha256": "9e3fd1d16ddc1ae88c3b9782969cd926f7d15a3d57ada1e187256c395cd41d35",
+        "decisionVectorSha256": "e52e3eeaee37f9b99096748250967fff9dd241fcba9e905224b9400a6f492d1a",
+        "sourceIndexSha256": "c7132c6524fc2cf587b4f597edd768b9d30b66eaaa885f18a049573484b6ec69",
+        "canonical": {
+          "supported": 38,
+          "rejected": 0,
+          "unresolved": 6131
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
+        "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
       ]
     },
     {
@@ -6722,15 +6812,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 2837 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 2837 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public reference and museum records support seven named ordinary objects with round geometry and a central through-hole. Another 2,830 entries remain unresolved. The compiler finds no canonical collisions.",
+        "The numeric tier bands pass. Two of ten Plankton have factual support, and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Require exact evidence of both the round shape and the central through-hole before reviewing the saved ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6752,7 +6845,49 @@
           "issue": "All 2837 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public reference and museum records support seven named ordinary objects with round geometry and a central through-hole. Another 2,830 entries remain unresolved. The compiler finds no canonical collisions.",
+          "action": "Require exact evidence of both the round shape and the central through-hole before reviewing the saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://www.si.edu/openaccess/faq",
+            "https://collections.si.edu/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Two of ten Plankton have factual support, and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Require exact evidence of both the round shape and the central through-hole before reviewing the saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://www.si.edu/openaccess/faq",
+            "https://collections.si.edu/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "fe4cc2c2680be64a1d74f39c968df536f432ce782b2cdb268f5cb01cdfbbe59c",
+        "decisionLedgerSha256": "946c137e2bb764e4706e9d55182481c8e6afbc899da7b80a0bf9524e44b88ab4",
+        "decisionVectorSha256": "30e961dfdf2a84c644ee29d36f1f8f1dd7e2cbe7f03da86eaf16e8ae22ac4476",
+        "sourceIndexSha256": "598d9a6a15d650cbb9efbbeb8e01867561db2cb5dadf14e7f984ecea382ec797",
+        "canonical": {
+          "supported": 7,
+          "rejected": 0,
+          "unresolved": 2830
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.si.edu/openaccess/faq",
+        "https://collections.si.edu/"
       ]
     },
     {
@@ -30892,6 +31027,257 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "df228c4a720593190114ad9010caf167cd7a8aaf",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "78c08743ada768ada7d05701d6a5eee7e087afb779f97677c3c6d36a2e9cfcf2",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 553,
+          "rejected": 2,
+          "unresolved": 11595
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-14-06.json",
+          "prompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
+          "stage": "prod",
+          "reviewedGitBlob": "e3ed7bf01e7121ccf229d38f519e0df9d582a4c1",
+          "reviewedBytesSha256": "9695aabbb8f62330e2c92f0b140d944327d6cf5f09ce1187531e5aea6409a60d",
+          "decisionLedgerSha256": "51fb9bf474d4386f31e133d183a380271376d7d5f667a2923566debfb0a9205d",
+          "decisionVectorSha256": "3b3b4510ad34b6885395654f54bfb2ce5e4a0eafa18a63c1dc487b338230104f",
+          "sourceIndexSha256": "8dc9bf672123da13cb11e3f2144275e6bc2511b330d2b8d6ca0c578520a41a1e",
+          "canonical": {
+            "supported": 508,
+            "rejected": 2,
+            "unresolved": 2634
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 438,
+            "schooler": 939,
+            "rare": 1065,
+            "deepcut": 688,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 10,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 10,
+              "rejected": 0,
+              "unresolved": 0
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 3144,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [
+            1833,
+            3117
+          ],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public animal-name references and the spelling rule support 508 stored entries. Two confirmed entries lack an adjacent repeated letter and 2,634 remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The compiler finds no canonical collisions.",
+          "sources": [
+            "https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation",
+            "https://www.gbif.org/species/search"
+          ],
+          "auditedFile": "source/dev/questions/krillion-io-2026-12-14-06.json"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-16-03.json",
+          "prompt": "Name something round with a hole through the middle",
+          "stage": "prod",
+          "reviewedGitBlob": "fca7ae33a2c08795df3aa099555d51aecd7d5d0e",
+          "reviewedBytesSha256": "fe4cc2c2680be64a1d74f39c968df536f432ce782b2cdb268f5cb01cdfbbe59c",
+          "decisionLedgerSha256": "946c137e2bb764e4706e9d55182481c8e6afbc899da7b80a0bf9524e44b88ab4",
+          "decisionVectorSha256": "30e961dfdf2a84c644ee29d36f1f8f1dd7e2cbe7f03da86eaf16e8ae22ac4476",
+          "sourceIndexSha256": "598d9a6a15d650cbb9efbbeb8e01867561db2cb5dadf14e7f984ecea382ec797",
+          "canonical": {
+            "supported": 7,
+            "rejected": 0,
+            "unresolved": 2830
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 395,
+            "schooler": 846,
+            "rare": 961,
+            "deepcut": 621,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 10,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 2,
+              "rejected": 0,
+              "unresolved": 8
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 2837,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public reference and museum records support seven named ordinary objects with round geometry and a central through-hole. Another 2,830 entries remain unresolved. The compiler finds no canonical collisions.",
+          "sources": [
+            "https://www.si.edu/openaccess/faq",
+            "https://collections.si.edu/"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
+          "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+          "stage": "dev",
+          "reviewedGitBlob": "0769a0f1e6892c574bd2d6370380b571480ae8c2",
+          "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833",
+          "decisionLedgerSha256": "9e3fd1d16ddc1ae88c3b9782969cd926f7d15a3d57ada1e187256c395cd41d35",
+          "decisionVectorSha256": "e52e3eeaee37f9b99096748250967fff9dd241fcba9e905224b9400a6f492d1a",
+          "sourceIndexSha256": "c7132c6524fc2cf587b4f597edd768b9d30b66eaaa885f18a049573484b6ec69",
+          "canonical": {
+            "supported": 38,
+            "rejected": 0,
+            "unresolved": 6131
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 19,
+            "tooclever": 860,
+            "schooler": 1843,
+            "rare": 2091,
+            "deepcut": 1352,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 19,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 2,
+              "rejected": 0,
+              "unresolved": 17
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 6169,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public cultural references support 38 named foods or drinks with an established Christmas tradition. Another 6,131 entries remain unresolved. The current festival-food question explicitly excludes Christmas, and its earlier overlap supplied no row evidence.",
+          "sources": [
+            "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
+            "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -31459,8 +31845,8 @@
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
-      "dev": 53,
-      "prod": 67
+      "dev": 52,
+      "prod": 68
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -31842,6 +32228,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name something you apply with a brush",
         "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-14-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
+        "reviewedBytesSha256": "9695aabbb8f62330e2c92f0b140d944327d6cf5f09ce1187531e5aea6409a60d"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-16-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something round with a hole through the middle",
+        "reviewedBytesSha256": "fe4cc2c2680be64a1d74f39c968df536f432ce782b2cdb268f5cb01cdfbbe59c"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+        "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

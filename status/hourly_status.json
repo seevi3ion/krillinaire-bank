@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T11:10:44Z",
+  "updatedAt": "2026-12-29T11:25:06Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 23,
-        "rejected": 0,
-        "unresolved": 19633
+        "supported": 553,
+        "rejected": 2,
+        "unresolved": 11595
       },
       "aliases": {
         "supported": 0,
@@ -580,8 +580,8 @@
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
-        "dev": 53,
-        "prod": 67
+        "dev": 52,
+        "prod": 68
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -963,6 +963,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name something you apply with a brush",
           "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-14-06.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
+          "reviewedBytesSha256": "9695aabbb8f62330e2c92f0b140d944327d6cf5f09ce1187531e5aea6409a60d"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-16-03.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something round with a hole through the middle",
+          "reviewedBytesSha256": "fe4cc2c2680be64a1d74f39c968df536f432ce782b2cdb268f5cb01cdfbbe59c"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+          "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1135,6 +1153,7 @@
     "The protected green-icon and makeup or haircare questions have seven compiler collision groups in total and two empty brand keys. All three Batch 29 cohorts require fuller membership and rank evidence.",
     "The protected city wildlife, seafood dish, and hinged-object cohorts still need exact membership and rank evidence. The hinged-object review supports only four named entries from the available bounded sources.",
     "The protected kinds-of-bar, internal-target and animal-markings cohorts still need exact membership and rank evidence. The existing scope holds remain.",
-    "The protected film cohort requires permitted dated vote evidence, and the manufactured-object and brush-material cohorts still need exact membership and rank evidence. The objects cohort has four Krillion against a maximum of three."
+    "The protected film cohort requires permitted dated vote evidence, and the manufactured-object and brush-material cohorts still need exact membership and rank evidence. The objects cohort has four Krillion against a maximum of three.",
+    "The protected repeated-letter animal, round-object and Christmas food cohorts still need exact membership and rank evidence. The animal review found two failures of the literal adjacent-letter rule."
   ]
 }
