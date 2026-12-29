@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T13:09:09Z",
+  "updatedAt": "2026-12-29T13:12:28Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -571,15 +571,15 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 186,
+      "activeFlaggedQuestions": 188,
       "activeFlagsBySeverity": {
         "MEDIUM": 99,
-        "HIGH": 79,
+        "HIGH": 81,
         "CRITICAL": 8
       },
       "activeFlagsByStage": {
         "staging": 39,
-        "checking": 27,
+        "checking": 29,
         "dev": 50,
         "prod": 70
       },
@@ -1239,6 +1239,35 @@
         }
       ],
       "countingRule": "Only exact previously verified bytes or independently revalidated successor hashes count in Checking or Dev."
+    },
+    "latestCheckingImportReview": {
+      "questionsCompared": 2,
+      "independentlyVerified": 0,
+      "canonicalSupported": 143,
+      "decisions": [
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a chemical element with 7 or more letters",
+          "reviewedBytesSha256": "45ef23f8ad01d41b24462fecb699e5c7b40e5d5add954f9c5e6656b236b0a48d",
+          "reviewedGitBlob": "7f7d05cc298007ff8c829a382f97ffaf173c45c3",
+          "factualSupported": 92,
+          "aliases": 0,
+          "reviewer": "krillionaire-2",
+          "disposition": "HOLD"
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "reviewedBytesSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6",
+          "reviewedGitBlob": "8b642c3997ad30d10b56c20501c561ecbaff9a1d",
+          "factualSupported": 51,
+          "aliases": 0,
+          "reviewer": "krillionaire-13",
+          "disposition": "HOLD"
+        }
+      ]
     }
   },
   "activeBlockers": [
@@ -1275,6 +1304,7 @@
     "The protected smaller-than-grape food, hand-swung object, and jurisdiction comparison questions still require exact row eligibility and rank evidence. The hand-swung object question has four Krillion entries above the maximum of three.",
     "The protected five-country settlement, three-game franchise and non-human Disney or Pixar questions still require row-level eligibility and rank evidence. The documented Checking overlaps remain excluded from this factual review.",
     "The protected yogurt or cheese, three-country settlement and named sea questions still require exact row eligibility and rank evidence. The named sea compiler suppresses one row outside the scoped factual comparison.",
-    "The protected China or Russia settlements question retains 301 Plankton against a cap of 50. The Russia-only audit found 1,115 empty alias scoring keys. Rank and factual holds remain."
+    "The protected China or Russia settlements question retains 301 Plankton against a cap of 50. The Russia-only audit found 1,115 empty alias scoring keys. Rank and factual holds remain.",
+    "The seven-letter element and five-country land-border Checking imports have verified scope evidence and remain held on released scoring and prompt clarification."
   ]
 }

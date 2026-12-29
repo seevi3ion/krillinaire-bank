@@ -11930,6 +11930,181 @@
         "https://www.nintendo.co.jp/corporate/release/en/2025/250912.html",
         "https://www.viz.com/anime/movie/pokemon-movie-video/video-unit/269"
       ]
+    },
+    {
+      "stage": "checking",
+      "file": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+      "prompt": "Name a chemical element with 7 or more letters",
+      "severity": "HIGH",
+      "categories": [
+        "PROMPT",
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "The 92 stored identities are supported under a seven-letter modern English spelling convention. This includes Sulphur and all 91 identities with a seven-or-more-letter official IUPAC name. The prompt should make the English spelling rule clear.",
+        "The released matcher gives Erbium 100 points for Terbium and Cesium 60 points for Caesium. Tin has zero direct score but its sole Actinium choice awards 85 points.",
+        "The saved tier bands pass numerically. Review the relative ranking of Aluminum and Einsteinium using documented public recognition."
+      ],
+      "sampleBadAnswers": [],
+      "recommendedAction": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
+      "findings": [
+        {
+          "category": "PROMPT",
+          "severity": "MEDIUM",
+          "issue": "The 92 stored identities are supported under a seven-letter modern English spelling convention. This includes Sulphur and all 91 identities with a seven-or-more-letter official IUPAC name. The prompt should make the English spelling rule clear.",
+          "action": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
+          "samples": [],
+          "sources": [
+            "https://iupac.org/what-we-do/periodic-table-of-elements/",
+            "https://ciaaw.org/atomic-weights.htm",
+            "https://dictionary.cambridge.org/dictionary/english/caesium",
+            "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
+          ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The released matcher gives Erbium 100 points for Terbium and Cesium 60 points for Caesium. Tin has zero direct score but its sole Actinium choice awards 85 points.",
+          "action": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
+          "samples": [],
+          "sources": [
+            "https://iupac.org/what-we-do/periodic-table-of-elements/",
+            "https://ciaaw.org/atomic-weights.htm",
+            "https://dictionary.cambridge.org/dictionary/english/caesium",
+            "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The saved tier bands pass numerically. Review the relative ranking of Aluminum and Einsteinium using documented public recognition.",
+          "action": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
+          "samples": [],
+          "sources": [
+            "https://iupac.org/what-we-do/periodic-table-of-elements/",
+            "https://ciaaw.org/atomic-weights.htm",
+            "https://dictionary.cambridge.org/dictionary/english/caesium",
+            "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
+          ]
+        }
+      ],
+      "sources": [
+        "https://iupac.org/what-we-do/periodic-table-of-elements/",
+        "https://ciaaw.org/atomic-weights.htm",
+        "https://dictionary.cambridge.org/dictionary/english/caesium",
+        "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
+      ],
+      "factualReview": {
+        "reviewedGitBlob": "7f7d05cc298007ff8c829a382f97ffaf173c45c3",
+        "reviewedBytesSha256": "45ef23f8ad01d41b24462fecb699e5c7b40e5d5add954f9c5e6656b236b0a48d",
+        "canonical": {
+          "supported": 92,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewer": "krillionaire-2",
+        "fullyQaCleared": false,
+        "sourceIndexSha256": "44bd2772ed2a1324831a505fa70b9d3c935a3d606797acd3da06f3faebe0defa"
+      }
+    },
+    {
+      "stage": "checking",
+      "file": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+      "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+      "severity": "HIGH",
+      "categories": [
+        "PROMPT",
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "All 51 stored countries qualify under a terrestrial and inland-water international boundary convention that includes reciprocal eligibility. A dry-land-only rule would exclude Tanzania. The player-visible scope needs the intended rule.",
+        "The released matcher gives South Korea 30 points for North Korea, Gambia 60 points for Zambia, and Guyane 85 points for Guyana. Sudan has zero direct score but its sole South Sudan choice awards 60 points. Established names Czech Republic, Burma and DPRK have no route.",
+        "The saved tier bands pass numerically. Review the relative familiarity of Russia and China once reciprocal eligibility is explicit."
+      ],
+      "sampleBadAnswers": [],
+      "recommendedAction": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
+      "findings": [
+        {
+          "category": "PROMPT",
+          "severity": "MEDIUM",
+          "issue": "All 51 stored countries qualify under a terrestrial and inland-water international boundary convention that includes reciprocal eligibility. A dry-land-only rule would exclude Tanzania. The player-visible scope needs the intended rule.",
+          "action": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
+          "samples": [],
+          "sources": [
+            "https://www.thefactbook.org/russia/land-boundaries?marks=1",
+            "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
+            "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
+            "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
+            "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
+            "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
+          ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The released matcher gives South Korea 30 points for North Korea, Gambia 60 points for Zambia, and Guyane 85 points for Guyana. Sudan has zero direct score but its sole South Sudan choice awards 60 points. Established names Czech Republic, Burma and DPRK have no route.",
+          "action": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
+          "samples": [],
+          "sources": [
+            "https://www.thefactbook.org/russia/land-boundaries?marks=1",
+            "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
+            "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
+            "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
+            "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
+            "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The saved tier bands pass numerically. Review the relative familiarity of Russia and China once reciprocal eligibility is explicit.",
+          "action": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
+          "samples": [],
+          "sources": [
+            "https://www.thefactbook.org/russia/land-boundaries?marks=1",
+            "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
+            "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
+            "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
+            "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
+            "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.thefactbook.org/russia/land-boundaries?marks=1",
+        "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
+        "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
+        "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
+        "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
+        "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
+        "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
+      ],
+      "factualReview": {
+        "reviewedGitBlob": "8b642c3997ad30d10b56c20501c561ecbaff9a1d",
+        "reviewedBytesSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6",
+        "canonical": {
+          "supported": 51,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "reviewer": "krillionaire-13",
+        "fullyQaCleared": false
+      }
     }
   ],
   "questions": [
@@ -34636,15 +34811,15 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 186,
+    "activeFlaggedQuestions": 188,
     "activeFlagsBySeverity": {
       "MEDIUM": 99,
-      "HIGH": 79,
+      "HIGH": 81,
       "CRITICAL": 8
     },
     "activeFlagsByStage": {
       "staging": 39,
-      "checking": 27,
+      "checking": 29,
       "dev": 50,
       "prod": 70
     },

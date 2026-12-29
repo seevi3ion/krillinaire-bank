@@ -1,5 +1,46 @@
 [
   {
+    "timestamp": "2026-12-29T13:12:28Z",
+    "type": "Checking import QA metadata",
+    "processed": 2,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 81,
+      "CRITICAL": 8
+    },
+    "checkingImportReview": {
+      "questionsCompared": 2,
+      "independentlyVerified": 0,
+      "canonicalSupported": 143,
+      "decisions": [
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a chemical element with 7 or more letters",
+          "reviewedBytesSha256": "45ef23f8ad01d41b24462fecb699e5c7b40e5d5add954f9c5e6656b236b0a48d",
+          "reviewedGitBlob": "7f7d05cc298007ff8c829a382f97ffaf173c45c3",
+          "factualSupported": 92,
+          "aliases": 0,
+          "reviewer": "krillionaire-2",
+          "disposition": "HOLD"
+        },
+        {
+          "file": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "reviewedBytesSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6",
+          "reviewedGitBlob": "8b642c3997ad30d10b56c20501c561ecbaff9a1d",
+          "factualSupported": 51,
+          "aliases": 0,
+          "reviewer": "krillionaire-13",
+          "disposition": "HOLD"
+        }
+      ]
+    }
+  },
+  {
     "timestamp": "2026-12-29T13:09:09Z",
     "type": "protected factual QA metadata",
     "processed": 0,
