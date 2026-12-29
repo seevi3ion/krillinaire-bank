@@ -2981,13 +2981,14 @@
       ],
       "issues": [
         "Invalid question pack 'daily' under the bank authoring rules.",
-        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label."
+        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
+        "499 strategy titles supported, two confirmed exclusions and 2,687 unresolved. One Plankton is out of scope and three endpoint identities remain unresolved. The invalid daily pack and the catalogued Dragon Force and X-COM identity groups require owner review."
       ],
       "sampleBadAnswers": [
         "XCOM / X-COM",
         "Dragon Force / D.R.A.G.O.N. Force"
       ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
+      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Establish a valid category and exact standalone, genre and release eligibility, then verify answer labeling and rarity.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3005,7 +3006,28 @@
             "XCOM / X-COM",
             "Dragon Force / D.R.A.G.O.N. Force"
           ]
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "499 strategy titles supported, two confirmed exclusions and 2,687 unresolved. One Plankton is out of scope and three endpoint identities remain unresolved. The invalid daily pack and the catalogued Dragon Force and X-COM identity groups require owner review.",
+          "action": "Establish a valid category and exact standalone, genre and release eligibility, then verify answer labeling and rarity.",
+          "samples": [],
+          "sources": [
+            "https://store.steampowered.com/app/570/Dota_2/",
+            "https://store.steampowered.com/app/945360/Among_Us/",
+            "https://www.mobygames.com/game/10816/dragon-force/",
+            "https://www.mobygames.com/game/57852/dragon-force/",
+            "https://store.2k.com/game/buy-xcom-ultimate-collection"
+          ]
         }
+      ],
+      "sources": [
+        "https://store.steampowered.com/app/570/Dota_2/",
+        "https://store.steampowered.com/app/945360/Among_Us/",
+        "https://www.mobygames.com/game/10816/dragon-force/",
+        "https://www.mobygames.com/game/57852/dragon-force/",
+        "https://store.2k.com/game/buy-xcom-ultimate-collection"
       ]
     },
     {
@@ -3279,15 +3301,17 @@
       "stage": "dev",
       "file": "source/dev/questions/913-expand-13.json",
       "prompt": "Name a curry.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
-        "PROMPT"
+        "PROMPT",
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
+        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
+        "All five Plankton are outside the named curry dish and style scope. There are 33 supported, 66 rejected and 118 unresolved canonicals. The imports include artist metadata, seasoning brands, clubs and condiments. Numeric tier counts fit; sources and a legacy pack decision remain open."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Confirm owner-intended category before a future promotion or publication. Rebuild the eligible traditional curry identities and tier order before owner promotion review.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3295,7 +3319,26 @@
           "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "All five Plankton are outside the named curry dish and style scope. There are 33 supported, 66 rejected and 118 unresolved canonicals. The imports include artist metadata, seasoning brands, clubs and condiments. Numeric tier counts fit; sources and a legacy pack decision remain open.",
+          "action": "Rebuild the eligible traditional curry identities and tier order before owner promotion review.",
+          "samples": [],
+          "sources": [
+            "https://concord.com/concord-albums/melt-my-eyez/",
+            "https://www.mccormick.com.au/keens/products/curry/keens-traditional-curry-powder",
+            "https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures",
+            "https://www.keralatourism.org/kerala-food/kerala-fish-moliee/152/"
+          ]
         }
+      ],
+      "sources": [
+        "https://concord.com/concord-albums/melt-my-eyez/",
+        "https://www.mccormick.com.au/keens/products/curry/keens-traditional-curry-powder",
+        "https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures",
+        "https://www.keralatourism.org/kerala-food/kerala-fish-moliee/152/"
       ]
     },
     {
@@ -7907,7 +7950,7 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-186-documentary-film.json",
       "prompt": "Name a documentary film.",
-      "severity": "HIGH",
+      "severity": "CRITICAL",
       "categories": [
         "ANSWER_TEXT",
         "RANKING"
@@ -7915,7 +7958,8 @@
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "5 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "plankton contains 1033 of 10338; expected 10–50."
+        "plankton contains 1033 of 10338; expected 10–50.",
+        "The exact published question stores 1,033 Plankton against a maximum of 50, 983 above the ceiling. Five Plankton and one Krillion are confirmed out of scope. The audit supports 1,872 distinct stored rows, rejects six and leaves 8,460 unresolved. The 1953 and 2025 Cease Fire works represent distinct documentary identities. The current compiler distinguishes the two keys; the audit comparison key groups them."
       ],
       "sampleBadAnswers": [
         "Cease Fire / Ceasefire",
@@ -7925,7 +7969,7 @@
         "The Greatest Silence: Rape in the Congo",
         "Lessons from a School Shooting: Notes from Dunblane"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Review context against the prompt and audience policy before promotion or replay. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Review context against the prompt and audience policy before promotion or replay. Recalibrate only after gathering defensible popularity and global familiarity evidence. Resolve catalogued title identities individually and re-rank the eligible answer pool in a separately authorized protected scope review.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7955,7 +7999,28 @@
           "issue": "plankton contains 1033 of 10338; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "RANKING",
+          "severity": "CRITICAL",
+          "issue": "The exact published question stores 1,033 Plankton against a maximum of 50, 983 above the ceiling. Five Plankton and one Krillion are confirmed out of scope. The audit supports 1,872 distinct stored rows, rejects six and leaves 8,460 unresolved. The 1953 and 2025 Cease Fire works represent distinct documentary identities. The current compiler distinguishes the two keys; the audit comparison key groups them.",
+          "action": "Resolve catalogued title identities individually and re-rank the eligible answer pool in a separately authorized protected scope review.",
+          "samples": [],
+          "sources": [
+            "https://catalog.afi.com/Film/50782-CEASE-FIRE?cxt=filmography",
+            "https://www.berlinale.de/en/2025/programme/202514735.html",
+            "https://player.bfi.org.uk/rentals/collection/documentaries",
+            "https://player.bfi.org.uk/subscription/collection/documentaries",
+            "https://en.aiff.gr/music_film/arthro/other_like_me-15554706/"
+          ]
         }
+      ],
+      "sources": [
+        "https://catalog.afi.com/Film/50782-CEASE-FIRE?cxt=filmography",
+        "https://www.berlinale.de/en/2025/programme/202514735.html",
+        "https://player.bfi.org.uk/rentals/collection/documentaries",
+        "https://player.bfi.org.uk/subscription/collection/documentaries",
+        "https://en.aiff.gr/music_film/arthro/other_like_me-15554706/"
       ]
     },
     {
@@ -24459,6 +24524,182 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "0582d0fd15e681146bbbc60af534f7a6a77a2d28",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 2404,
+          "rejected": 74,
+          "unresolved": 11265
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/913-expand-13.json",
+          "stage": "dev",
+          "prompt": "Name a curry.",
+          "reviewedBytesSha256": "1407be9d6e4725e25812d3811f913952f60bcf454426dc2e8d58d92cceaa8e2f",
+          "decisionLedgerSha256": "a08835d5b51d45766abf45c8f3d02e7bd47b153d963d89cc746f140070431ef6",
+          "note": "All five Plankton are outside the named curry dish and style scope. There are 33 supported, 66 rejected and 118 unresolved canonicals. The imports include artist metadata, seasoning brands, clubs and condiments. Numeric tier counts fit; sources and a legacy pack decision remain open.",
+          "sources": [
+            "https://concord.com/concord-albums/melt-my-eyez/",
+            "https://www.mccormick.com.au/keens/products/curry/keens-traditional-curry-powder",
+            "https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures",
+            "https://www.keralatourism.org/kerala-food/kerala-fish-moliee/152/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 33,
+            "rejected": 66,
+            "unresolved": 118
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "file": "source/dev/questions/153-v11-expansion-153.json",
+          "stage": "dev",
+          "prompt": "Name a strategy video game.",
+          "reviewedBytesSha256": "72906e3467b274211871181c8f8780cbc91013f7af714384c49bae54337d4542",
+          "decisionLedgerSha256": "7658c7950fcf8eb8e71fab51f6556bce8eaff44e0be260349938036b0fa1af8c",
+          "note": "499 strategy titles supported, two confirmed exclusions and 2,687 unresolved. One Plankton is out of scope and three endpoint identities remain unresolved. The invalid daily pack and the catalogued Dragon Force and X-COM identity groups require owner review.",
+          "sources": [
+            "https://store.steampowered.com/app/570/Dota_2/",
+            "https://store.steampowered.com/app/945360/Among_Us/",
+            "https://www.mobygames.com/game/10816/dragon-force/",
+            "https://www.mobygames.com/game/57852/dragon-force/",
+            "https://store.2k.com/game/buy-xcom-ultimate-collection"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 499,
+            "rejected": 2,
+            "unresolved": 2687
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "literalTitleComparison": {
+            "method": "Audit comparison removes spaces and punctuation. The released matcher and compiler retain distinct exact keys for these title rows.",
+            "releasedMatcherSha256": "1f48a072f7f4a6e4d5bb037cb3637c63d5f3eb5e6b6da911acdb793a1b05f4ff",
+            "exactInputs": [
+              {
+                "i": 338,
+                "label": "Dragon Force",
+                "k": "dragon force",
+                "owners": [
+                  "Dragon Force"
+                ],
+                "matched": "Dragon Force",
+                "score": 15,
+                "exactOwner": "Dragon Force"
+              },
+              {
+                "i": 2352,
+                "label": "D.R.A.G.O.N. Force",
+                "k": "d r g o n force",
+                "owners": [
+                  "D.R.A.G.O.N. Force"
+                ],
+                "matched": "D.R.A.G.O.N. Force",
+                "score": 60,
+                "exactOwner": "D.R.A.G.O.N. Force"
+              },
+              {
+                "i": 1514,
+                "label": "XCOM",
+                "k": "xcom",
+                "owners": [
+                  "XCOM"
+                ],
+                "matched": "XCOM",
+                "score": 60,
+                "exactOwner": "XCOM"
+              },
+              {
+                "i": 1518,
+                "label": "X-COM",
+                "k": "x com",
+                "owners": [
+                  "X-COM"
+                ],
+                "matched": "X-COM",
+                "score": 60,
+                "exactOwner": "X-COM"
+              }
+            ]
+          }
+        },
+        {
+          "file": "source/questions/v11-vetted-186-documentary-film.json",
+          "stage": "prod",
+          "prompt": "Name a documentary film.",
+          "reviewedBytesSha256": "c5ed23fa031c03b05aa56a66cdb91375e80feac2c995ce2557d4a96105e4a38e",
+          "decisionLedgerSha256": "ad8f1a77a53a38c68e0a3bd75f46320f912c8f65a7716a6a03dd26ef1d050df5",
+          "note": "The exact published question stores 1,033 Plankton against a maximum of 50, 983 above the ceiling. Five Plankton and one Krillion are confirmed out of scope. The audit supports 1,872 distinct stored rows, rejects six and leaves 8,460 unresolved. The 1953 and 2025 Cease Fire works represent distinct documentary identities. The current compiler distinguishes the two keys; the audit comparison key groups them.",
+          "sources": [
+            "https://catalog.afi.com/Film/50782-CEASE-FIRE?cxt=filmography",
+            "https://www.berlinale.de/en/2025/programme/202514735.html",
+            "https://player.bfi.org.uk/rentals/collection/documentaries",
+            "https://player.bfi.org.uk/subscription/collection/documentaries",
+            "https://en.aiff.gr/music_film/arthro/other_like_me-15554706/"
+          ],
+          "fullyQaCleared": false,
+          "canonical": {
+            "supported": 1872,
+            "rejected": 6,
+            "unresolved": 8460
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "literalTitleComparison": {
+            "method": "Audit comparison removes spaces and punctuation. The released matcher and compiler retain distinct exact keys for these title rows.",
+            "releasedMatcherSha256": "1f48a072f7f4a6e4d5bb037cb3637c63d5f3eb5e6b6da911acdb793a1b05f4ff",
+            "exactInputs": [
+              {
+                "i": 1461,
+                "label": "Cease Fire",
+                "k": "cease fire",
+                "owners": [
+                  "Cease Fire"
+                ],
+                "matched": "Cease Fire",
+                "score": 15,
+                "exactOwner": "Cease Fire"
+              },
+              {
+                "i": 2556,
+                "label": "Ceasefire",
+                "k": "ceasefire",
+                "owners": [
+                  "Ceasefire"
+                ],
+                "matched": "Ceasefire",
+                "score": 15,
+                "exactOwner": "Ceasefire"
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -25019,9 +25260,9 @@
     "historicalFlaggedQuestions": 205,
     "activeFlaggedQuestions": 182,
     "activeFlagsBySeverity": {
-      "MEDIUM": 105,
+      "MEDIUM": 104,
       "HIGH": 71,
-      "CRITICAL": 6
+      "CRITICAL": 7
     },
     "activeFlagsByStage": {
       "staging": 39,
@@ -25139,6 +25380,24 @@
         "severity": "CRITICAL",
         "previewPrompt": "Name a movie featuring time travel.",
         "reviewedBytesSha256": "538d836449cbbcb38d7e5d92ebd057101df5bf20f3ee30ac78e62f888191b277"
+      },
+      {
+        "file": "source/dev/questions/913-expand-13.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a curry.",
+        "reviewedBytesSha256": "1407be9d6e4725e25812d3811f913952f60bcf454426dc2e8d58d92cceaa8e2f"
+      },
+      {
+        "file": "source/dev/questions/153-v11-expansion-153.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a strategy video game.",
+        "reviewedBytesSha256": "72906e3467b274211871181c8f8780cbc91013f7af714384c49bae54337d4542"
+      },
+      {
+        "file": "source/questions/v11-vetted-186-documentary-film.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a documentary film.",
+        "reviewedBytesSha256": "c5ed23fa031c03b05aa56a66cdb91375e80feac2c995ce2557d4a96105e4a38e"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

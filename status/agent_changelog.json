@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T07:20:48Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/913-expand-13.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a curry.",
+        "reviewedBytesSha256": "1407be9d6e4725e25812d3811f913952f60bcf454426dc2e8d58d92cceaa8e2f"
+      },
+      {
+        "file": "source/dev/questions/153-v11-expansion-153.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a strategy video game.",
+        "reviewedBytesSha256": "72906e3467b274211871181c8f8780cbc91013f7af714384c49bae54337d4542"
+      },
+      {
+        "file": "source/questions/v11-vetted-186-documentary-film.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a documentary film.",
+        "reviewedBytesSha256": "c5ed23fa031c03b05aa56a66cdb91375e80feac2c995ce2557d4a96105e4a38e"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 104,
+      "HIGH": 71,
+      "CRITICAL": 7
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 2404,
+        "rejected": 74,
+        "unresolved": 11265
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T07:17:02Z",
     "type": "scheduled stage reconciliation",
     "processed": 0,

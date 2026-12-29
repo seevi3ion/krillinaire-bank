@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T07:17:02Z",
+  "updatedAt": "2026-12-29T07:20:48Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -534,12 +534,12 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 552,
-        "rejected": 965,
-        "unresolved": 4256
+        "supported": 2404,
+        "rejected": 74,
+        "unresolved": 11265
       },
       "aliases": {
-        "supported": 2,
+        "supported": 0,
         "rejected": 0,
         "unresolved": 0
       },
@@ -551,9 +551,9 @@
       "historicalFlaggedQuestions": 205,
       "activeFlaggedQuestions": 182,
       "activeFlagsBySeverity": {
-        "MEDIUM": 105,
+        "MEDIUM": 104,
         "HIGH": 71,
-        "CRITICAL": 6
+        "CRITICAL": 7
       },
       "activeFlagsByStage": {
         "staging": 39,
@@ -671,6 +671,24 @@
           "severity": "CRITICAL",
           "previewPrompt": "Name a movie featuring time travel.",
           "reviewedBytesSha256": "538d836449cbbcb38d7e5d92ebd057101df5bf20f3ee30ac78e62f888191b277"
+        },
+        {
+          "file": "source/dev/questions/913-expand-13.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a curry.",
+          "reviewedBytesSha256": "1407be9d6e4725e25812d3811f913952f60bcf454426dc2e8d58d92cceaa8e2f"
+        },
+        {
+          "file": "source/dev/questions/153-v11-expansion-153.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a strategy video game.",
+          "reviewedBytesSha256": "72906e3467b274211871181c8f8780cbc91013f7af714384c49bae54337d4542"
+        },
+        {
+          "file": "source/questions/v11-vetted-186-documentary-film.json",
+          "severity": "CRITICAL",
+          "previewPrompt": "Name a documentary film.",
+          "reviewedBytesSha256": "c5ed23fa031c03b05aa56a66cdb91375e80feac2c995ce2557d4a96105e4a38e"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -822,6 +840,7 @@
     "Keep scoped Staging repairs and protected factual reviews outside independently verified Checking and Dev totals.",
     "The SNOW-letter UN country draft is held because explicit conflicting country guesses can receive direct credit on the released matcher. The product-catalog qualifier excludes real Nicotrol NS inputs, with a documented residual for the contradictory NS name and TD formulation string.",
     "Protected Prod time-travel movies has 497 confirmed off-scope labels including every Plankton and Krillion, with 510 unresolved. The Dev game-show roster includes 465 rejects and the Dev app/product roster has three factual rejects and 3,064 unresolved identities.",
-    "Japan municipalities in Dev is excluded from the verified count. Both Esashi towns share an app key and one drops at compilation. Repair requires separate protected scope authorization and independent exact verification."
+    "Japan municipalities in Dev is excluded from the verified count. Both Esashi towns share an app key and one drops at compilation. Repair requires separate protected scope authorization and independent exact verification.",
+    "The protected documentary source roster has 1,033 Plankton, 983 above the limit, and six confirmed out-of-scope rows. Every Plankton for the protected curry question is out of scope, and strategy games retain an invalid pack and unresolved exact titles."
   ]
 }
