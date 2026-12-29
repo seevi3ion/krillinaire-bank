@@ -3834,15 +3834,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 4940 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 4940 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "This audit supports 155 names with both one-word spelling and an independently documented dessert sense. It leaves 4,785 unresolved, including compounds, regional spellings and ingredients or sweet foods lacking evidence of dessert use.",
+        "The numeric rarity bands pass. Nine Plankton meet the source test. Six Plankton and all four Krillion remain unresolved, with rank evidence still pending."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Check the exact spelling and culinary dessert identity independently before reviewing category and rank.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3864,7 +3867,49 @@
           "issue": "All 4940 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "This audit supports 155 names with both one-word spelling and an independently documented dessert sense. It leaves 4,785 unresolved, including compounds, regional spellings and ingredients or sweet foods lacking evidence of dessert use.",
+          "action": "Check the exact spelling and culinary dessert identity independently before reviewing category and rank.",
+          "samples": [],
+          "sources": [
+            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
+            "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric rarity bands pass. Nine Plankton meet the source test. Six Plankton and all four Krillion remain unresolved, with rank evidence still pending.",
+          "action": "Check the exact spelling and culinary dessert identity independently before reviewing category and rank.",
+          "samples": [],
+          "sources": [
+            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
+            "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "cea6d5377f3e9c667cd00c69719c0242255592c00b189adaa297199ebe553a71",
+        "decisionLedgerSha256": "96e0b0a0033c1e16845a2a5ee6c89140817f1a1f2c9c8e68cac518dc05cc402f",
+        "decisionVectorSha256": "5baeb296bc9ee98dd566db6b2432a8aab8cb9e0360a0002ab21d2eb50deb8887",
+        "sourceIndexSha256": "34cf3f76155bbaaf0f5f7dea67f62397bd2f7c36af69ba4a5dd995eb746d64bf",
+        "canonical": {
+          "supported": 155,
+          "rejected": 0,
+          "unresolved": 4785
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
+        "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
       ]
     },
     {
@@ -6253,21 +6298,25 @@
       "stage": "prod",
       "file": "source/questions/krillion-io-2026-12-16-05.json",
       "prompt": "Name a video game where you can fish",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'gaming').",
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "All 4077 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 4077 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "This audit supports 77 games with playable fishing, rejects one platform label and leaves 3,999 unresolved. Fisch is a named eligible game hosted on Roblox. Roblox is the hosting platform. Six current compiler collision groups involve 13 unresolved rows. Two older loose-text groups and one additional spacing-insensitive pair do not collide in the current compiler.",
+        "The numeric rarity bands pass. Four Plankton meet membership, one fails and seven remain unresolved. All four Krillion remain unresolved, with rank evidence still pending."
       ],
       "sampleBadAnswers": [
         "Fish Inc. / FishInc",
-        "Reel-istic Fishing / Reelistic Fishing"
+        "Reel-istic Fishing / Reelistic Fishing",
+        "Roblox"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Use publisher evidence for playable fishing in the precise game and version, and resolve the actual scoring collisions in a separate authorized payload review.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6292,7 +6341,57 @@
           "issue": "All 4077 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "This audit supports 77 games with playable fishing, rejects one platform label and leaves 3,999 unresolved. Fisch is a named eligible game hosted on Roblox. Roblox is the hosting platform. Six current compiler collision groups involve 13 unresolved rows. Two older loose-text groups and one additional spacing-insensitive pair do not collide in the current compiler.",
+          "action": "Use publisher evidence for playable fishing in the precise game and version, and resolve the actual scoring collisions in a separate authorized payload review.",
+          "samples": [
+            "Roblox"
+          ],
+          "sources": [
+            "https://www.roblox.com/games/16732694052/Fisch",
+            "https://create.roblox.com/docs/platform",
+            "https://www.minecraft.net/en-us/article/fishing-rod",
+            "https://www.nintendo.com/us/store/products/legendary-fishing-switch/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric rarity bands pass. Four Plankton meet membership, one fails and seven remain unresolved. All four Krillion remain unresolved, with rank evidence still pending.",
+          "action": "Use publisher evidence for playable fishing in the precise game and version, and resolve the actual scoring collisions in a separate authorized payload review.",
+          "samples": [],
+          "sources": [
+            "https://www.roblox.com/games/16732694052/Fisch",
+            "https://create.roblox.com/docs/platform",
+            "https://www.minecraft.net/en-us/article/fishing-rod",
+            "https://www.nintendo.com/us/store/products/legendary-fishing-switch/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "6a3c78cdf99fdf2a337c3ee2424cfe3fcfbdf1a072a15213a6be1d45697d8673",
+        "decisionLedgerSha256": "56884ab32220e2d8bd692bf8c7bf80f262be2bba5c09be76e7410a13a8bb377c",
+        "decisionVectorSha256": "307f0ca041039d8e82abe0ecd5a9299b7524d589c31903d4c2ccc6f97dafa94d",
+        "sourceIndexSha256": "3a87839efde002ebeacda482978b836dcf499e0d1832ec2b8a4eb85597faba98",
+        "canonical": {
+          "supported": 77,
+          "rejected": 1,
+          "unresolved": 3999
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.roblox.com/games/16732694052/Fisch",
+        "https://create.roblox.com/docs/platform",
+        "https://www.minecraft.net/en-us/article/fishing-rod",
+        "https://www.nintendo.com/us/store/products/legendary-fishing-switch/"
       ]
     },
     {
@@ -6886,19 +6985,22 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "2 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 4370 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 4370 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "This audit supports 56 occupations with an explicitly documented in-home service duty and leaves 4,314 unresolved. General occupation or alternate-title matches do not establish that the service routinely occurs at a customer's home. Two pre-existing context reviews remain open.",
+        "The numeric rarity bands pass. Five Plankton meet the source test. Eight Plankton and all four Krillion remain unresolved, with rank evidence still pending."
       ],
       "sampleBadAnswers": [
         "Sexual assault counsellor",
         "Child abuse prevention specialist"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Validate in-home service duties per occupation and handle the separate context flags through the existing owner review.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6930,7 +7032,49 @@
           "issue": "All 4370 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "This audit supports 56 occupations with an explicitly documented in-home service duty and leaves 4,314 unresolved. General occupation or alternate-title matches do not establish that the service routinely occurs at a customer's home. Two pre-existing context reviews remain open.",
+          "action": "Validate in-home service duties per occupation and handle the separate context flags through the existing owner review.",
+          "samples": [],
+          "sources": [
+            "https://www.onetcenter.org/database.html",
+            "https://www.bls.gov/ooh/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric rarity bands pass. Five Plankton meet the source test. Eight Plankton and all four Krillion remain unresolved, with rank evidence still pending.",
+          "action": "Validate in-home service duties per occupation and handle the separate context flags through the existing owner review.",
+          "samples": [],
+          "sources": [
+            "https://www.onetcenter.org/database.html",
+            "https://www.bls.gov/ooh/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "31351eeef6622e947aee98b99a84b82571ed6058d03a2c26a55497853ce666aa",
+        "decisionLedgerSha256": "4a2d571cca055adf01e67562db76dda0bb3fef23a482ee404aaf56a079b7de45",
+        "decisionVectorSha256": "c5eb7a9d7c0088f35628d476dbe9fe339f08a5fec5f191df6bc7ccdeceea8034",
+        "sourceIndexSha256": "668c52b48859c1e92af970eb5f930f1fbc7dc240affffa2252eaeba635f3d4e2",
+        "canonical": {
+          "supported": 56,
+          "rejected": 0,
+          "unresolved": 4314
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.onetcenter.org/database.html",
+        "https://www.bls.gov/ooh/"
       ]
     },
     {
@@ -27516,6 +27660,316 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "91d9ef3060d5e960625a0366803e4bf3fd82b523",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 288,
+          "rejected": 1,
+          "unresolved": 13098
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-24-07.json",
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "stage": "prod",
+          "reviewedGitBlob": "aac286645c2e6ca7d591852f1faa0d902f05ce2d",
+          "reviewedBytesSha256": "31351eeef6622e947aee98b99a84b82571ed6058d03a2c26a55497853ce666aa",
+          "decisionLedgerSha256": "4a2d571cca055adf01e67562db76dda0bb3fef23a482ee404aaf56a079b7de45",
+          "decisionVectorSha256": "c5eb7a9d7c0088f35628d476dbe9fe339f08a5fec5f191df6bc7ccdeceea8034",
+          "sourceIndexSha256": "668c52b48859c1e92af970eb5f930f1fbc7dc240affffa2252eaeba635f3d4e2",
+          "canonical": {
+            "supported": 56,
+            "rejected": 0,
+            "unresolved": 4314
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 13,
+            "tooclever": 609,
+            "schooler": 1305,
+            "rare": 1482,
+            "deepcut": 957,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 13,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 8
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [],
+          "fullyQaCleared": false,
+          "note": "This audit supports 56 occupations with an explicitly documented in-home service duty and leaves 4,314 unresolved. General occupation or alternate-title matches do not establish that the service routinely occurs at a customer's home. Two pre-existing context reviews remain open.",
+          "sources": [
+            "https://www.onetcenter.org/database.html",
+            "https://www.bls.gov/ooh/"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-22-01.json",
+          "prompt": "Name a dessert with a one-word name",
+          "stage": "dev",
+          "reviewedGitBlob": "4785ec79fd4ff40434789b202678c96977283013",
+          "reviewedBytesSha256": "cea6d5377f3e9c667cd00c69719c0242255592c00b189adaa297199ebe553a71",
+          "decisionLedgerSha256": "96e0b0a0033c1e16845a2a5ee6c89140817f1a1f2c9c8e68cac518dc05cc402f",
+          "decisionVectorSha256": "5baeb296bc9ee98dd566db6b2432a8aab8cb9e0360a0002ab21d2eb50deb8887",
+          "sourceIndexSha256": "34cf3f76155bbaaf0f5f7dea67f62397bd2f7c36af69ba4a5dd995eb746d64bf",
+          "canonical": {
+            "supported": 155,
+            "rejected": 0,
+            "unresolved": 4785
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 15,
+            "tooclever": 688,
+            "schooler": 1476,
+            "rare": 1675,
+            "deepcut": 1082,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 15,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 9,
+              "rejected": 0,
+              "unresolved": 6
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [],
+          "fullyQaCleared": false,
+          "note": "This audit supports 155 names with both one-word spelling and an independently documented dessert sense. It leaves 4,785 unresolved, including compounds, regional spellings and ingredients or sweet foods lacking evidence of dessert use.",
+          "sources": [
+            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
+            "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-16-05.json",
+          "prompt": "Name a video game where you can fish",
+          "stage": "prod",
+          "reviewedGitBlob": "f464cb848b520bb9ccf75838ef224a39d78fb99b",
+          "reviewedBytesSha256": "6a3c78cdf99fdf2a337c3ee2424cfe3fcfbdf1a072a15213a6be1d45697d8673",
+          "decisionLedgerSha256": "56884ab32220e2d8bd692bf8c7bf80f262be2bba5c09be76e7410a13a8bb377c",
+          "decisionVectorSha256": "307f0ca041039d8e82abe0ecd5a9299b7524d589c31903d4c2ccc6f97dafa94d",
+          "sourceIndexSha256": "3a87839efde002ebeacda482978b836dcf499e0d1832ec2b8a4eb85597faba98",
+          "canonical": {
+            "supported": 77,
+            "rejected": 1,
+            "unresolved": 3999
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 12,
+            "tooclever": 568,
+            "schooler": 1218,
+            "rare": 1382,
+            "deepcut": 893,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 12,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 4,
+              "rejected": 1,
+              "unresolved": 7
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "fish fish": [
+              {
+                "row": 233,
+                "label": "fish fish"
+              },
+              {
+                "row": 540,
+                "label": "Fish A Fish"
+              },
+              {
+                "row": 941,
+                "label": "Fish the Fish"
+              }
+            ],
+            "net fish": [
+              {
+                "row": 556,
+                "label": "Net a Fish!"
+              },
+              {
+                "row": 1268,
+                "label": "Net & Fish"
+              }
+            ],
+            "bubble fish": [
+              {
+                "row": 874,
+                "label": "Bubble Fish"
+              },
+              {
+                "row": 3241,
+                "label": "Bubble a Fish"
+              }
+            ],
+            "catch shark": [
+              {
+                "row": 1132,
+                "label": "Catch a Shark"
+              },
+              {
+                "row": 1233,
+                "label": "Catch the Shark!"
+              }
+            ],
+            "throw bait for fish": [
+              {
+                "row": 2585,
+                "label": "Throw Bait for Fish!"
+              },
+              {
+                "row": 2692,
+                "label": "Throw A Bait For Fish"
+              }
+            ],
+            "catch and ride fish": [
+              {
+                "row": 3471,
+                "label": "Catch And Ride A Fish"
+              },
+              {
+                "row": 3472,
+                "label": "Catch and Ride Fish!"
+              }
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "fishinc": [
+              {
+                "row": 358,
+                "label": "Fish Inc."
+              },
+              {
+                "row": 1009,
+                "label": "FishInc"
+              }
+            ],
+            "spearfish": [
+              {
+                "row": 1051,
+                "label": "Spearfish"
+              },
+              {
+                "row": 1885,
+                "label": "Spear a Fish"
+              }
+            ],
+            "reelisticfishing": [
+              {
+                "row": 3187,
+                "label": "Reel-istic Fishing"
+              },
+              {
+                "row": 3188,
+                "label": "Reelistic Fishing"
+              }
+            ]
+          },
+          "zeroBasedRejectedCanonicalRows": [
+            7
+          ],
+          "fullyQaCleared": false,
+          "note": "This audit supports 77 games with playable fishing, rejects one platform label and leaves 3,999 unresolved. Fisch is a named eligible game hosted on Roblox. Roblox is the hosting platform. Six current compiler collision groups involve 13 unresolved rows. Two older loose-text groups and one additional spacing-insensitive pair do not collide in the current compiler.",
+          "sources": [
+            "https://www.roblox.com/games/16732694052/Fisch",
+            "https://create.roblox.com/docs/platform",
+            "https://www.minecraft.net/en-us/article/fishing-rod",
+            "https://www.nintendo.com/us/store/products/legendary-fishing-switch/"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -28076,8 +28530,8 @@
     "historicalFlaggedQuestions": 205,
     "activeFlaggedQuestions": 186,
     "activeFlagsBySeverity": {
-      "MEDIUM": 100,
-      "HIGH": 78,
+      "MEDIUM": 99,
+      "HIGH": 79,
       "CRITICAL": 8
     },
     "activeFlagsByStage": {
@@ -28340,6 +28794,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a fizzy drink",
         "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-24-07.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a job where you visit people’s homes to provide a service",
+        "reviewedBytesSha256": "31351eeef6622e947aee98b99a84b82571ed6058d03a2c26a55497853ce666aa"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a dessert with a one-word name",
+        "reviewedBytesSha256": "cea6d5377f3e9c667cd00c69719c0242255592c00b189adaa297199ebe553a71"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-16-05.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a video game where you can fish",
+        "reviewedBytesSha256": "6a3c78cdf99fdf2a337c3ee2424cfe3fcfbdf1a072a15213a6be1d45697d8673"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T09:33:04Z",
+  "updatedAt": "2026-12-29T09:53:10Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -542,9 +542,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 2186,
-        "rejected": 3,
-        "unresolved": 12982
+        "supported": 288,
+        "rejected": 1,
+        "unresolved": 13098
       },
       "aliases": {
         "supported": 0,
@@ -559,8 +559,8 @@
       "historicalFlaggedQuestions": 205,
       "activeFlaggedQuestions": 186,
       "activeFlagsBySeverity": {
-        "MEDIUM": 100,
-        "HIGH": 78,
+        "MEDIUM": 99,
+        "HIGH": 79,
         "CRITICAL": 8
       },
       "activeFlagsByStage": {
@@ -823,6 +823,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a fizzy drink",
           "reviewedBytesSha256": "d1f0292b8568a903d3b15cfb12c5fb724136e05a01bbca9f70550a46afc12349"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-24-07.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a job where you visit people’s homes to provide a service",
+          "reviewedBytesSha256": "31351eeef6622e947aee98b99a84b82571ed6058d03a2c26a55497853ce666aa"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-22-01.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a dessert with a one-word name",
+          "reviewedBytesSha256": "cea6d5377f3e9c667cd00c69719c0242255592c00b189adaa297199ebe553a71"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-16-05.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a video game where you can fish",
+          "reviewedBytesSha256": "6a3c78cdf99fdf2a337c3ee2424cfe3fcfbdf1a072a15213a6be1d45697d8673"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -982,6 +1000,7 @@
     "Protected movie sequels have 11 confirmed out-of-scope labels and 3,224 unresolved titles. The single-word parts roster includes Yacht in Krillion, and garment styles retain an ineligible collar and one excess Krillion slot.",
     "The protected cookie roster has four bank compiler collisions and falls below its Krillion floor. The protected potato-dish roster has 103 ineligible entries, including four Plankton and two Krillion. The protected 2026 film actor roster has 2,654 unresolved role or theatrical release entries.",
     "The protected stew roster has 23 ineligible labels, including four of five Plankton, and its Krillion count is below the required range. The protected Christmas film roster has one current compiler collision between separately supported films. The brown or black condiment roster has 773 unresolved color or use checks.",
-    "The protected fizzy-drink roster has 864 Plankton against a ceiling of 50 and two unresolved entries sharing one compiler key. The single-use design and small-bird rosters retain open membership and rank checks."
+    "The protected fizzy-drink roster has 864 Plankton against a ceiling of 50 and two unresolved entries sharing one compiler key. The single-use design and small-bird rosters retain open membership and rank checks.",
+    "The protected fishing-game roster gives a tier to the Roblox platform and has six compiler collision groups. The one-word dessert and in-home service rosters still need more exact membership and rank evidence."
   ]
 }
