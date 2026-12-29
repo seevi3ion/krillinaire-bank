@@ -5052,10 +5052,11 @@
       "issues": [
         "All 875 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 4 of 875; expected 2–3.",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
+        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+        "Sixteen exact body-worn device classes have source support. The remaining 859 require device-by-device sources and owner scope for implanted devices, broad device or apparel terms, and brands. The four Krillion exceed the three-answer cap, with three unresolved."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication. Define the externally worn device boundary and replace generic sources before ranking review.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -5077,7 +5078,24 @@
           "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Sixteen exact body-worn device classes have source support. The remaining 859 require device-by-device sources and owner scope for implanted devices, broad device or apparel terms, and brands. The four Krillion exceed the three-answer cap, with three unresolved.",
+          "action": "Define the externally worn device boundary and replace generic sources before ranking review.",
+          "samples": [],
+          "sources": [
+            "https://id.nlm.nih.gov/mesh/D000076251.html",
+            "https://www.fda.gov/medical-devices/hearing-aids/types-hearing-aids",
+            "https://www.cdc.gov/niosh/bulletin/2020/sensors.html"
+          ]
         }
+      ],
+      "sources": [
+        "https://id.nlm.nih.gov/mesh/D000076251.html",
+        "https://www.fda.gov/medical-devices/hearing-aids/types-hearing-aids",
+        "https://www.cdc.gov/niosh/bulletin/2020/sensors.html"
       ]
     },
     {
@@ -7758,7 +7776,7 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-176-movie-based-on-a-book.json",
       "prompt": "Name a movie based on a book.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
         "ANSWER_TEXT",
         "RANKING"
@@ -7766,7 +7784,8 @@
       "issues": [
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
         "3 normalized alias key(s) accept more than one distinct canonical answer.",
-        "krillion contains 4 of 943; expected 2–3."
+        "krillion contains 4 of 943; expected 2–3.",
+        "The film roster has 202 verified exclusions, including video game releases. The Wizard of Oz, Dune and Alice in Wonderland each collide between a distinct game and a film alias. The released matcher denies the shared key and presents Dune II as the first choice for Dune. Four Krillion exceed the maximum of three."
       ],
       "sampleBadAnswers": [
         "Suikoden III / Suikoden I & II",
@@ -7774,7 +7793,7 @@
         "aliceinwonderland → Alice in Wonderland / Alice in Wonderland (2010)",
         "dune → Dune / Dune (2021)"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Resolve the target entity for ambiguous aliases before owner promotion. Recalibrate only after gathering defensible popularity and global familiarity evidence. Rebuild from individual adaptation credits, remove mixed-media owners and verify exact ownership and rarity.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7802,7 +7821,30 @@
           "issue": "krillion contains 4 of 943; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The film roster has 202 verified exclusions, including video game releases. The Wizard of Oz, Dune and Alice in Wonderland each collide between a distinct game and a film alias. The released matcher denies the shared key and presents Dune II as the first choice for Dune. Four Krillion exceed the maximum of three.",
+          "action": "Rebuild from individual adaptation credits, remove mixed-media owners and verify exact ownership and rarity.",
+          "samples": [],
+          "sources": [
+            "https://www.mobygames.com/game/19549/the-wizard-of-oz/",
+            "https://www.afi.com/the-wizard-of-oz-afi-movie-club/",
+            "https://www.mobygames.com/game/380/dune/",
+            "https://www.labiennale.org/en/cinema/2021/lineup/out-competition/dune",
+            "https://www.mobygames.com/game/11088/alice-in-wonderland/releases/",
+            "https://d23.com/a-to-z/alice-in-wonderland-film-2/"
+          ]
         }
+      ],
+      "sources": [
+        "https://www.mobygames.com/game/19549/the-wizard-of-oz/",
+        "https://www.afi.com/the-wizard-of-oz-afi-movie-club/",
+        "https://www.mobygames.com/game/380/dune/",
+        "https://www.labiennale.org/en/cinema/2021/lineup/out-competition/dune",
+        "https://www.mobygames.com/game/11088/alice-in-wonderland/releases/",
+        "https://d23.com/a-to-z/alice-in-wonderland-film-2/"
       ]
     },
     {
@@ -9018,6 +9060,42 @@
         "https://www.mlb.com/team",
         "https://www.mlb.com/awards/player-of-the-week",
         "https://www.euroleaguebasketball.com/en/news/40-u18-programs-set-for-2026-27-adidas-nextgen-euroleague"
+      ]
+    },
+    {
+      "stage": "prod",
+      "file": "source/questions/remake-freshwater-fish.json",
+      "prompt": "Name a freshwater fish.",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "Seven canonical labels and one alias concatenate distinct source entries. Four pairs refer to the same taxon under different exact keys. At least 2,098 canonical labels and 1,730 aliases still require source or scope review. Existing numerical tier caps pass, while source-relative rank and diadromous eligibility remain open."
+      ],
+      "sampleBadAnswers": [],
+      "recommendedAction": "Reconcile exact taxon ownership, freshwater criteria and discontinued or alternate nomenclature, then verify rarity.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Seven canonical labels and one alias concatenate distinct source entries. Four pairs refer to the same taxon under different exact keys. At least 2,098 canonical labels and 1,730 aliases still require source or scope review. Existing numerical tier caps pass, while source-relative rank and diadromous eligibility remain open.",
+          "action": "Reconcile exact taxon ownership, freshwater criteria and discontinued or alternate nomenclature, then verify rarity.",
+          "samples": [],
+          "sources": [
+            "https://zenodo.org/api/records/19511163/files/cas_freshwater_202412.xlsx/content",
+            "https://www.umesc.usgs.gov/reports_publications/ltrmp/fish/2003/table01species_list.html",
+            "https://www.fws.gov/species/guppy-poecilia-reticulata",
+            "https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=3294"
+          ]
+        }
+      ],
+      "severity": "HIGH",
+      "sources": [
+        "https://zenodo.org/api/records/19511163/files/cas_freshwater_202412.xlsx/content",
+        "https://www.umesc.usgs.gov/reports_publications/ltrmp/fish/2003/table01species_list.html",
+        "https://www.fws.gov/species/guppy-poecilia-reticulata",
+        "https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=3294"
       ]
     }
   ],
@@ -24943,6 +25021,267 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "c96816f31f48404a5e4cb19106e67868c74e11be",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 5729,
+          "rejected": 209,
+          "unresolved": 3643
+        },
+        "aliases": {
+          "supported": 732,
+          "rejected": 1,
+          "unresolved": 1730
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+          "stage": "dev",
+          "prompt": "Name an electronic device you wear",
+          "reviewedBytesSha256": "83114d1fdd770384f7fe60fa8d782582485ba65af2765f23a31b0e667b8f0df9",
+          "reviewedGitBlob": "2c97cac474841c03aefeb344eb363fb7aa8a8ffe",
+          "decisionLedgerSha256": "51ecc51c102866061fdeb54aff0222d4b8c24ab1b84923e41031ec5ec4624d62",
+          "canonical": {
+            "supported": 16,
+            "rejected": 0,
+            "unresolved": 859
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 9,
+            "tooclever": 120,
+            "schooler": 258,
+            "rare": 295,
+            "deepcut": 189,
+            "krillion": 4
+          },
+          "note": "Sixteen exact body-worn device classes have source support. The remaining 859 require device-by-device sources and owner scope for implanted devices, broad device or apparel terms, and brands. The four Krillion exceed the three-answer cap, with three unresolved.",
+          "sources": [
+            "https://id.nlm.nih.gov/mesh/D000076251.html",
+            "https://www.fda.gov/medical-devices/hearing-aids/types-hearing-aids",
+            "https://www.cdc.gov/niosh/bulletin/2020/sensors.html"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false
+        },
+        {
+          "file": "source/questions/v11-vetted-176-movie-based-on-a-book.json",
+          "stage": "prod",
+          "prompt": "Name a movie based on a book.",
+          "reviewedBytesSha256": "8b9e236ce22807675bbae1e8aee8075b78bd8703b8f8d01568752d3e21e266e4",
+          "reviewedGitBlob": "d3c50086655b82cd427542e4888ed1f6f5336c5c",
+          "decisionLedgerSha256": "a06165025173412b37329337cbde2480ef1814b89884c84174b20003b484c38e",
+          "canonical": {
+            "supported": 55,
+            "rejected": 202,
+            "unresolved": 686
+          },
+          "aliases": {
+            "supported": 10,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 9,
+            "tooclever": 130,
+            "schooler": 279,
+            "rare": 317,
+            "deepcut": 204,
+            "krillion": 4
+          },
+          "note": "The film roster has 202 verified exclusions, including video game releases. The Wizard of Oz, Dune and Alice in Wonderland each collide between a distinct game and a film alias. The released matcher denies the shared key and presents Dune II as the first choice for Dune. Four Krillion exceed the maximum of three.",
+          "sources": [
+            "https://www.mobygames.com/game/19549/the-wizard-of-oz/",
+            "https://www.afi.com/the-wizard-of-oz-afi-movie-club/",
+            "https://www.mobygames.com/game/380/dune/",
+            "https://www.labiennale.org/en/cinema/2021/lineup/out-competition/dune",
+            "https://www.mobygames.com/game/11088/alice-in-wonderland/releases/",
+            "https://d23.com/a-to-z/alice-in-wonderland-film-2/"
+          ],
+          "compilerOwnerCollisionGroups": {
+            "wizard of oz": [
+              9,
+              897
+            ],
+            "dune": [
+              62,
+              929
+            ],
+            "alice in wonderland": [
+              884,
+              923
+            ]
+          },
+          "fullyQaCleared": false,
+          "releasedMatcherOwnershipReplay": {
+            "matcherSha": "1f48a072f7f4a6e4d5bb037cb3637c63d5f3eb5e6b6da911acdb793a1b05f4ff",
+            "pairs": [
+              {
+                "label": "The Wizard of Oz",
+                "key": "wizard of oz",
+                "rows": [
+                  {
+                    "row": 9,
+                    "label": "The Wizard of Oz",
+                    "aliases": []
+                  },
+                  {
+                    "row": 897,
+                    "label": "The Wizard of Oz (1939)",
+                    "aliases": [
+                      "The Wizard of Oz"
+                    ]
+                  }
+                ],
+                "result": {
+                  "accepted": false,
+                  "answer": "",
+                  "tier": "miss",
+                  "score": 0,
+                  "corrected": false
+                },
+                "first": [
+                  "The Wizard of Oz (1939)"
+                ]
+              },
+              {
+                "label": "Dune",
+                "key": "dune",
+                "rows": [
+                  {
+                    "row": 62,
+                    "label": "Dune",
+                    "aliases": []
+                  },
+                  {
+                    "row": 929,
+                    "label": "Dune (2021)",
+                    "aliases": [
+                      "Dune"
+                    ]
+                  }
+                ],
+                "result": {
+                  "accepted": false,
+                  "answer": "",
+                  "tier": "miss",
+                  "score": 0,
+                  "corrected": false
+                },
+                "first": [
+                  "Dune II"
+                ]
+              },
+              {
+                "label": "Alice in Wonderland",
+                "key": "alice in wonderland",
+                "rows": [
+                  {
+                    "row": 884,
+                    "label": "Alice in Wonderland",
+                    "aliases": []
+                  },
+                  {
+                    "row": 923,
+                    "label": "Alice in Wonderland (2010)",
+                    "aliases": [
+                      "Alice in Wonderland"
+                    ]
+                  }
+                ],
+                "result": {
+                  "accepted": false,
+                  "answer": "",
+                  "tier": "miss",
+                  "score": 0,
+                  "corrected": false
+                },
+                "first": [
+                  "Alice in Wonderland (2010)"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "file": "source/questions/remake-freshwater-fish.json",
+          "stage": "prod",
+          "prompt": "Name a freshwater fish.",
+          "reviewedBytesSha256": "6872d2daede0e0c50d1aba295994ee81c8ea79656b19965d29774f8fb5cdb52f",
+          "reviewedGitBlob": "f4cd9ed0c4b170449d423a197be9b427f9be6c9d",
+          "decisionLedgerSha256": "e64fff81094fe24937389477b09a9164f9070f77fb4da42a50af138bea157449",
+          "canonical": {
+            "supported": 5658,
+            "rejected": 7,
+            "unresolved": 2098
+          },
+          "aliases": {
+            "supported": 722,
+            "rejected": 1,
+            "unresolved": 1730
+          },
+          "tierCounts": {
+            "plankton": 23,
+            "tooclever": 1083,
+            "schooler": 2320,
+            "rare": 2632,
+            "deepcut": 1701,
+            "krillion": 4
+          },
+          "note": "Seven canonical labels and one alias concatenate distinct source entries. Four pairs refer to the same taxon under different exact keys. At least 2,098 canonical labels and 1,730 aliases still require source or scope review. Existing numerical tier caps pass, while source-relative rank and diadromous eligibility remain open.",
+          "sources": [
+            "https://zenodo.org/api/records/19511163/files/cas_freshwater_202412.xlsx/content",
+            "https://www.umesc.usgs.gov/reports_publications/ltrmp/fish/2003/table01species_list.html",
+            "https://www.fws.gov/species/guppy-poecilia-reticulata",
+            "https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=3294"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "zeroBasedSameTaxonOwners": [
+            [
+              71,
+              5235
+            ],
+            [
+              119,
+              317
+            ],
+            [
+              253,
+              5100
+            ],
+            [
+              684,
+              1492
+            ]
+          ],
+          "zeroBasedRejectedConcatenatedCanonicalRows": [
+            183,
+            193,
+            375,
+            498,
+            549,
+            584,
+            668
+          ],
+          "zeroBasedRejectedAlias": {
+            "row": 2,
+            "alias": 0,
+            "text": "Guppy Fancy Guppy"
+          }
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -25501,17 +25840,17 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 183,
+    "activeFlaggedQuestions": 184,
     "activeFlagsBySeverity": {
-      "MEDIUM": 103,
-      "HIGH": 72,
+      "MEDIUM": 102,
+      "HIGH": 74,
       "CRITICAL": 8
     },
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
       "dev": 53,
-      "prod": 64
+      "prod": 65
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -25659,6 +25998,24 @@
         "severity": "CRITICAL",
         "previewPrompt": "Name a city that ends in O",
         "reviewedBytesSha256": "13292714063d37c0ac3a640b6a25bc789d881d4311807956cbabce672bd9b880"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an electronic device you wear",
+        "reviewedBytesSha256": "83114d1fdd770384f7fe60fa8d782582485ba65af2765f23a31b0e667b8f0df9"
+      },
+      {
+        "file": "source/questions/v11-vetted-176-movie-based-on-a-book.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a movie based on a book.",
+        "reviewedBytesSha256": "8b9e236ce22807675bbae1e8aee8075b78bd8703b8f8d01568752d3e21e266e4"
+      },
+      {
+        "file": "source/questions/remake-freshwater-fish.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a freshwater fish.",
+        "reviewedBytesSha256": "6872d2daede0e0c50d1aba295994ee81c8ea79656b19965d29774f8fb5cdb52f"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

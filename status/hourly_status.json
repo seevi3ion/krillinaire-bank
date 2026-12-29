@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T07:42:09Z",
+  "updatedAt": "2026-12-29T07:49:27Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -535,14 +535,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 1016,
-        "rejected": 746,
-        "unresolved": 25107
+        "supported": 5729,
+        "rejected": 209,
+        "unresolved": 3643
       },
       "aliases": {
-        "supported": 0,
-        "rejected": 0,
-        "unresolved": 0
+        "supported": 732,
+        "rejected": 1,
+        "unresolved": 1730
       },
       "fullyQaCleared": 0
     },
@@ -550,17 +550,17 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 183,
+      "activeFlaggedQuestions": 184,
       "activeFlagsBySeverity": {
-        "MEDIUM": 103,
-        "HIGH": 72,
+        "MEDIUM": 102,
+        "HIGH": 74,
         "CRITICAL": 8
       },
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
         "dev": 53,
-        "prod": 64
+        "prod": 65
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -708,6 +708,24 @@
           "severity": "CRITICAL",
           "previewPrompt": "Name a city that ends in O",
           "reviewedBytesSha256": "13292714063d37c0ac3a640b6a25bc789d881d4311807956cbabce672bd9b880"
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name an electronic device you wear",
+          "reviewedBytesSha256": "83114d1fdd770384f7fe60fa8d782582485ba65af2765f23a31b0e667b8f0df9"
+        },
+        {
+          "file": "source/questions/v11-vetted-176-movie-based-on-a-book.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a movie based on a book.",
+          "reviewedBytesSha256": "8b9e236ce22807675bbae1e8aee8075b78bd8703b8f8d01568752d3e21e266e4"
+        },
+        {
+          "file": "source/questions/remake-freshwater-fish.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a freshwater fish.",
+          "reviewedBytesSha256": "6872d2daede0e0c50d1aba295994ee81c8ea79656b19965d29774f8fb5cdb52f"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -861,6 +879,7 @@
     "Protected Prod time-travel movies has 497 confirmed off-scope labels including every Plankton and Krillion, with 510 unresolved. The Dev game-show roster includes 465 rejects and the Dev app/product roster has three factual rejects and 3,064 unresolved identities.",
     "Japan municipalities in Dev is excluded from the verified count. Both Esashi towns share an app key and one drops at compilation. Repair requires separate protected scope authorization and independent exact verification.",
     "The protected documentary source roster has 1,033 Plankton, 983 above the limit, and six confirmed out-of-scope rows. Every Plankton for the protected curry question is out of scope, and strategy games retain an invalid pack and unresolved exact titles.",
-    "Protected audit found 2,016 Plankton in the city-ending-in-O question against 50 allowed, and 12 Plankton plus all four Krillion ineligible in the newly promoted professional sports-league question. The horror TV roster also carries a series-only eligibility and rank hold."
+    "Protected audit found 2,016 Plankton in the city-ending-in-O question against 50 allowed, and 12 Plankton plus all four Krillion ineligible in the newly promoted professional sports-league question. The horror TV roster also carries a series-only eligibility and rank hold.",
+    "Protected book adaptations retain 202 factual exclusions and three exact ownership collisions. Freshwater fish has seven verified invalid labels, one spliced alias and four same-taxon duplicate-owner groups. Wearable devices needs a named device scope and review of the excess Krillion slot."
   ]
 }

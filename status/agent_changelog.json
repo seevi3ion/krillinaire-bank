@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T07:49:27Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name an electronic device you wear",
+        "reviewedBytesSha256": "83114d1fdd770384f7fe60fa8d782582485ba65af2765f23a31b0e667b8f0df9"
+      },
+      {
+        "file": "source/questions/v11-vetted-176-movie-based-on-a-book.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a movie based on a book.",
+        "reviewedBytesSha256": "8b9e236ce22807675bbae1e8aee8075b78bd8703b8f8d01568752d3e21e266e4"
+      },
+      {
+        "file": "source/questions/remake-freshwater-fish.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a freshwater fish.",
+        "reviewedBytesSha256": "6872d2daede0e0c50d1aba295994ee81c8ea79656b19965d29774f8fb5cdb52f"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 102,
+      "HIGH": 74,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 5729,
+        "rejected": 209,
+        "unresolved": 3643
+      },
+      "aliases": {
+        "supported": 732,
+        "rejected": 1,
+        "unresolved": 1730
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T07:42:09Z",
     "processed": 15,
     "autoPushedDev": 0,
