@@ -1,0 +1,636 @@
+{
+  "prompt": "Name a supermarket or grocery chain with at least two full-range stores as of December 29, 2026. Choose the market if the name is shared.",
+  "pack": "brands",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Representative worldwide roster of supermarket and grocery banners with at least two active walk-in stores under the same banner when checked on December 29, 2026. Qualifying stores offer produce, other fresh groceries and pantry staples at ordinary public retail. Full grocery discount stores and hypermarkets qualify. Count an established banner once across markets and franchises. Separately signed supermarket brands can qualify under the same owner. Select the country or operator when different chains share a name. Single outlets, specialty grocers, convenience stores, membership warehouses, wholesalers, delivery platforms and parent-only names are outside this selection.",
+  "totalDistinct": 95,
+  "answers": [
+    {
+      "text": "Walmart (US grocery stores)",
+      "aliases": [
+        "Walmart Supercenter",
+        "Walmart Neighborhood Market"
+      ],
+      "source": "https://corporate.walmart.com/about/location-facts/united-states?multi=false",
+      "tier": "plankton",
+      "aliasSources": {
+        "Walmart Supercenter": "https://corporate.walmart.com/about/location-facts/united-states?multi=false",
+        "Walmart Neighborhood Market": "https://corporate.walmart.com/about/location-facts/united-states?multi=false"
+      }
+    },
+    {
+      "text": "ALDI",
+      "aliases": [],
+      "source": "https://corporate.aldi.us/about-us/aldi-history",
+      "tier": "plankton"
+    },
+    {
+      "text": "Lidl",
+      "aliases": [],
+      "source": "https://info.lidl/en/boilerplate",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Carrefour",
+      "aliases": [
+        "Carrefour Market"
+      ],
+      "source": "https://www.carrefour.com/sites/default/files/2026-03/CFR2025_URD_EN_PDF_MEL_270326_4.pdf#page=44",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Carrefour Market": "https://www.carrefour.com/sites/default/files/2026-03/CFR2025_URD_EN_PDF_MEL_270326_4.pdf#page=44"
+      }
+    },
+    {
+      "text": "Tesco (UK supermarkets)",
+      "aliases": [],
+      "source": "https://www.tesco.com/store-locator/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Trader Joe’s",
+      "aliases": [],
+      "source": "https://locations.traderjoes.com/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Whole Foods Market",
+      "aliases": [],
+      "source": "https://www.wholefoodsmarket.com/company-info/newsroom/fast-facts",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Kroger",
+      "aliases": [],
+      "source": "https://www.kroger.com/stores/grocery/oh/cincinnati",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sainsbury’s",
+      "aliases": [],
+      "source": "https://corporate.sainsburys.co.uk/media/sx2bk5c5/j-sainsbury-plc-annual-report-and-financial-statements-2026-interactive.pdf#page=8",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Asda",
+      "aliases": [],
+      "source": "https://corporate.asda.com/our-story/company-facts",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Woolworths (Australian supermarkets)",
+      "aliases": [],
+      "source": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/h26/3029540.pdf#page=23",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Coles (Australian supermarkets)",
+      "aliases": [],
+      "source": "https://www.colesgroup.com.au/FormBuilder/_Resource/_module/ir5sKeTxxEOndzdh00hWJw/file/Annual_Report_2026.pdf#page=4",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Publix (US supermarkets)",
+      "aliases": [],
+      "source": "https://corporate.publix.com/about-publix/company-overview/facts-figures",
+      "tier": "tooclever"
+    },
+    {
+      "text": "SPAR (supermarket banner)",
+      "aliases": [],
+      "source": "https://spar-international.com/aboutus/store-formats/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Safeway (North American supermarkets)",
+      "aliases": [],
+      "source": "https://local.safeway.com/safeway.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "H-E-B",
+      "aliases": [
+        "HEB"
+      ],
+      "source": "https://www.heb.com/store-locations",
+      "tier": "schooler",
+      "aliasSources": {
+        "HEB": "https://www.heb.com/store-locations"
+      }
+    },
+    {
+      "text": "Morrisons",
+      "aliases": [],
+      "source": "https://morrisons-corporate.com/about-us/company-history/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Waitrose",
+      "aliases": [],
+      "source": "https://www.johnlewispartnership.co.uk/media-centre/latest-news/2026/23966",
+      "tier": "schooler"
+    },
+    {
+      "text": "AEON (Japanese supermarkets)",
+      "aliases": [],
+      "source": "https://www.minami.aeonretail.jp/pages/information/chiba",
+      "tier": "schooler"
+    },
+    {
+      "text": "Auchan",
+      "aliases": [],
+      "source": "https://www.auchan.fr/nos-magasins?types=HYPER",
+      "tier": "schooler"
+    },
+    {
+      "text": "E.Leclerc",
+      "aliases": [],
+      "source": "https://faq.e.leclerc/hc/fr/articles/360014897977-Comment-trouver-pr%C3%A8s-de-chez-moi-les-magasins-E-Leclerc-et-leurs-services-propos%C3%A9s",
+      "tier": "schooler"
+    },
+    {
+      "text": "Intermarché",
+      "aliases": [],
+      "source": "https://www.mousquetaires.com/nos-enseignes/alimentaire/intermarche",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mercadona",
+      "aliases": [],
+      "source": "https://info.mercadona.es/document/es/listado-tiendas-listo-para-comer-0.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "EDEKA",
+      "aliases": [],
+      "source": "https://verbund.edeka/uploads/verbund-seiten/verbund/unternehmen/geschaftsberichte/gb-2025/edeka_group_company_report_2025_eng.pdf#page=4",
+      "tier": "schooler"
+    },
+    {
+      "text": "REWE",
+      "aliases": [],
+      "source": "https://www.rewe-group.com/en/company/structure-and-saleslines/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kaufland",
+      "aliases": [],
+      "source": "https://gruppe.schwarz/en/who-we-are/fiscal-year-2025",
+      "tier": "schooler"
+    },
+    {
+      "text": "Albert Heijn",
+      "aliases": [],
+      "source": "https://www.ah.nl/winkels",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lotte Mart",
+      "aliases": [],
+      "source": "https://www.lotte.co.kr/upload/brochure/2025_lotte_brochure_en.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Emart (Korean hypermarkets)",
+      "aliases": [],
+      "source": "https://company.emart.com/en/company/business.do",
+      "tier": "schooler"
+    },
+    {
+      "text": "ShopRite (US supermarkets)",
+      "aliases": [],
+      "source": "https://www.shoprite.com/store",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shoprite (Southern African supermarkets)",
+      "aliases": [],
+      "source": "https://www.shopriteholdings.co.za/docs/shp-ir-2025.pdf#page=55",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pick n Pay",
+      "aliases": [],
+      "source": "https://www.picknpayinvestor.co.za/pdf/annual-report/2025/integrated-annual-report-2025-singles.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Albertsons",
+      "aliases": [],
+      "source": "https://local.albertsons.com/index.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bodega Aurrerá",
+      "aliases": [],
+      "source": "https://files.walmex.mx/upload/files/2025/EN/Annual/Walmex_Annual_Report_MSE_2025.pdf#page=15",
+      "tier": "schooler"
+    },
+    {
+      "text": "FairPrice (Singapore supermarkets)",
+      "aliases": [
+        "NTUC FairPrice"
+      ],
+      "source": "https://www.fairpricegroup.com.sg/fairprice-group-to-lower-and-hold-prices-of-popular-protein-staples/",
+      "tier": "schooler",
+      "aliasSources": {
+        "NTUC FairPrice": "https://www.fairprice.com.sg/our-retail-formats/"
+      }
+    },
+    {
+      "text": "Lotus’s (Asian supermarkets)",
+      "aliases": [],
+      "source": "https://my.lotuss.com/articles/branch-shop-faq/en",
+      "tier": "schooler"
+    },
+    {
+      "text": "LuLu Hypermarket",
+      "aliases": [],
+      "source": "https://www.luluretail.com/businesses/retail",
+      "tier": "schooler"
+    },
+    {
+      "text": "Big C (Thai hypermarkets)",
+      "aliases": [],
+      "source": "https://corporate.bigc.co.th/about.php?lang=en",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pão de Açúcar (Brazilian supermarkets)",
+      "aliases": [],
+      "source": "https://www.paodeacucar.com/nossas-lojas",
+      "tier": "schooler"
+    },
+    {
+      "text": "DIA (supermarkets in Spain and Argentina)",
+      "aliases": [],
+      "source": "https://diacorporate.com/wp-content/uploads/2025/02/NP_FY2024_vf.pdf#page=4",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jumbo (Netherlands and Belgium)",
+      "aliases": [
+        "Jumbo Supermarkten"
+      ],
+      "source": "https://www.jumbo.com/nieuws/jumbo-publiceert-jaarverslag-2025-positief-resultaat-in-uitdagende-markt/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Jumbo Supermarkten": "https://www.jumbo.com/winkel"
+      }
+    },
+    {
+      "text": "Jumbo (South American supermarkets)",
+      "aliases": [
+        "Jumbo Chile"
+      ],
+      "source": "https://tumundo.cencosud.com/tendencias/jumbo-suma-127-empleos/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Jumbo Chile": "https://www.jumbo.cl/"
+      }
+    },
+    {
+      "text": "Food Lion",
+      "aliases": [],
+      "source": "https://stores.foodlion.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wegmans",
+      "aliases": [],
+      "source": "https://www.wegmans.com/news-media/press-releases/wegmans-announces-release-of-its-2025-impact-report",
+      "tier": "schooler"
+    },
+    {
+      "text": "Woolworths Food (South Africa)",
+      "aliases": [],
+      "source": "https://woolworthsholdings.co.za/whl-fy26-results-woolworths-operational-resilience-delivers-credible-results-increases-turnover-in-every-segment-and-declares-total-dividend-of-r1-9-billion/",
+      "tier": "rare"
+    },
+    {
+      "text": "Loblaws (Canadian supermarkets)",
+      "aliases": [],
+      "source": "https://www.loblaws.ca/en/store-locator",
+      "tier": "rare"
+    },
+    {
+      "text": "Sobeys",
+      "aliases": [],
+      "source": "https://www.sobeys.com/stores/sobeys-barrie",
+      "tier": "rare"
+    },
+    {
+      "text": "Meijer (US supercenters)",
+      "aliases": [],
+      "source": "https://newsroom.meijer.com/about",
+      "tier": "rare"
+    },
+    {
+      "text": "Checkers (Southern African supermarkets)",
+      "aliases": [],
+      "source": "https://www.shopriteholdings.co.za/docs/shp-ir-2025.pdf#page=55",
+      "tier": "rare"
+    },
+    {
+      "text": "Lider (Chilean hypermarkets)",
+      "aliases": [
+        "Hiper Líder"
+      ],
+      "source": "https://www.walmartchile.cl/fortalecimos-nuestra-presencia-en-colina-con-la-inauguracion-del-primer-hipermercado-lider-en-chicureo/",
+      "tier": "rare",
+      "aliasSources": {
+        "Hiper Líder": "https://www.walmartchile.cl/fortalecimos-nuestra-presencia-en-colina-con-la-inauguracion-del-primer-hipermercado-lider-en-chicureo/"
+      }
+    },
+    {
+      "text": "Delhaize (Belgian supermarkets)",
+      "aliases": [],
+      "source": "https://stores.delhaize.be/nl",
+      "tier": "rare"
+    },
+    {
+      "text": "Éxito (Colombian supermarkets)",
+      "aliases": [],
+      "source": "https://www.grupoexito.com.co/es/30-03-2026-informe%20integrado.pdf#page=24",
+      "tier": "rare"
+    },
+    {
+      "text": "WinCo Foods",
+      "aliases": [],
+      "source": "https://www.wincofoods.com/page/about-us",
+      "tier": "rare"
+    },
+    {
+      "text": "PX Mart",
+      "aliases": [],
+      "source": "https://www.pxmart.com.tw/customer-service/stores/pxmart",
+      "tier": "rare"
+    },
+    {
+      "text": "SM Supermarket",
+      "aliases": [],
+      "source": "https://smmarkets.ph/media/SM_MARKETS_REGULAR_STORE_HOURS.pdf#page=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Biedronka",
+      "aliases": [],
+      "source": "https://reports.jeronimomartins.com/annual-report/2025/_assets/downloads/ovw-overview-jeronimomartins-ar25.pdf#page=7",
+      "tier": "rare"
+    },
+    {
+      "text": "Pingo Doce",
+      "aliases": [],
+      "source": "https://www2.jeronimomartins.com/en/about-us/what-we-do/food-distribution/pingo-doce/",
+      "tier": "rare"
+    },
+    {
+      "text": "Coop (Swiss supermarkets)",
+      "aliases": [],
+      "source": "https://report.coop.ch/en/retail/",
+      "tier": "rare"
+    },
+    {
+      "text": "Metro (Canadian supermarkets)",
+      "aliases": [],
+      "source": "https://www.metro.ca/en/find-a-grocery",
+      "tier": "rare"
+    },
+    {
+      "text": "Metro (Peruvian supermarkets)",
+      "aliases": [],
+      "source": "https://www.cencosud.com/unidades-de-negocios",
+      "tier": "rare"
+    },
+    {
+      "text": "Stop & Shop",
+      "aliases": [
+        "Stop and Shop"
+      ],
+      "source": "https://stores.stopandshop.com/",
+      "tier": "rare",
+      "aliasSources": {
+        "Stop and Shop": "https://stores.stopandshop.com/"
+      }
+    },
+    {
+      "text": "Hannaford",
+      "aliases": [],
+      "source": "https://stores.hannaford.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Continente (Portuguese hypermarkets)",
+      "aliases": [],
+      "source": "https://feed.continente.pt/lojas/continente-hipermercados",
+      "tier": "rare"
+    },
+    {
+      "text": "ICA (Swedish supermarkets)",
+      "aliases": [],
+      "source": "https://www.icagruppen.se/en/about-ica-gruppen/our-business/our-companies/ica-sweden/",
+      "tier": "rare"
+    },
+    {
+      "text": "DMart (Indian supermarkets)",
+      "aliases": [],
+      "source": "https://www.dmartindia.com/about-us",
+      "tier": "rare"
+    },
+    {
+      "text": "Tops (Thai supermarkets)",
+      "aliases": [],
+      "source": "https://corporate.tops.co.th/store-type/tops/",
+      "tier": "rare"
+    },
+    {
+      "text": "Tops Friendly Markets (US supermarkets)",
+      "aliases": [
+        "Tops Friendly Markets"
+      ],
+      "source": "https://www.topsmarkets.com/aboutus/",
+      "tier": "rare",
+      "aliasSources": {
+        "Tops Friendly Markets": "https://www.topsmarkets.com/aboutus/"
+      }
+    },
+    {
+      "text": "Seiyu",
+      "aliases": [],
+      "source": "https://www.seiyu.co.jp/company/about/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ito-Yokado",
+      "aliases": [],
+      "source": "https://www.itoyokado.co.jp/special/global/en/shops/index.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Puregold (Philippine supermarkets)",
+      "aliases": [],
+      "source": "https://corporate.puregold.com.ph/files/corporate/sec-filings/sec-17-a/2025/2025_Annual_Report_of_Puregold_Price_Club_Inc.pdf#page=5",
+      "tier": "rare"
+    },
+    {
+      "text": "Soriana (Mexican supermarkets)",
+      "aliases": [],
+      "source": "https://www.soriana.com/buscador-de-tiendas/",
+      "tier": "rare"
+    },
+    {
+      "text": "Chedraui",
+      "aliases": [],
+      "source": "https://inversionistas.grupochedraui.com.mx/distribucion-geografica/",
+      "tier": "rare"
+    },
+    {
+      "text": "New World (New Zealand supermarkets)",
+      "aliases": [],
+      "source": "https://www.foodstuffs.co.nz/our-brands/our-store-brands",
+      "tier": "rare"
+    },
+    {
+      "text": "PAK’nSAVE",
+      "aliases": [
+        "PAK n SAVE"
+      ],
+      "source": "https://www.foodstuffs.co.nz/our-brands/our-store-brands",
+      "tier": "rare",
+      "aliasSources": {
+        "PAK n SAVE": "https://www.foodstuffs.co.nz/our-brands/our-store-brands"
+      }
+    },
+    {
+      "text": "K-Citymarket",
+      "aliases": [],
+      "source": "https://www.kesko.fi/en/investor/strategy/division-strategies/grocery-trade-strategy/",
+      "tier": "rare"
+    },
+    {
+      "text": "Willys (Swedish supermarkets)",
+      "aliases": [],
+      "source": "https://www.axfood.com/about-axfood/the-axfood-family/willys/",
+      "tier": "rare"
+    },
+    {
+      "text": "REMA 1000",
+      "aliases": [],
+      "source": "https://www.rema.no/butikker/oslo/oslo/rema-1000-majorstua/",
+      "tier": "rare"
+    },
+    {
+      "text": "Wellcome (Hong Kong supermarkets)",
+      "aliases": [],
+      "source": "https://www.dfiretailgroup.com/en/our-businesses/food/?anchor=Wellcome",
+      "tier": "deepcut"
+    },
+    {
+      "text": "PARKnSHOP",
+      "aliases": [],
+      "source": "https://www.pns.hk/en/aboutParknshop",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hy-Vee",
+      "aliases": [],
+      "source": "https://www.hy-vee.com/corporate/our-company/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Super U",
+      "aliases": [],
+      "source": "https://www.magasins-u.com/annuaire-magasin",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Spinneys (UAE supermarkets)",
+      "aliases": [],
+      "source": "https://investors.spinneys.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Plaza Vea",
+      "aliases": [],
+      "source": "https://www.plazavea.com.pe/nosotros",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tottus",
+      "aliases": [],
+      "source": "https://www.tottus.com.pe/tottus-pe/content/horario-tiendas",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Coto (Argentine supermarkets)",
+      "aliases": [],
+      "source": "https://www.coto.com.ar/sucursales/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "La Comer (Mexican supermarkets)",
+      "aliases": [],
+      "source": "https://lacomerfinanzas.com.mx/wp-content/uploads/anualbmv_2025.pdf#page=52",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sheng Siong",
+      "aliases": [],
+      "source": "https://corporate.shengsiong.com.sg/store-locator/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Super Indo",
+      "aliases": [],
+      "source": "https://www.superindo.co.id/korporasi-keberlanjutan/corporate/news_detail/super_indo_hadir_lebih_dekat_di_gresik_toko_ke-287_resmi_dibuka",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hypermart (Indonesian supermarkets)",
+      "aliases": [],
+      "source": "https://www.hypermart.co.id/lokasi-toko/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Robinsons Supermarket",
+      "aliases": [],
+      "source": "https://www.robinsonsretailholdings.com.ph/business-units/food/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carulla",
+      "aliases": [],
+      "source": "https://www.grupoexito.com.co/es/30-03-2026-informe%20integrado.pdf#page=24",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Marjane",
+      "aliases": [],
+      "source": "https://www.marjane.ma/who-are-we/presentation?auth=true",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Supermaxi (Ecuadorian supermarkets)",
+      "aliases": [],
+      "source": "https://www.supermaxi.com/locales",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Choppies",
+      "aliases": [],
+      "source": "https://www.choppiesgroup.com/pdf/integrated-reports/integrated-reports-2026.pdf#page=17",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Union Coop (Dubai supermarkets)",
+      "aliases": [
+        "Union Coop"
+      ],
+      "source": "https://corporate.unioncoop.ae/en/commercial-centers-2/",
+      "tier": "krillion",
+      "aliasSources": {
+        "Union Coop": "https://corporate.unioncoop.ae/en/commercial-centers-2/"
+      }
+    }
+  ]
+}

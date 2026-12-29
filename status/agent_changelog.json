@@ -1,5 +1,860 @@
 [
   {
+    "timestamp": "2026-12-29T09:11:35Z",
+    "processed": 22,
+    "autoPushedDev": 0,
+    "stagedNew": 21,
+    "items": [
+      {
+        "prompt": "Name a current Major League Baseball team on MLB’s December 29, 2026 roster. Use its current name.",
+        "pack": "sports",
+        "before": 0,
+        "after": 30,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-mlb-team.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "46b341aabb03a8b108aabb201c879b8776715556a61d3b58959d01621ff93a5b",
+          "reviewedGitBytesSha256": "46b341aabb03a8b108aabb201c879b8776715556a61d3b58959d01621ff93a5b",
+          "payloadFingerprint": "af4c4ab5def87fddcffba4188603ee6ba116a338eda777b806ca9ad6297fada0",
+          "canonicalVerified": 30,
+          "aliasesVerified": 10,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Complete current 2026 MLB directory and Stats API roster, with 30 franchises and 10 same-owner aliases. Independent 40 exact/plural keys, 30 official labels, 29 nicknames, 24 ordinary routes, 560 negative tests and 122 additional real-name probes. Interim official Athletics naming and Los Angeles Angels distinctions independently verified. Ledger a6916713a04404f02daa682cbe9c1c1cc8d825b6e44ed3500e7bfe81f9061fb2.",
+          "sources": [
+            "https://www.mlb.com/team",
+            "https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026",
+            "https://www.mlb.com/athletics/news/oakland-athletics-team-name-origin"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an MLB team.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name an MLB team."
+      },
+      {
+        "prompt": "Name a rider who started a 2026 MotoGP Grand Prix race. Sprints do not count.",
+        "pack": "sports",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-motogp-rider.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "ac9deb74984bc4bdf11c188c731624969e668e2baa0371a3117a17a7d700c721",
+          "reviewedGitBytesSha256": "ac9deb74984bc4bdf11c188c731624969e668e2baa0371a3117a17a7d700c721",
+          "payloadFingerprint": "90ab9cc213dc1c609a65fe5bbd90863a5de263f7942a8f04d751ad9972688dfb",
+          "canonicalVerified": 32,
+          "aliasesVerified": 5,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Complete 2026 premier-class Grand Prix starter roster, 32 riders/5 aliases. Independently reconciled all 22 official sheets across 21 held GPs and 447 starts, including zero-lap retirements, Catalonia's two sheets, and absence of canceled Australia or sprint-only Espargaro. Released matcher 37 exact and plural keys, 32 official labels, 20 ordinary routes, 297 exclusion runs. Bare Luca Marin gives zero and offers explicit Luca Marini (born 1997). Writer handoff 9f07ba3bcbcbcef9f95b3a5d645fc297b249aee5cbee942e2f024f23b5748dd8, replay 8eb117d1cd9e1163b76032a04e85bea9a3683f75dd432626937933daa9b79583. Official corrected withdrawal reference below preserves frozen candidate.",
+          "sources": [
+            "https://www.motogp.com/en/calendar/2026",
+            "https://www.motogp.com/en/news/2026/10/11/aleix-espargaro-withdraws-from-indonesian-gp/1176369",
+            "https://www.motogp.com/en/news/2026/10/25/le-grand-prix-daustralie-est-annule/1180939",
+            "https://www.motogp.com/en/news/2026/05/17/fabio-di-giannantonio-menangi-gp-catalunya-yang-dramatis/1067514"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a MotoGP rider.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a MotoGP rider."
+      },
+      {
+        "prompt": "Name a surviving palace featured as a royal residence in the Association of European Royal Residences’ 2012 guide. Give the specific building.",
+        "pack": "history",
+        "before": 0,
+        "after": 28,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/approved-palace-8676.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "960e3369dbfa723c42227ed7b1dfda999c9e7a481516817ad87811d96a03a865",
+          "reviewedGitBytesSha256": "960e3369dbfa723c42227ed7b1dfda999c9e7a481516817ad87811d96a03a865",
+          "payloadFingerprint": "1d4b2c5059124b9314a4349ad5ca01cbaf3ecfeb32b8b64ad740b051139f0f61",
+          "canonicalVerified": 28,
+          "aliasesVerified": 34,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Complete 28 standing royal residences presented as palaces in the 16 profiles of the 2012 ARRE guide, with 34 same-building aliases. Independent PDF page and custodian verification, 62 exact/plural, 291 controls; the Catherine Block hall and contextual Brussels palace are outside this scope, and Whitehall’s Banqueting House is a ceremonial survivor. Konigs Wusterhausen residence is sole Krillion. Reviewer corrected the guide citation wording on Hermitage: the guide calls it a palace-museum and the official operator establishes its dedicated dining-pavilion use. Exact freeze proof 6696de9a652995198c7a7f5443158c6126ea9874e01172477ef2f235b401e955 and released replay 010e37a6129c3499f509c163a74f1fb19e28215b6e4159c3948c61c4ada2daed.",
+          "sources": [
+            "https://www.chateauversailles-recherche.fr/IMG/pdf/BROCHURE-ARRE-2012-UK-2.pdf",
+            "https://en.peterhofmuseum.ru/objects/peterhof/muzei_ekaterininskiy_korpus",
+            "https://en.peterhofmuseum.ru/objects/peterhof/pavilion_ermitazh",
+            "https://www.spsg.de/en/palaces-gardens/object/koenigs-wusterhausen-hunting-lodge-garden"
+          ],
+          "priorGitBytesSha256": "6681d833344afae524897cbd69985d398d8cf71a6e7ce3bcc3cf73a514deca9d"
+        },
+        "previousPrompt": "Name a palace."
+      },
+      {
+        "prompt": "Name a novel that won the Michael L. Printz Award from 2000 through 2026. Select by author if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-young-adult-novel.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "4c09e0ee3679b7d07565b3139320a8fea2adbc0d293c62c8ba7e7699d968dee8",
+          "reviewedGitBytesSha256": "4c09e0ee3679b7d07565b3139320a8fea2adbc0d293c62c8ba7e7699d968dee8",
+          "payloadFingerprint": "080d94ba1ef0e86696a473d40ceba75fcabfc1346075bb579fe58bc14f60eba8",
+          "canonicalVerified": 24,
+          "aliasesVerified": 3,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 9,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "All 24 novel winners among 27 official Printz main award years 2000–2026. One award-winning graphic memoir and two anthologies excluded; fiction graphic, autobiographical and verse novels qualify. Independent 27 exact/plural keys, 24 winner routes, 102 Honors and 30 additional exclusions. Author qualification clears real Shipbreakers title collisions; contradictory competing spellings with Bacigalupi's own surname still correct to him. Writer delta evidence eb5da78bea76ca78444308eb62afcab2d2dee619d2f9cc1e8a6e6683d4cb9627, proof f5108de41184a6812e0794d395cdfb2cd45740fca8742d215b35872ca58b1ed5.",
+          "sources": [
+            "https://www.ala.org/yalsa/booklistsawards/bookawards/printzaward/previouswinners/winners",
+            "https://www.ala.org/yalsa/2016-printz-award",
+            "https://www.ala.org/news/2026/01/legendary-frybread-drive-wins-2026-printz-award",
+            "https://www.pagosalibrary.org/files/e05d61507/Dystopian-booklist.pdf#page=2"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a young adult novel.",
+            "pack": "words",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a young adult novel."
+      },
+      {
+        "prompt": "Name a game first released in arcades that appears in the original 2021 Capcom Arcade Stadium lineup. Select the matching arcade edition if prompted.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-video-game-first-released-in-arcades.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "74a0bac9ed3dd9fddfaf3afa3b5a333d7851122890ffdf3ee8cae12c1aceb4fa",
+          "reviewedGitBytesSha256": "74a0bac9ed3dd9fddfaf3afa3b5a333d7851122890ffdf3ee8cae12c1aceb4fa",
+          "payloadFingerprint": "15da8215abf834c59fd5ca354fb8fa05602ebe49d38fe458011c3469846678f2",
+          "canonicalVerified": 32,
+          "aliasesVerified": 34,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 11,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Complete 32 original arcade games in Capcom’s February 2021 Arcade Stadium launch. All 34 aliases and 66 exact/plural owner keys, 68 ordinary and publisher routes and 165 original exclusions independently verified. Lost Worlds Capcom alias is now qualified; distinct Sega release earns zero directly and explicit Sega, 1997 or Jurassic Park guesses miss entirely. Bare Lost World can display the specifically named Forgotten Worlds as a deliberate choice. Reviewer verified exact one-string delta, updated ledger 2c739b39f2f24122ead5d90219a6d568066d0ab1bef6598e7f11d902628b1fd0.",
+          "sources": [
+            "https://news.capcomusa.com/2021/02/17/capcom-arcade-stadium-brings-32-arcade-classics-to-nintendo-switch-out-now/",
+            "https://www.arcade-museum.com/Videogame/lost-worlds",
+            "https://www.arcade-museum.com/Videogame/lost-world-jurassic-park-the"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a video game first released in arcades.",
+            "pack": "gaming",
+            "proposedAt": "2026-12-11T21:04:33+02:00"
+          }
+        },
+        "previousPrompt": "Name a video game first released in arcades."
+      },
+      {
+        "prompt": "Name a chess opening family in Lichess’s ECO D or E table. Give the family name before the colon.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 23,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-chess-opening.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "75b4c423c1457aca4e618dc555ff28f3cf938c0ab6459a89f15eced1803e1d1b",
+          "reviewedGitBytesSha256": "75b4c423c1457aca4e618dc555ff28f3cf938c0ab6459a89f15eced1803e1d1b",
+          "payloadFingerprint": "ebe75743fdc9a0793adf3a323de328015319dd764cd5e4107f9733dd64997156",
+          "canonicalVerified": 23,
+          "aliasesVerified": 38,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Complete 23 defined opening families across 1,011 rows in pinned Lichess D/E tables, grouping only the four listed parent-family headings apart from the three separately scored Queen’s Gambit headings. All 38 aliases and 61 exact/plural labels independently validated. Released replay of both final and predecessor 30 printed heads, 24 ordinary, 47 targeted, 3,865 catalogue outcomes and 2,788 out-of-roster labels identical. The sole scope sentence now enumerates the four printed branch headings. Ledger 7debadb4e274af3f67be05b50aa855470c6aca7358713cffd83d87e96242d693.",
+          "sources": [
+            "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/README.md",
+            "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv",
+            "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a chess opening.",
+            "pack": "gaming",
+            "proposedAt": null
+          }
+        },
+        "previousPrompt": "Name a chess opening."
+      },
+      {
+        "prompt": "Name a book that won the National Book Critics Circle's Autobiography award from 2005 through 2025. Select by author if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 21,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-published-autobiography.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "82cc390899a5fd2c364be1e68d1b38a3b4fce19c0dd51fb6942299d650f9fb10",
+          "reviewedGitBytesSha256": "82cc390899a5fd2c364be1e68d1b38a3b4fce19c0dd51fb6942299d650f9fb10",
+          "payloadFingerprint": "5cbc5873674e93f2c1031d5c89edb12c6ba3db9de981ce4dae20577ab1ee34b5",
+          "canonicalVerified": 21,
+          "aliasesVerified": 23,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 5,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "All 21 National Book Critics Circle Autobiography winners for publishing years 2005–2025. Official ceremony resolves the 2018 finalists page extra winner marker and 2025 award outcome. Independent 44 exact/plural keys, 48 preserved title routes, 232 plus 20 exclusions. Bare shared Gay Bar and Stay True now require choosing an explicit winner and namesake bylines fully miss. Two source-attested printed subtitle aliases score for their works. Author-only inputs give zero directly, with some explicit selection suggestions. Proof fd30e048b165c38969751090cbb884532b575f0396dbde1cc01f65200af1e0c3.",
+          "sources": [
+            "https://www.bookcritics.org/2019/03/14/national-book-critics-circle-announces-winners-for-2018-awards/",
+            "https://www.bookcritics.org/2026/03/26/national-book-critics-circle-announces-winners-for-publishing-year-2025/",
+            "https://www.penguin.co.uk/books/316222/know-my-name-by-miller-chanel/9780241988374",
+            "https://wellcomecollection.org/works/a864c53y"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a published autobiography.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a published autobiography."
+      },
+      {
+        "prompt": "Name a story that won the Hugo Award for Best Short Story from 2002 through 2026. Select the original story if the title is shared.",
+        "pack": "words",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-short-story.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "c193775d4b17067a18e63d4c5a55d869076f9b7d5fc5fbed3de1e0b44f478b1b",
+          "reviewedGitBytesSha256": "c193775d4b17067a18e63d4c5a55d869076f9b7d5fc5fbed3de1e0b44f478b1b",
+          "payloadFingerprint": "b74dda274421a0dd23c02dc66e0cc63c73ccda10d052ca3c4edc1061850e527c",
+          "canonicalVerified": 24,
+          "aliasesVerified": 22,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 8,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Complete main-category Hugo Best Short Story winners 2002–2026. Twenty-four winners across 25 years, with no award in 2015. All 107 named finalists and 22 same-work aliases checked. Independent two-display delta, 46 exact/plural keys, 46 owner routes, all 327 prior exclusions and 37 additional namesake checks for real differing works. Bare The Paper Menagerie and Mono no Aware require explicit selection of winning short stories. Proof d25b789fa79ea2bf790b15136b150ece95425b2d0536cde5dccffc8d00986ae9.",
+          "sources": [
+            "https://www.thehugoawards.org/hugo-history/",
+            "https://www.thehugoawards.org/hugo-history/2015-hugo-awards/",
+            "https://www.thehugoawards.org/hugo-history/2026-hugo-awards/",
+            "https://www.newyorkstageandfilm.org/paper-menagerie"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a short story.",
+            "pack": "words",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a short story."
+      },
+      {
+        "prompt": "Name a deity honored in a January or February Roman rite in Ovid’s Fasti. Use the Roman name and choose the full figure if prompted.",
+        "pack": "history",
+        "before": 0,
+        "after": 22,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-figure-from-roman-mythology.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "2cce452a0cce79bc48b97acc42fe478c27113db3787dc00ae1e94a733643918c",
+          "reviewedGitBytesSha256": "2cce452a0cce79bc48b97acc42fe478c27113db3787dc00ae1e94a733643918c",
+          "payloadFingerprint": "e5d20f06e2cd364e74a812f8267a06a0bbaf31400e71066ffa8bef256d37913c",
+          "canonicalVerified": 22,
+          "aliasesVerified": 22,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 6,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Twenty-two named recipients of rites in January and February of Ovid's Fasti, verified in Frazer's 1931 translation as printed in 1959, and 22 same-identity aliases. Independent 44 exact/plural, 213 authored, 716 comparison, 22 real namesakes, six grove-name controls and Porrima qualified alias routes. Five prior real wrong names and accurate qualifiers deny; explicitly contradictory borrowed Roman qualifiers can still be treated as spelling corrections. All prior 42 owner keys and tier values carry.",
+          "sources": [
+            "https://s3.amazonaws.com/loebolus/L253.pdf#page=97",
+            "https://ccat.sas.upenn.edu/~jfarrell/courses/myth/96/myth/fasti.html",
+            "https://latin.packhum.org/loc/1254/1/353/653-656",
+            "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP%2A/Carmentis.html"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a figure from Roman mythology.",
+            "pack": "history",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a figure from Roman mythology."
+      },
+      {
+        "prompt": "Name a supermarket or grocery chain with at least two full-range stores as of December 29, 2026. Choose the market if the name is shared.",
+        "pack": "brands",
+        "before": 0,
+        "after": 95,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-supermarket-or-grocery-chain.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "88ec706fd2260fcacdfc4f8938c706f4c21e6d8b6e02ab1b27d90d13ccce66d4",
+          "reviewedGitBytesSha256": "88ec706fd2260fcacdfc4f8938c706f4c21e6d8b6e02ab1b27d90d13ccce66d4",
+          "payloadFingerprint": "b7384e1cb2a36eacd3cbd089ef5eefeb104107421f6e966367268f0125b83aca",
+          "canonicalVerified": 95,
+          "aliasesVerified": 12,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 13,
+            "schooler": 29,
+            "rare": 33,
+            "deepcut": 17,
+            "krillion": 1
+          },
+          "verification": "Dated representative worldwide roster of 95 official grocery banners with at least two active full-range stores each, 12 same-banner aliases. Independent review reconciled 113 local responses for 70 rows, and official indexed proof for the other 25. Removing WinMart from this representative roster resolves the WinMart+ minimart selection caused by shared normalization. Actual 107 exact/plural, 90 ordinary, 204 negatives and 112 coffee controls. Crosswalk 879f366233ee17749cf2c3b92aff19bcb8953f3a3dbabe937295166f7f8c5788.",
+          "sources": [
+            "https://www.concorrencia.pt/sites/default/files/processos/ccent/AdC-CCENT_2026_23-Aviso_0.pdf",
+            "https://www.carrefour.com/sites/default/files/2026-04/CFR2025_URD_EN_PDF_MEL_270326.pdf#page=9",
+            "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bf5f07b97-6adf-4383-8540-499bf9c5d304%7D#page=1",
+            "https://diaonline.supermercadosdia.com.ar/app-dia"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a supermarket or grocery chain.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a supermarket or grocery chain."
+      },
+      {
+        "prompt": "Name a country group nominated for CMA Vocal Group of the Year from 1990 through 2025. Choose the matching act if names are shared.",
+        "pack": "music",
+        "before": 0,
+        "after": 34,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-country-band.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "575071bc7fdd6c6b8b93f0e784419a3aea5e1aef76cf662a30f6ee14b29f00f8",
+          "reviewedGitBytesSha256": "575071bc7fdd6c6b8b93f0e784419a3aea5e1aef76cf662a30f6ee14b29f00f8",
+          "payloadFingerprint": "d458f2f85b5ac2086a4d116e110f23ec594db13ed01873a3219a240ea7ba2beb",
+          "canonicalVerified": 34,
+          "aliasesVerified": 8,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 12,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "All 36 official CMA Vocal Group of the Year ballots from 1990–2025, 180 nominations and 36 winners, 34 distinct credited groups and eight supported aliases. Independent 42 exact and plural keys, 180 ballot routes, 54 ordinary, 15 must-select, 222 negatives, 32 no-picker and all 2,484 protected artist labels zero direct. Narrow Sugarland display removes municipal confusion. Sugar Land as an explicitly act-qualified historical name is documented for that same band. Ledger 44bf816aaee36d95483a929d2feae8e8be79370fbc3b8c095f965e1680a1591e.",
+          "sources": [
+            "https://cmaawards.com/wp-content/uploads/2026/09/CMA-Awards-Nominees-Ranked-By-Most-Nominations-9-10-26.pdf",
+            "https://cmaawards.com/wp-content/uploads/2026/09/CMA-Awards-Winners-Ranked-by-Most-Wins-2026.pdf",
+            "https://sugarlandtx.gov/212/Sugar-Land-Overview",
+            "https://www.worldradiohistory.com/Archive-All-Music/Billboard-Airplay/2003/BBAM-2003-09-26.pdf#page=30",
+            "https://news.pollstar.com/2005/07/11/welcome-to-sugarland/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a country band.",
+            "pack": "music",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a country band."
+      },
+      {
+        "prompt": "Name a pianist who won first, second or third prize at the Warsaw International Chopin Piano Competition from 1927 through 2025.",
+        "pack": "music",
+        "before": 0,
+        "after": 59,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-pianist.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "c086f301af818d1cb5e4a471a7916c01ac083d2cc4904b5184e5e961afce5090",
+          "reviewedGitBytesSha256": "c086f301af818d1cb5e4a471a7916c01ac083d2cc4904b5184e5e961afce5090",
+          "payloadFingerprint": "20da6d4cf2b943a3557b3c77b10851e33724bb5cdaf3d3506253bfbf8e3fb41d",
+          "canonicalVerified": 59,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 16,
+            "rare": 21,
+            "deepcut": 12,
+            "krillion": 1
+          },
+          "verification": "Complete 59 distinct top-three main Warsaw Chopin Piano Competition prize winners over 19 editions 1927–2025, with tie and withheld-prize ledger and 13 attested aliases. Independent official profile IDs and rank checks resolve the Davidovich joint first. Actual 72 exact/plural keys, 59 printed, 70 ordinary, five first-choice requirements, 125 negatives and 21 no-picker. Qualifying accented and ASCII Jablonski routes prevents ordinary shared-name automatic credit while actual rider qualifiers miss. Reviewer proof 908190f624b34dc9fefa60ebe493b49b2e00fa9b13b9e06b969e1d44f5f7a4b7.",
+          "sources": [
+            "https://www.gov.pl/attachment/b49b1742-0963-4f84-ba92-fd2c9391c5b2#page=6",
+            "https://www.chopincompetition.pl/en/edition/415#edition-winner-70",
+            "https://www.gov.pl/web/kultura/eric-lu-zwyciezca-xix-konkursu-chopinowskiego",
+            "https://www.kjpianist.com/bio"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a famous pianist.",
+            "pack": "music",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a famous pianist."
+      },
+      {
+        "prompt": "Name a team on the NFL’s December 29, 2026 roster. Use its current name.",
+        "pack": "sports",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-nfl-team.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "49d05d1d8460e2f4d7f922afc04a041eab9b000fbd871501580d83a2f1823a1f",
+          "reviewedGitBytesSha256": "49d05d1d8460e2f4d7f922afc04a041eab9b000fbd871501580d83a2f1823a1f",
+          "payloadFingerprint": "cf3755c2100fba956e9e0d87cf93e0445b052b54bf55e1994f9a791376229052",
+          "canonicalVerified": 32,
+          "aliasesVerified": 17,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Complete dated NFL club roster, 32 unique active IDs and 17 same-owner aliases, independently joined to NFL Week 16 and ESPN fixture documentation. Independent 49 exact/plural keys, all 91 valid routes, 1,277 prior exclusions, 71 no-picker controls and 26 specific Philadelphia historical names. Current qualified Eagles name selects at 30; genuine wartime Steagles and Phil-Pitt inputs miss. Deliberately contradictory current-club qualifiers may still be fuzzy corrected. Proof dd1dc579342a2d263bbc3e277b1dad0973659f6a4e7b4623999eef8d3ef4c3a0.",
+          "sources": [
+            "https://www.nfl.com/teams/",
+            "https://amp.nfl.com/news/nfl-week-16-schedule-begals-colts-commanders-vikings-saturday-doubleheader",
+            "https://www.philadelphiaeagles.com/news/didinger-the-year-they-were-one-13551225",
+            "https://www.profootballhof.com/news/moments-in-nfl-history-origin-of-the-pennsylvania-polka"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an NFL team.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name an NFL team."
+      },
+      {
+        "prompt": "Name a men’s ATP Masters 1000 or ATP 500 tennis tournament completed in 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 25,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-tennis-tournament.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "97921bd74014723d5b446cc596d0c169773607b1b80fcdd6aba08d32f88b3ab2",
+          "reviewedGitBytesSha256": "97921bd74014723d5b446cc596d0c169773607b1b80fcdd6aba08d32f88b3ab2",
+          "payloadFingerprint": "21878e8567b468fd9a5ac5570abaaf21f91ce3c368d0189762ed30f3cf85796f",
+          "canonicalVerified": 25,
+          "aliasesVerified": 28,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "All 25 completed 2026 ATP Masters 1000 and ATP 500 singles events (9/16), with 28 attested aliases. Independent 20 completed draws plus five official finals and Dubai walkover. Fifty-three exact/plural keys, 59 intended routes, 330 inherited exclusions and 22 sport-qualified negative checks replayed. Shanghai and Rotterdam shared bare titles require explicit correct tennis selection. Generic tennis and bare HSBC Champions can offer an eligible, explicitly named choice at zero direct. Ledger fe1d51754fb1e50133fab44bccfe4b0337d14138661a8b768148be0034af91d3.",
+          "sources": [
+            "https://www.atptour.com/en/tournaments",
+            "https://www.wst.tv/shanghaimasters/",
+            "https://www.psasquashtour.com/tournament/rotterdam-open-2026/",
+            "https://www.rotterdamtopsport.nl/events/rotterdam-open-squash/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a tennis tournament.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a tennis tournament."
+      },
+      {
+        "prompt": "Name a drummer inducted into the Modern Drummer Hall of Fame by its annual Readers Poll from 1979 through 2026. Choose the matching person if names are shared.",
+        "pack": "music",
+        "before": 0,
+        "after": 48,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-drummer.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "adee5f0f7078f44042adfece440d6585f02d1d1cd1e5a339a79e86fa9543a5c3",
+          "reviewedGitBytesSha256": "adee5f0f7078f44042adfece440d6585f02d1d1cd1e5a339a79e86fa9543a5c3",
+          "payloadFingerprint": "d8de98e37fa404eb4419a7d62d758813cc44495134fe8bc359454498ccbe6b8b",
+          "canonicalVerified": 48,
+          "aliasesVerified": 16,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 13,
+            "rare": 17,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Complete 48 Modern Drummer annual Readers Poll Hall of Fame winners from 1979 through 2026, with 16 sourced same-person aliases. Exact saved independent 64 owner and plural keys and 405 actual tests reproduce. Four real shared-name bare responses and Bonzo require explicit selection of the correct musician. The Bonzos band and applicable real namesake qualifiers miss; a mixed spelling with the eligible John Bonham name still corrects to him. Closed dated main award excludes separately named Legacy/Lifetime. Saved replay d97b2453164cea6723d06b1c1cb450eed08bf4ba594a787adff2714980f6f3f1.",
+          "sources": [
+            "https://www.moderndrummer.com/modern-drummers-readers-poll-archive/",
+            "https://www.moderndrummer.com/article/2026-modern-drummer-hall-of-fame-carter-beauford/",
+            "https://www.namm.org/library/oral-history/jim-chapin",
+            "https://neilinnes.com/bio-timeline/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a famous drummer.",
+            "pack": "music",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a famous drummer."
+      },
+      {
+        "prompt": "Name an architectural style in the Pennsylvania Architectural Field Guide, from Colonial Period through Modern Movements. Use the specific style name for grouped revivals.",
+        "pack": "words",
+        "before": 0,
+        "after": 31,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-named-style-of-architecture.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "2174f8b5822b3f147990695f9d60922444d3f0af4c108bc1205260922b649006",
+          "reviewedGitBytesSha256": "2174f8b5822b3f147990695f9d60922444d3f0af4c108bc1205260922b649006",
+          "payloadFingerprint": "09301bfed60c25fb913d172c0bb3f6a63dd8c7fb307ef6bbfc8bad73385141b9",
+          "canonicalVerified": 31,
+          "aliasesVerified": 54,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 10,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Complete PHMC August 2015 architecture profile index, 28 named style profile pages and 31 distinct styles. All 54 same-owner aliases have provenance, including both combined official profile labels and the documented early Chicago styles. Independent 85 exact/plural owners, 31 published headings and 273 contrasts. Full early Chicago School phrases make the intended Commercial Style selection while the distinct later school and other disciplines miss. Separate architectural prize asks for people. Writer proof e32fb1239971699ba86916f3643e4909c82a021f93353b95a96311353e8e89c4; reviewer rebuilt independent replay.",
+          "sources": [
+            "https://www.phmc.state.pa.us/portal/communities/architecture/styles/categories.html",
+            "https://whc.unesco.org/en/tentativelists/6235/",
+            "https://www.saic.edu/sites/default/files/legacy/Architecture_Program_Report_for_Continuing_Accreditation_2014.pdf#page=26",
+            "https://www.vam.ac.uk/articles/art-deco-around-the-world"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a named style of architecture.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a named style of architecture."
+      },
+      {
+        "prompt": "Name a historic mosque building from this round’s selection of UNESCO and government heritage records. Former mosques count. Use the full building name and add its city when the name is shared.",
+        "pack": "history",
+        "before": 0,
+        "after": 50,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-mosque.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "8c17327c3322fc49537b0135af585d5c42c94c76ee5db92efd5514a48b2325c8",
+          "reviewedGitBytesSha256": "8c17327c3322fc49537b0135af585d5c42c94c76ee5db92efd5514a48b2325c8",
+          "payloadFingerprint": "33f165f9140a10069528551f99f400a3c94b22ca506c64a79b7f82c6d9362887",
+          "canonicalVerified": 50,
+          "aliasesVerified": 64,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 13,
+            "rare": 16,
+            "deepcut": 11,
+            "krillion": 1
+          },
+          "verification": "Representative 50 individually named buildings across 17 documented jurisdictions from national heritage registers and UNESCO sources. Includes documented former use; adjacent compounds and whole heritage properties are outside the building predicate. The nine new authoritative local and historical aliases independently resolve to their documented owners, with 114 scorer/compiler keys, 403 inherited outcomes unchanged and 22 qualified exclusion checks. Representative geography omits the Americas and Oceania.",
+          "sources": [
+            "https://whc.unesco.org/document/180699#page=19",
+            "https://www.archnet.org/sites/6422",
+            "https://antiquities.sindhculture.gov.pk/tour/shah-jahan-mosque-jamia-masjid-thatta/",
+            "https://whc.unesco.org/document/218274#page=99",
+            "https://kvmgm.ktb.gov.tr/TR-44434/edirne-selimiye-camii-ve-kulliyesi-edirne.html",
+            "https://whc.unesco.org/en/list/20/",
+            "https://egymonuments.gov.eg/en/monuments/mosque-of-al-hakim-bi-amr-allah/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a mosque.",
+            "pack": "history",
+            "proposedAt": "2026-12-13T06:01:28+02:00"
+          }
+        },
+        "previousPrompt": "Name a mosque."
+      },
+      {
+        "prompt": "Name a book adapted into a Primetime Emmy–winning limited series (1973–2026).",
+        "pack": "cinema",
+        "before": 0,
+        "after": 31,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-book-adapted-into-a-television-series.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "92ac37a9fc32eed4aaef7c54fcb1b86eee99b521b17ce2578dc223cfb63ad982",
+          "reviewedGitBytesSha256": "92ac37a9fc32eed4aaef7c54fcb1b86eee99b521b17ce2578dc223cfb63ad982",
+          "payloadFingerprint": "d0059e52cc662aa41c1cf069cc3a210e933af06e3d68a6f8b222ede3c90da29b",
+          "canonicalVerified": 31,
+          "aliasesVerified": 22,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 9,
+            "rare": 9,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "All 54 TV Academy ceremony winners checked, 26 qualifying and 28 excluded, with 32 incorporated published-book source appearances resolving to 31 works. Final visible rules require adaptation of story or account and explicitly include specifically credited incorporated additional material. New continuity stories such as Watchmen remain outside this rule; Roots 1979 and four credited Pacific books qualify. Shared-title selections identify Swift, Ambrose and Wouk, while named alternative authors miss. All 53 exact/plural owners, 53 legacy routes, 38 ordinary, 261 legacy and 34 focused negatives independently replayed. The ordinary Donaldson route is playable; the 1978 abridgment is unlisted, and a wrong numeral with the exact correct author/year qualifier can be corrected to the eligible 1974 work.",
+          "sources": [
+            "https://www.televisionacademy.com/awards/awards-search",
+            "https://www.televisionacademy.com/features/news/mix/emmy-moments-roots",
+            "https://openvault.wgbh.org/miniseries/jewelinthecrownthe",
+            "https://www.wgaeast.org/2011-writers-guild-awards-television-news-radio-promotional-writing-and-graphic-animation-nominees-announced/",
+            "https://www.dc.com/blog/2019/11/22/after-watchmen-little-fear-of-lightning",
+            "https://www.worldradiohistory.com/UK/Television-%26-Radio-ITV/IBA-Yearbook-1979.pdf#page=90"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a book adapted into a television series.",
+            "pack": "cinema",
+            "proposedAt": "2026-12-11T21:31:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a book adapted into a television series."
+      },
+      {
+        "prompt": "Name a New York State art museum in the Association of Art Museum Directors’ December 2026 directory.",
+        "pack": "words",
+        "before": 0,
+        "after": 27,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-museum-dedicated-to-art.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "446e184cc92c1789ffa05a074c935e277e3edfcd46b489c684a6ee64a260b6ef",
+          "reviewedGitBytesSha256": "446e184cc92c1789ffa05a074c935e277e3edfcd46b489c684a6ee64a260b6ef",
+          "payloadFingerprint": "a70a75ff968f8e3164a42b6d78db355a96e37b06b2b83bd2d7c9a8c57034c52e",
+          "canonicalVerified": 27,
+          "aliasesVerified": 32,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 8,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "December 29, 2026 AAMD membership directory, all 222 director rows across 14 public pages. All 28 New York rows reconcile to 27 named institutions, after merging the two documented Buffalo AKG directors. Exact institution rather than venue or nearby-state membership. All 32 source-backed aliases preserved; the shared MoMA abbreviation requires the explicitly named New York selection. No wrong direct credit from the checked Wales, MoMA PS1, CSU or Japan forms. 59 exact and plural labels, 91 ordinary routes and 35 focused geographic exclusions independently rechecked. Saved byte hash matches the approved mirror and saved proof 44ab46e4fe35e77847b39549de3a8554ef12dc6f704eae0ffdbab4bb063efab3.",
+          "sources": [
+            "https://aamd.org/our-members/members",
+            "https://aamd.org/about/membership",
+            "https://buffaloakg.org/news/buffalo-akg-appoints-jillian-jones-executive-director-cathleen-chaffee-artistic-director",
+            "https://www.metmuseum.org/press-releases/fy25-pressrelease",
+            "https://www.moma.org/about/",
+            "https://www.visitwales.com/attraction/art-gallery/museum-modern-art-moma-550201"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a museum dedicated to art.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a museum dedicated to art."
+      },
+      {
+        "prompt": "Name a guitarist included in Rolling Stone’s 2011 panel list of 100 guitarists. Choose the matching person if names are shared.",
+        "pack": "music",
+        "before": 0,
+        "after": 100,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-guitarist.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "92f93df3b94358d9b01104ebdf2584cc91a94cbdb01ce6a264e4f120edf2a19d",
+          "reviewedGitBytesSha256": "92f93df3b94358d9b01104ebdf2584cc91a94cbdb01ce6a264e4f120edf2a19d",
+          "payloadFingerprint": "91761a82476f802895516104d7eb4231c2d601a7fbb600bf025ff2503398a603",
+          "canonicalVerified": 100,
+          "aliasesVerified": 18,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 13,
+            "schooler": 29,
+            "rare": 34,
+            "deepcut": 21,
+            "krillion": 1
+          },
+          "verification": "Complete November 2011 Rolling Stone panel roster of 100 guitarists, including six unnumbered gallery positions reconciled against two contemporary transcriptions. All 18 same-owner aliases supported. The qualified U2 credit David Evans now scores for The Edge, while the distinct blues guitarist, former AC/DC singer, wrestler and film controls earn zero and return no suggestion. 118 exact/plural/compiler keys, 319 inherited distinct outcomes preserved and 11 focused negatives. Two household slots and both caps verified. Only public names and credits used.",
+          "sources": [
+            "https://www.rollingstone.de/die-100-besten-gitarristen-aller-zeiten-die-komplette-liste-2-628169/",
+            "https://www.mydistortions.it/2011/11/mydistortions-i-migliori-100.html",
+            "https://elrefugiodelosmusicos.blogspot.com/2011/12/los-100-mejores-guitarristas-segun.html",
+            "https://www.u2.com/blogs/news/rocks-hottest-ticket-time-magazine",
+            "https://www.memphis.edu/music/fac-staff/evans.php"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a famous guitarist.",
+            "pack": "music",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a famous guitarist."
+      },
+      {
+        "prompt": "Name a team on the NBA’s December 29, 2026 roster. Use its current name.",
+        "pack": "sports",
+        "before": 0,
+        "after": 30,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-nba-team.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "61d4deccc596cb059bb1de62c162a75d6f6c384b0357b4f01c18aded4dadddfe",
+          "reviewedGitBytesSha256": "61d4deccc596cb059bb1de62c162a75d6f6c384b0357b4f01c18aded4dadddfe",
+          "payloadFingerprint": "64576dff66db1c98b84d4da9c366a39daf6bd081438462ce8871f82c6b3d37d4",
+          "canonicalVerified": 30,
+          "aliasesVerified": 9,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 8,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Dated December 29, 2026 census of the 30 active NBA clubs. Official club directory, conference standings, six divisions and season schedule reconcile to stable current identities. Nine aliases are supported. Exact saved Denver display distinguishes the club that joined in the 1976 ABA merger from the earlier NBL/NBA namesake. 39 exact/plural labels and all positive and exclusion suites independently checked, including 57 focused saved-byte cases. Authentic 1948–50 namesake qualifiers miss fully. A wrong year attached to the precisely contradictory current ABA Rockets lineage can still autocorrect, with no documented separate club matching that description.",
+          "sources": [
+            "https://www.nba.com/teams",
+            "https://www.nba.com/gamenotes/celtics.pdf?embedded=true#page=25",
+            "https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date-1.pdf",
+            "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2027",
+            "https://www.nba.com/nuggets/features/behind_the_name.html",
+            "https://cdn.nba.com/manage/2026/10/2026-27-NBA-Guide_v2.pdf#page=97"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an NBA team.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name an NBA team."
+      },
+      {
+        "prompt": "Name a driver who started a 2026 NASCAR Cup Series points race.",
+        "pack": "sports",
+        "before": 0,
+        "after": 55,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-nascar-driver.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "4f24a4fa71803a588c8828e4b3f1ca4ae3030b82752bcc94f760cbeede936f91",
+          "reviewedGitBytesSha256": "4f24a4fa71803a588c8828e4b3f1ca4ae3030b82752bcc94f760cbeede936f91",
+          "payloadFingerprint": "4d3796361b27b584b684b8718ed3f4f9d1115656fba9e974bdbc8a2811ab937b",
+          "canonicalVerified": 55,
+          "aliasesVerified": 3,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 16,
+            "rare": 17,
+            "deepcut": 10,
+            "krillion": 2
+          },
+          "verification": "All 36 official 2026 NASCAR Cup points races reconciled to 55 stable driver IDs and 1,357 credited starts after identifying four Daytona nonstarts in the parallel results roster. Independent check preserved all identities, sources, ranks and official documented alias routes. Qualified Darrell Wallace Jr. (Bubba) exact at 15 and ordinary Jr. routes deliberately select Bubba Wallace, while actual father/Sr. qualifiers miss both routes. The spelled-out Junior form has no route. Exact saved delta and all 58 keys, 61 prior ordinary and 858 exclusion outcomes independently pass.",
+          "sources": [
+            "https://www.nascar.com/standings/nascar-cup-series/",
+            "https://www.nascar.com/news-media/2017/10/25/bubba-wallace-joins-richard-petty-motor-sports-in-his-own-words",
+            "https://www.nascar.com/news-media/2014/12/18/darrell-wallace-jr-heads-to-roush-fenway-racing/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a NASCAR driver.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a NASCAR driver."
+      }
+    ],
+    "wave": 9,
+    "batch": 13,
+    "independentlyVerified": 22,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 164,
+    "rawPopulatedDev": 78,
+    "redundantUnapprovedIdeasRemoved": [],
+    "canonicalScopeSelections": []
+  },
+  {
     "timestamp": "2026-12-29T08:52:19Z",
     "type": "protected factual QA metadata",
     "processed": 0,

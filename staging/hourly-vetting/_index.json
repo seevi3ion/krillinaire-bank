@@ -1102,6 +1102,22 @@
     "scope": "Name a brand that operates at least two permanent, staffed coffee-shop locations under the same name as of December 28, 2026. Dedicated cafés and staffed drive-through coffee shops count. Coffee must be a core part of the format. Packaged brands without coffee shops, ordinary restaurant counters, kiosk-only networks, unattended machines, parent companies, and single-site cafés are excluded. This is a representative worldwide selection. Use a qualified name for brands that share a name."
   },
   {
+    "file": "auto-staged-name-a-famous-guitarist.json",
+    "prompt": "Name a guitarist included in Rolling Stone’s 2011 panel list of 100 guitarists. Choose the matching person if names are shared.",
+    "pack": "music",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 29,
+      "rare": 34,
+      "deepcut": 21,
+      "krillion": 1
+    },
+    "scope": "Use the November 2011 Rolling Stone panel roster of 100 individual guitarists. Band names, guitar models, unranked sidebar mentions and other editions of the list are outside this pool. A documented name for the same listed person is eligible.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-movie-directed-by-a-woman.json",
     "prompt": "Name a film from BBC Culture’s 2019 list of the 100 greatest films directed by women.",
     "pack": "cinema",
@@ -1214,6 +1230,21 @@
       "krillion": 2
     },
     "scope": "Individually named fictional characters from Warner Bros. Looney Tunes and Merrie Melodies shorts and original Looney Tunes films and television series. Covers the franchise cast and named supporting characters. Distinct characters who appear in pairs count individually."
+  },
+  {
+    "file": "auto-staged-name-a-supermarket-or-grocery-chain.json",
+    "prompt": "Name a supermarket or grocery chain with at least two full-range stores as of December 29, 2026. Choose the market if the name is shared.",
+    "pack": "brands",
+    "totalDistinct": 95,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 29,
+      "rare": 33,
+      "deepcut": 17,
+      "krillion": 1
+    },
+    "scope": "Representative worldwide roster of supermarket and grocery banners with at least two active walk-in stores under the same banner when checked on December 29, 2026. Qualifying stores offer produce, other fresh groceries and pantry staples at ordinary public retail. Full grocery discount stores and hypermarkets qualify. Count an established banner once across markets and franchises. Separately signed supermarket brands can qualify under the same owner. Select the country or operator when different chains share a name. Single outlets, specialty grocers, convenience stores, membership warehouses, wholesalers, delivery platforms and parent-only names are outside this selection."
   },
   {
     "file": "remake-cat-breed.json",
@@ -1445,6 +1476,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-famous-pianist.json",
+    "prompt": "Name a pianist who won first, second or third prize at the Warsaw International Chopin Piano Competition from 1927 through 2025.",
+    "pack": "music",
+    "totalDistinct": 59,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 16,
+      "rare": 21,
+      "deepcut": 12,
+      "krillion": 1
+    },
+    "scope": "Use the numbered main prizes in the 19 completed editions of the International Fryderyk Chopin Piano Competition in Warsaw from 1927 through 2025, inclusive. Shared first, second and third prizes count. Other competitions, preliminary rounds, special awards and prizes below third place are outside this pool. If a name is shared, select the eligible pianist.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-fantasy-novel.json",
     "prompt": "Name a book that won the World Fantasy Award for Best Novel (1975–2026). Select by author if needed.",
     "pack": "words",
@@ -1490,6 +1537,23 @@
       "krillion": 1
     },
     "scope": "Use the official prize year. Each named person counts individually in years with more than one recipient. Choose the architect by the distinguishing detail if a name is shared. Firms, teams, collaborators and other architecture awards are outside this scope.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-nascar-driver.json",
+    "prompt": "Name a driver who started a 2026 NASCAR Cup Series points race.",
+    "pack": "sports",
+    "totalDistinct": 55,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 16,
+      "rare": 17,
+      "deepcut": 10,
+      "krillion": 2
+    },
+    "scope": "Use the official race results for the completed 2026 NASCAR Cup Series, checked December 29, 2026. A driver counts once if credited with a start in any of the 36 points races, regardless of finishing status or eligibility to earn driver points. The Clash, the Daytona qualifying Duels, the All-Star Race, qualifying without a race start, and participation only in other NASCAR series are excluded. Enter the driver’s name or select their full name when prompted.",
     "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
@@ -1560,6 +1624,21 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-mosque.json",
+    "prompt": "Name a historic mosque building from this round’s selection of UNESCO and government heritage records. Former mosques count. Use the full building name and add its city when the name is shared.",
+    "pack": "history",
+    "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 13,
+      "rare": 16,
+      "deepcut": 11,
+      "krillion": 1
+    },
+    "scope": "A representative international list of individually named mosque buildings documented in UNESCO property or nomination records, in government architectural heritage publications, or in national monument records reviewed through December 29, 2026. Use the name of the mosque building itself. A former mosque building can count even if its present use is different, and a converted building can count when its history as a named mosque is documented. The named mosque building counts once regardless of restoration or enlargement. A surrounding compound, city, patron, tomb, school, hospital or separate shrine is outside the scope."
+  },
+  {
     "file": "auto-staged-name-a-sci-fi-novel.json",
     "prompt": "Name a novel that took first place in the John W. Campbell Memorial Award (1973–2019), including the retrospective winner. Choose by author if needed.",
     "pack": "words",
@@ -1624,6 +1703,22 @@
     "scope": "Use the English display names in the UN member-state list as displayed on December 28, 2026. Count the whole name, including letters in parentheses. Treat accented letters as their base A–Z letters. Spacing, punctuation and case do not affect the letter count. The game may correct minor spelling differences in submitted guesses.",
     "updatedAt": "2026-12-27T06:24:42.186978+00:00",
     "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-famous-drummer.json",
+    "prompt": "Name a drummer inducted into the Modern Drummer Hall of Fame by its annual Readers Poll from 1979 through 2026. Choose the matching person if names are shared.",
+    "pack": "music",
+    "totalDistinct": 48,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 13,
+      "rare": 17,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Use the one Modern Drummer Hall of Fame inductee selected by the annual Readers Poll in each edition from 1979 through December 2026. Give the individual credited by the magazine. Separate Legacy Hall of Fame and Lifetime Achievement honors, other poll categories, other halls and band names do not qualify on their own.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1941,6 +2036,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-country-band.json",
+    "prompt": "Name a country group nominated for CMA Vocal Group of the Year from 1990 through 2025. Choose the matching act if names are shared.",
+    "pack": "music",
+    "totalDistinct": 34,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 12,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the final Vocal Group of the Year ballot at the Country Music Association Awards from the 1990 through 2025 ceremonies, inclusive. Winners count. Use the full group credit as it appeared in the award category. A documented rename of the same act counts once. A lineup change or featured player does not create another eligible group. Individual performers, separately credited supporting musicians, other award categories and ceremonies outside the dates do not qualify.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-fortress-or-citadel.json",
     "prompt": "Name a fort, fortress or citadel listed under its own name in Parks Canada’s National Historic Sites directory on December 28, 2026. Choose the full site if prompted.",
     "pack": "history",
@@ -1954,6 +2065,56 @@
       "krillion": 1
     },
     "scope": "The individually designated forts, fortresses and citadels named as such in the dated 171-entry Parks Canada directory. Historic names of the same designated site share an answer. Fort Lawrence has a separate designation despite its combined directory entry with Beaubassin. Collective fortification listings, battlefields, towns and components fall outside the roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-motogp-rider.json",
+    "prompt": "Name a rider who started a 2026 MotoGP Grand Prix race. Sprints do not count.",
+    "pack": "sports",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Use the premier-class Grand Prix starts listed in the official MotoGP results for the completed 2026 season, checked December 29, 2026. A full-length Grand Prix start counts even if the rider retired on lap one or did not take a restart. Each rider counts once across the 21 races held. The cancelled Australian Grand Prix, sprints, practice, qualifying, Moto2 and Moto3 are outside scope. A reserve, wildcard or substitute qualifies by starting a Grand Prix. Use the rider’s full name or select their listed name when prompted.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-video-game-first-released-in-arcades.json",
+    "prompt": "Name a game first released in arcades that appears in the original 2021 Capcom Arcade Stadium lineup. Select the matching arcade edition if prompted.",
+    "pack": "gaming",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 11,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "The complete Capcom Arcade Stadium launch lineup announced on February 17, 2021: the free 1943 game, the Ghosts ’n Goblins bonus and all three original ten-game packs. Each original commercial arcade release counts once across its regional names. Separate console and handheld releases, remakes, and games exclusive to Capcom Arcade 2nd Stadium are outside the roster. Use the arcade title or select the matching arcade edition. Give the version subtitle for Street Fighter II entries.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-nfl-team.json",
+    "prompt": "Name a team on the NFL’s December 29, 2026 roster. Use its current name.",
+    "pack": "sports",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use the 32 active National Football League clubs listed during Week 16 of the 2026–27 season. Each current franchise counts once under its current NFL name, regardless of stadium city. Select the full NFL team when a name is shared. Earlier city names, retired or relocated identities under old names, all-star teams, college teams and other leagues are outside scope.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -1971,6 +2132,39 @@
     },
     "scope": "The 31 province-level units covered by the National Bureau of Statistics 2024 mainland reporting boundary. Count the city seat of each of 22 provinces and five autonomous regions, plus Beijing, Shanghai, Chongqing and Tianjin as directly administered municipalities. Hong Kong, Macao and Taiwan are outside the statistical boundary used for this question.",
     "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-book-adapted-into-a-television-series.json",
+    "prompt": "Name a book adapted into a Primetime Emmy–winning limited series (1973–2026).",
+    "pack": "cinema",
+    "totalDistinct": 31,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 9,
+      "rare": 9,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the Television Academy’s annual Limited or Anthology Series winner, including the award’s earlier names, from the 1973 through 2026 ceremonies. In combined movie and series years, only a series qualifies. Give an individual published book credited as a source whose story or presented account is adapted at least in part. A named book also qualifies if credited as additional source material and its story or account is incorporated. A new story drawing only on a book’s setting, characters or backstory does not qualify. Plays, articles, tie-in books and screen-only titles are outside the roster. For a shared title, select the book identified by its author or subtitle.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-named-style-of-architecture.json",
+    "prompt": "Name an architectural style in the Pennsylvania Architectural Field Guide, from Colonial Period through Modern Movements. Use the specific style name for grouped revivals.",
+    "pack": "words",
+    "totalDistinct": 31,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the seven period sections of the Pennsylvania Historical and Museum Commission guide archived August 26, 2015. Count each style profiled there, including styles given their own headings on a shared page. Use a specific style rather than the Early Classical Revival or Exotic Revival umbrella headings. The separate Traditional/Vernacular section, the Suburbs Field Guide, styles mentioned only in passing, period names, building types, landmark buildings and architects are outside this list. If a short label is shared, select the specific style.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2023,6 +2217,40 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-an-mlb-team.json",
+    "prompt": "Name a current Major League Baseball team on MLB’s December 29, 2026 roster. Use its current name.",
+    "pack": "sports",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the 30 active MLB club records in the 2026 Stats API roster, checked December 29, 2026. Each current franchise counts once. Athletics is the location-free MLB team name during its interim home in West Sacramento. A planned move does not change the dated answer. Use Los Angeles Angels as in the active roster. Retired names, former home identities, future names, minor-league and reserve teams, and other leagues fall outside the roster. Where names are shared, choose the answer marked MLB.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-nba-team.json",
+    "prompt": "Name a team on the NBA’s December 29, 2026 roster. Use its current name.",
+    "pack": "sports",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 8,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use the 30 teams in the 2026–27 NBA regular season, one answer per current club. Select the current basketball club when its name is shared. Earlier names or cities, inactive teams, expansion teams that have yet to start play, all-star teams and other leagues are outside scope.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-pc-indie-game.json",
     "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
     "pack": "gaming",
@@ -2036,6 +2264,23 @@
       "krillion": 1
     },
     "scope": "One per released game that won the main Independent Games Festival Grand Prize, now called the Seumas McNally Grand Prize, from the 1999 through 2026 awards. Both top categories count in the split 2004 and 2005 competitions. A full game must have been publicly released on Windows, macOS, classic Mac OS or Linux by December 28, 2026, even if its PC release followed the award. Use the winning base game’s title or a documented alternate title for its PC release. Qualifying PC reissues count under the same answer. The original Java Edition counts for Minecraft. Nominees, other award categories, demos, separate sequels, add-ons, bundles and console-only adaptations are outside the roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-palace-8676.json",
+    "prompt": "Name a surviving palace featured as a royal residence in the Association of European Royal Residences’ 2012 guide. Give the specific building.",
+    "pack": "history",
+    "totalDistinct": 28,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the 16 residence profiles on pages 4–19 of the English 2012 Discovering European Heritage in Royal Residences guide. Count a palace building that stood in 2012 and is profiled as a residence or expressly presented as an individual palace residence within a profiled estate or collection. A castle or hunting-lodge name can qualify when the guide identifies the building as a palace and its custodian documents its residential use. Other properties mentioned as historical background, neighbours, partners or comparisons fall outside the roster. Archaeological remains, standalone halls from lost palaces, grounds and managing institutions are outside the roster. Each palace building counts once. Choose the specific building if names are shared.",
+    "flare": "approved idea",
     "limitedScopeAtLimit": true
   },
   {
@@ -2053,6 +2298,23 @@
     },
     "scope": "The FDA’s U.S. Prescription to Nonprescription Switch List as checked December 28, 2026. Each distinct active ingredient or full fixed combination from a listed true switch scores once. Distinct named esters remain separate. Repeated brands and switch records for the same ingredient share one answer. Supported exact U.S. product names also score. This is a historical FDA roster, which includes discontinued products. The FDA’s explicitly footnoted non-switch approvals, unlisted products and monograph-only drugs are outside this roster.",
     "flare": "submitted by seevi3ion",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-museum-dedicated-to-art.json",
+    "prompt": "Name a New York State art museum in the Association of Art Museum Directors’ December 2026 directory.",
+    "pack": "words",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 8,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use the directory checked on December 29, 2026. Count each New York State institution listed with a director once, including university galleries and museums that collect art alongside other subjects. Enter the museum name. A branch or temporary venue does not count separately. Museums outside this directory are outside the roster. If a short name is shared, select the New York museum.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2088,6 +2350,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-tennis-tournament.json",
+    "prompt": "Name a men’s ATP Masters 1000 or ATP 500 tennis tournament completed in 2026.",
+    "pack": "sports",
+    "totalDistinct": 25,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "All 25 main-tour men’s tournaments in the 2026 ATP calendar at Masters 1000 or ATP 500 level that awarded a singles title, including Dubai by walkover. Use the tournament’s 2026 title or an established tournament name. Select the men’s event when a title is shared. City and venue names alone, earlier editions, WTA draws, ATP Finals, Grand Slams, ATP 250s and Challengers are outside the scope.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-car-manufacturer.json",
     "prompt": "Name a carmaker in the EPA’s list of U.S. model-year 2024 manufacturers.",
     "pack": "brands",
@@ -2102,6 +2381,40 @@
     },
     "scope": "All 25 named manufacturers in Table 1.1 of the EPA’s 2025 Automotive Trends Report, published February 2026. The table covers new light-duty vehicles for sale in the United States in model year 2024. Each entry in the Manufacturer column scores once. Separate vehicle makes, models and corporate parents outside that column are excluded.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-short-story.json",
+    "prompt": "Name a story that won the Hugo Award for Best Short Story from 2002 through 2026. Select the original story if the title is shared.",
+    "pack": "words",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 8,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use official Worldcon award years, from 2002 through 2026 inclusive. Name the individual work credited as the Best Short Story winner. No award was given in 2015. Finalists, winners in other Hugo categories, collections as a whole, and separately released adaptations are excluded. A reprint of the same short story counts as the same work.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-young-adult-novel.json",
+    "prompt": "Name a novel that won the Michael L. Printz Award from 2000 through 2026. Select by author if needed.",
+    "pack": "words",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 9,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the American Library Association’s main Michael L. Printz Award and its award year. Fiction in prose, verse or graphic form and autobiographical novels qualify. Honor books, nonfiction, anthologies and separately authored adaptations are outside this list. Select the winning author if a title is shared.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2173,6 +2486,38 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-chess-opening.json",
+    "prompt": "Name a chess opening family in Lichess’s ECO D or E table. Give the family name before the colon.",
+    "pack": "gaming",
+    "totalDistinct": 23,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "All distinct family names from Lichess’s published ECO D00–D99 and E00–E99 tables at revision 48a8c0e7. A family qualifies if at least one row appears in either table. Use the name before the first colon, and group trailing move qualifiers and repeated cross-table labels with their family. Queen’s Gambit, Queen’s Gambit Accepted and Queen’s Gambit Declined are separate established openings. In this catalogue, Blackmar-Diemer Gambit Accepted, Blackmar-Diemer Gambit Declined, Semi-Slav Defense Accepted, and Blumenfeld Countergambit Accepted count under their parent families. Use the displayed family when a name is ambiguous.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-figure-from-roman-mythology.json",
+    "prompt": "Name a deity honored in a January or February Roman rite in Ovid’s Fasti. Use the Roman name and choose the full figure if prompted.",
+    "pack": "history",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 6,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Ovid’s Fasti, Books I and II, in James George Frazer’s 1931 Loeb edition. Count individually named gods, goddesses, and deified legendary figures that Ovid associates with a Roman offering, rite, or temple dedication in the two books, including movable feasts described there. Deities identified by a place or parentage in the poem are eligible where the edition or a scholarly reference identifies the individual. Use Roman names or documented alternative names of the same cult figure. The spelling Asclepius also qualifies for the god whose cult came from Epidaurus. Count a deified figure and that figure’s ordinary name as one answer. Groups, unnamed spirits, Greek counterparts, and figures mentioned only in stories or comparisons are outside the scope. Select the full name if prompted.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "user-sub-famous-female-chef.json",
     "prompt": "Name a woman who won a James Beard Outstanding Chef, Emerging Chef, or regional Best Chef award from 2022 through 2026.",
     "pack": "food",
@@ -2187,6 +2532,23 @@
     },
     "scope": "Use the Foundation’s award year and the individual chef’s name. Joint winners count individually. The named national and regional chef awards qualify. The separate pastry, restaurant, media, and lifetime awards are outside this scope. When a name is shared, select the chef by her restaurant.",
     "flare": "submitted by Paul Hale",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-published-autobiography.json",
+    "prompt": "Name a book that won the National Book Critics Circle's Autobiography award from 2005 through 2025. Select by author if needed.",
+    "pack": "words",
+    "totalDistinct": 21,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 5,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the National Book Critics Circle’s publishing-year labels, even when the award ceremony took place the following year. Count the winning book title in the main Autobiography category, called Autobiography/Memoir in some years. Memoirs, graphic memoirs and other works that won this category qualify. Finalists, books that won only another category, and author names alone are outside the answer set.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2305,21 +2667,6 @@
     "scope": "All seven original full-size airplanes cataloged in the Barron Hilton Pioneers of Flight exhibition that opened July 28, 2025 at the National Air and Space Museum in Washington, DC. Each accession counts once. Full model and historical names identify the exhibit aircraft. Select the full label if suggested. Replicas, scale models, parts, gliders, balloons and spacecraft are excluded.",
     "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-palace-8676.json",
-    "prompt": "Name a palace.",
-    "pack": "history",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
   },
   {
     "file": "approved-square-or-plaza-5795.json",

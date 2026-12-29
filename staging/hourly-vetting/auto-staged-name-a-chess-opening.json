@@ -1,0 +1,204 @@
+{
+  "prompt": "Name a chess opening family in Lichess’s ECO D or E table. Give the family name before the colon.",
+  "pack": "gaming",
+  "scope": "All distinct family names from Lichess’s published ECO D00–D99 and E00–E99 tables at revision 48a8c0e7. A family qualifies if at least one row appears in either table. Use the name before the first colon, and group trailing move qualifiers and repeated cross-table labels with their family. Queen’s Gambit, Queen’s Gambit Accepted and Queen’s Gambit Declined are separate established openings. In this catalogue, Blackmar-Diemer Gambit Accepted, Blackmar-Diemer Gambit Declined, Semi-Slav Defense Accepted, and Blumenfeld Countergambit Accepted count under their parent families. Use the displayed family when a name is ambiguous.",
+  "totalDistinct": 23,
+  "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv",
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Queen's Gambit",
+      "aliases": [],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L138",
+      "tier": "plankton"
+    },
+    {
+      "text": "London System",
+      "aliases": [],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L86",
+      "tier": "tooclever"
+    },
+    {
+      "text": "King's Indian Defense",
+      "aliases": [
+        "King's Indian Defence",
+        "KID"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L256",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Queen's Gambit Declined",
+      "aliases": [
+        "QGD"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L292",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nimzo-Indian Defense",
+      "aliases": [
+        "Nimzo-Indian Defence",
+        "Nimzo-Indian"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L138",
+      "tier": "schooler"
+    },
+    {
+      "text": "Slav Defense",
+      "aliases": [
+        "Slav Defence",
+        "Slav",
+        "Slav Accepted",
+        "Slav Defense Accepted"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L177",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queen's Gambit Accepted",
+      "aliases": [
+        "QGA"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L229",
+      "tier": "schooler"
+    },
+    {
+      "text": "Catalan Opening",
+      "aliases": [
+        "Catalan"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Grünfeld Defense",
+      "aliases": [
+        "Grünfeld Defence",
+        "Grünfeld"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L589",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queen's Indian Defense",
+      "aliases": [
+        "Queen's Indian Defence",
+        "QID",
+        "Queen's Indian Defense, with e3",
+        "Queen's Indian Defense, with e3, Bb4+ Line"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L65",
+      "tier": "schooler"
+    },
+    {
+      "text": "Semi-Slav Defense",
+      "aliases": [
+        "Semi-Slav Defence",
+        "Semi-Slav",
+        "Semi-Slav Defense Accepted"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L418",
+      "tier": "schooler"
+    },
+    {
+      "text": "Queen's Pawn Game",
+      "aliases": [
+        "Queen's Pawn Opening"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L52",
+      "tier": "rare"
+    },
+    {
+      "text": "Rapport-Jobava System",
+      "aliases": [
+        "Jobava London System",
+        "Jobava London",
+        "Jobava-Rapport System",
+        "Jobava Attack",
+        "Rapport-Jobava System, with e6"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L74",
+      "tier": "rare"
+    },
+    {
+      "text": "Indian Defense",
+      "aliases": [
+        "Indian Defence",
+        "Indian Game"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L5",
+      "tier": "rare"
+    },
+    {
+      "text": "Blackmar-Diemer Gambit",
+      "aliases": [
+        "Blackmar-Diemer Gambit Accepted",
+        "Blackmar-Diemer Gambit Declined"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L3",
+      "tier": "rare"
+    },
+    {
+      "text": "Tarrasch Defense",
+      "aliases": [
+        "Tarrasch Defence"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L331",
+      "tier": "rare"
+    },
+    {
+      "text": "Bogo-Indian Defense",
+      "aliases": [
+        "Bogo-Indian Defence",
+        "Bogo-Indian"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L44",
+      "tier": "rare"
+    },
+    {
+      "text": "Richter-Veresov Attack",
+      "aliases": [
+        "Veresov Opening"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L78",
+      "tier": "rare"
+    },
+    {
+      "text": "Neo-Grünfeld Defense",
+      "aliases": [
+        "Neo-Grünfeld Defence",
+        "Neo-Grünfeld"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L564",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Blumenfeld Countergambit",
+      "aliases": [
+        "Blumenfeld Gambit",
+        "Blumenfeld Countergambit Accepted"
+      ],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L37",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rubinstein Opening",
+      "aliases": [],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L132",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Amazon Attack",
+      "aliases": [],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/d.tsv#L2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Queen's Pawn, Mengarini Attack",
+      "aliases": [],
+      "source": "https://github.com/lichess-org/chess-openings/blob/48a8c0e733facfdc9a3723fe882e51ec28014074/e.tsv#L255",
+      "tier": "krillion"
+    }
+  ]
+}

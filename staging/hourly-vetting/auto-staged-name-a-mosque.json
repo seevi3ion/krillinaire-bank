@@ -1,0 +1,456 @@
+{
+  "prompt": "Name a historic mosque building from this round’s selection of UNESCO and government heritage records. Former mosques count. Use the full building name and add its city when the name is shared.",
+  "scope": "A representative international list of individually named mosque buildings documented in UNESCO property or nomination records, in government architectural heritage publications, or in national monument records reviewed through December 29, 2026. Use the name of the mosque building itself. A former mosque building can count even if its present use is different, and a converted building can count when its history as a named mosque is documented. The named mosque building counts once regardless of restoration or enlargement. A surrounding compound, city, patron, tomb, school, hospital or separate shrine is outside the scope.",
+  "pack": "history",
+  "proposedAt": "2026-12-13T06:01:28+02:00",
+  "source": "https://whc.unesco.org/en/list/",
+  "limitedScopeAtLimit": false,
+  "totalDistinct": 50,
+  "answers": [
+    {
+      "text": "Masjid al-Haram",
+      "aliases": [
+        "Al-Masjid al-Haram",
+        "Grand Mosque of Mecca",
+        "Great Mosque of Mecca",
+        "Grand Mosque of Makkah",
+        "Sacred Mosque of Mecca"
+      ],
+      "source": "https://alharamain.gov.sa/public/?page=haram-architecture-en&site=fr",
+      "tier": "plankton"
+    },
+    {
+      "text": "Hagia Sophia (Istanbul)",
+      "aliases": [
+        "Ayasofya Camii (Istanbul)",
+        "Hagia Sophia Grand Mosque (Istanbul)"
+      ],
+      "source": "https://whc.unesco.org/document/220840#page=35",
+      "tier": "plankton"
+    },
+    {
+      "text": "Prophet’s Mosque",
+      "aliases": [
+        "Al-Masjid an-Nabawi",
+        "Al-Masjid Al-Nabawi",
+        "Masjid an-Nabawi",
+        "Prophet’s Mosque (Medina)"
+      ],
+      "source": "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/umrah-hero-guide/EN-Umrah-Guide.pdf#page=59",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sultan Ahmed Mosque",
+      "aliases": [
+        "Sultanahmet Camii",
+        "Blue Mosque (Istanbul)"
+      ],
+      "source": "https://www.ktb.gov.tr/EN-113785/sultanahmet-blue-mosque.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mosque-Cathedral of Córdoba",
+      "aliases": [
+        "Great Mosque of Córdoba",
+        "Mezquita de Córdoba",
+        "Mezquita-Catedral de Córdoba"
+      ],
+      "source": "https://whc.unesco.org/en/list/313/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Al-Qibli Mosque",
+      "aliases": [
+        "Qibli Mosque",
+        "Al-Qibli Prayer Hall"
+      ],
+      "source": "https://whc.unesco.org/document/207281#page=18",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Umayyad Mosque (Damascus)",
+      "aliases": [
+        "Great Mosque of Damascus",
+        "Umayyad Great Mosque (Damascus)"
+      ],
+      "source": "https://whc.unesco.org/en/list/20/",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Umayyad Great Mosque (Damascus)": [
+          "https://whc.unesco.org/en/list/20"
+        ]
+      }
+    },
+    {
+      "text": "Great Mosque of Djenné",
+      "aliases": [
+        "Grand Mosque of Djenné",
+        "Grande Mosquée de Djenné"
+      ],
+      "source": "https://whc.unesco.org/en/list/116",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Süleymaniye Mosque",
+      "aliases": [
+        "Süleymaniye Camii"
+      ],
+      "source": "https://whc.unesco.org/en/list/356/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Al-Azhar Mosque (Cairo)",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/89/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Badshahi Mosque",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/tentativelists/1277/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Selimiye Mosque (Edirne)",
+      "aliases": [
+        "Selimiye Camii (Edirne)"
+      ],
+      "source": "https://whc.unesco.org/en/list/1366/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Selimiye Camii (Edirne)": [
+          "https://kvmgm.ktb.gov.tr/TR-44434/edirne-selimiye-camii-ve-kulliyesi-edirne.html"
+        ]
+      }
+    },
+    {
+      "text": "Great Mosque of Kairouan",
+      "aliases": [
+        "Mosque of Uqba (Kairouan)",
+        "Mosque of Uqba ibn Nafi (Kairouan)"
+      ],
+      "source": "https://whc.unesco.org/en/list/499/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sultan Mosque (Singapore)",
+      "aliases": [
+        "Masjid Sultan (Singapore)"
+      ],
+      "source": "https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/014-slmq/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Muhammad Ali Mosque (Cairo)",
+      "aliases": [
+        "Alabaster Mosque (Cairo)",
+        "Mosque of Muhammad Ali (Cairo)"
+      ],
+      "source": "https://egymonuments.gov.eg/monuments/muhammad-ali-mosque/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Grand Mosque of Paris",
+      "aliases": [
+        "Grande Mosquée de Paris",
+        "Great Mosque of Paris"
+      ],
+      "source": "https://pop.culture.gouv.fr/notice/merimee/PA00088481",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koutoubia Mosque",
+      "aliases": [
+        "Kutubiyya Mosque",
+        "Koutoubiya Mosque"
+      ],
+      "source": "https://whc.unesco.org/en/list/331/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Great Mosque of Xi’an",
+      "aliases": [
+        "Huajue Lane Mosque"
+      ],
+      "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1861327952662859777.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mosque of Ibn Tulun",
+      "aliases": [
+        "Ahmad Ibn Tulun Mosque",
+        "Ibn Tulun Mosque"
+      ],
+      "source": "https://egymonuments.gov.eg/monuments/ahmad-ibn-tulun-mosque/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mosque of Sultan Hassan",
+      "aliases": [
+        "Sultan Hassan Mosque",
+        "Mosque of Sultan Hasan"
+      ],
+      "source": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jameh Mosque of Isfahan",
+      "aliases": [
+        "Masjed-e Jāme’ of Isfahan",
+        "Friday Mosque of Isfahan"
+      ],
+      "source": "https://whc.unesco.org/uploads/nominations/1397.pdf#page=81",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shah Mosque (Isfahan)",
+      "aliases": [
+        "Imam Mosque (Isfahan)",
+        "Abbasi Mosque (Isfahan)",
+        "Royal Mosque of Isfahan",
+        "Masjed-e Shah (Isfahan)"
+      ],
+      "source": "https://whc.unesco.org/document/218274#page=3",
+      "tier": "schooler",
+      "aliasSources": {
+        "Masjed-e Shah (Isfahan)": [
+          "https://whc.unesco.org/en/list/115/"
+        ]
+      }
+    },
+    {
+      "text": "Wazir Khan Mosque",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/tentativelists/1278/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sheikh Lotfollah Mosque",
+      "aliases": [],
+      "source": "https://whc.unesco.org/document/218274#page=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Sixty Dome Mosque",
+      "aliases": [
+        "Shait-Gumbad Masjid",
+        "Shait Gambuj Mosque"
+      ],
+      "source": "https://whc.unesco.org/document/162468#page=12",
+      "tier": "rare",
+      "aliasSources": {
+        "Shait Gambuj Mosque": [
+          "https://www.beautifulbangladesh.gov.bd/cat/heritage/56"
+        ]
+      }
+    },
+    {
+      "text": "Great Mosque of Bursa",
+      "aliases": [
+        "Bursa Ulu Camii"
+      ],
+      "source": "https://bursa.ktb.gov.tr/TR-70236/camiler.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Green Mosque (Bursa)",
+      "aliases": [
+        "Bursa Yeşil Camii"
+      ],
+      "source": "https://www.ktb.gov.tr/genel/medya/iltanitimbrosuru-eng/bursa_eng.pdf#page=10",
+      "tier": "rare"
+    },
+    {
+      "text": "Mosque of Cristo de la Luz",
+      "aliases": [
+        "Bab al-Mardum Mosque",
+        "Mezquita del Cristo de la Luz"
+      ],
+      "source": "https://whc.unesco.org/en/list/379/",
+      "tier": "rare",
+      "aliasSources": {
+        "Mezquita del Cristo de la Luz": [
+          "https://www.turismocastillalamancha.es/es/cultura-y-patrimonio/monumentos/toledo/mezquita-del-cristo-de-la-luz-%28antigua-bab-al-mardum%29"
+        ]
+      }
+    },
+    {
+      "text": "Shah Jahan Mosque (Thatta)",
+      "aliases": [
+        "Jamia Masjid of Thatta"
+      ],
+      "source": "https://whc.unesco.org/en/tentativelists/1286/",
+      "tier": "rare",
+      "aliasSources": {
+        "Jamia Masjid of Thatta": [
+          "https://antiquities.sindhculture.gov.pk/tour/shah-jahan-mosque-jamia-masjid-thatta-2/"
+        ]
+      }
+    },
+    {
+      "text": "Al-Zaytuna Mosque (Tunis)",
+      "aliases": [
+        "Zitouna Mosque (Tunis)"
+      ],
+      "source": "https://whc.unesco.org/en/list/36/",
+      "tier": "rare"
+    },
+    {
+      "text": "Al-Rifa’i Mosque",
+      "aliases": [],
+      "source": "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque/",
+      "tier": "rare"
+    },
+    {
+      "text": "Great Mosque of Divriği",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/358/",
+      "tier": "rare"
+    },
+    {
+      "text": "Amr Ibn al-As Mosque (Cairo)",
+      "aliases": [
+        "Mosque of Amr ibn al-As (Cairo)"
+      ],
+      "source": "https://egymonuments.gov.eg/monuments/the-mosque-of-amr-ibn-al-as/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ketchaoua Mosque",
+      "aliases": [],
+      "source": "https://www.ont.dz/en/news/fb-28266fdc1f32cf751b2b07b0/",
+      "tier": "rare"
+    },
+    {
+      "text": "Djingareyber Mosque",
+      "aliases": [
+        "Djinguereber Mosque"
+      ],
+      "source": "https://whc.unesco.org/en/list/119/",
+      "tier": "rare",
+      "aliasSources": {
+        "Djinguereber Mosque": [
+          "https://whc.unesco.org/document/222814#page=199"
+        ]
+      }
+    },
+    {
+      "text": "Sankoré Mosque",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/119/",
+      "tier": "rare"
+    },
+    {
+      "text": "Sidi Yahia Mosque",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/119/",
+      "tier": "rare"
+    },
+    {
+      "text": "Zeyrek Mosque",
+      "aliases": [
+        "Molla Zeyrek Mosque",
+        "Zeyrek Kilise Camii"
+      ],
+      "source": "https://whc.unesco.org/en/list/356/",
+      "tier": "rare",
+      "aliasSources": {
+        "Zeyrek Kilise Camii": [
+          "https://whc.unesco.org/document/180699#page=19"
+        ]
+      }
+    },
+    {
+      "text": "Great Mosque of Sousse",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/498/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kampung Kling Mosque",
+      "aliases": [
+        "Masjid Kampung Kling"
+      ],
+      "source": "https://masjid.islam.gov.my/maklumatDetailMS/1/0403101",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kampung Hulu Mosque",
+      "aliases": [
+        "Masjid Kampung Hulu"
+      ],
+      "source": "https://masjid.islam.gov.my/maklumatDetailMS/1/0403085",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hajjah Fatimah Mosque",
+      "aliases": [
+        "Masjid Hajjah Fatimah"
+      ],
+      "source": "https://www.roots.gov.sg/-/media/Roots/Files/kampong-glam-heritage-trail/kampongglamtrail3-brochure.ashx#page=23",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Al-Hakim Mosque (Cairo)",
+      "aliases": [
+        "Mosque of al-Hakim bi-Amr Allah"
+      ],
+      "source": "https://whc.unesco.org/en/list/89/",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Mosque of al-Hakim bi-Amr Allah": [
+          "https://egymonuments.gov.eg/en/monuments/mosque-of-al-hakim-bi-amr-allah"
+        ]
+      }
+    },
+    {
+      "text": "Al-Aqmar Mosque (Cairo)",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/89/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Eşrefoğlu Mosque",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/decisions/?id_decision=8427",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ahi Şerefeddin Mosque",
+      "aliases": [
+        "Arslanhane Mosque"
+      ],
+      "source": "https://whc.unesco.org/archive/2023/whc23-45com-inf8B1-en.pdf#page=563",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Afyonkarahisar Ulu Mosque",
+      "aliases": [
+        "Great Mosque of Afyon"
+      ],
+      "source": "https://whc.unesco.org/archive/2023/whc23-45com-inf8B1-en.pdf#page=563",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mahmut Bey Mosque (Kastamonu)",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/decisions/?id_decision=8427",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sivrihisar Ulu Mosque",
+      "aliases": [
+        "Great Mosque of Sivrihisar",
+        "Sivrihisar Ulu Camii"
+      ],
+      "source": "https://whc.unesco.org/en/decisions/?id_decision=8427",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mosque of the Three Doors (Kairouan)",
+      "aliases": [],
+      "source": "https://whc.unesco.org/en/list/499/",
+      "tier": "krillion"
+    }
+  ]
+}

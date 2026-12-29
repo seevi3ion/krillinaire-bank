@@ -1,0 +1,230 @@
+{
+  "prompt": "Name a team on the NFL’s December 29, 2026 roster. Use its current name.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the 32 active National Football League clubs listed during Week 16 of the 2026–27 season. Each current franchise counts once under its current NFL name, regardless of stadium city. Select the full NFL team when a name is shared. Earlier city names, retired or relocated identities under old names, all-star teams, college teams and other leagues are outside scope.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 32,
+  "answers": [
+    {
+      "text": "Dallas Cowboys",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/dallas-cowboys/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Kansas City Chiefs",
+      "aliases": [
+        "KC Chiefs"
+      ],
+      "source": "https://www.nfl.com/teams/kansas-city-chiefs/",
+      "tier": "plankton"
+    },
+    {
+      "text": "San Francisco 49ers",
+      "aliases": [
+        "SF 49ers",
+        "San Francisco Forty Niners",
+        "Niners (San Francisco 49ers)"
+      ],
+      "source": "https://www.nfl.com/teams/san-francisco-49ers/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "New England Patriots",
+      "aliases": [
+        "Pats (New England Patriots)"
+      ],
+      "source": "https://www.nfl.com/teams/new-england-patriots/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Green Bay Packers",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/green-bay-packers/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pittsburgh Steelers",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/pittsburgh-steelers/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Philadelphia Eagles (NFL football, current club)",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/philadelphia-eagles/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seattle Seahawks (NFL football)",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/seattle-seahawks/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chicago Bears",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/chicago-bears/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Los Angeles Rams",
+      "aliases": [
+        "LA Rams",
+        "L.A. Rams"
+      ],
+      "source": "https://www.nfl.com/teams/los-angeles-rams/",
+      "tier": "schooler"
+    },
+    {
+      "text": "New York Giants (NFL football)",
+      "aliases": [
+        "New York Football Giants",
+        "NY Giants (NFL football)",
+        "N.Y. Giants (NFL football)"
+      ],
+      "source": "https://www.nfl.com/teams/new-york-giants/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Miami Dolphins",
+      "aliases": [
+        "Fins (Miami Dolphins)"
+      ],
+      "source": "https://www.nfl.com/teams/miami-dolphins/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Las Vegas Raiders",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/las-vegas-raiders/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Denver Broncos",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/denver-broncos/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buffalo Bills (NFL football)",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/buffalo-bills/",
+      "tier": "rare"
+    },
+    {
+      "text": "Baltimore Ravens",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/baltimore-ravens/",
+      "tier": "rare"
+    },
+    {
+      "text": "New York Jets (NFL football)",
+      "aliases": [
+        "NY Jets (NFL football)",
+        "N.Y. Jets (NFL football)"
+      ],
+      "source": "https://www.nfl.com/teams/new-york-jets/",
+      "tier": "rare"
+    },
+    {
+      "text": "Detroit Lions",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/detroit-lions/",
+      "tier": "rare"
+    },
+    {
+      "text": "Tampa Bay Buccaneers",
+      "aliases": [
+        "Tampa Bay Bucs"
+      ],
+      "source": "https://www.nfl.com/teams/tampa-bay-buccaneers/",
+      "tier": "rare"
+    },
+    {
+      "text": "Minnesota Vikings",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/minnesota-vikings/",
+      "tier": "rare"
+    },
+    {
+      "text": "New Orleans Saints",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/new-orleans-saints/",
+      "tier": "rare"
+    },
+    {
+      "text": "Washington Commanders (NFL football)",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/washington-commanders/",
+      "tier": "rare"
+    },
+    {
+      "text": "Cincinnati Bengals",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/cincinnati-bengals/",
+      "tier": "rare"
+    },
+    {
+      "text": "Cleveland Browns (NFL football)",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/cleveland-browns/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Los Angeles Chargers",
+      "aliases": [
+        "LA Chargers (NFL football)",
+        "L.A. Chargers (NFL football)"
+      ],
+      "source": "https://www.nfl.com/teams/los-angeles-chargers/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Indianapolis Colts",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/indianapolis-colts/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Atlanta Falcons",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/atlanta-falcons/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Carolina Panthers",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/carolina-panthers/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jacksonville Jaguars",
+      "aliases": [
+        "Jags (Jacksonville Jaguars)"
+      ],
+      "source": "https://www.nfl.com/teams/jacksonville-jaguars/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tennessee Titans",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/tennessee-titans/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arizona Cardinals",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/arizona-cardinals/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Houston Texans (2002 NFL club)",
+      "aliases": [],
+      "source": "https://www.nfl.com/teams/houston-texans/",
+      "tier": "krillion"
+    }
+  ]
+}

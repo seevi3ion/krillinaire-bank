@@ -1,0 +1,225 @@
+{
+  "prompt": "Name a New York State art museum in the Association of Art Museum Directors’ December 2026 directory.",
+  "scope": "Use the directory checked on December 29, 2026. Count each New York State institution listed with a director once, including university galleries and museums that collect art alongside other subjects. Enter the museum name. A branch or temporary venue does not count separately. Museums outside this directory are outside the roster. If a short name is shared, select the New York museum.",
+  "pack": "words",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-11T22:48:00+02:00",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 27,
+  "answers": [
+    {
+      "text": "Metropolitan Museum of Art",
+      "aliases": [
+        "The Met (art museum)"
+      ],
+      "source": "https://www.metmuseum.org/about-the-met",
+      "tier": "plankton"
+    },
+    {
+      "text": "Museum of Modern Art (New York)",
+      "aliases": [
+        "MoMA (New York City)"
+      ],
+      "source": "https://www.moma.org/about/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Solomon R. Guggenheim Museum (New York)",
+      "aliases": [
+        "Guggenheim Museum (New York)",
+        "Guggenheim New York",
+        "Solomon R. Guggenheim Museum and Foundation",
+        "Museum of Non-Objective Painting"
+      ],
+      "source": "https://www.guggenheim.org/about-us/foundation",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Whitney Museum of American Art",
+      "aliases": [
+        "The Whitney (museum)"
+      ],
+      "source": "https://whitney.org/about",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Brooklyn Museum",
+      "aliases": [
+        "Brooklyn Museum of Art"
+      ],
+      "source": "https://opencollection.brooklynmuseum.org/research/provenance",
+      "tier": "schooler"
+    },
+    {
+      "text": "Frick Collection",
+      "aliases": [
+        "The Frick (New York museum)"
+      ],
+      "source": "https://www.frick.org/about",
+      "tier": "schooler"
+    },
+    {
+      "text": "Morgan Library & Museum",
+      "aliases": [
+        "Morgan Library and Museum",
+        "Pierpont Morgan Library (New York museum)"
+      ],
+      "source": "https://www.themorgan.org/about/introduction",
+      "tier": "schooler"
+    },
+    {
+      "text": "Buffalo AKG Art Museum",
+      "aliases": [
+        "Albright-Knox Art Gallery",
+        "Buffalo Albright-Knox-Gundlach Art Museum"
+      ],
+      "source": "https://buffaloakg.org/about/our-history",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jewish Museum (New York)",
+      "aliases": [],
+      "source": "https://thejewishmuseum.org/about/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Corning Museum of Glass",
+      "aliases": [],
+      "source": "https://info.cmog.org/about",
+      "tier": "schooler"
+    },
+    {
+      "text": "George Eastman Museum",
+      "aliases": [
+        "George Eastman House"
+      ],
+      "source": "https://www.eastman.org/george-eastman-museum-announces-new-name",
+      "tier": "schooler"
+    },
+    {
+      "text": "Studio Museum in Harlem",
+      "aliases": [
+        "The Studio Museum"
+      ],
+      "source": "https://www.studiomuseum.org/about",
+      "tier": "rare"
+    },
+    {
+      "text": "Noguchi Museum (New York)",
+      "aliases": [
+        "Isamu Noguchi Garden Museum (New York)"
+      ],
+      "source": "https://shop.noguchi.org/products/nothing-is-new-but-everythings-new",
+      "tier": "rare"
+    },
+    {
+      "text": "American Folk Art Museum",
+      "aliases": [],
+      "source": "https://folkartmuseum.org/about/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bronx Museum of the Arts",
+      "aliases": [
+        "The Bronx Museum"
+      ],
+      "source": "https://bronxmuseum.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Museum at the Fashion Institute of Technology",
+      "aliases": [
+        "Museum at FIT",
+        "MFIT"
+      ],
+      "source": "https://www.fitnyc.edu/museum/about/faq.php",
+      "tier": "rare"
+    },
+    {
+      "text": "Hudson River Museum",
+      "aliases": [],
+      "source": "https://www.hrm.org/about-the-museum/",
+      "tier": "rare"
+    },
+    {
+      "text": "Parrish Art Museum",
+      "aliases": [],
+      "source": "https://parrishart.org/about/",
+      "tier": "rare"
+    },
+    {
+      "text": "Staten Island Museum",
+      "aliases": [
+        "Staten Island Institute of Arts & Sciences",
+        "Staten Island Institute of Arts and Sciences"
+      ],
+      "source": "https://www.statenislandmuseum.org/about/museum-history/",
+      "tier": "rare"
+    },
+    {
+      "text": "Herbert F. Johnson Museum of Art",
+      "aliases": [
+        "Johnson Museum of Art",
+        "Johnson Museum of Art at Cornell University"
+      ],
+      "source": "https://museum.cornell.edu/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Memorial Art Gallery (Rochester)",
+      "aliases": [
+        "Memorial Art Gallery, University of Rochester",
+        "Memorial Art Gallery of the University of Rochester"
+      ],
+      "source": "https://mag.rochester.edu/about/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Munson Museum of Art",
+      "aliases": [],
+      "source": "https://www.munson.art/about/history",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Drawing Center (New York)",
+      "aliases": [],
+      "source": "https://drawingcenter.org/about/history",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Neuberger Museum of Art",
+      "aliases": [
+        "Neuberger Museum of Art, Purchase College, SUNY"
+      ],
+      "source": "https://www.purchase.edu/neuberger-museum-of-art/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Frances Lehman Loeb Art Center",
+      "aliases": [
+        "The Loeb",
+        "Frances Lehman Loeb Art Center, Vassar College"
+      ],
+      "source": "https://www.vassar.edu/theloeb/visit",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Frances Young Tang Teaching Museum and Art Gallery",
+      "aliases": [
+        "Tang Teaching Museum",
+        "Tang Museum"
+      ],
+      "source": "https://tang.skidmore.edu/about",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ruth and Elmer Wellin Museum of Art",
+      "aliases": [
+        "Wellin Museum of Art",
+        "Ruth and Elmer Wellin Museum of Art at Hamilton College"
+      ],
+      "source": "https://www.hamilton.edu/wellin/visit",
+      "tier": "krillion"
+    }
+  ]
+}
