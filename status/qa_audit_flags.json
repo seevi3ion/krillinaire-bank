@@ -3123,15 +3123,17 @@
       "stage": "dev",
       "file": "source/dev/questions/306-idea-306.json",
       "prompt": "Name a horror TV series.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
-        "RANKING"
+        "RANKING",
+        "ANSWER_TEXT"
       ],
       "issues": [
-        "krillion contains 4 of 1812; expected 2–3."
+        "krillion contains 4 of 1812; expected 2–3.",
+        "The named horror series roster contains individual episodes, media tie-ins and an unbroadcast project. Six of 18 Plankton and three of four Krillion are rejected. The fourth Krillion is unresolved and the numeric maximum is three."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Hold for series-level sources, removal of ineligible entries and reranking.",
       "findings": [
         {
           "category": "RANKING",
@@ -3139,7 +3141,24 @@
           "issue": "krillion contains 4 of 1812; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The named horror series roster contains individual episodes, media tie-ins and an unbroadcast project. Six of 18 Plankton and three of four Krillion are rejected. The fourth Krillion is unresolved and the numeric maximum is three.",
+          "action": "Hold for series-level sources, removal of ineligible entries and reranking.",
+          "samples": [],
+          "sources": [
+            "https://www.netflix.com/browse/genre/83059",
+            "https://www.fxnetworks.com/shows/american-horror-story",
+            "https://abcnews.com/GMA/Culture/ryan-cooglers-files-reboot-picked-hulu/story?id=137233144"
+          ]
         }
+      ],
+      "sources": [
+        "https://www.netflix.com/browse/genre/83059",
+        "https://www.fxnetworks.com/shows/american-horror-story",
+        "https://abcnews.com/GMA/Culture/ryan-cooglers-files-reboot-picked-hulu/story?id=137233144"
       ]
     },
     {
@@ -7554,7 +7573,7 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-171-city-that-ends-in-o.json",
       "prompt": "Name a city that ends in O",
-      "severity": "HIGH",
+      "severity": "CRITICAL",
       "categories": [
         "ANSWER_TEXT",
         "RANKING"
@@ -7563,7 +7582,8 @@
         "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
         "All 20170 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "28 canonical labels fail the displayed-text test that the answer ends in O.",
-        "plankton contains 2016 of 20170; expected 10–50."
+        "plankton contains 2016 of 20170; expected 10–50.",
+        "2,016 Plankton exceeds the maximum of 50 by 1,966. Twenty-eight stored names fail the compiler-normalized O ending, and two other rows are separately documented as ineligible localities. Most small localities and homonyms still need a city-level source. The seven punctuation-stripped similarities preserve distinct compiler keys."
       ],
       "sampleBadAnswers": [
         "Shek O / Sheko",
@@ -7577,7 +7597,7 @@
         "Kragerø",
         "Farsø"
       ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm display names and any valid alternate naming rules before keeping these records. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm display names and any valid alternate naming rules before keeping these records. Recalibrate only after gathering defensible popularity and global familiarity evidence. Hold for explicit city scope, place-specific sources and substantial reranking.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7618,7 +7638,30 @@
           "issue": "plankton contains 2016 of 20170; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "RANKING",
+          "severity": "CRITICAL",
+          "issue": "2,016 Plankton exceeds the maximum of 50 by 1,966. Twenty-eight stored names fail the compiler-normalized O ending, and two other rows are separately documented as ineligible localities. Most small localities and homonyms still need a city-level source. The seven punctuation-stripped similarities preserve distinct compiler keys.",
+          "action": "Hold for explicit city scope, place-specific sources and substantial reranking.",
+          "samples": [],
+          "sources": [
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx",
+            "https://download.geonames.org/export/dump/cities500.zip",
+            "https://www.ontarioca.gov/government",
+            "https://www.ibge.gov.br/cidades-e-estados/rs/montenegro.html",
+            "https://www.cairo.gov.eg/en/about-governorate/cairo-in-lines/",
+            "https://www.city.kyoto.lg.jp/sogo/page/0000305427.html"
+          ]
         }
+      ],
+      "sources": [
+        "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx",
+        "https://download.geonames.org/export/dump/cities500.zip",
+        "https://www.ontarioca.gov/government",
+        "https://www.ibge.gov.br/cidades-e-estados/rs/montenegro.html",
+        "https://www.cairo.gov.eg/en/about-governorate/cairo-in-lines/",
+        "https://www.city.kyoto.lg.jp/sogo/page/0000305427.html"
       ]
     },
     {
@@ -8938,6 +8981,44 @@
         "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e",
         "decisionLedgerSha256": "3ab9063b1c169c748268d5245a73302bcf1d19c2eeec717f0b7338a61040691a"
       }
+    },
+    {
+      "stage": "prod",
+      "file": "source/questions/170-v11-expansion-170.json",
+      "prompt": "Name a professional sports league.",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "The scheduled move from Dev retained the exact source bytes. Twelve of 15 Plankton and all four Krillion are outside the professional-league predicate. The import contains teams, seasons, rivalries, awards and a junior tournament. The three supported Plankton are WNBA, MLS and MLB."
+      ],
+      "sampleBadAnswers": [],
+      "recommendedAction": "Rebuild this protected question from sources for named professional leagues and rerank before any further release update.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The scheduled move from Dev retained the exact source bytes. Twelve of 15 Plankton and all four Krillion are outside the professional-league predicate. The import contains teams, seasons, rivalries, awards and a junior tournament. The three supported Plankton are WNBA, MLS and MLB.",
+          "action": "Rebuild this protected question from sources for named professional leagues and rerank before any further release update.",
+          "samples": [],
+          "sources": [
+            "https://careers.nba.com/our-leagues/",
+            "https://www.mlssoccer.com/about/",
+            "https://www.mlb.com/team",
+            "https://www.mlb.com/awards/player-of-the-week",
+            "https://www.euroleaguebasketball.com/en/news/40-u18-programs-set-for-2026-27-adidas-nextgen-euroleague"
+          ]
+        }
+      ],
+      "severity": "HIGH",
+      "sources": [
+        "https://careers.nba.com/our-leagues/",
+        "https://www.mlssoccer.com/about/",
+        "https://www.mlb.com/team",
+        "https://www.mlb.com/awards/player-of-the-week",
+        "https://www.euroleaguebasketball.com/en/news/40-u18-programs-set-for-2026-27-adidas-nextgen-euroleague"
+      ]
     }
   ],
   "questions": [
@@ -24700,6 +24781,168 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "99e6f11f0fd1b5082d3bdf0ff518fe14c801d6c3",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 1016,
+          "rejected": 746,
+          "unresolved": 25107
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/306-idea-306.json",
+          "baselineFile": "source/dev/questions/306-idea-306.json",
+          "stage": "dev",
+          "prompt": "Name a horror TV series.",
+          "reviewedGitBlob": "3e0ac4ff814dcbadbb2dab32862b8992de8cf6c2",
+          "reviewedBytesSha256": "ccc1ec7e74f41ab0bc86ea040f8c8a42b345bd5b7a66458024bf178ed04a96fa",
+          "decisionLedgerSha256": "771ff361c845c3561c1c97ae581ffa3148ac0262c86746832bca244d398cf898",
+          "tierCounts": {
+            "plankton": 18,
+            "tooclever": 250,
+            "schooler": 537,
+            "rare": 610,
+            "deepcut": 393,
+            "krillion": 4
+          },
+          "canonical": {
+            "supported": 185,
+            "rejected": 169,
+            "unresolved": 1458
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "note": "The named horror series roster contains individual episodes, media tie-ins and an unbroadcast project. Six of 18 Plankton and three of four Krillion are rejected. The fourth Krillion is unresolved and the numeric maximum is three.",
+          "sources": [
+            "https://www.netflix.com/browse/genre/83059",
+            "https://www.fxnetworks.com/shows/american-horror-story",
+            "https://abcnews.com/GMA/Culture/ryan-cooglers-files-reboot-picked-hulu/story?id=137233144"
+          ],
+          "compilerCanonicalCollisionGroups": 0,
+          "fullyQaCleared": false
+        },
+        {
+          "file": "source/questions/170-v11-expansion-170.json",
+          "baselineFile": "source/dev/questions/170-v11-expansion-170.json",
+          "stage": "prod",
+          "prompt": "Name a professional sports league.",
+          "reviewedGitBlob": "79d37cf08c3000ff099d18ea5f7fbbdba84dbfd2",
+          "reviewedBytesSha256": "fb4cf9c1c26858e0096f4324ac1203f01abaae0f252e50c9e93b710c27e7ec29",
+          "decisionLedgerSha256": "12636ad81cd4acd5801c5ecfb7850ff537a94ee5a51450349bbc7c6afff8b6a8",
+          "tierCounts": {
+            "plankton": 15,
+            "tooclever": 681,
+            "schooler": 1460,
+            "rare": 1657,
+            "deepcut": 1070,
+            "krillion": 4
+          },
+          "canonical": {
+            "supported": 81,
+            "rejected": 547,
+            "unresolved": 4259
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "note": "The scheduled move from Dev retained the exact source bytes. Twelve of 15 Plankton and all four Krillion are outside the professional-league predicate. The import contains teams, seasons, rivalries, awards and a junior tournament. The three supported Plankton are WNBA, MLS and MLB.",
+          "sources": [
+            "https://careers.nba.com/our-leagues/",
+            "https://www.mlssoccer.com/about/",
+            "https://www.mlb.com/team",
+            "https://www.mlb.com/awards/player-of-the-week",
+            "https://www.euroleaguebasketball.com/en/news/40-u18-programs-set-for-2026-27-adidas-nextgen-euroleague"
+          ],
+          "compilerCanonicalCollisionGroups": 0,
+          "fullyQaCleared": false,
+          "unchangedFromAuditedDev": true
+        },
+        {
+          "file": "source/questions/v11-vetted-171-city-that-ends-in-o.json",
+          "baselineFile": "source/questions/v11-vetted-171-city-that-ends-in-o.json",
+          "stage": "prod",
+          "prompt": "Name a city that ends in O",
+          "reviewedGitBlob": "4980e6adf1d156a85eb7cb5df499ec254ba56176",
+          "reviewedBytesSha256": "13292714063d37c0ac3a640b6a25bc789d881d4311807956cbabce672bd9b880",
+          "decisionLedgerSha256": "ef6148144487f1ef376e21342db1cfadbe8a933698ca0dc3ff4f7fcb8dbb75c7",
+          "tierCounts": {
+            "plankton": 2016,
+            "tooclever": 4033,
+            "schooler": 5648,
+            "rare": 5243,
+            "deepcut": 3226,
+            "krillion": 4
+          },
+          "canonical": {
+            "supported": 750,
+            "rejected": 30,
+            "unresolved": 19390
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "note": "2,016 Plankton exceeds the maximum of 50 by 1,966. Twenty-eight stored names fail the compiler-normalized O ending, and two other rows are separately documented as ineligible localities. Most small localities and homonyms still need a city-level source. The seven punctuation-stripped similarities preserve distinct compiler keys.",
+          "sources": [
+            "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx",
+            "https://download.geonames.org/export/dump/cities500.zip",
+            "https://www.ontarioca.gov/government",
+            "https://www.ibge.gov.br/cidades-e-estados/rs/montenegro.html",
+            "https://www.cairo.gov.eg/en/about-governorate/cairo-in-lines/",
+            "https://www.city.kyoto.lg.jp/sogo/page/0000305427.html"
+          ],
+          "compilerCanonicalCollisionGroups": 0,
+          "fullyQaCleared": false,
+          "zeroBasedCompilerSuffixRejections": [
+            57,
+            125,
+            397,
+            723,
+            1403,
+            1465,
+            2136,
+            2490,
+            2630,
+            2651,
+            2701,
+            3575,
+            4577,
+            5029,
+            5419,
+            5894,
+            6097,
+            6489,
+            7098,
+            8119,
+            9188,
+            9497,
+            9885,
+            10531,
+            15346,
+            16022,
+            17186,
+            17368
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -25258,17 +25501,17 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 182,
+    "activeFlaggedQuestions": 183,
     "activeFlagsBySeverity": {
-      "MEDIUM": 104,
-      "HIGH": 71,
-      "CRITICAL": 7
+      "MEDIUM": 103,
+      "HIGH": 72,
+      "CRITICAL": 8
     },
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
       "dev": 53,
-      "prod": 63
+      "prod": 64
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -25398,6 +25641,24 @@
         "severity": "CRITICAL",
         "previewPrompt": "Name a documentary film.",
         "reviewedBytesSha256": "c5ed23fa031c03b05aa56a66cdb91375e80feac2c995ce2557d4a96105e4a38e"
+      },
+      {
+        "file": "source/dev/questions/306-idea-306.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a horror TV series.",
+        "reviewedBytesSha256": "ccc1ec7e74f41ab0bc86ea040f8c8a42b345bd5b7a66458024bf178ed04a96fa"
+      },
+      {
+        "file": "source/questions/170-v11-expansion-170.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a professional sports league.",
+        "reviewedBytesSha256": "fb4cf9c1c26858e0096f4324ac1203f01abaae0f252e50c9e93b710c27e7ec29"
+      },
+      {
+        "file": "source/questions/v11-vetted-171-city-that-ends-in-o.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a city that ends in O",
+        "reviewedBytesSha256": "13292714063d37c0ac3a640b6a25bc789d881d4311807956cbabce672bd9b880"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T07:37:23Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/306-idea-306.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a horror TV series.",
+        "reviewedBytesSha256": "ccc1ec7e74f41ab0bc86ea040f8c8a42b345bd5b7a66458024bf178ed04a96fa"
+      },
+      {
+        "file": "source/questions/170-v11-expansion-170.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a professional sports league.",
+        "reviewedBytesSha256": "fb4cf9c1c26858e0096f4324ac1203f01abaae0f252e50c9e93b710c27e7ec29"
+      },
+      {
+        "file": "source/questions/v11-vetted-171-city-that-ends-in-o.json",
+        "severity": "CRITICAL",
+        "previewPrompt": "Name a city that ends in O",
+        "reviewedBytesSha256": "13292714063d37c0ac3a640b6a25bc789d881d4311807956cbabce672bd9b880"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 103,
+      "HIGH": 72,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 1016,
+        "rejected": 746,
+        "unresolved": 25107
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T07:20:48Z",
     "type": "protected factual QA metadata",
     "processed": 0,
