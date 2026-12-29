@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T10:24:53Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a Christmas song or carol",
+        "reviewedBytesSha256": "c5d4ce089cd18372a21f81763da9f0e4f3fd4dde272b8b10fbac5f16a256c2d0"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-16-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something you wear on your head",
+        "reviewedBytesSha256": "9aa5024856611acc1208b95e66b4b91d3a62112aa3ecf31c62184a9f6e6fc17a"
+      },
+      {
+        "file": "source/questions/v11-vetted-199-fruit-with-a-part-inside-that-people-usually-don.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+        "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 411,
+        "rejected": 0,
+        "unresolved": 25560
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T10:12:49Z",
     "type": "protected factual QA metadata",
     "processed": 0,

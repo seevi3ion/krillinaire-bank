@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T10:12:49Z",
+  "updatedAt": "2026-12-29T10:24:53Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,14 +556,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 1138,
+        "supported": 411,
         "rejected": 0,
-        "unresolved": 26061
+        "unresolved": 25560
       },
       "aliases": {
-        "supported": 389,
-        "rejected": 2,
-        "unresolved": 18092
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
       },
       "fullyQaCleared": 0
     },
@@ -873,6 +873,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a manga series.",
           "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-23-01.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a Christmas song or carol",
+          "reviewedBytesSha256": "c5d4ce089cd18372a21f81763da9f0e4f3fd4dde272b8b10fbac5f16a256c2d0"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-16-01.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something you wear on your head",
+          "reviewedBytesSha256": "9aa5024856611acc1208b95e66b4b91d3a62112aa3ecf31c62184a9f6e6fc17a"
+        },
+        {
+          "file": "source/questions/v11-vetted-199-fruit-with-a-part-inside-that-people-usually-don.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1040,6 +1058,7 @@
     "The protected stew roster has 23 ineligible labels, including four of five Plankton, and its Krillion count is below the required range. The protected Christmas film roster has one current compiler collision between separately supported films. The brown or black condiment roster has 773 unresolved color or use checks.",
     "The protected fizzy-drink roster has 864 Plankton against a ceiling of 50 and two unresolved entries sharing one compiler key. The single-use design and small-bird rosters retain open membership and rank checks.",
     "The protected fishing-game roster gives a tier to the Roblox platform and has six compiler collision groups. The one-word dessert and in-home service rosters still need more exact membership and rank evidence.",
-    "The protected mapping-app and manga questions exceed their Plankton caps. Manga also has canonical and alias compiler omissions. All three Batch 27 cohorts still require fuller membership and rank evidence."
+    "The protected mapping-app and manga questions exceed their Plankton caps. Manga also has canonical and alias compiler omissions. All three Batch 27 cohorts still require fuller membership and rank evidence.",
+    "The protected fruit question exceeds its Plankton cap. The Christmas-title question has 22 duplicate canonical rows and one empty scoring key. All three Batch 28 cohorts require fuller membership and rank evidence."
   ]
 }

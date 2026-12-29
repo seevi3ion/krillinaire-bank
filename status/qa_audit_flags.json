@@ -4042,12 +4042,15 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'music').",
         "27 normalized canonical collision group(s), covering 54 records. Distinct entities can share a label.",
-        "All 15230 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 15230 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public library, hymnal and publisher title metadata support 154 precisely identified Christmas songs and carols. This bounded review leaves 15,076 titles unresolved. The bank compiler suppresses 22 duplicate answer rows and one row with an empty score key. All 23 are factually unresolved. The 27 loose-text groups are a separate comparison.",
+        "The numeric tier bands pass. Thirty-four Plankton meet the factual test, and 12 Plankton and all four Krillion remain unresolved. Rank provenance remains open."
       ],
       "sampleBadAnswers": [
         "Big Xmas / BigXmas",
@@ -4057,7 +4060,7 @@
         "Jul igen / Juligen",
         "L.A. X-Mas / L.A. Xmas"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify exact work-title identity and Christmas classification through public catalog metadata. Review the stored compiler losses and rank evidence separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4086,7 +4089,49 @@
           "issue": "All 15230 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Public library, hymnal and publisher title metadata support 154 precisely identified Christmas songs and carols. This bounded review leaves 15,076 titles unresolved. The bank compiler suppresses 22 duplicate answer rows and one row with an empty score key. All 23 are factually unresolved. The 27 loose-text groups are a separate comparison.",
+          "action": "Verify exact work-title identity and Christmas classification through public catalog metadata. Review the stored compiler losses and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://www.loc.gov/nls/services-and-resources/music-service-and-materials/holiday-music-catalog/",
+            "https://hymnary.org/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. Thirty-four Plankton meet the factual test, and 12 Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
+          "action": "Verify exact work-title identity and Christmas classification through public catalog metadata. Review the stored compiler losses and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://www.loc.gov/nls/services-and-resources/music-service-and-materials/holiday-music-catalog/",
+            "https://hymnary.org/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "c5d4ce089cd18372a21f81763da9f0e4f3fd4dde272b8b10fbac5f16a256c2d0",
+        "decisionLedgerSha256": "5032d191882ce25265867d4471e28831ff8f8b27ad0663288026b66324f04da9",
+        "decisionVectorSha256": "33cb7b12f648080596941dfe5ec3a7e3f174b7e183624ebd318defe2290938a7",
+        "sourceIndexSha256": "0908e264212347263770592a54496d5a4a29900f7e6dc16247d7eb708c6633e5",
+        "canonical": {
+          "supported": 154,
+          "rejected": 0,
+          "unresolved": 15076
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.loc.gov/nls/services-and-resources/music-service-and-materials/holiday-music-catalog/",
+        "https://hymnary.org/"
       ]
     },
     {
@@ -6266,15 +6311,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 2871 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 2871 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Getty terminology and public museum object records support 170 exact articles documented as worn on the head, hair or face or over the ears. This bounded review leaves 2,701 unresolved, including attached accessories and ambiguous product labels. The compiler produces no canonical collisions.",
+        "The numeric tier bands pass. Five Plankton meet the factual test, and five Plankton and all four Krillion remain unresolved. Rank provenance remains open."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact object's ordinary wear location and role in independently documented records, then review ranks separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6296,7 +6344,49 @@
           "issue": "All 2871 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Getty terminology and public museum object records support 170 exact articles documented as worn on the head, hair or face or over the ears. This bounded review leaves 2,701 unresolved, including attached accessories and ambiguous product labels. The compiler produces no canonical collisions.",
+          "action": "Verify the exact object's ordinary wear location and role in independently documented records, then review ranks separately.",
+          "samples": [],
+          "sources": [
+            "https://www.getty.edu/vow/AATHierarchy?subjectid=300438407",
+            "https://www.metmuseum.org/art/collection"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Five Plankton meet the factual test, and five Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
+          "action": "Verify the exact object's ordinary wear location and role in independently documented records, then review ranks separately.",
+          "samples": [],
+          "sources": [
+            "https://www.getty.edu/vow/AATHierarchy?subjectid=300438407",
+            "https://www.metmuseum.org/art/collection"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "9aa5024856611acc1208b95e66b4b91d3a62112aa3ecf31c62184a9f6e6fc17a",
+        "decisionLedgerSha256": "847e8e6e65f2b194940b5b306cfb64c29d23127af54429a40549b30d3bcf4813",
+        "decisionVectorSha256": "328cc900626a6dff43e53154739037d7d271d6a3f580948f7a9980894a033112",
+        "sourceIndexSha256": "047174c4680bb5f53874c5e7046d2b1fc3d210dc0e807ad436fd7f719fb54e4c",
+        "canonical": {
+          "supported": 170,
+          "rejected": 0,
+          "unresolved": 2701
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.getty.edu/vow/AATHierarchy?subjectid=300438407",
+        "https://www.metmuseum.org/art/collection"
       ]
     },
     {
@@ -9560,10 +9650,12 @@
       ],
       "issues": [
         "All 7870 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "plankton contains 786 of 7870; expected 10–50."
+        "plankton contains 786 of 7870; expected 10–50.",
+        "Published food records and culinary documentation support 87 named fruits with an internal portion ordinarily removed or eaten separately. Another 7,783 entries remain unresolved. The assessment requires exact fruit or cultivar identity and documentary evidence of the internal portion and its customary use.",
+        "786 Plankton exceed the upper limit of 50 by 736. Forty-seven Plankton meet the factual test, and 739 Plankton and all four Krillion remain unresolved. Rank provenance remains open."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Verify the precise fruit and customary treatment of the inside portion independently. Review the Plankton cap and ranking evidence separately.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -9578,7 +9670,49 @@
           "issue": "plankton contains 786 of 7870; expected 10–50.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Published food records and culinary documentation support 87 named fruits with an internal portion ordinarily removed or eaten separately. Another 7,783 entries remain unresolved. The assessment requires exact fruit or cultivar identity and documentary evidence of the internal portion and its customary use.",
+          "action": "Verify the precise fruit and customary treatment of the inside portion independently. Review the Plankton cap and ranking evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+            "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/sr28_doc.pdf"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "786 Plankton exceed the upper limit of 50 by 736. Forty-seven Plankton meet the factual test, and 739 Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
+          "action": "Verify the precise fruit and customary treatment of the inside portion independently. Review the Plankton cap and ranking evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+            "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/sr28_doc.pdf"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e",
+        "decisionLedgerSha256": "bc1ea0fc9bf50aaf218fb2eb1a6d8a0f4bb0e1ead84ca90118cbce5026c26607",
+        "decisionVectorSha256": "0662258bc3f1bf12f5e823a14b6a48259b18a03a67aca83ad4f2663c06a74745",
+        "sourceIndexSha256": "3a18bf9817fc00d130adaa4dd663b5da3f2bc6077fab37cf4d19ebb96d1368da",
+        "canonical": {
+          "supported": 87,
+          "rejected": 0,
+          "unresolved": 7783
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+        "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/sr28_doc.pdf"
       ]
     },
     {
@@ -28403,6 +28537,451 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "60ae3634ce045070e55a561ef48a1903e5c5080c",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "3324dc3ffc6f70315e4245ade6492cdc0fa62bf20b346a6372d5e81ec7528b4a",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 411,
+          "rejected": 0,
+          "unresolved": 25560
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-23-01.json",
+          "prompt": "Name a Christmas song or carol",
+          "stage": "dev",
+          "reviewedGitBlob": "167c47b5b8e1d93645b82be5acda6c9d5ead7388",
+          "reviewedBytesSha256": "c5d4ce089cd18372a21f81763da9f0e4f3fd4dde272b8b10fbac5f16a256c2d0",
+          "decisionLedgerSha256": "5032d191882ce25265867d4471e28831ff8f8b27ad0663288026b66324f04da9",
+          "decisionVectorSha256": "33cb7b12f648080596941dfe5ec3a7e3f174b7e183624ebd318defe2290938a7",
+          "sourceIndexSha256": "0908e264212347263770592a54496d5a4a29900f7e6dc16247d7eb708c6633e5",
+          "canonical": {
+            "supported": 154,
+            "rejected": 0,
+            "unresolved": 15076
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 46,
+            "tooclever": 2125,
+            "schooler": 4554,
+            "rare": 5162,
+            "deepcut": 3339,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 46,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 34,
+              "rejected": 0,
+              "unresolved": 12
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "a746222f09d85605c52d4e636788d6ffdc274698b98b8c5f3244c06958683a69": [
+              36,
+              14651
+            ],
+            "0384a385e443df3b9e77208c9d58ff6e201189526b5d0c51e440b145b11b2bbf": [
+              229,
+              10083
+            ],
+            "5172193bd1a410da6aca9f232b0299236278421b75da1017cf86d295d85ca6e0": [
+              994,
+              8626
+            ],
+            "d5b107c4d7eeedfc524482a98d72c073fd816f89c7f4729f11d705e29494d923": [
+              1021,
+              2369
+            ],
+            "24a3de1ca4071983684e96839fc28b2410ed706151e2814a015f303b051e9db7": [
+              1580,
+              3145
+            ],
+            "d6dd62d83a11193967907aa10996e4632963548c556ab907d8b7ffeabc74d7af": [
+              1796,
+              3710
+            ],
+            "c8833ebf943de6c5c2f3efb1f8582b09cad8c55a83289180648df014f6bb0de6": [
+              1956,
+              3779
+            ],
+            "6ac7e2bbd2503d34ec0ea408f1f61ef7ffaad57d90c4ab1936473bdc43549c58": [
+              1972,
+              4141
+            ],
+            "c36be84d3c9c38753ee51569af12472803ebf5699e58c606ea040be7f56ef02a": [
+              2130,
+              6382
+            ],
+            "82981d78f218fa2533e7ee57b5311df30dc832857bec49065156bc8b05810667": [
+              2721,
+              3637
+            ],
+            "dc6335ece60ac7ef6fb680d047ccb73a1182413956c41a6c37f75781823a8ca8": [
+              2797,
+              2798
+            ],
+            "9f7f1965eb0af527bf5e1ea405dc4319f9384aa4a8fe914bdd986431bef6b906": [
+              3518,
+              6025
+            ],
+            "09ec8193f5567492bae98fcd7babd1347462c6391c31f2882c419c3b2a0f123b": [
+              4188,
+              5661
+            ],
+            "e2a628b2e3113b0b4a84f10bf6314896066fbdc4173705f1679a984c8c5d6225": [
+              4516,
+              7680
+            ],
+            "7646fe2021f6953b792dc9a395e5d2242a5099983035e6f4a7c0db30c2f5455a": [
+              5299,
+              6045
+            ],
+            "b22a2bbd3ef783574fddd4449f7f875043a8da4f47e9969e883398b4afc75c64": [
+              5650,
+              7857
+            ],
+            "453a65365a0141f49e8a1460c03712ecb730710e7b324635c50e41f23c9bc191": [
+              6282,
+              6283
+            ],
+            "4d841d30f53e24a60fd7d854f969efa15979b134c6534e160f2e1dff87a526eb": [
+              6713,
+              10300
+            ],
+            "7e9445f4909371e8a157a6d31756a067c76a98e0f839108ea08ed7abf8041486": [
+              6940,
+              11186
+            ],
+            "1414a641aba8dc77bbff7715da0fd2eeda3e79f38f1af06760e9ddc12f749457": [
+              7303,
+              9016
+            ],
+            "edb3383ba1dcac004e2a303b6feb4861a3fa8e9daaf32165033916f37a097800": [
+              9536,
+              9537
+            ],
+            "b1e37fdefb65b1b046bf849020016f1aa9e46798b8d4cb479c83308e75598f4f": [
+              13058,
+              13062
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "a746222f09d85605c52d4e636788d6ffdc274698b98b8c5f3244c06958683a69": [
+              36,
+              7656
+            ],
+            "1b3364cf599f2eb362383d89bc953c74fa161603f9a17e9390615d9a118c2ccb": [
+              330,
+              402
+            ],
+            "a324284e1054a1c1ba5d749db6433a9e33ef455666d4555e3c3cfd1b0a7762ad": [
+              515,
+              3362
+            ],
+            "58a710466b0094a61bc32fd21db971d2edff9a3379ac880f3bc15c97a16d18b4": [
+              536,
+              2716
+            ],
+            "c40a0bd2378cd22f0f9242697d140d39ca6cb3627e303438ee6e3be201b0593e": [
+              559,
+              5922
+            ],
+            "89c47f1d8532f95bcd3e253b887daf0cc1af6f2ec3934caa6719a15fb3d397fd": [
+              676,
+              5561
+            ],
+            "5fd815c0a50fa276e84ce5bbe3ad2f882591fb14c7dbcb86cfa3f84e4ca5e308": [
+              845,
+              5924
+            ],
+            "26f1c1941da1e01307be4be63c8a21ad2421c058855ad9d87635f12c4cf2da07": [
+              901,
+              2880
+            ],
+            "7067725fd368f64810fad49a11e51bf4a59cc89d7e3656b37df0c57b97c51cba": [
+              990,
+              1105
+            ],
+            "e66b7c7c7cbea1523e5f662ce7fe77d32b3e9185ed60ec1ff9b1db5f5153bfad": [
+              1279,
+              13493
+            ],
+            "7d656f23eaa2680857e64a6b1ceb930b3dd9fcc869a54b1292e0298d53606237": [
+              1312,
+              4879
+            ],
+            "766d1966b1ea9700b838f0d841353a2b0b9a209f258bd878f5744c0d948d5000": [
+              2194,
+              3367
+            ],
+            "9a47687f979c56970710f089064783ba9ee0c4e2c1588b9e2ebbe9dc3725316f": [
+              2335,
+              3357
+            ],
+            "f847f107bdaaf46c4e994d6707bfadf04c319bc6dce68f8ac07fb1c8659b8f88": [
+              2426,
+              3396
+            ],
+            "ec5a1c5f31e220d142dc9b78dd3cca49e4df47bd0110937b15ecd82859007094": [
+              2534,
+              14939
+            ],
+            "544f7eebdbb07ff9866a0977ad9c1d931a23533126cffc92f2e4ecf5ac2fa7cd": [
+              3754,
+              11414
+            ],
+            "bd9e1383d5b03794749905088bbb9947849ab9f536155d5a203871596e9d68df": [
+              4096,
+              5431
+            ],
+            "667366f9e7c2442bc717d5af64583c5b61ee5450f85fc28e9fa30893124cc6a3": [
+              4174,
+              9827
+            ],
+            "b5a55ec4e3031251c2696cfd1aed6c9ed796d50e5708c03cca0df9cff83c2d7a": [
+              4498,
+              9635
+            ],
+            "d8df13bb9f20d7fde173dd6d1f681ab9754262097d7d0f281546c81110971f1b": [
+              4552,
+              14440
+            ],
+            "0a0c7660bd8e0c10b53a6ae7a5c9f5eab84330082e445147183ef5f2d35075d8": [
+              4587,
+              14946
+            ],
+            "db8df585b1df9fbee64245bf9a368f8a9f08a7b07304e4edcd4eaad358f97ba0": [
+              5269,
+              11300
+            ],
+            "cafaa87da81fabf28c0f9e54a8b8683815cee59f2f5034b776c9d2852e8b69ea": [
+              6233,
+              6237
+            ],
+            "d0ebf386b7670ea6cdbc3f92ff843c8714a0fcd85bf4d9f79134cf2f518fd140": [
+              8020,
+              10707
+            ],
+            "34787b96210c4c3e7b5dcfee704f3c35649e32f2e1b104e7763045a75b73fd81": [
+              10046,
+              14703
+            ],
+            "94489a51145d54fb9f432703319514858ca7bcec71b12795fa6fa02ad3297f96": [
+              10162,
+              15026
+            ],
+            "236841aa543c2631e6fb280f275219bee708707d6b00826f94df5689f5888d13": [
+              14129,
+              14130
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 22,
+            "canonicalCollisionRows": 44,
+            "exactEmptyCanonicalKeys": 1,
+            "canonicalRowsSuppressedForDuplication": 22,
+            "canonicalRowsRetainedByCompiler": 15207,
+            "looseCanonicalGroups": 27,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public library, hymnal and publisher title metadata support 154 precisely identified Christmas songs and carols. This bounded review leaves 15,076 titles unresolved. The bank compiler suppresses 22 duplicate answer rows and one row with an empty score key. All 23 are factually unresolved. The 27 loose-text groups are a separate comparison.",
+          "sources": [
+            "https://www.loc.gov/nls/services-and-resources/music-service-and-materials/holiday-music-catalog/",
+            "https://hymnary.org/"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-16-01.json",
+          "prompt": "Name something you wear on your head",
+          "stage": "prod",
+          "reviewedGitBlob": "9f6ff7d711d22963af31fa2e789cdb43fe88633b",
+          "reviewedBytesSha256": "9aa5024856611acc1208b95e66b4b91d3a62112aa3ecf31c62184a9f6e6fc17a",
+          "decisionLedgerSha256": "847e8e6e65f2b194940b5b306cfb64c29d23127af54429a40549b30d3bcf4813",
+          "decisionVectorSha256": "328cc900626a6dff43e53154739037d7d271d6a3f580948f7a9980894a033112",
+          "sourceIndexSha256": "047174c4680bb5f53874c5e7046d2b1fc3d210dc0e807ad436fd7f719fb54e4c",
+          "canonical": {
+            "supported": 170,
+            "rejected": 0,
+            "unresolved": 2701
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 399,
+            "schooler": 857,
+            "rare": 973,
+            "deepcut": 628,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 10,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 5
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 2871,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Getty terminology and public museum object records support 170 exact articles documented as worn on the head, hair or face or over the ears. This bounded review leaves 2,701 unresolved, including attached accessories and ambiguous product labels. The compiler produces no canonical collisions.",
+          "sources": [
+            "https://www.getty.edu/vow/AATHierarchy?subjectid=300438407",
+            "https://www.metmuseum.org/art/collection"
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-199-fruit-with-a-part-inside-that-people-usually-don.json",
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "stage": "prod",
+          "reviewedGitBlob": "689a764f2716c03bdea726e17ce6429f31bf3973",
+          "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e",
+          "decisionLedgerSha256": "bc1ea0fc9bf50aaf218fb2eb1a6d8a0f4bb0e1ead84ca90118cbce5026c26607",
+          "decisionVectorSha256": "0662258bc3f1bf12f5e823a14b6a48259b18a03a67aca83ad4f2663c06a74745",
+          "sourceIndexSha256": "3a18bf9817fc00d130adaa4dd663b5da3f2bc6077fab37cf4d19ebb96d1368da",
+          "canonical": {
+            "supported": 87,
+            "rejected": 0,
+            "unresolved": 7783
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 786,
+            "tooclever": 1573,
+            "schooler": 2204,
+            "rare": 2045,
+            "deepcut": 1258,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 786,
+              "passes": false
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 47,
+              "rejected": 0,
+              "unresolved": 739
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 7870,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Published food records and culinary documentation support 87 named fruits with an internal portion ordinarily removed or eaten separately. Another 7,783 entries remain unresolved. The assessment requires exact fruit or cultivar identity and documentary evidence of the internal portion and its customary use.",
+          "sources": [
+            "https://fdc.nal.usda.gov/Foundation_Foods_Documentation/",
+            "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/sr28_doc.pdf"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -29263,6 +29842,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a manga series.",
         "reviewedBytesSha256": "6ca2086fab46480953873156ace969716ff1df4dfae2017bc011625f710dce3c"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a Christmas song or carol",
+        "reviewedBytesSha256": "c5d4ce089cd18372a21f81763da9f0e4f3fd4dde272b8b10fbac5f16a256c2d0"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-16-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something you wear on your head",
+        "reviewedBytesSha256": "9aa5024856611acc1208b95e66b4b91d3a62112aa3ecf31c62184a9f6e6fc17a"
+      },
+      {
+        "file": "source/questions/v11-vetted-199-fruit-with-a-part-inside-that-people-usually-don.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+        "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
