@@ -1,0 +1,201 @@
+{
+  "prompt": "Name a Serie A top scorer from 1994–95 through 2025–26.",
+  "scope": "Use the final goal totals in Italy’s men’s Serie A for every completed season from 1994–95 to 2025–26, inclusive. Anyone who finished outright or joint top for league goals in any of those seasons counts once. Cup goals and other leagues are outside the roster. Select the identified player if a name is shared.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "source": "https://en.legaseriea.it/serie-a/news/the-striker-of-the-season-della-serie-a-enilive-2025-2026",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 27,
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "aliases": [
+        "CR7",
+        "Cristiano Ronaldo dos Santos Aveiro"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A860d1e2ac531405d93f70b16a19d140c/stats/players?category=General&page=22&locale=en-GB",
+      "tier": "plankton"
+    },
+    {
+      "text": "Zlatan Ibrahimović",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Addaf4683e03b46c99648ad7ab6b8f1d6/stats/players?category=General&page=6&locale=en-GB",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Francesco Totti",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Af747d58db53b4abfa7f2e30595e7537c/stats/players?category=General&page=14&locale=en-GB",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Alessandro Del Piero",
+      "aliases": [
+        "Alex Del Piero"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Ac977c1291da240f2949d8ecc974c1484/stats/players?category=General&page=2&locale=en-GB",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gabriel Omar “Batigol” Batistuta",
+      "aliases": [
+        "Gabriel Omar Batistuta",
+        "Batigol (Gabriel Batistuta)"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Af8e546aa132c4a978f3320817ceff4e6/stats/players?category=General&page=2&locale=en-GB",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Andriy Shevchenko (AC Milan striker)",
+      "aliases": [
+        "Andrij Shevchenko (AC Milan striker)",
+        "Sheva (AC Milan striker)"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A1f4fe4f925844ad0905c700d912ca376/stats/players?category=General&page=19&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Edinson Cavani",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A91cb72741fa54488a054803a616980c8/stats/players?category=General&page=13&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gonzalo Higuaín",
+      "aliases": [
+        "Gonzalo Gerardo Higuaín"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Af79cca154ea44ff88c461470e25dee9f/stats/players?category=General&page=14&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Victor Osimhen",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A65f4d59dedbb43b68197b0ff0529fa21/stats/players?category=General&page=5&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lautaro Martínez",
+      "aliases": [
+        "Lautaro Javier Martínez"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A5f0e080fc3a44073984b75b3a8e06a8a/stats/players?category=General&page=3&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Filippo Inzaghi",
+      "aliases": [
+        "Pippo Inzaghi"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A2104e29847e74f1f9b652d68819cfd72/stats/players?category=General&page=4&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hernán Crespo",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A51c0c76eee0e478ea47d893a9b810b68/stats/players?category=General&page=13&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Edin Džeko",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A9a3082a64aae46a7829a9e3bbac8ec27/stats/players?category=General&page=17&locale=en-GB",
+      "tier": "schooler"
+    },
+    {
+      "text": "Christian Vieri",
+      "aliases": [
+        "Bobo Vieri"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A04b94f42816a4906ac16e984584b17a1/stats/players?category=General&page=5&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Luca Toni",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A56f5a6f069534e73936b9db7033c1eaf/stats/players?category=General&page=17&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Ciro Immobile",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A4c67f7c66d484e559a65857eb5a7cbeb/stats/players?category=General&page=7&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Mauro Icardi",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A5e1b217da037428e865ab5b748ceed36/stats/players?category=General&page=17&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "David Trezeguet",
+      "aliases": [
+        "Trezegol"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A986729455c864489963e431bdd11cb39/stats/players?category=General&page=5&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Antonio Di Natale (Udinese forward)",
+      "aliases": [
+        "Totò Di Natale"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Aed367b17c233401eb9f05e8c347aeba9/stats/players?category=General&page=18&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Oliver Bierhoff",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A7ea58e7fb80f4a1c84bf39886226b430/stats/players?category=General&page=11&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Mateo Retegui",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A1e32f55e98fc408a9d1fc27c0ba43243/stats/players?category=General&page=4&locale=en-GB",
+      "tier": "rare"
+    },
+    {
+      "text": "Fabio Quagliarella",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A6e598253b5cc42ea9b79ab8e1ba6807a/stats/players?category=General&page=16&locale=en-GB",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Giuseppe Signori",
+      "aliases": [
+        "Beppe Signori"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A05c48b289bee4b0c9425a93f8a6b20f1/stats/players?category=General&page=12&locale=en-GB",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Márcio Amoroso",
+      "aliases": [
+        "Márcio Amoroso dos Santos"
+      ],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3Ab217831d22bc4f28b54f9918c0127c8c/stats/players?category=General&page=16&locale=en-GB",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cristiano Lucarelli",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A45b5be3df6ac42ed91f509f52fbde9f7/stats/players?category=General&page=16&locale=en-GB",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Dario Hübner",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A986729455c864489963e431bdd11cb39/stats/players?category=General&page=9&locale=en-GB",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Igor Protti",
+      "aliases": [],
+      "source": "https://api-sdp.legaseriea.it/v1/serie-a/football/seasons/serie-a%3A%3AFootball_Season%3A%3A05c48b289bee4b0c9425a93f8a6b20f1/stats/players?category=General&page=11&locale=en-GB",
+      "tier": "krillion"
+    }
+  ]
+}

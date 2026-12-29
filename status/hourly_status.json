@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T13:12:28Z",
+  "updatedAt": "2026-12-29T17:57:36Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-29T17:57:36Z",
+      "batchSize": 16,
+      "autoPushedOver10k": 0,
+      "stagedNew": 16,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-29T11:59:38Z",
       "batchSize": 15,
@@ -305,13 +312,13 @@
     }
   ],
   "unapprovedIdeasCount": 199,
-  "stagedForVettingCount": 238,
+  "stagedForVettingCount": 261,
   "packCounts": {
     "brands": {
-      "independentlyVerifiedChecking": 9,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 9,
-      "rawPopulatedChecking": 9,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 0
     },
     "cinema": {
@@ -339,7 +346,7 @@
       "independentlyVerifiedChecking": 0,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 1,
+      "rawPopulatedChecking": 4,
       "rawPopulatedDev": 11
     },
     "gaming": {
@@ -350,17 +357,17 @@
       "rawPopulatedDev": 9
     },
     "general": {
-      "independentlyVerifiedChecking": 0,
+      "independentlyVerifiedChecking": 1,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 7,
+      "independentlyVerifiedTotal": 1,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 11
     },
     "geography": {
-      "independentlyVerifiedChecking": 22,
+      "independentlyVerifiedChecking": 23,
       "independentlyVerifiedDev": 3,
-      "independentlyVerifiedTotal": 25,
-      "rawPopulatedChecking": 23,
+      "independentlyVerifiedTotal": 26,
+      "rawPopulatedChecking": 25,
       "rawPopulatedDev": 14
     },
     "history": {
@@ -381,14 +388,14 @@
       "independentlyVerifiedChecking": 18,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 18,
-      "rawPopulatedChecking": 20,
+      "rawPopulatedChecking": 21,
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 23,
+      "independentlyVerifiedChecking": 36,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 23,
-      "rawPopulatedChecking": 25,
+      "independentlyVerifiedTotal": 36,
+      "rawPopulatedChecking": 38,
       "rawPopulatedDev": 2
     },
     "words": {
@@ -400,21 +407,21 @@
     }
   },
   "waveTotals": {
-    "wavesPublished": 11,
-    "latestWave": 11,
-    "latestBatch": 15,
-    "latestWaveVerified": 15,
+    "wavesPublished": 12,
+    "latestWave": 12,
+    "latestBatch": 16,
+    "latestWaveVerified": 16,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 175,
+    "independentlyVerifiedChecking": 191,
     "independentlyVerifiedDev": 5,
-    "independentlyVerifiedTotal": 180,
+    "independentlyVerifiedTotal": 196,
     "target": 1000,
-    "rawPopulatedChecking": 194,
+    "rawPopulatedChecking": 217,
     "rawPopulatedDev": 78,
-    "rawPopulatedTotal": 272,
+    "rawPopulatedTotal": 295,
     "zeroAnswerStaging": 44,
-    "regularWavesPublished": 11,
+    "regularWavesPublished": 12,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -422,7 +429,7 @@
     ],
     "standardWaveTargetMin": 15,
     "standardWaveTargetMax": 25,
-    "latestBatchVerified": 15
+    "latestBatchVerified": 16
   },
   "qaSummary": {
     "baselineStatus": "completed",
@@ -442,14 +449,14 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 11,
-      "batch": 15,
-      "rawCanonicalVerified": 485,
-      "rawAliasesVerified": 305,
-      "questionsVerified": 15,
+      "wave": 12,
+      "batch": 16,
+      "rawCanonicalVerified": 536,
+      "rawAliasesVerified": 388,
+      "questionsVerified": 16,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 15,
+      "scopeNotesUpdated": 16,
       "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
       "belowDevProdTechnicalMinimum": []

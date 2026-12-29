@@ -1,0 +1,347 @@
+{
+  "prompt": "Name a player who led Germany’s Bundesliga in goals in any season from 1963/64 through 2025/26.",
+  "pack": "sports",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "The complete scoring-leader list for the 63 completed seasons of the men's first-division Bundesliga, 1963/64 through 2025/26 inclusive. All players tied on the most league goals qualify, and repeat winners score once. Give a player’s name and choose the matching footballer when names are shared.",
+  "totalDistinct": 48,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Robert Lewandowski",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2013-2014/top_scorer?datacenter_name=datencenter",
+      "tier": "plankton"
+    },
+    {
+      "text": "Harry Kane",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/datencenter/bundesliga/2023-24/torjaeger",
+      "tier": "plankton"
+    },
+    {
+      "text": "Gerd Müller (1970 Ballon d’Or winner)",
+      "aliases": [
+        "Gerd Mueller (1970 Ballon d’Or winner)",
+        "Gerhard Müller (1970 Ballon d'Or winner)"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1966-1967/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Gerd Mueller (1970 Ballon d’Or winner)": "https://inside.fifa.com/de/organisation/news/de-greater-than-article-greater-than-gerd-muller-condolence-piece-150821",
+        "Gerhard Müller (1970 Ballon d'Or winner)": "https://www.deutsche-biographie.de/dboM4430-4.html"
+      }
+    },
+    {
+      "text": "Miroslav Klose",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2005-2006/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pierre-Emerick Aubameyang",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2016-2017/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jürgen Klinsmann",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1987-1988/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Karl-Heinz Rummenigge",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1979-1980/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rudi Völler",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1982-1983/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Edin Džeko",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2009-2010/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mario Gomez (2010/11 scoring leader)",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2010-2011/top_scorer?datacenter_name=datencenter",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jupp Heynckes",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1973-1974/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Luca Toni (2006 World Cup winner)",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2007-2008/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Uwe Seeler",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1963-1964/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Klaas-Jan Huntelaar",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2011-2012/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Christopher Nkunku",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/datencenter/bundesliga/2022-23/torjaeger",
+      "tier": "schooler"
+    },
+    {
+      "text": "Niclas Füllkrug",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/datencenter/bundesliga/2022-23/torjaeger",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tony Yeboah",
+      "aliases": [
+        "Anthony Yeboah"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1992-1993/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler",
+      "aliasSources": {
+        "Anthony Yeboah": "https://www.bundesliga.com/de/bundesliga/news/alle-torschutzenkonige-bundesliga-muller-lewandowski-dzeko-fischer-heynckes-voller-fullkrug-nkunku-23915"
+      }
+    },
+    {
+      "text": "Klaus Fischer",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1975-1976/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dieter Müller (1976/77 scoring leader)",
+      "aliases": [
+        "Dieter Mueller (1976/77 scoring leader)",
+        "Dieter Kaster (Kickers Offenbach)"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1976-1977/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler",
+      "aliasSources": {
+        "Dieter Mueller (1976/77 scoring leader)": "https://www.dfb.de/news/detail/sechserpack-und-schicksalsschlaege-dieter-mueller-wird-70-260223/",
+        "Dieter Kaster (Kickers Offenbach)": "https://www.dfb.de/news/detail/sechserpack-und-schicksalsschlaege-dieter-mueller-wird-70-260223/"
+      }
+    },
+    {
+      "text": "Giovane Élber",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2002-2003/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stefan Kuntz",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1985-1986/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mario Basler",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1994-1995/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Klaus Allofs",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1978-1979/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler"
+    },
+    {
+      "text": "Grafite (2008/09 scoring leader)",
+      "aliases": [
+        "Edinaldo Batista Libânio"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2008-2009/top_scorer?datacenter_name=datencenter",
+      "tier": "schooler",
+      "aliasSources": {
+        "Edinaldo Batista Libânio": "https://www.presseportal.de/pm/21573/1043457"
+      }
+    },
+    {
+      "text": "Aílton (2003/04 scoring leader)",
+      "aliases": [
+        "Aílton Gonçalves da Silva"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2003-2004/top_scorer?datacenter_name=datencenter",
+      "tier": "rare",
+      "aliasSources": {
+        "Aílton Gonçalves da Silva": "https://www.werder.de/news/weitere-news/2023-2024/ailton-50-geburtstag-190723"
+      }
+    },
+    {
+      "text": "Horst Hrubesch",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1981-1982/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Ulf Kirsten",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1992-1993/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Fredi Bobic",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1995-1996/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Sergej Barbarez",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2000-2001/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Stefan Kießling",
+      "aliases": [
+        "Stefan Kiessling"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2012-2013/top_scorer?datacenter_name=datencenter",
+      "tier": "rare",
+      "aliasSources": {
+        "Stefan Kiessling": "https://www.bayer04.de/de-de/news/bayer04/legenden-stefan-kiessling-torjaeger-teamplayer-und-klubidol"
+      }
+    },
+    {
+      "text": "Alexander Meier (2014/15 scoring leader)",
+      "aliases": [
+        "Alex Meier (2014/15 scoring leader)"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2014-2015/top_scorer?datacenter_name=datencenter",
+      "tier": "rare",
+      "aliasSources": {
+        "Alex Meier (2014/15 scoring leader)": "https://klub.eintracht.de/fussball-ag/botschafter/alexander-meier/"
+      }
+    },
+    {
+      "text": "Márcio Amoroso",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2001-2002/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Lothar Emmerich",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1965-1966/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Ebbe Sand",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2000-2001/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Roland Wohlfarth",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1988-1989/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Marek Mintál",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2004-2005/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Theofanis Gekas",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2006-2007/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Michael Preetz",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1998-1999/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Heiko Herrlich",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1994-1995/top_scorer?datacenter_name=datencenter",
+      "tier": "rare"
+    },
+    {
+      "text": "Thomas Allofs",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1988-1989/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fritz Walter (1991/92 scoring leader)",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1991-1992/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Martin Max",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1999-2000/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Thomas Christiansen (2002/03 scoring leader)",
+      "aliases": [
+        "Thomas Christiansen Tarín"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2002-2003/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Thomas Christiansen Tarín": "https://as.com/futbol/seleccion/del-barca-b-a-la-roja-n/"
+      }
+    },
+    {
+      "text": "Jörn Andersen",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1989-1990/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rudi Brunnenmeier",
+      "aliases": [
+        "Rudolf Brunnenmeier"
+      ],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1964-1965/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Rudolf Brunnenmeier": "https://www.bundesliga.com/de/bundesliga/news/alle-torschutzenkonige-bundesliga-muller-lewandowski-dzeko-fischer-heynckes-voller-fullkrug-nkunku-23915"
+      }
+    },
+    {
+      "text": "Hannes Löhr",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1967-1968/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Uwe Rahn",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1986-1987/top_scorer?datacenter_name=datencenter",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lothar Kobluhn",
+      "aliases": [],
+      "source": "https://datencenter.dfb.de/competitions/bundesliga/seasons/1970-1971/top_scorer?datacenter_name=datencenter",
+      "tier": "krillion"
+    }
+  ]
+}

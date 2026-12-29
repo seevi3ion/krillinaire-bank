@@ -1,0 +1,315 @@
+{
+  "prompt": "Name a club that played in the 2025–26 men’s UEFA Champions League league phase.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the 36 senior men’s clubs that each played eight matches in the 2025–26 UEFA Champions League league phase, from 16 September 2025 through 28 January 2026. The qualifying rounds alone do not count. Exclude women’s, reserve and youth teams, and clubs that appeared only in other seasons. Use the club’s name as listed by UEFA. Choose the senior men’s team when the name is shared. Each club counts once.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 36,
+  "answers": [
+    {
+      "text": "Real Madrid (senior men’s team, Real Madrid)",
+      "source": "https://www.uefa.com/nationalassociations/teams/50051/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Barcelona",
+      "aliases": [
+        "FC Barcelona (senior men’s team, FC Barcelona)",
+        "Barça"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50080/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Bayern Munich (senior men’s team, Bayern Munich)",
+      "aliases": [
+        "Bayern München (senior men’s team, Bayern München)",
+        "FC Bayern Munich (senior men’s team, FC Bayern Munich)",
+        "FC Bayern München (senior men’s team, FC Bayern München)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50037/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Liverpool",
+      "aliases": [
+        "Liverpool FC"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/7889/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Manchester City",
+      "aliases": [
+        "Man City",
+        "Manchester City FC (senior men’s team, Manchester City FC)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52919/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Paris Saint-Germain (senior men’s team, Paris Saint-Germain)",
+      "aliases": [
+        "PSG",
+        "Paris St-Germain (senior men’s team, Paris St-Germain)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52747/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Arsenal",
+      "aliases": [
+        "Arsenal FC (senior men’s team, Arsenal FC)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52280/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chelsea",
+      "aliases": [
+        "Chelsea FC (senior men’s team, Chelsea FC)",
+        "Chelsea F.C. (senior men’s team, Chelsea FC)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52914/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Juventus",
+      "aliases": [
+        "Juventus FC (senior men’s team, Juventus FC)",
+        "Juve"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50139/",
+      "tier": "schooler"
+    },
+    {
+      "text": "FC Internazionale (Italian men’s football club, FC Internazionale)",
+      "aliases": [
+        "Inter"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50138/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atlético de Madrid (senior men’s team, Atlético de Madrid)",
+      "aliases": [
+        "Atleti",
+        "Atlético Madrid (senior men’s team, Atlético Madrid)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50124/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Borussia Dortmund",
+      "aliases": [
+        "B. Dortmund",
+        "BVB"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52758/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ajax",
+      "aliases": [
+        "AFC Ajax",
+        "Ajax Amsterdam (senior men’s team, Ajax Amsterdam)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50143/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tottenham Hotspur",
+      "aliases": [
+        "Tottenham",
+        "Tottenham Hotspur FC (senior men’s team, Tottenham Hotspur FC)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/1652/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Benfica",
+      "aliases": [
+        "SL Benfica (senior men’s team, SL Benfica)",
+        "S.L. Benfica (senior men’s team, S.L. Benfica)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50147/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Napoli",
+      "aliases": [
+        "SSC Napoli",
+        "S.S.C. Napoli"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50136/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Galatasaray",
+      "aliases": [
+        "Galatasaray SK"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50067/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sporting CP (senior men’s team, Sporting CP)",
+      "aliases": [
+        "Sporting Clube de Portugal (senior men’s team, Sporting Clube de Portugal)",
+        "Sporting Lisbon (senior men’s team, Sporting Lisbon)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50149/",
+      "tier": "rare"
+    },
+    {
+      "text": "Marseille",
+      "aliases": [
+        "Olympique de Marseille (senior men’s team, Olympique de Marseille)",
+        "OM"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52748/",
+      "tier": "rare"
+    },
+    {
+      "text": "Bayer Leverkusen",
+      "aliases": [
+        "Leverkusen",
+        "Bayer 04 Leverkusen (senior men’s team, Bayer 04 Leverkusen)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50109/",
+      "tier": "rare"
+    },
+    {
+      "text": "Newcastle United",
+      "aliases": [
+        "Newcastle",
+        "Newcastle United FC (senior men’s team)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/59324/",
+      "tier": "rare"
+    },
+    {
+      "text": "PSV Eindhoven",
+      "aliases": [
+        "PSV"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50062/",
+      "tier": "rare"
+    },
+    {
+      "text": "AS Monaco",
+      "aliases": [
+        "Monaco"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50023/",
+      "tier": "rare"
+    },
+    {
+      "text": "Athletic Club (senior men’s team, Athletic Club)",
+      "aliases": [
+        "Athletic Bilbao (senior men’s team, Athletic Bilbao)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50125/",
+      "tier": "rare"
+    },
+    {
+      "text": "Atalanta",
+      "aliases": [
+        "Atalanta BC (senior men’s team, Atalanta BC)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52816/",
+      "tier": "rare"
+    },
+    {
+      "text": "Villarreal (senior men’s team, Villarreal)",
+      "source": "https://www.uefa.com/nationalassociations/teams/70691/",
+      "tier": "rare"
+    },
+    {
+      "text": "Olympiacos FC (Piraeus men’s football club)",
+      "source": "https://www.uefa.com/nationalassociations/teams/2610/",
+      "tier": "rare"
+    },
+    {
+      "text": "Eintracht Frankfurt",
+      "source": "https://www.uefa.com/nationalassociations/teams/50072/",
+      "tier": "rare"
+    },
+    {
+      "text": "Club Brugge",
+      "aliases": [
+        "Club Brugge KV"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/50043/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "FC Copenhagen (senior men’s team, FC Copenhagen)",
+      "aliases": [
+        "F.C. København (senior men’s team, F.C. København)",
+        "FC København (senior men’s team, FC København)",
+        "F.C. Copenhagen (senior men’s team, F.C. Copenhagen)",
+        "FCK"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52709/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Slavia Praha (senior men’s team, Slavia Praha)",
+      "aliases": [
+        "SK Slavia Praha (senior men’s team, SK Slavia Praha)",
+        "Slavia Prague (senior men’s team, Slavia Prague)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/52498/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bodø/Glimt (senior men’s team, Bodø/Glimt)",
+      "aliases": [
+        "Bodo/Glimt (senior men’s team, Bodø/Glimt)",
+        "FK Bodø/Glimt (senior men’s team, FK Bodø/Glimt)",
+        "FK Bodo/Glimt (senior men’s team, FK Bodø/Glimt)",
+        "Bodoe/Glimt (senior men’s team, Bodø/Glimt)",
+        "FK Bodoe/Glimt (senior men’s team, FK Bodø/Glimt)",
+        "@bodoglimt (Bodø/Glimt)",
+        "@fkbodoglimt (FK Bodø/Glimt)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/59333/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Qarabağ",
+      "aliases": [
+        "Qarabağ FK (senior men’s team, Qarabağ FK)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/60609/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Union Saint-Gilloise (senior men’s team, Union Saint-Gilloise)",
+      "aliases": [
+        "Union SG",
+        "Royale Union Saint-Gilloise (senior men’s team, Royale Union Saint-Gilloise)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/64125/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Pafos FC",
+      "aliases": [
+        "Pafos"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/2609532/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kairat Almaty (Kazakhstan men’s football club)",
+      "aliases": [
+        "FC Kairat Almaty (Kazakhstan men’s football club)"
+      ],
+      "source": "https://www.uefa.com/nationalassociations/teams/79970/",
+      "tier": "krillion"
+    }
+  ]
+}

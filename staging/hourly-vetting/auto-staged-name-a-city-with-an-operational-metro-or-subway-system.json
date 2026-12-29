@@ -1,0 +1,159 @@
+{
+  "prompt": "Name a city named in an EMTA reporting area with metro lines in the 2026 Barometer (2025 data). The city itself must have had operating metro service in 2025. Light rail does not count.",
+  "scope": "Use the positive Metro values on page 12 of the European Metropolitan Transport Authorities’ 2026 Barometer. Count each city in the published name of a qualifying reporting area if that city had operating metro service in 2025. Rotterdam and The Hague each count because RET Metro E served both. Exclude light rail, trams, commuter rail, planned services and cities whose areas have no Metro value, including Valencia. Frankfurt’s operator classifies its network as light rail. Select the country-qualified city if its name is shared.",
+  "pack": "geography",
+  "proposedAt": "2026-12-11T19:10:44+02:00",
+  "source": "https://www.emta.com/wp-content/uploads/2026/10/20261005_EMTA-Barometer_Final-report.pdf#page=12",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 21,
+  "answers": [
+    {
+      "text": "London (United Kingdom, London)",
+      "aliases": [
+        "London (England, London)",
+        "London, UK (England, London)",
+        "London (Great Britain, London)"
+      ],
+      "source": "https://tfl.gov.uk/maps/track/tube",
+      "tier": "plankton"
+    },
+    {
+      "text": "Paris (France, Paris)",
+      "aliases": [],
+      "source": "https://www.ratp.fr/informer/picts/plans/pdf/reseaux/metro.pdf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Berlin (Germany, Berlin.de)",
+      "aliases": [],
+      "source": "https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/2025-12-17-update-ubahn-stabil-ins-neue-jahr",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Madrid (Spain)",
+      "aliases": [],
+      "source": "https://www.crtm.es/tu-transporte-publico/metro/?lang=es",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Barcelona (Spain)",
+      "aliases": [],
+      "source": "https://www.tmb.cat/en/business-and-companies/special-services/map-licensing",
+      "tier": "schooler"
+    },
+    {
+      "text": "Athens (Greece)",
+      "aliases": [
+        "Athina (Greece)"
+      ],
+      "source": "https://www.stasy.gr/en/company/company-presentation/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stockholm (Sweden)",
+      "aliases": [],
+      "source": "https://sl.se/reseplanering/var-trafik/tunnelbanan",
+      "tier": "schooler"
+    },
+    {
+      "text": "Prague (Czechia)",
+      "aliases": [
+        "Praha (Czechia)",
+        "Prague (Czech Republic)"
+      ],
+      "source": "https://www.dpp.cz/cs/data/V%C3%BDro%C4%8Dn%C3%AD%20zpr%C3%A1vy/Annual%20report/DPP_ANNUAL_REPORT_2025.pdf#page=103",
+      "tier": "schooler"
+    },
+    {
+      "text": "Brussels (Belgium)",
+      "aliases": [
+        "Bruxelles (Belgique)",
+        "Brussel (België)"
+      ],
+      "source": "https://www.stib-mivb.be/about-stib-mivb/rapport-annuel-2025/company",
+      "tier": "schooler"
+    },
+    {
+      "text": "Copenhagen (Denmark)",
+      "aliases": [
+        "København (Danmark)"
+      ],
+      "source": "https://m.dk/en/travel-with-the-metro/explore-copenhagen/urban-highlights/win-this-years-new-years-quiz-do-you-remember-the-biggest-moments-in-metro-in-2025/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lisbon (Portugal)",
+      "aliases": [
+        "Lisboa (Portugal)"
+      ],
+      "source": "https://www.metrolisboa.pt/institucional/",
+      "tier": "rare"
+    },
+    {
+      "text": "Budapest (Hungary)",
+      "aliases": [],
+      "source": "https://bkk.hu/rolunk/bemutatkozas/a-bkk-szamokban",
+      "tier": "rare"
+    },
+    {
+      "text": "Warsaw (Poland)",
+      "aliases": [
+        "Warszawa (Polska)"
+      ],
+      "source": "https://metro.waw.pl/o-firmie/historia-budowy-metra/",
+      "tier": "rare"
+    },
+    {
+      "text": "Helsinki (Finland)",
+      "aliases": [],
+      "source": "https://www.hsl.fi/container/runkolinjat",
+      "tier": "rare"
+    },
+    {
+      "text": "Lyon (France, Auvergne-Rhône-Alpes)",
+      "aliases": [],
+      "source": "https://www.tcl.fr/sites/default/files/2025-08/StationMetro_AGGLO_%202025.pdf#page=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Rotterdam (Netherlands)",
+      "aliases": [],
+      "source": "https://bestanden.ret.nl/user_upload/Documenten/PDF/Omleidingen/2025_Werkzaamheden/online-folder-Groene-Boog.pdf#page=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Sofia (Bulgaria)",
+      "aliases": [],
+      "source": "https://www.metropolitan.bg/shema/dejstvashto-metro",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Turin (Italy)",
+      "aliases": [
+        "Torino (Italia)"
+      ],
+      "source": "https://www.gtt.to.it/cms/linee-e-orari/torino-e-cintura/urbana/240-metropolitana",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Hague (Netherlands)",
+      "aliases": [
+        "Den Haag (Nederland)"
+      ],
+      "source": "https://bestanden.ret.nl/user_upload/Documenten/PDF/Omleidingen/2025_Werkzaamheden/online-folder-Groene-Boog.pdf#page=1",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Toulouse (France, Toulouse)",
+      "aliases": [],
+      "source": "https://projetsmetro.tisseo.fr/actualites/consultez-nos-chiffres-cles-2025",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Thessaloniki (Greece)",
+      "aliases": [],
+      "source": "https://www.thessmetro.gr/en/infrastructure/",
+      "tier": "krillion"
+    }
+  ]
+}

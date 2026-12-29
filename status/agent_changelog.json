@@ -1,5 +1,634 @@
 [
   {
+    "timestamp": "2026-12-29T17:57:36Z",
+    "processed": 16,
+    "autoPushedDev": 0,
+    "stagedNew": 16,
+    "items": [
+      {
+        "prompt": "Name a knot from the Introductory Lessons in Haimei Cao’s Chinese Knotting (2023). Use the full name for variants.",
+        "pack": "general",
+        "before": 0,
+        "after": 85,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-named-knot.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "1a93854e95ffd37e8f32f41f25ad2da21cc176d00db47e7990a9f371e5a8675d",
+          "reviewedGitBytesSha256": "1a93854e95ffd37e8f32f41f25ad2da21cc176d00db47e7990a9f371e5a8675d",
+          "payloadFingerprint": "5c14fa17c3a7e0777011521092563b6118aadf192bf1dc68ebe081d9c0a25671",
+          "canonicalVerified": 85,
+          "aliasesVerified": 18,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 11,
+            "schooler": 24,
+            "rare": 29,
+            "deepcut": 18,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA reconciles the 85 eligible named headings in the 2023 English edition of Haimei Cao’s Chinese Knotting and 18 supported aliases. The released matcher reproduced 103 exact and plural keys, 257 ordinary routes, 7 deliberate selections, 85 printed routes and 142 exclusion checks. Bare Butterfly Knot and Figure 8 Knot earn zero direct and select the correct qualified owners. Authentic Alpine and Figure 9 variants fully miss. A deliberately copied Cao page qualifier on Figure 9 can still fuzzy-score.",
+          "sources": [
+            "https://www.betterworldbooks.com/product/detail/chinese-knotting-an-illustrated-guide-of-100-projects-9781632880055",
+            "https://lyon.ecampus.com/chinese-knotting-illustrated-guide-100/bk/9781632880055"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a named knot.",
+            "pack": "general",
+            "proposedAt": "2026-12-11T22:14:16+02:00"
+          }
+        },
+        "previousPrompt": "Name a named knot."
+      },
+      {
+        "prompt": "Name a branded candy or chocolate bar sold in the U.S. or U.K.",
+        "pack": "brands",
+        "before": 0,
+        "after": 36,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-candy-or-chocolate-bar.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "0e56841587b9fa716c46f3481157bc03712b5ee0e3a9b5be83707facad1c6b8b",
+          "reviewedGitBytesSha256": "0e56841587b9fa716c46f3481157bc03712b5ee0e3a9b5be83707facad1c6b8b",
+          "payloadFingerprint": "1286bd6a9a3acf5a8d1f5e67b83faaed13d333c82d4a3e53453975b02bdfca59",
+          "canonicalVerified": 36,
+          "aliasesVerified": 15,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 11,
+            "rare": 10,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA checked 36 representative marketed U.S. and U.K. bars, 15 supported aliases, all 51 exact and plural keys, 412 inherited cases and 27 focused Galaxy tests. The sourced 42g Galaxy heading scores directly and the ordinary weight-free form selects the same owner. Genuine Babe Ruth, Klondike Krunch, BioTechUSA Zero Bar, Ripple, caramel, ice cream and Dove cases checked fully miss. Bare chocolate bar gives zero with a visibly named first choice. Nearby weight typos can score the same marketed bar line, and deliberately crossed brand qualifiers can still fuzzy-score.",
+          "sources": [
+            "https://www.galaxychocolate.co.uk/products/galaxy-bars/galaxy-milk-chocolate-bar-42g-galaxy",
+            "https://www.babyruth.com/products/baby-ruth-base-bar",
+            "https://www.hersheyland.com/zero",
+            "https://www.marsbar.co.uk/our-story",
+            "https://www.kinder.com/us/en/bueno-us-landing-page"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a candy or chocolate bar.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a candy or chocolate bar."
+      },
+      {
+        "prompt": "Name an offshore sailing race from this round’s selection. Each had a 500-nautical-mile or longer edition in 2020–2025.",
+        "pack": "sports",
+        "before": 0,
+        "after": 25,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-sailing-or-yacht-race.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "ff3c3402ac164305c89d38524d9d5159563629261ad2c3297f86bdfc51046c00",
+          "reviewedGitBytesSha256": "ff3c3402ac164305c89d38524d9d5159563629261ad2c3297f86bdfc51046c00",
+          "payloadFingerprint": "383499f79230654db942ada43c906d67539bfdf461c3749af3d4ce877db0a9de",
+          "canonicalVerified": 25,
+          "aliasesVerified": 41,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent actual saved QA verified 25 named offshore races with documented completed editions of at least 500 nautical miles during 2020–2025 and 41 supported aliases. Both compilers retained the same 66 keys and owners. The released matcher reproduced 82 ordinary routes, 218 exclusions, 45 focused cases and independent positive and negative cases. Bare Route du Café and La Route du Café select the right race, official Mini Transat EuroChef scores directly, and bare Transat Anglaise selects the explicitly qualified modern race with zero direct credit. Genuine OSTAR and Plymouth–Newport routes miss. Three deliberately crossed Fastnet qualifiers can still fuzzy-score.",
+          "sources": [
+            "https://www.transatcafelor.org/article/la-transat-cafe-lor",
+            "https://www.classemini.com/course-fr-mini-transat-eurochef-2021.html",
+            "https://www.thetransat.com/en",
+            "https://rwyc.org/ostar-history/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a sailing or yacht race.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a sailing or yacht race."
+      },
+      {
+        "prompt": "Name a chess grandmaster ranked in the top 30 of FIDE’s December 2026 standard open list.",
+        "pack": "sports",
+        "before": 0,
+        "after": 30,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-chess-grandmaster.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "34536cd69260baba8857057590f529c1ac0d212ef5cddbf403fe3984464e1403",
+          "reviewedGitBytesSha256": "34536cd69260baba8857057590f529c1ac0d212ef5cddbf403fe3984464e1403",
+          "payloadFingerprint": "3e3b0314ce2e55d2e98776b42da0196c3a5b4643a8a72684d12cdebd30a8f64b",
+          "canonicalVerified": 30,
+          "aliasesVerified": 35,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 5,
+            "schooler": 9,
+            "rare": 9,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent actual saved QA verified the December 2026 FIDE Standard Open first 30 ranks, all GM titles and 35 aliases. Both compilers and the released matcher retained 65 exact and plural keys. Focused tests covered the published full names and the qualified Hikaru Nakamura chess identity. The ordinary Nakamura names earn zero direct and select the correct GM, with verified manga and other excluded names missing. Genuine Magnus Carlsson and players below the cutoff miss. The deliberately crossed Magnus Carlsson with Carlsen’s precise Norway rank qualifier can still fuzzy-score.",
+          "sources": [
+            "https://www.fide.com/fide-december-2026-rating-list-published/",
+            "https://en.chessbase.com/post/fide-ratings-december-2026",
+            "https://grandchesstour.org/players/rameshbabu-praggnanandhaa/",
+            "https://ratings.fide.com/crt/main227579.pdf#page=1"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a chess grandmaster.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a chess grandmaster."
+      },
+      {
+        "prompt": "Name someone inducted as a player into the Premier League Hall of Fame through the 2024 class. Give the player’s full name.",
+        "pack": "sports",
+        "before": 0,
+        "after": 22,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-premier-league-soccer-player.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "315917e0b02f31427b405d03d077127fe98e103c12819374905e9ae4f651a4a0",
+          "reviewedGitBytesSha256": "315917e0b02f31427b405d03d077127fe98e103c12819374905e9ae4f651a4a0",
+          "payloadFingerprint": "32b76df687b704122b8a738c04f946f835bf3a65cb61932f494bf456f0331d13",
+          "canonicalVerified": 22,
+          "aliasesVerified": 9,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified the 22 player inductees in the Premier League Hall of Fame through 2024, nine supported aliases, 31 exact and plural keys, both compilers and all inherited game routes plus 25 focused namesake and father cases. The published full names score correctly. Bare Terry, Wright and both Cole forms earn zero direct with an explicitly identified selection. Genuine other players, performers and the elder Lampard miss. Crossed year forms can match the same player, and the separately disclosed altered Rob Keane input coupled to Roy’s inductee year can still fuzzy-score.",
+          "sources": [
+            "https://www.premierleague.com/en/news/3972663",
+            "https://www.premierleague.com/en/news/3978038",
+            "https://www.realmadrid.com/en-US/the-club/history/football-legends/david-robert-joseph-beckham",
+            "https://www.mancity.com/mancitylegends/aguero-sergio"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a Premier League soccer player.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a Premier League soccer player."
+      },
+      {
+        "prompt": "Name a Serie A top scorer from 1994–95 through 2025–26.",
+        "pack": "sports",
+        "before": 0,
+        "after": 27,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-serie-a-soccer-player.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "1d656a1919615ffc34b261df5b0411741882018b4c72ffbb6ca5481b905eea10",
+          "reviewedGitBytesSha256": "1d656a1919615ffc34b261df5b0411741882018b4c72ffbb6ca5481b905eea10",
+          "payloadFingerprint": "87c270b16c5732e7b08b29e30165baa493e819ca9b9a636923b43955d30d0338",
+          "canonicalVerified": 27,
+          "aliasesVerified": 15,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 8,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified all 32 Serie A seasons from 1994–95 through 2025–26, 36 winning placements including four tied seasons, 27 players and 15 supported aliases. Both compilers and the released matcher agree on 42 exact and plural keys. All 57 prior answer routes preserve ownership, 178 prior exclusions plus focused and role checks passed, and the four published alternate names score directly. Gabriel Batista and his genuine club and goalkeeper qualifiers fully miss. Bare Batistuta names reach the explicit correct player. A contrived Gabriel Omar Batista spelling can still fuzzy-score against the documented full name.",
+          "sources": [
+            "https://en.legaseriea.it/serie-a/news/serie-a-enilive-2025-26-in-numbers",
+            "https://halloffame.juventus.com/en/hall-of-fame/david-trezeguet",
+            "https://www.sslazio.it/en/news/eventi/lo-speciale-di-lazio-style-radio-per-il-compleanno-di-signori",
+            "https://www.botafogo.com.br/elenco/futebol/gabriel-batista"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a Serie A soccer player.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a Serie A soccer player."
+      },
+      {
+        "prompt": "Name a player who led Germany’s Bundesliga in goals in any season from 1963/64 through 2025/26.",
+        "pack": "sports",
+        "before": 0,
+        "after": 48,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-bundesliga-soccer-player.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "4a8b6db08258abd027b6b5ba324a5ec5dd198a1b1425a617ced1c20193dad85d",
+          "reviewedGitBytesSha256": "4a8b6db08258abd027b6b5ba324a5ec5dd198a1b1425a617ced1c20193dad85d",
+          "payloadFingerprint": "ec2f3665089e238db6dfc22ec25eb01835066d7e85defa8c9a57ca7214604132",
+          "canonicalVerified": 48,
+          "aliasesVerified": 11,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 14,
+            "rare": 15,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified 63 German first-division seasons, 74 top-scoring placements with 11 ties, 48 players and 11 aliases. The released matcher and both compilers agree on all 59 exact and plural keys. The saved replay retained 198 prior outcomes and covered the five new source-supported aliases, genuine competing names and common probes. Authenticated Luca Tosi and other distinct footballers, club and place qualifications miss. Bare Kickers and Offenbach can offer an explicit Dieter Müller choice at zero direct. Bare Gerhard Mueller misses, while the verified award-qualified spelling scores. The deliberately borrowed Toni World Cup qualifier on Luca Tosi can still fuzzy-score.",
+          "sources": [
+            "https://www.dfb.de/news/detail/sechserpack-und-schicksalsschlaege-dieter-mueller-wird-70-260223/",
+            "https://www.recife.pe.leg.br/comunicacao/noticias/idolo-do-santa-cruz-ganha-cidadania-recifense-1",
+            "https://www.deutsche-biographie.de/dboM4430-4.html",
+            "https://app.francefootball.fr/fiche/joueur/muller-gerd-rfa/9446"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a Bundesliga soccer player.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a Bundesliga soccer player."
+      },
+      {
+        "prompt": "Name a martial art or combat sport from the 2019 Chungju Masterships or 2023 Riyadh World Combat Games. Use a main programme name. Skip weapon-specific sports, armwrestling and kabaddi.",
+        "pack": "sports",
+        "before": 0,
+        "after": 21,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-martial-art.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "e8e0922bb0eed71e7b3bdfc2dced86c494be2feed804ce5ab3a4ddedfdfb11c2",
+          "reviewedGitBytesSha256": "e8e0922bb0eed71e7b3bdfc2dced86c494be2feed804ce5ab3a4ddedfdfb11c2",
+          "payloadFingerprint": "cd57558fe34e3a82113494044f7833aeb744ca3e2ccb986b2d405fd8b012fba4",
+          "canonicalVerified": 21,
+          "aliasesVerified": 20,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 6,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified all 21 distinct main-programme headings across the two dated Chungju and Riyadh event programmes, 20 aliases, and 41 keys in the released matcher and both compilers. Archived bytes and all permitted alias changes were reversed and verified. Authentic Samba is rejected, the official Sambo and Sombo wrestling wording selects only the right named sport, and the separately documented Sumo and Wrestling routes preserve correct ownership. The stored glossary is limited to the public names and event classifications. Disclosed residuals include scoreable choices for short fragments, a few genuine longer optional wordings that miss, and synthetic inputs that reuse an eligible qualifier.",
+          "sources": [
+            "https://www.prnewswire.com/news-releases/world-martial-arts-competition-kicks-off-in-chungju-300910359.html",
+            "https://en.yna.co.kr/view/AEN20190906009300325",
+            "https://www.worldcombatgames.sport/legacy-of-riyadh-2023-world-combat-games-to-be-felt-for-years-to-come/",
+            "https://sambo.sport/en/news/chempionat-ssha-po-sambo-proshel-v-universitete-dryu/",
+            "https://usasambo.com/sambo-history/",
+            "https://www.antaranews.com/berita/1902544/prajurit-kodim-1417-kendari-latihan-beladiri-yong-moo-do"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a martial art.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a martial art."
+      },
+      {
+        "prompt": "Name an official Games-wide mascot from the Summer or Winter Olympics, through Milano Cortina 2026. For a group, name one character.",
+        "pack": "sports",
+        "before": 0,
+        "after": 46,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-official-olympic-games-mascot.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "60f4ecfe3d4fc8ec23bded7c589dec5d2e990cbff30e6c70dfcb069f5c424516",
+          "reviewedGitBytesSha256": "60f4ecfe3d4fc8ec23bded7c589dec5d2e990cbff30e6c70dfcb069f5c424516",
+          "payloadFingerprint": "cc4eab10e2ee3b690737707f67b22261429835f253d70d5c36cc4acb0a5df9e9",
+          "canonicalVerified": 46,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 14,
+            "rare": 14,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified 46 official Games-wide mascots across 28 Summer and Winter Games, 13 sourced aliases, and 59 keys in both compilers and the released one-choice scorer. The exact Misha-only repair distinguishes Masha while retaining the official Misha, Mischa and Mishka name forms and the established Sochi routes. The prior extended display and some optional word orders do not resolve. Shared or short fragments can still show zero-direct named choices, and a fabricated Masha label with the eligible bear's exact full name can still fuzzy score.",
+          "sources": [
+            "https://stillmed.olympic.org/media/Document%20Library/OlympicOrg/Factsheets-Reference-Documents/Games/Mascots/Reference-document-OG-Mascots-from-Munich-1972-to-Rio-2016.pdf#page=8",
+            "https://olympic.ca/2018/07/12/19-magnificent-mascots-from-summer-olympic-games/",
+            "https://www.fil-luge.org/cdn/uploads/fil-magazin-1-2020-web.pdf#page=31",
+            "https://www.eok.ee/organization/news/today-marks-40-years-since-the-beginning-of-the-olympic-sailing-regatta-in-tallinn"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an official Olympic Games mascot.",
+            "pack": "sports",
+            "proposedAt": "2026-12-11T21:04:33+02:00"
+          }
+        },
+        "previousPrompt": "Name an official Olympic Games mascot."
+      },
+      {
+        "prompt": "Name an athlete who won an individual track or field gold medal at the 2025 World Athletics Championships in Tokyo.",
+        "pack": "sports",
+        "before": 0,
+        "after": 36,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-track-and-field-athlete.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "1dec1d0258375ed45c3265a004bfc5b21e338a0b9a76973e4d330a124405bc23",
+          "reviewedGitBytesSha256": "1dec1d0258375ed45c3265a004bfc5b21e338a0b9a76973e4d330a124405bc23",
+          "payloadFingerprint": "1a3c061e7884fc7986fe8cd6bb0f0274eb3aea99f22622622712e8b759cdf05f",
+          "canonicalVerified": 36,
+          "aliasesVerified": 16,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 13,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA reconciled 38 Tokyo 2025 individual stadium championship gold results to 36 athletes, with 16 aliases and 52 keys in both compilers and the released one-choice scorer. All 76 printed Tokyo name routes, 92 ordinary routes and 567 exclusions passed. The exact coach handle and three wrong surname-first witnesses fully miss. Ambiguous surname-first Olympic spellings for Ståhl and Moon still miss as on the original Stage. Ordinary and distinguishing forms play. Official Katzberg is the displayed spelling, and the sourced minor Kazberg input variant preserves ordinary and handle credit. Three deliberately crossed display labels can still fuzzy-score.",
+          "sources": [
+            "https://www.worldathletics.org/en/competitions/world-athletics-championships/tokyo25-7190593/index",
+            "https://trackandfieldnews.com/2025-world-championships-medal-winners-chart/",
+            "https://olympic.ca/2024/08/04/ethan-katzberg-wins-gold-in-mens-hammer/",
+            "https://www.yleisurheilu.fi/uutinen/katzberg-kaikkien-aikojen-moukarifinaalin-kuningas-kipyegon-tinch-ja-kerr-mestareiksi/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a track and field athlete.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a track and field athlete."
+      },
+      {
+        "prompt": "Name a player who took the court for France’s men or Italy’s women in indoor volleyball at Paris 2024.",
+        "pack": "sports",
+        "before": 0,
+        "after": 25,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-player-who-has-competed-in-a-men-s-or-women-s-olympic-volleyball-tournament.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "c6562a218d1675a4d42bea513addf78180403fd225b2f2e521d6ec69e4a7d13e",
+          "reviewedGitBytesSha256": "c6562a218d1675a4d42bea513addf78180403fd225b2f2e521d6ec69e4a7d13e",
+          "payloadFingerprint": "ce6e6ef36a46d4f98679a601797ea95fa082280d177bb542c60b689fc4e0a425",
+          "canonicalVerified": 25,
+          "aliasesVerified": 8,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA confirmed the complete scoped 25 players, eight same-owner aliases and 33 exact/plural/compiled keys. The actual one-choice matcher reproduced 782 distinct inputs and all 314 hard exclusions, both caps and saved rarity. Sara Fahr and Orro's documented handle now deliberately select their own players at 60 and 30; documented separate Orru and Farr names and wrong bare handles fully miss. Crossed copied-name composites may still fuzzy-score. An isolated alternate spelling of Orro and a published full-order variant for Loveth remain optional misses.",
+          "sources": [
+            "https://fipavfirenze.it/notizie/dalla-serie-a/2216-sara-fahr-una-vicecampionessa-del-mondo-per-il-bisonte.amp.html",
+            "https://www.verovolley.com/wp-content/uploads/2022/03/FIFA-MASTER-2022-Marketing.pdf#page=13",
+            "https://www.federvolley.it/parigi-2024-pallavolo-comunicato-del-11-agosto-2024",
+            "https://www-old.prod.cev.eu/Competition-Area/MatchPage.aspx?CID=12861&ID=1573&PID=2992&mID=84471"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a player who has competed in a men's or women's Olympic volleyball tournament.",
+            "pack": "sports",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a player who has competed in a men's or women's Olympic volleyball tournament."
+      },
+      {
+        "prompt": "Name a team on the NHL’s December 29, 2026 roster. Use its current name.",
+        "pack": "sports",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-nhl-team.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "094a01ca20816e9eca3d45340dfbb24fd228d0e2bc8e2eef0f9d2075cc7f7768",
+          "reviewedGitBytesSha256": "094a01ca20816e9eca3d45340dfbb24fd228d0e2bc8e2eef0f9d2075cc7f7768",
+          "payloadFingerprint": "adf18a6b16fd2bfed3d70591b0ca70d956b823b73938e15d4747769c3768a80d",
+          "canonicalVerified": 32,
+          "aliasesVerified": 40,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA confirmed 32 current NHL clubs, 40 aliases and 72 exact and plural keys in both compilers. Released one-choice replay confirmed 911 inputs, including 119 ordinary routes and 674 exclusions, and 56 independent focused checks. Both current Vancouver names and older short league qualifiers deliberately select the correct 30-point answer. Six former wrong league forms, historical clubs, affiliates and documented women's team comparisons fully miss. Optional French LNH-only forms still miss, and eight deliberately crossed compound bilingual inputs still fuzzy-score with both correct team names copied.",
+          "sources": [
+            "https://www.nhl.com/info/teams/",
+            "https://www.nhl.com/canucks/",
+            "https://www.nhl.com/fr/news/les-noms-des-30-equipes-de-la-lnh-expliques-284007174",
+            "https://bcsportshall.com/honoured_member/1945-46-vancouver-canucks/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an NHL team.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name an NHL team."
+      },
+      {
+        "prompt": "Name a city named in an EMTA reporting area with metro lines in the 2026 Barometer (2025 data). The city itself must have had operating metro service in 2025. Light rail does not count.",
+        "pack": "geography",
+        "before": 0,
+        "after": 21,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-city-with-an-operational-metro-or-subway-system.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "5bd1a7b331fc4a0b9187115e863932db8b6b00c229ae15a3d09d218ad44acf0e",
+          "reviewedGitBytesSha256": "5bd1a7b331fc4a0b9187115e863932db8b6b00c229ae15a3d09d218ad44acf0e",
+          "payloadFingerprint": "948eacc21ae3dacbd36dca5bab2545dc9882bb961c70b08250dc012cd2570d90",
+          "canonicalVerified": 21,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 6,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified all 21 cities across 20 qualifying EMTA areas for the 2025 data in the 2026 Barometer, plus 13 aliases and 34 keys in both compilers and matcher indexes. Released one-choice replay passed 321 inherited outcomes including 167 exclusions, 211 sourced rivals, 40 generic and 23 focused positives. Seven former labels retain the same owner and points by explicit selection. Actual rival localities and authentic qualifiers fully miss. Optional longer location labels can miss, and seven deliberately crossed inputs copying the eligible city qualifier still fuzzy-score.",
+          "sources": [
+            "https://www.emta.com/",
+            "https://www.berlin.de/rbmskzl/en/",
+            "https://www.ons.gov.uk/visualisations/areas/E12000007",
+            "https://www.insee.fr/fr/metadonnees/geographie/commune/81202-parisot",
+            "https://www.gemeinde-seedorf.de/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a city with an operational metro or subway system.",
+            "pack": "geography",
+            "proposedAt": "2026-12-11T19:10:44+02:00"
+          }
+        },
+        "previousPrompt": "Name a city with an operational metro or subway system."
+      },
+      {
+        "prompt": "Name a team that won the NCAA Division I men’s ice hockey championship from 1948 through 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-ncaa-college-sports-team.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "3ed3d8c0dc8f37272baa7b0084d34a5f26e01cf58bd711fbbd710f3346307071",
+          "reviewedGitBytesSha256": "3ed3d8c0dc8f37272baa7b0084d34a5f26e01cf58bd711fbbd710f3346307071",
+          "payloadFingerprint": "487096da68072ef97a2b82c872720d38622670790ac465ef43418591ee99a34a",
+          "canonicalVerified": 24,
+          "aliasesVerified": 63,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified the complete 78 awarded men's Division I ice hockey championships from 1948 through 2026, 24 schools and 63 aliases. Released one-choice replay preserved 87 exact and plural keys in both compilers, 86 ordinary routes, 141 exclusions, 30 mixed results and all 676 two-letter outcomes. Authentic WPI, women's teams and full newspaper identifiers fully miss. Shared Harvard input and UMD Bulldogs deliberately select the labeled eligible team. Three deliberately crossed labels can still fuzzy-score, and optional longer forms lack a route.",
+          "sources": [
+            "https://www.ncaa.com/news/icehockey-men/article/2026-04-13/frozen-four-history-and-team-records",
+            "https://wp-admin.uscho.com/ncaa-mens-division-i-ncaa-tournament/",
+            "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gocrimson.com/documents/2020/3/24/IHM20160208_Northeastern_Beanpot.pdf#page=1",
+            "https://umdbulldogs.com/sports/2013/8/31/About.aspx",
+            "https://unionathletics.com/news/2014/4/16/MICE_0416144804.aspx"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an NCAA college sports team.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name an NCAA college sports team."
+      },
+      {
+        "prompt": "Name a wrestler by ring name from a completed featured bout in CMLL’s first 12 anniversary editions (1934–1945). If a name is shared, select the wrestler from the listed bout.",
+        "pack": "sports",
+        "before": 0,
+        "after": 22,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-professional-wrestler.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "53217bf555ddffa484d95ef1fa5e99cba96c147f1ce91daf8a7e65389f0a9686",
+          "reviewedGitBytesSha256": "53217bf555ddffa484d95ef1fa5e99cba96c147f1ce91daf8a7e65389f0a9686",
+          "payloadFingerprint": "6a2847b2c0e24e52f7ac0ace4b9b5c798fc71c755f45ed8fcb13758dd133c0cc",
+          "canonicalVerified": 22,
+          "aliasesVerified": 11,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 2,
+            "schooler": 6,
+            "rare": 8,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified CMLL's first 12 anniversary editions, 1934–1945: 12 completed featured results in 11 editions, 26 listed wrestler slots and 22 owners. All 23 printed ring names, 33 exact and plural keys, 726 pinned inputs and 67 supplemental checks passed at the released one-choice limit. All 291 protected WWE inputs and the four documented later or separate namesake controls fully miss. Four authentic shared labels require the eligible wrestler selection. Tarzán López alone changed tier for the narrower scope; two optional non-table forms remain unsupported.",
+          "sources": [
+            "https://cmll.com/eventos-especiales/aniversario",
+            "https://cmllgaceta.wordpress.com/historia-de-los-aniversarios-del-cmll/",
+            "https://www.cultura.gob.mx/noticias/libros-revistas-y-literatura/2939-publica-conaculta-nuevo-libro-sobre-%26quotsanto-el-enmascarado-de-plata%22-en-su-26-aniversario-luctuoso.html",
+            "https://doodles.google/doodle/rodolfo-guzman-huerta-el-santos-99th-birthday/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a professional wrestler.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a professional wrestler."
+      },
+      {
+        "prompt": "Name a club that played in the 2025–26 men’s UEFA Champions League league phase.",
+        "pack": "sports",
+        "before": 0,
+        "after": 36,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-champions-league-club.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "2e13ef4500e94f81cc73264dc5c9d4081b1be5c45eaddff6ea873dc037821b1f",
+          "reviewedGitBytesSha256": "2e13ef4500e94f81cc73264dc5c9d4081b1be5c45eaddff6ea873dc037821b1f",
+          "payloadFingerprint": "32cce7d96a90783a88966e68a3874e9e1bf5a0378e9a2ab79b66446462f5cfbb",
+          "canonicalVerified": 36,
+          "aliasesVerified": 60,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 11,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified 36 clubs and 60 aliases, 96 exact and plural keys in both compilers, and 1,183 distinct released one-choice cases. The documented FK Bodoe/Glimt spelling, club-issued compact handles and unprefixed transliterations deliberately select the eligible senior club at 85, and Chelsea F.C. selects at 30. Authentic reserve, women's and academy clubs and numeric handles tested fully miss. Optional unsupported compressed forms and deliberately crossed copied senior-club qualifiers remain documented.",
+          "sources": [
+            "https://www.uefa.com/uefachampionsleague/history/seasons/2026/standings/",
+            "https://www.uefa.com/nationalassociations/teams/59333/",
+            "https://www.fotball.no/fotballdata/Lag/Hjem/?fiksId=401",
+            "https://www.gettyimages.co.uk/detail/news-photo/bodoe-glimts-norwegian-odin-bjortuft-and-slavia-pragues-news-photo/2235404283",
+            "https://www.glimt.no/om-klubben/folger-du-oss-her-copy",
+            "https://linktr.ee/bodoglimt"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a Champions League club.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a Champions League club."
+      }
+    ],
+    "wave": 12,
+    "batch": 16,
+    "independentlyVerified": 16,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 217,
+    "rawPopulatedDev": 78,
+    "redundantUnapprovedIdeasRemoved": [],
+    "canonicalScopeSelections": []
+  },
+  {
     "timestamp": "2026-12-29T13:12:28Z",
     "type": "Checking import QA metadata",
     "processed": 2,

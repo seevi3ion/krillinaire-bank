@@ -1415,6 +1415,22 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "auto-staged-name-a-named-knot.json",
+    "prompt": "Name a knot from the Introductory Lessons in Haimei Cao’s Chinese Knotting (2023). Use the full name for variants.",
+    "pack": "general",
+    "totalDistinct": 85,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 11,
+      "schooler": 24,
+      "rare": 29,
+      "deepcut": 18,
+      "krillion": 1
+    },
+    "scope": "Use the individually named knot headings in Introductory Lessons, pages 39–178, of Haimei Cao’s Chinese Knotting, second English edition, Shanghai Press, 2023, ISBN 9781632880055. Both basic and decorative forms count. Separately named knot variants are separate answers. The four headings listed as hitches and the plain four-strand plait are excluded. Choose the exact craft form when a name can refer to more than one knot. Separate ends, counts, or directions only qualify when named as their own lesson.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-figure-from-egyptian-mythology.json",
     "prompt": "Name an ancient Egyptian god, goddess, or other named mythic figure featured in The Met’s 2025 Divine Egypt exhibition guide. Select the full figure if prompted.",
     "pack": "history",
@@ -1856,6 +1872,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-bundesliga-soccer-player.json",
+    "prompt": "Name a player who led Germany’s Bundesliga in goals in any season from 1963/64 through 2025/26.",
+    "pack": "sports",
+    "totalDistinct": 48,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 14,
+      "rare": 15,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "The complete scoring-leader list for the 63 completed seasons of the men's first-division Bundesliga, 1963/64 through 2025/26 inclusive. All players tied on the most league goals qualify, and repeat winners score once. Give a player’s name and choose the matching footballer when names are shared.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-famous-drummer.json",
     "prompt": "Name a drummer inducted into the Modern Drummer Hall of Fame by its annual Readers Poll from 1979 through 2026. Choose the matching person if names are shared.",
     "pack": "music",
@@ -1937,6 +1969,23 @@
     },
     "scope": "All 46 medicines in the FDA Center for Drug Evaluation and Research (CDER) novel approval catalog with an original approval in calendar year 2017. Each catalog entry scores once. The original U.S. brand and its listed active ingredient or complete ingredient combination share one answer. Later brands and reformulations, new uses of existing products, nonprescription approvals outside this catalog, vaccines approved by CBER, devices and supplements do not qualify.",
     "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-official-olympic-games-mascot.json",
+    "prompt": "Name an official Games-wide mascot from the Summer or Winter Olympics, through Milano Cortina 2026. For a group, name one character.",
+    "pack": "sports",
+    "totalDistinct": 46,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 14,
+      "rare": 14,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Named official Games-wide characters from the completed senior Summer and Winter Olympic editions. The roster begins with Munich 1972 for the Summer Games and Innsbruck 1976 for the Winter Games. Each IOC-named individual counts once. Shared group names can offer the individual choices. Paralympic mascots, Youth Olympic mascots, unofficial characters, Olympic companions, sport-specific characters and proposals replaced before the Games fall outside this roster.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2265,6 +2314,38 @@
     "scope": "A representative set of games released on the U.S. Steam store through December 31, 2025. The story must have a fixed playable lead, or one of its fixed co-leads, who is non-human. For example, the lead can be an animal, spirit or other non-human character. A character creator that can optionally make a non-human character, a vehicle, a companion and temporary guest play do not qualify. A port or enhanced edition of the same campaign counts once. Distinct sequels can count in their own right. Select the intended edition or qualified title when shown."
   },
   {
+    "file": "auto-staged-name-a-candy-or-chocolate-bar.json",
+    "prompt": "Name a branded candy or chocolate bar sold in the U.S. or U.K.",
+    "pack": "brands",
+    "totalDistinct": 36,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 11,
+      "rare": 10,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "This round features a representative selection of standard branded bar lines sold by Mars, Hershey, Ferrero, Cadbury and Nestlé in their U.S. or U.K. catalogs, checked December 29, 2026. Give the name of the bar. Count a standard line once. Sizes, flavors and multipacks do not add answers. Company names, loose candy, baking pieces, spreads, ice cream, cereal bars and protein bars are outside this round."
+  },
+  {
+    "file": "auto-staged-name-a-champions-league-club.json",
+    "prompt": "Name a club that played in the 2025–26 men’s UEFA Champions League league phase.",
+    "pack": "sports",
+    "totalDistinct": 36,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 11,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use the 36 senior men’s clubs that each played eight matches in the 2025–26 UEFA Champions League league phase, from 16 September 2025 through 28 January 2026. The qualifying rounds alone do not count. Exclude women’s, reserve and youth teams, and clubs that appeared only in other seasons. Use the club’s name as listed by UEFA. Choose the senior men’s team when the name is shared. Each club counts once.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-shakespeare-play.json",
     "prompt": "Name a Shakespeare play printed in the 1623 First Folio. Give the part number for Henry IV or Henry VI.",
     "pack": "words",
@@ -2278,6 +2359,22 @@
       "krillion": 1
     },
     "scope": "Use the 36 plays printed in the 1623 volume, including Troilus and Cressida. Established variants count for the same play. The Henry IV and Henry VI parts count separately. If titles are similar, select the Shakespeare edition from the suggestions.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-track-and-field-athlete.json",
+    "prompt": "Name an athlete who won an individual track or field gold medal at the 2025 World Athletics Championships in Tokyo.",
+    "pack": "sports",
+    "totalDistinct": 36,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 13,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use the official individual stadium event results at the senior outdoor World Athletics Championships in Tokyo from 13 to 21 September 2025. The heptathlon and decathlon count. Road races and relays are excluded. Each athlete counts once. For shared names, choose the athlete and event that match.",
     "limitedScopeAtLimit": true
   },
   {
@@ -2511,6 +2608,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-an-nhl-team.json",
+    "prompt": "Name a team on the NHL’s December 29, 2026 roster. Use its current name.",
+    "pack": "sports",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use the 32 active 2026–27 National Hockey League clubs in the December 29, 2026 standings. Each current club counts once. Utah Mammoth is the current name. The present Winnipeg Jets count once under the active listing, which is distinct from the team’s combined historical statistics. Select the full NHL club when a name is shared. Former team names, retired teams, relocated predecessors under earlier names, affiliates, junior clubs, and teams from other leagues are outside scope.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "approved-town-or-city-in-china-1170.json",
     "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
     "pack": "geography",
@@ -2575,6 +2689,22 @@
     },
     "scope": "Use the Recording Academy’s lead artist credits for the winning tracks from 1998 through the completed 2026 awards, including when the category was called Best Dance Recording. Each co-headliner counts. A credit after “Featuring” or “With” is a guest credit for this question. Bands count under their billed name.",
     "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-chess-grandmaster.json",
+    "prompt": "Name a chess grandmaster ranked in the top 30 of FIDE’s December 2026 standard open list.",
+    "pack": "sports",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 5,
+      "schooler": 9,
+      "rare": 9,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "The complete 30 players holding FIDE’s GM title whose published places were 1 through 30 in the December 2026 FIDE Standard Open monthly ratings table. Eligibility uses printed Standard Open ranks and the FIDE GM title, including for players who also appear in other categories. Display qualifiers refer to this month’s list and the player’s published identity.",
     "limitedScopeAtLimit": true
   },
   {
@@ -2759,6 +2889,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-serie-a-soccer-player.json",
+    "prompt": "Name a Serie A top scorer from 1994–95 through 2025–26.",
+    "pack": "sports",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 8,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the final goal totals in Italy’s men’s Serie A for every completed season from 1994–95 to 2025–26, inclusive. Anyone who finished outright or joint top for league goals in any of those seasons counts once. Cup goals and other leagues are outside the roster. Select the identified player if a name is shared.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-song-whose-title-contains-a-question-mark.json",
     "prompt": "Name a song that reached the Billboard Hot 100 top five with a question mark in its chart title by the end of 2025. Add the artist for shared titles.",
     "pack": "music",
@@ -2805,6 +2952,39 @@
     },
     "scope": "Use the UK No. 1 table and the additional high-selling releases named in the sales section of Official Charts’ June 2020 live-albums feature. Include officially released audio albums whose main program captures music performed before a concert audience, including a filmed concert that also had an audio album, live lead vocals with studio accompaniment, and a live show mixing songs and spoken stories. Leave out EPs, studio-and-live anthologies, BBC radio-session collections, concerts without an eligible album, standalone films, bootlegs and unrelated releases. Enter the album title. Use the artist, year or live album label to distinguish shared titles and releases.",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-player-who-has-competed-in-a-men-s-or-women-s-olympic-volleyball-tournament.json",
+    "prompt": "Name a player who took the court for France’s men or Italy’s women in indoor volleyball at Paris 2024.",
+    "pack": "sports",
+    "totalDistinct": 25,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the two gold-winning indoor teams at the Paris 2024 Olympics. Players must have taken the court as starters, substitutes or liberos in at least one tournament match. A replacement who played counts. Unused reserves, staff, beach volleyball, other teams and other editions are excluded.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-sailing-or-yacht-race.json",
+    "prompt": "Name an offshore sailing race from this round’s selection. Each had a 500-nautical-mile or longer edition in 2020–2025.",
+    "pack": "sports",
+    "totalDistinct": 25,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "This round uses a selection of named offshore sailing races with an official course of at least 500 nautical miles in a completed edition from 2020 through 2025. Name the whole race. A race with several legs counts once, and historical names for the same race share one answer. Individual legs, race series or calendars, boats, short-course regattas, powerboat races and surfing events are excluded. If a name is shared, select the matching sailing race.",
+    "flare": "auto-staged"
   },
   {
     "file": "auto-staged-name-a-ski-resort.json",
@@ -2922,6 +3102,23 @@
       "krillion": 1
     },
     "scope": "Use an apple cultivar from the publication’s 24-entry table. A retail or historic name counts where it identifies one listed cultivar. Separately named strains, multi-cultivar brands, other fruit and prepared apple foods are outside this round.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-ncaa-college-sports-team.json",
+    "prompt": "Name a team that won the NCAA Division I men’s ice hockey championship from 1948 through 2026.",
+    "pack": "sports",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the NCAA’s completed men’s Division I ice hockey championship results from 1948 through 2026, including the early editions in the NCAA’s own championship record. A school counts once for its winning varsity program. School or established team names work. Choose the labeled campus when names are shared. Runner-up finishes, canceled editions, other divisions, women’s teams, club teams and conference championships do not qualify.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -3092,6 +3289,38 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-premier-league-soccer-player.json",
+    "prompt": "Name someone inducted as a player into the Premier League Hall of Fame through the 2024 class. Give the player’s full name.",
+    "pack": "sports",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "All 22 player inductees from the inaugural 2021 class through the completed 2024 Premier League Hall of Fame class. Eligibility requires induction for a Premier League playing career and a recorded appearance in the competition. The 2023 managerial induction category and induction classes after 2024 are outside the scope. Appearance counts are Premier League appearances.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-professional-wrestler.json",
+    "prompt": "Name a wrestler by ring name from a completed featured bout in CMLL’s first 12 anniversary editions (1934–1945). If a name is shared, select the wrestler from the listed bout.",
+    "pack": "sports",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 2,
+      "schooler": 6,
+      "rare": 8,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the ring names printed in CMLL’s results for its first 12 anniversary editions, from 1934 through 1945. Winners and opponents count, including each named wrestler on a team. The 1937 listing names wrestlers without recording a completed bout. The archive has two results in 1938 and dates its 1940 result September 19.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-sports-movie.json",
     "prompt": "Name a sports movie released in the 1980s or 1990s from AFI’s 2008 10 Top 10 Sports ballot. For shared titles, check the cast or director on the suggested film.",
     "pack": "cinema",
@@ -3122,6 +3351,38 @@
     },
     "scope": "Use the Foundation’s award year and the individual chef’s name. Joint winners count individually. The named national and regional chef awards qualify. The separate pastry, restaurant, media, and lifetime awards are outside this scope. When a name is shared, select the chef by her restaurant.",
     "flare": "submitted by Paul Hale",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-city-with-an-operational-metro-or-subway-system.json",
+    "prompt": "Name a city named in an EMTA reporting area with metro lines in the 2026 Barometer (2025 data). The city itself must have had operating metro service in 2025. Light rail does not count.",
+    "pack": "geography",
+    "totalDistinct": 21,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 6,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the positive Metro values on page 12 of the European Metropolitan Transport Authorities’ 2026 Barometer. Count each city in the published name of a qualifying reporting area if that city had operating metro service in 2025. Rotterdam and The Hague each count because RET Metro E served both. Exclude light rail, trams, commuter rail, planned services and cities whose areas have no Metro value, including Valencia. Frankfurt’s operator classifies its network as light rail. Select the country-qualified city if its name is shared.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-martial-art.json",
+    "prompt": "Name a martial art or combat sport from the 2019 Chungju Masterships or 2023 Riyadh World Combat Games. Use a main programme name. Skip weapon-specific sports, armwrestling and kabaddi.",
+    "pack": "sports",
+    "totalDistinct": 21,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 6,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "The complete union of eligible main programme headings at the 2019 Chungju World Martial Arts Masterships and the 2023 Riyadh World Combat Games. Shared arts count once. Weapon-specific sports, armwrestling, kabaddi, mixed-style showcases, record contests and subsidiary styles are excluded. Belt Wrestling and Wrestling are separately named programme headings.",
     "limitedScopeAtLimit": true
   },
   {

@@ -1,0 +1,295 @@
+{
+  "prompt": "Name a branded candy or chocolate bar sold in the U.S. or U.K.",
+  "pack": "brands",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "This round features a representative selection of standard branded bar lines sold by Mars, Hershey, Ferrero, Cadbury and Nestlé in their U.S. or U.K. catalogs, checked December 29, 2026. Give the name of the bar. Count a standard line once. Sizes, flavors and multipacks do not add answers. Company names, loose candy, baking pieces, spreads, ice cream, cereal bars and protein bars are outside this round.",
+  "totalDistinct": 36,
+  "limitedScopeAtLimit": false,
+  "answers": [
+    {
+      "text": "Snickers",
+      "aliases": [],
+      "source": "https://www.snickers.com/products/chocolate/snickers-full-size-milk-chocolate-candy-bar-186-oz-bars",
+      "tier": "plankton"
+    },
+    {
+      "text": "Kit Kat",
+      "aliases": [
+        "KitKat",
+        "Kit Kat Bar (original milk chocolate)"
+      ],
+      "source": "https://www.hersheyland.com/products/kit-kat-milk-chocolate-candy-bar-1-5-oz.html",
+      "tier": "plankton",
+      "aliasSources": {
+        "KitKat": "https://www.nestle.co.uk/en-ie/brands/chocolate-confectionery/kitkat",
+        "Kit Kat Bar (original milk chocolate)": "https://www.hersheyland.com/products/kit-kat-milk-chocolate-candy-bar-1-5-oz.html"
+      }
+    },
+    {
+      "text": "Twix",
+      "aliases": [],
+      "source": "https://www.twix.com/products/bars/twix-caramel-chocolate-cookie-bars-302-oz-share-size-pack-bars",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Milky Way",
+      "aliases": [],
+      "source": "https://www.milkywaybar.com/products/chocolate/milky-way-milk-chocolate-single-candy-bar-184-oz-bars",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Butterfinger",
+      "aliases": [],
+      "source": "https://www.ferreroprofessional.com/us/en/brands/butterfinger/butterfinger-single-size",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dairy Milk",
+      "aliases": [
+        "Cadbury Dairy Milk"
+      ],
+      "source": "https://shop.cadbury.co.uk/p/cadbury-dairy-milk-45g-bar/17965381/",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Cadbury Dairy Milk": "https://shop.cadbury.co.uk/p/cadbury-dairy-milk-45g-bar/17965381/"
+      }
+    },
+    {
+      "text": "3 Musketeers",
+      "aliases": [],
+      "source": "https://www.3musketeers.com/our-products",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mars Bar (UK original)",
+      "aliases": [
+        "Mars Chocolate Bar (UK original)"
+      ],
+      "source": "https://www.marsbar.co.uk/our-story",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Mars Chocolate Bar (UK original)": "https://www.marsbar.co.uk/our-story"
+      }
+    },
+    {
+      "text": "Hershey’s Milk Chocolate Bar",
+      "aliases": [
+        "Hershey’s Milk Chocolate Candy Bar"
+      ],
+      "source": "https://shop.hersheys.com/our-brands/hersheys/034000290055.html",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Hershey’s Milk Chocolate Candy Bar": "https://shop.hersheys.com/our-brands/hersheys/034000290055.html"
+      }
+    },
+    {
+      "text": "Kinder Bueno",
+      "aliases": [
+        "Kinder Bueno Bar (original)"
+      ],
+      "source": "https://www.kinder.com/us/en/bueno-us-landing-page",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Kinder Bueno Bar (original)": "https://www.kinder.com/us/en/bueno-us-landing-page"
+      }
+    },
+    {
+      "text": "Crunch Bar (Ferrero)",
+      "aliases": [
+        "Nestlé Crunch"
+      ],
+      "source": "https://www.crunchbar.com/products",
+      "tier": "schooler",
+      "aliasSources": {
+        "Nestlé Crunch": "https://www.ferrero.com/ie/en/news-stories/news/ferrero-to-acquire-nestle-s-us-confectionary-business"
+      }
+    },
+    {
+      "text": "Almond Joy",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/almond-joy-mounds",
+      "tier": "schooler"
+    },
+    {
+      "text": "PayDay",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/products/payday-peanut-and-caramel-candy-bar-1-85-oz.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Crunchie Bar (Cadbury honeycomb)",
+      "aliases": [
+        "Cadbury Crunchie"
+      ],
+      "source": "https://www.cadbury.co.uk/products/cadbury-crunchie-chocolate-bar-40g/",
+      "tier": "schooler",
+      "aliasSources": {
+        "Cadbury Crunchie": "https://www.cadbury.co.uk/products/cadbury-crunchie-chocolate-bar-40g/"
+      }
+    },
+    {
+      "text": "Aero",
+      "aliases": [],
+      "source": "https://www.nestle-confectionery.co.uk/brands/aero",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baby Ruth Bar (Ferrero)",
+      "aliases": [],
+      "source": "https://www.babyruth.com/products/baby-ruth-base-bar",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mounds",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/almond-joy-mounds",
+      "tier": "schooler"
+    },
+    {
+      "text": "Flake",
+      "aliases": [],
+      "source": "https://www.cadbury.co.uk/products/cadbury-flake-chocolate-bar-32g/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Twirl",
+      "aliases": [],
+      "source": "https://www.cadbury.co.uk/products/cadbury-twirl-chocolate-bar-43g/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bounty (Mars coconut bar)",
+      "aliases": [
+        "Bounty Bar (Mars coconut)"
+      ],
+      "source": "https://www.mars.com/en-gb/our-brands/mars-snacking",
+      "tier": "schooler",
+      "aliasSources": {
+        "Bounty Bar (Mars coconut)": "https://www.mars.com/en-gb/our-brands/mars-snacking"
+      }
+    },
+    {
+      "text": "Galaxy Smooth Milk",
+      "aliases": [
+        "Galaxy Smooth Milk Bar (Mars)",
+        "Galaxy Milk Chocolate Bar 42g"
+      ],
+      "source": "https://www.galaxychocolate.co.uk/products/galaxy-bars/galaxy-milk-chocolate-bar-42g-galaxy",
+      "tier": "schooler",
+      "aliasSources": {
+        "Galaxy Smooth Milk Bar (Mars)": "https://www.galaxychocolate.co.uk/products/galaxy-bars/galaxy-milk-chocolate-bar-42g-galaxy",
+        "Galaxy Milk Chocolate Bar 42g": "https://www.galaxychocolate.co.uk/products/galaxy-bars/galaxy-milk-chocolate-bar-42g-galaxy"
+      }
+    },
+    {
+      "text": "Wispa",
+      "aliases": [],
+      "source": "https://www.cadbury.co.uk/products/brands/wispa/",
+      "tier": "rare"
+    },
+    {
+      "text": "Yorkie",
+      "aliases": [],
+      "source": "https://www.nestle-confectionery.co.uk/brands/yorkie",
+      "tier": "rare"
+    },
+    {
+      "text": "Curly Wurly",
+      "aliases": [
+        "Curly Wurly Bar"
+      ],
+      "source": "https://www.cadbury.co.uk/products/brands/curly-wurly/",
+      "tier": "rare",
+      "aliasSources": {
+        "Curly Wurly Bar": "https://www.cadbury.co.uk/products/brands/curly-wurly/"
+      }
+    },
+    {
+      "text": "Lion",
+      "aliases": [],
+      "source": "https://www.nestle-confectionery.co.uk/brands/lion",
+      "tier": "rare"
+    },
+    {
+      "text": "Heath",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/heath",
+      "tier": "rare"
+    },
+    {
+      "text": "100 Grand",
+      "aliases": [],
+      "source": "https://www.ferreroprofessional.com/us/en/products/100grand/100-grand-single-size",
+      "tier": "rare"
+    },
+    {
+      "text": "Toffee Crisp (UK launch, 1963)",
+      "aliases": [
+        "Toffee Crisp Bar (UK launch, 1963)"
+      ],
+      "source": "https://www.nestle-confectionery.co.uk/brands/toffee-crisp",
+      "tier": "rare",
+      "aliasSources": {
+        "Toffee Crisp Bar (UK launch, 1963)": "https://www.nestle-confectionery.co.uk/brands/toffee-crisp"
+      }
+    },
+    {
+      "text": "Double Decker",
+      "aliases": [],
+      "source": "https://www.cadbury.co.uk/products/brands/double-decker/",
+      "tier": "rare"
+    },
+    {
+      "text": "Picnic",
+      "aliases": [],
+      "source": "https://www.cadbury.co.uk/products/brands/picnic/",
+      "tier": "rare"
+    },
+    {
+      "text": "Reese’s Fast Break",
+      "aliases": [
+        "Reese’s Fast Break Bar (Hershey)"
+      ],
+      "source": "https://www.hersheyland.com/products/reeses-fast-break-chocolate-peanut-butter-candy-bar-1-8-oz.html",
+      "tier": "rare",
+      "aliasSources": {
+        "Reese’s Fast Break Bar (Hershey)": "https://www.hersheyland.com/products/reeses-fast-break-chocolate-peanut-butter-candy-bar-1-8-oz.html"
+      }
+    },
+    {
+      "text": "Bournville",
+      "aliases": [],
+      "source": "https://www.cadbury.co.uk/products/brands/bournville/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "5th Avenue",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/products/5th-avenue-crunchy-peanut-butter-in-chocolate-candy-bar-2-oz.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Whatchamacallit",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/products/whatchamacallit-candy-bar-1-6-oz.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Zero Candy Bar (Hershey)",
+      "aliases": [
+        "Hershey Zero Candy Bar"
+      ],
+      "source": "https://www.hersheyland.com/products/zero-candy-bar-1-85-oz.html",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Hershey Zero Candy Bar": "https://www.hersheyland.com/products/zero-candy-bar-1-85-oz.html"
+      }
+    },
+    {
+      "text": "Skor",
+      "aliases": [],
+      "source": "https://www.hersheyland.com/skor",
+      "tier": "krillion"
+    }
+  ]
+}

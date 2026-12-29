@@ -1,0 +1,258 @@
+{
+  "prompt": "Name an athlete who won an individual track or field gold medal at the 2025 World Athletics Championships in Tokyo.",
+  "pack": "sports",
+  "originalPrompt": "Name a track and field athlete.",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the official individual stadium event results at the senior outdoor World Athletics Championships in Tokyo from 13 to 21 September 2025. The heptathlon and decathlon count. Road races and relays are excluded. Each athlete counts once. For shared names, choose the athlete and event that match.",
+  "scopeSource": "https://www.worldathletics.org/en/competitions/world-athletics-championships/world-athletics-championships-tokyo-2025-7190593",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 36,
+  "answers": [
+    {
+      "text": "Armand Duplantis",
+      "aliases": [
+        "Mondo Duplantis"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-PV-M-f----.RS6.pdf",
+      "tier": "plankton"
+    },
+    {
+      "text": "Noah Lyles",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-200-M-f----.RS6.pdf",
+      "tier": "plankton"
+    },
+    {
+      "text": "Sydney McLaughlin-Levrone",
+      "aliases": [
+        "Sydney McLaughlin"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-400-W-f----.RS6.pdf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Faith Kipyegon",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-1500-W-f----.RS6.pdf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Femke Bol",
+      "aliases": [
+        "Femke Broeders-Bol"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-400H-W-f----.RS6.pdf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ryan Crouser (Crouser, Ryan)",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-SP-M-f----.RS6.pdf",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tara Davis-Woodhall",
+      "aliases": [
+        "Tara Davis (long jumper)"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-LJ-W-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Beatrice Chebet",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-5000-W-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rai Benjamin (Benjamin, Rai)",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-400H-M-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Katie Moon (Nageotte)",
+      "aliases": [
+        "Katie Nageotte"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-PV-W-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valarie Allman",
+      "aliases": [
+        "Valarie Sion"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-DT-W-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Melissa Jefferson-Wooden",
+      "aliases": [
+        "Melissa Jefferson (sprinter)"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-100-W-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Katzberg, Ethan",
+      "aliases": [
+        "Ethan Kazberg"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-HT-M-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pedro Pichardo",
+      "aliases": [
+        "Pedro Pablo Pichardo"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-TJ-M-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Daniel Ståhl (Arvid Paavali Ståhl)",
+      "aliases": [
+        "Daniel Arvid Paavali Ståhl"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-DT-M-f----.RS6.pdf",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hamish Kerr",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-HJ-M-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Emmanuel Wanyonyi",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-800-M-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Cole Hocker",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-5000-M-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Anna Hall (heptathlete)",
+      "aliases": [
+        "Anna Hall-Slayton",
+        "Anna Marcia Jean Hall"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-800-W-u--0--.RS2.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Oblique Seville",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-100-M-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Nicola Olyslagers",
+      "aliases": [
+        "Nicola McDermott"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-HJ-W-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Camryn Rogers (Rogers, Camryn)",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-HT-W-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Keshorn Walcott",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-JT-M-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Mattia Furlani",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-LJ-M-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Ditaji Kambundji",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-100H-W-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Leo Neugebauer",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-1500-M-u--0--.RS2.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Leyanis Pérez Hernández",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-TJ-W-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Faith Cherotich",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-3KSC-W-f----.RS6.pdf",
+      "tier": "rare"
+    },
+    {
+      "text": "Jessica Schilder",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-SP-W-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Busang Collen Kebinatshipi",
+      "aliases": [
+        "Busang Kebinatshipi",
+        "Collen Kebinatshipi"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-400-M-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cordell Tinch",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-110H-M-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Geordie Beamish (Beamish, Geordie)",
+      "aliases": [
+        "George Beamish (Geordie Beamish)"
+      ],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-3KSC-M-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jimmy Gressier",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-10K-M-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Isaac Nader",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-1500-M-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lilian Odira",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-800-W-f----.RS6.pdf",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Juleisy Angulo",
+      "aliases": [],
+      "source": "https://media.aws.iaaf.org/competitiondocuments/pdf/7190593/AT-JT-W-f----.RS6.pdf",
+      "tier": "krillion"
+    }
+  ]
+}
