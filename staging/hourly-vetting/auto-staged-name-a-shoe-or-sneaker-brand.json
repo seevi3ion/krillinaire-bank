@@ -1,0 +1,175 @@
+{
+  "prompt": "Name a shoe brand listed in APMA’s adult Running categories as of December 29, 2026.",
+  "pack": "brands",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "totalDistinct": 20,
+  "scope": "Use the December 29, 2026 snapshot of the American Podiatric Medical Association Seal directory, Men’s Footwear → Running and Women’s Footwear → Running. Name the retail footwear brand on at least one product carrying the Seal of Acceptance in those two listings. Each label scores once across both lists. Company owners, retailers, collabs, model names and products listed only under other filters do not count. A dealer or parent name in an APMA result only qualifies if it is also the retail brand on a qualifying shoe.",
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Nike",
+      "aliases": [],
+      "source": "https://about.nike.com/en/newsroom/releases/nike-pegasus-41-official-images",
+      "tier": "plankton",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9106"
+    },
+    {
+      "text": "adidas",
+      "aliases": [],
+      "source": "https://brand.assets.adidas.com/image/upload/v1794322365/Ty_C_2_DO_50_DSCTO_e356a59a2a.pdf#page=29",
+      "tier": "tooclever",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9237"
+    },
+    {
+      "text": "PUMA",
+      "aliases": [],
+      "source": "https://us.puma.com/us/en/pd/foreverrun-nitro-mens-running-shoes/377757",
+      "tier": "tooclever",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8212"
+    },
+    {
+      "text": "New Balance",
+      "aliases": [],
+      "source": "https://www.newbalance.com/pd/fresh-foam-x-1080v14/M1080V14-47512-PMG-NA-PR.html",
+      "tier": "tooclever",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8098"
+    },
+    {
+      "text": "ASICS",
+      "aliases": [],
+      "source": "https://www.asics.com/sg/en-sg/mens-gel-kayano-32/",
+      "tier": "schooler",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8515"
+    },
+    {
+      "text": "Skechers",
+      "aliases": [],
+      "source": "https://www.skechers.com/skechers-aero-burst/246210_SLT.html",
+      "tier": "schooler",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9018"
+    },
+    {
+      "text": "HOKA",
+      "aliases": [
+        "HOKAONEONE"
+      ],
+      "source": "https://nz.hoka.com/products/w-arahi-8-1168691-bblc-bblc",
+      "tier": "schooler",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9030",
+      "aliasSources": {
+        "HOKAONEONE": "https://ir.deckers.com/news-events/press-releases/detail/592/hoka-one-one-launches-a-new-category-outside-of-footwear"
+      }
+    },
+    {
+      "text": "Brooks",
+      "aliases": [
+        "Brooks Running"
+      ],
+      "source": "https://www.brooksrunning.com/en_us/ghost-16/110418.html",
+      "tier": "schooler",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8517",
+      "aliasSources": {
+        "Brooks Running": "https://www.brooksrunning.com/en_us/"
+      }
+    },
+    {
+      "text": "Saucony",
+      "aliases": [],
+      "source": "https://www.saucony.com/CA/en_CA/echelon-10/59955M.html",
+      "tier": "schooler",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9306"
+    },
+    {
+      "text": "Merrell",
+      "aliases": [],
+      "source": "https://www.merrell.com/US/en/nova-4-waterproof/60177M.html?dwvar_60177M_color=J068401",
+      "tier": "schooler",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8345"
+    },
+    {
+      "text": "Altra (FootShape running shoes)",
+      "aliases": [
+        "Altra Running (FootShape footwear)"
+      ],
+      "source": "https://www.altrarunning.com/en-us/products/mens-escalante-4-al0a85ne",
+      "tier": "rare",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8832",
+      "aliasSources": {
+        "Altra Running (FootShape footwear)": "https://www.altrarunning.com/en-us/collections/apma-accepted-styles"
+      }
+    },
+    {
+      "text": "Vionic Shoes (Vio Motion footwear)",
+      "aliases": [],
+      "source": "https://www.vionicshoes.com/the-gabby-sneaker.html",
+      "tier": "rare",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9401"
+    },
+    {
+      "text": "Kizik",
+      "aliases": [],
+      "source": "https://kizik.com/pages/freedom-run",
+      "tier": "rare",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9765"
+    },
+    {
+      "text": "Rykä",
+      "aliases": [],
+      "source": "https://www.ryka.com/product/womens-revolution-rz2-running-sneaker-5283860",
+      "tier": "rare",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8273"
+    },
+    {
+      "text": "Topo Athletic",
+      "aliases": [],
+      "source": "https://www.topoathletic.com/mens-atmos-2",
+      "tier": "rare",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9512"
+    },
+    {
+      "text": "MBT",
+      "aliases": [
+        "Masai Barefoot Technology"
+      ],
+      "source": "https://us.mbt.com/men-s-mbt-1997-black-white-700708-399y.html",
+      "tier": "rare",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=5886",
+      "aliasSources": {
+        "Masai Barefoot Technology": "https://eu.mbt.com/mbt-technology"
+      }
+    },
+    {
+      "text": "Mount to Coast",
+      "aliases": [],
+      "source": "https://mounttocoast.com/products/r1",
+      "tier": "deepcut",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=8235"
+    },
+    {
+      "text": "NORTIV 8",
+      "aliases": [
+        "Nortiv8"
+      ],
+      "source": "https://www.nortiv8.com/products/womens-trail-running-shoes-wide-toe-box-snrs26003w",
+      "tier": "deepcut",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9830",
+      "aliasSources": {
+        "Nortiv8": "https://www.nortiv8.com/pages/our-story"
+      }
+    },
+    {
+      "text": "ALLSWIFIT",
+      "aliases": [],
+      "source": "https://www.allswifit.com/products-size/mens-breathable-lightweight-running-shoes-amumrs2513",
+      "tier": "deepcut",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9226"
+    },
+    {
+      "text": "PAHI",
+      "aliases": [],
+      "source": "https://pahiusa.com/collections/b-active",
+      "tier": "krillion",
+      "acceptanceSource": "https://www.apma.org/seal-db/product-information/?pid=9446"
+    }
+  ]
+}

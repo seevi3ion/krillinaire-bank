@@ -1624,6 +1624,21 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-handheld-video-game-console.json",
+    "prompt": "Name a handheld video game console.",
+    "pack": "gaming",
+    "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 16,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "This is a representative set of gaming handhelds first sold through 2025. The device must have a built-in screen, gaming controls supplied with the handheld, and portable power. It must run separately released games on the device itself. Handheld gaming PCs and handheld/TV hybrids count. Regional rebadges, cosmetic editions and same-line revisions share one answer. Fixed-game toys, streaming-only devices, peripherals and prototypes are outside the scope. Use the displayed maker or model qualifier for a shared name."
+  },
+  {
     "file": "auto-staged-name-a-mosque.json",
     "prompt": "Name a historic mosque building from this round’s selection of UNESCO and government heritage records. Former mosques count. Use the full building name and add its city when the name is shared.",
     "pack": "history",
@@ -1790,6 +1805,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-living-tradition-inscribed-on-unesco-s-represen.json",
+    "prompt": "Name a living tradition inscribed on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity at its 2023 Kasane session. Choose the place or tradition if the name is shared.",
+    "pack": "geography",
+    "totalDistinct": 45,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 13,
+      "rare": 14,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "The 45 named items UNESCO recorded under its Representative List at the 18th Intergovernmental Committee session, Kasane, Botswana, December 2023 (item 8.b). Count each archived 2023 inscription file once, including the 2023 extension of Transhumance. The 2023 Harees and Transhumance files remain included under that session’s records. Later extensions, separate lists, safeguarding programmes, uninscribed proposals, and World Heritage properties are outside this cohort.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-olympic-gold-medalist.json",
     "prompt": "Name an athlete who won Olympic gold in the individual 100 metres through Paris 2024.",
     "pack": "sports",
@@ -1905,6 +1936,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-famous-bridge.json",
+    "prompt": "Name a bridge completed before 1900 in ASCE’s Historic Civil Engineering Landmarks directory as of December 2026, tagged Bridge or Bridges. Give the city or original span if the name is shared.",
+    "pack": "geography",
+    "totalDistinct": 43,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 6,
+      "schooler": 13,
+      "rare": 14,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use the December 29, 2026 snapshot of the American Society of Civil Engineers’ public Historic Civil Engineering Landmarks directory. Include individually recorded structures in its Bridge or Bridges project class with a completion year before 1900 for the designated structure. The roster covers all jurisdictions in the directory. An original structure can qualify if its site has since changed or its use has changed. An independently built replacement is separate. Spans in a single listed bridge count together, while a group listing does not supply individually listed answers. Bridges with shared names use the appropriate site or historic structure.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-roguelike-video-game.json",
     "prompt": "Name a traditional turn-based roguelike video game.",
     "pack": "gaming",
@@ -1987,6 +2034,21 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-toy-brand.json",
+    "prompt": "Name a brand or line of physical toys from this selection of The Strong’s National Toy Hall of Fame inductees through 2026.",
+    "pack": "brands",
+    "totalDistinct": 37,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 11,
+      "rare": 11,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "This round uses a selection of physical toy brands and marketed toy lines from The Strong National Toy Hall of Fame inductees through 2026. Give the toy line name. A company name counts when it is also the line name. Individual models, character names, generic toy types, tabletop and card games, and video game hardware or software are outside this round. Choose the listed maker or line if a name is shared."
+  },
+  {
     "file": "auto-staged-name-a-shakespeare-play.json",
     "prompt": "Name a Shakespeare play printed in the 1623 First Folio. Give the part number for Henry IV or Henry VI.",
     "pack": "words",
@@ -2020,6 +2082,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-buddhist-or-hindu-temple.json",
+    "prompt": "Name a Buddhist or Hindu temple in the APSARA directory for Cambodia’s Angkor region. Choose the full temple name if prompted.",
+    "pack": "history",
+    "totalDistinct": 35,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 11,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use the 35 individually named temple buildings and their surviving ruins in APSARA National Authority’s six-page Angkor visitor directory as checked on December 29, 2026. The directory reaches outlying sites in the Siem Reap region, including Roluos and Beng Mealea. A single named temple can include multiple towers or an enclosure. Ancient temples with documented Hindu or Buddhist worship count, including temples that changed traditions. Use the building itself. City, palace, reservoir, terrace, multiple-temple group, hospital chapel and separate pagoda or monastery buildings fall outside the scope. Use the full temple choice when a hill, town, water feature or another temple shares the name.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-motorcycle-manufacturer.json",
     "prompt": "Name a manufacturer listed by the U.S. EPA for model-year 2026 Class III highway motorcycles.",
     "pack": "brands",
@@ -2036,6 +2115,38 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-novel-first-published-under-a-pen-name.json",
+    "prompt": "Name a novel from this round’s selection first published in English under a pen name before 1950. Choose the title with its author.",
+    "pack": "words",
+    "totalDistinct": 35,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 11,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "A representative selection of historical English-language novels, using the first printed book edition and its credited pen name. The pen name must belong to a novelist credited on that first edition. Earlier magazine installments use their own publication credits. A novel still qualifies if it was later reprinted under the author’s usual name, and documented edition titles for the same novel count once. Anonymous first editions, memoirs, short-story collections and adaptations are outside this selection. A sequel counts separately only if it is one of the selected novels. The two independently titled Brontë novels issued together in 1847 count separately.",
+    "flare": "auto-staged"
+  },
+  {
+    "file": "auto-staged-name-a-type-of-ice-cream-flavor.json",
+    "prompt": "Name a permanent dairy ice cream scoop flavor in Baskin-Robbins’ November 17, 2026 U.S. Nutrition Guide.",
+    "pack": "food",
+    "totalDistinct": 35,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 10,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use the full flavor name under Permanent Flavors in the November 17, 2026 U.S. guide. Standard dairy ice cream scoops with mix-ins or sauce ripples count. Leave out ice cream blended with sorbet, sherbet, water ice, non-dairy scoops, and reduced-fat no-sugar-added varieties. Also leave out seasonal flavors, toppings, packaged products and other desserts.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-country-band.json",
     "prompt": "Name a country group nominated for CMA Vocal Group of the Year from 1990 through 2025. Choose the matching act if names are shared.",
     "pack": "music",
@@ -2049,6 +2160,23 @@
       "krillion": 1
     },
     "scope": "Use the final Vocal Group of the Year ballot at the Country Music Association Awards from the 1990 through 2025 ceremonies, inclusive. Winners count. Use the full group credit as it appeared in the award category. A documented rename of the same act counts once. A lineup change or featured player does not create another eligible group. Individual performers, separately credited supporting musicians, other award categories and ceremonies outside the dates do not qualify.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-hardware-or-pc-brand.json",
+    "prompt": "Name a laptop brand listed in ENERGY STAR’s certified computer directory on December 29, 2026.",
+    "pack": "brands",
+    "totalDistinct": 34,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the ENERGY STAR Certified Computers v9.0 snapshot dated December 29, 2026, across all listed markets. Eligible brands have a certified Notebook, Two-In-One Notebook, or Ruggedized Notebook. Give the brand on the laptop. Model names, parent companies listed only as certification partners, and public-program distribution labels are excluded. Desktop, tablet, workstation, parts, and accessory records do not qualify a brand.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2083,6 +2211,38 @@
     "scope": "Use the premier-class Grand Prix starts listed in the official MotoGP results for the completed 2026 season, checked December 29, 2026. A full-length Grand Prix start counts even if the rider retired on lap one or did not take a restart. Each rider counts once across the 21 races held. The cancelled Australian Grand Prix, sprints, practice, qualifying, Moto2 and Moto3 are outside scope. A reserve, wildcard or substitute qualifies by starting a Grand Prix. Use the rider’s full name or select their listed name when prompted.",
     "flare": "auto-staged",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-snack-food-or-chip-brand.json",
+    "prompt": "Name a distinct marketed snack label in the PepsiCo UK or KP Snacks catalogues as of December 29, 2026. Skip nuts, biscuits, and recipe or format variants such as Walkers Baked and Walkers MAX.",
+    "pack": "brands",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Count packaged crisps, chips, crunchy potato, grain or pulse snacks, pretzels, popcorn and rice cakes. Use the base brand or a separately marketed snack line with its own name, such as Sensations, even if it carries a parent logo. Leave out parent-brand flavour, recipe, or format ranges, pack sizes, nuts, biscuits, spreads, prepared meals, drinks, breakfast cereals, retailers and parent companies. If a name is shared, choose the listed UK snack.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-type-of-dumpling.json",
+    "prompt": "Name a traditional filled dumpling from Asia or Europe.",
+    "pack": "food",
+    "totalDistinct": 32,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 8,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use traditional named dumplings from Asian or European cuisines whose filling is held by an unyeasted starch dough and cooked by boiling, steaming or pan-frying. Open-topped dumplings qualify. Choose the regional dish when a name is shared. Give the dumpling itself. Pasta, bread buns, pies, pastries normally baked or deep-fried, unfilled dough, complete soups, restaurants and brands are outside this selection. Common variants within one dumpling family count together. This is a representative roster documented through December 29, 2026.",
+    "flare": "auto-staged"
   },
   {
     "file": "auto-staged-name-a-video-game-first-released-in-arcades.json",
@@ -2350,6 +2510,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-live-concert-album.json",
+    "prompt": "Name a concert album featured in Official Charts’ 2020 guide to UK No. 1 and best-selling live albums.",
+    "pack": "music",
+    "totalDistinct": 25,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 9,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the UK No. 1 table and the additional high-selling releases named in the sales section of Official Charts’ June 2020 live-albums feature. Include officially released audio albums whose main program captures music performed before a concert audience, including a filmed concert that also had an audio album, live lead vocals with studio accompaniment, and a live show mixing songs and spoken stories. Leave out EPs, studio-and-live anthologies, BBC radio-session collections, concerts without an eligible album, standalone films, bootlegs and unrelated releases. Enter the album title. Use the artist, year or live album label to distinguish shared titles and releases.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-tennis-tournament.json",
     "prompt": "Name a men’s ATP Masters 1000 or ATP 500 tennis tournament completed in 2026.",
     "pack": "sports",
@@ -2502,6 +2678,56 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-formula-1-circuit-or-grand-prix.json",
+    "prompt": "Name a circuit that hosted a 2026 Formula 1 Grand Prix, or name the Grand Prix held there.",
+    "pack": "sports",
+    "totalDistinct": 23,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the 23 Formula 1 World Championship Grands Prix run in 2026, from Australia through Abu Dhabi. A circuit and its 2026 race name count as one answer. Use the usual race title without its sponsor or year. Verified former names of the same circuit count. Earlier race titles absent from the 2026 records, distinct older layouts, testing, and canceled or unrun venues are excluded. The Bahrain Grand Prix in Malaysia counts for Sepang. Use the 2026 event title to distinguish the Spanish Grand Prix in Madrid from the Barcelona-Catalunya Grand Prix.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-newspaper-published-in-print.json",
+    "prompt": "Name a print newspaper that won the Pulitzer Prize for Public Service from 1990 through 2026. Add the city or region if the title is shared.",
+    "pack": "words",
+    "totalDistinct": 23,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the newspaper’s print masthead in an award year. Each named newspaper counts once, even after multiple wins. A separately edited print masthead still counts when delivered inside another paper. Only officially credited newspaper winners qualify, including joint winners with a documented print masthead. The full newspaper title is needed for shared names such as Daily News, Washington Daily News and Sun Herald. Finalists, separately titled editions, parent companies, news agencies, magazines and digital-only newsrooms fall outside the roster.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-real-ship-sunk-during-world-war-ii.json",
+    "prompt": "Name a U.S. Navy battleship, aircraft carrier, or cruiser on the Navy’s WWII loss list (Dec. 1941–Oct. 1945) that sank or capsized and never returned to service. Escort carriers count. Use the ship’s name at the time of loss and choose the matching hull.",
+    "pack": "history",
+    "totalDistinct": 23,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Admiral Ernest J. King’s final official U.S. Navy report, Appendix C, Losses of United States Naval Vessels From all Causes, 7 December 1941 to 1 October 1945, inclusive. Include individually named commissioned U.S. Navy battleships, fleet and light aircraft carriers, escort aircraft carriers, heavy cruisers and light cruisers whose wartime sinking or capsizing was a permanent loss to service. Record each hull once under its name at loss. Exclude ships raised and returned to service, names from other navies or eras, and other hull classes. The former battleship Utah had been reclassified as AG-16 by its loss and sits outside the listed classes. Oklahoma qualifies because its 1941 capsizing ended its naval service, even though it was raised and the hulk sank again in 1947.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-figure-from-roman-mythology.json",
     "prompt": "Name a deity honored in a January or February Roman rite in Ovid’s Fasti. Use the Roman name and choose the full figure if prompted.",
     "pack": "history",
@@ -2549,6 +2775,22 @@
     },
     "scope": "Use the National Book Critics Circle’s publishing-year labels, even when the award ceremony took place the following year. Count the winning book title in the main Autobiography category, called Autobiography/Memoir in some years. Memoirs, graphic memoirs and other works that won this category qualify. Finalists, books that won only another category, and author names alone are outside the answer set.",
     "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-shoe-or-sneaker-brand.json",
+    "prompt": "Name a shoe brand listed in APMA’s adult Running categories as of December 29, 2026.",
+    "pack": "brands",
+    "totalDistinct": 20,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 6,
+      "deepcut": 3,
+      "krillion": 1
+    },
+    "scope": "Use the December 29, 2026 snapshot of the American Podiatric Medical Association Seal directory, Men’s Footwear → Running and Women’s Footwear → Running. Name the retail footwear brand on at least one product carrying the Seal of Acceptance in those two listings. Each label scores once across both lists. Company owners, retailers, collabs, model names and products listed only under other filters do not count. A dealer or parent name in an APMA result only qualifies if it is also the retail brand on a qualifying shoe.",
     "limitedScopeAtLimit": true
   },
   {

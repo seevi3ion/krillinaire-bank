@@ -1,0 +1,241 @@
+{
+  "prompt": "Name a permanent dairy ice cream scoop flavor in Baskin-Robbins’ November 17, 2026 U.S. Nutrition Guide.",
+  "pack": "food",
+  "scope": "Use the full flavor name under Permanent Flavors in the November 17, 2026 U.S. guide. Standard dairy ice cream scoops with mix-ins or sauce ripples count. Leave out ice cream blended with sorbet, sherbet, water ice, non-dairy scoops, and reduced-fat no-sugar-added varieties. Also leave out seasonal flavors, toppings, packaged products and other desserts.",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "totalDistinct": 35,
+  "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "Vanilla",
+      "aliases": [
+        "Vanilla Ice Cream"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=9",
+      "tier": "plankton"
+    },
+    {
+      "text": "Chocolate",
+      "aliases": [
+        "Chocolate Ice Cream"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "plankton"
+    },
+    {
+      "text": "Very Berry Strawberry",
+      "aliases": [
+        "Strawberry (Very Berry scoop)",
+        "Very Berry Strawberry Ice Cream"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=9",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mint Chocolate Chip",
+      "aliases": [
+        "Mint Chip (ice cream scoop)"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Chocolate Chip Cookie Dough (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "tooclever"
+    },
+    {
+      "text": "OREO Cookies ’n Cream",
+      "aliases": [
+        "OREO Cookies and Cream",
+        "Cookies and Cream (OREO scoop)"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Old Fashioned Butter Pecan",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Rocky Road (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strawberry Cheesecake (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=9",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pistachio Almond",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rum Raisin (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pralines ’n Cream",
+      "aliases": [
+        "Pralines and Cream"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chocolate Chip (scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "schooler"
+    },
+    {
+      "text": "Peanut Butter ’n Chocolate",
+      "aliases": [
+        "Peanut Butter and Chocolate"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "schooler"
+    },
+    {
+      "text": "REESE’S Peanut Butter Cup (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cotton Candy (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chocolate Fudge (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cherries Jubilee (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "rare"
+    },
+    {
+      "text": "Black Walnut (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "rare"
+    },
+    {
+      "text": "Cookie Monster (Baskin-Robbins scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "rare"
+    },
+    {
+      "text": "Jamoca (coffee ice cream)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "rare"
+    },
+    {
+      "text": "Jamoca Almond Fudge (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "rare"
+    },
+    {
+      "text": "Gold Medal Ribbon",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "rare"
+    },
+    {
+      "text": "Icing on the Cake (Baskin-Robbins scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "rare"
+    },
+    {
+      "text": "Pink Bubblegum",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=8",
+      "tier": "rare"
+    },
+    {
+      "text": "Nutty Coconut",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "rare"
+    },
+    {
+      "text": "Lemon Custard (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "rare"
+    },
+    {
+      "text": "OREO ’n Cold Brew",
+      "aliases": [
+        "OREO and Cold Brew"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+      "tier": "deepcut"
+    },
+    {
+      "text": "World Class Chocolate",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=9",
+      "tier": "deepcut"
+    },
+    {
+      "text": "TWIX Caramel Crunch (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=9",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chocolate Chip Cheesecake (ice cream scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chocolate Mousse Royale",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baseball Nut",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Galactic Brownie (Baskin-Robbins scoop)",
+      "aliases": [],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Creole Cream Cheese (ice cream scoop)",
+      "aliases": [
+        "Creole Cream Chese (ice cream scoop)"
+      ],
+      "source": "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+      "tier": "krillion"
+    }
+  ]
+}

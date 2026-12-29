@@ -1,5 +1,602 @@
 [
   {
+    "timestamp": "2026-12-29T10:05:07Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 15,
+    "items": [
+      {
+        "prompt": "Name a bridge completed before 1900 in ASCE’s Historic Civil Engineering Landmarks directory as of December 2026, tagged Bridge or Bridges. Give the city or original span if the name is shared.",
+        "pack": "geography",
+        "before": 0,
+        "after": 43,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-bridge.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "a9321759364c49b4baa245a443e5ce976d044799badcdc0c0b4a7d6db5dfb683",
+          "reviewedGitBytesSha256": "a9321759364c49b4baa245a443e5ce976d044799badcdc0c0b4a7d6db5dfb683",
+          "payloadFingerprint": "8f44f2b88b587f143a2bcb4d59506e3a9bc05d5981cd4c2d45b3799c0398e9e5",
+          "canonicalVerified": 43,
+          "aliasesVerified": 21,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 6,
+            "schooler": 13,
+            "rare": 14,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "All 298 ASCE directory properties independently enumerated, including 81 Bridge or Bridges records and all 43 individually documented eligible pre-1900 bridges across six countries. Exact visible class excludes water-supply properties and nonqualifying replacements. Seven new sourced aliases, all 64 exact/plural, 331 inherited assertions, 296 distinct full UI choice outcomes, 22 added precise exclusions and both rarity caps independently verified. Exact Tczew road bridge is distinct from the railway bridge, and the former 1891 road designation is historically documented. Both High Bridge structures distinguish by locality.",
+          "sources": [
+            "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks",
+            "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/roeblings-delaware-aqueduct",
+            "https://www.theforthbridges.org/about-the-forth-bridges/forth-bridge/",
+            "https://skarbnica.tczew.pl/wp-content/uploads/2020/04/katalog_tczew-1920.pdf#page=25",
+            "https://skarbnica.tczew.pl/1834/tczew-fragment-dawnego-mostu-kolejowego/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a famous bridge.",
+            "pack": "geography",
+            "proposedAt": null
+          }
+        },
+        "previousPrompt": "Name a famous bridge."
+      },
+      {
+        "prompt": "Name a handheld video game console.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 50,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-handheld-video-game-console.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "93fc5f6f3c6158f2f8621a2f1d62a0a047994e9b3850669e4bb58173ac264e75",
+          "reviewedGitBytesSha256": "93fc5f6f3c6158f2f8621a2f1d62a0a047994e9b3850669e4bb58173ac264e75",
+          "payloadFingerprint": "775b56fc1aa35d6c2d29a4061083ede056b8e6675759ccc392c57d52927fa2c4",
+          "canonicalVerified": 50,
+          "aliasesVerified": 83,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 16,
+            "deepcut": 10,
+            "krillion": 1
+          },
+          "verification": "Representative 50 distinct first-party documented hardware families released 1979 through 2025, with 83 same-owner model labels. Nintendo, Tiger, Razer, GPD, AYANEO, MSI, Lenovo and other documented owner and release boundaries reconciled. Released matcher independently passed 133 exact/plural, 107 ordinary, 328 carried exclusions, 66 focused probes and 40 authentic MSI and Lenovo outgroups. Five contradictory year or hardware descriptors can autocorrect, while authentic competing products miss. Some detailed SKU strings remain unlisted and ordinary official model routes work. Editorial ranks and both cap checks passed.",
+          "sources": [
+            "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Walk-with-me-/Iwata-Asks-Walk-with-me-/1-Suddenly-Had-to-Stop/1-Suddenly-Had-to-Stop-203833.html",
+            "https://www.msi.com/Handheld/Claw-7-AI-Plus-A2VMX/Specification",
+            "https://us.msi.com/news/detail/MSI-Unveils-World-s-First-Gaming-Handheld-with-Core--Ultra-at-CES-2024143060",
+            "https://news.lenovo.com/pressroom/press-releases/lenovo-legion-unleashes-next-gen-gaming-power-at-ces-2025/",
+            "https://www.diskman.com/presents/gamecom/scans/gamecom-Holiday_Edition_1998-catalog.pdf#page=3"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a handheld video game console.",
+            "pack": "gaming",
+            "proposedAt": "2026-12-11T21:04:33+02:00"
+          }
+        },
+        "previousPrompt": "Name a handheld video game console."
+      },
+      {
+        "prompt": "Name a circuit that hosted a 2026 Formula 1 Grand Prix, or name the Grand Prix held there.",
+        "pack": "sports",
+        "before": 0,
+        "after": 23,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-formula-1-circuit-or-grand-prix.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "7de439cedc872d1a144321169c0c53e5be04d778fa5bffbf6e0217a3bd391f74",
+          "reviewedGitBytesSha256": "7de439cedc872d1a144321169c0c53e5be04d778fa5bffbf6e0217a3bd391f74",
+          "payloadFingerprint": "36043d0986e1497e36de4554ff4843f5845530d086f729c63a287965338080ef",
+          "canonicalVerified": 23,
+          "aliasesVerified": 48,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "All 23 actual 2026 Formula 1 championship race venues and their 48 same-event and same-circuit aliases reconcile across final Formula 1 classifications, FIA records and two independent season indexes. Bahrain qualified at Sepang rather than the canceled Sakhir event. Madrid's Spanish Grand Prix and the Barcelona-Catalunya Grand Prix are distinct. Saved 71 exact/plural keys, 452 pinned matcher outcomes, 262 complete exclusions and 158 additional qualified probes independently checked. Common venue names remain playable. Monaco is the sole household answer and inaugural Madring the single Krillion.",
+          "sources": [
+            "https://www.formula1.com/en/results/2026/races",
+            "https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-fia-formula-one-world-championship",
+            "https://www.fia.com/news/f1-verstappen-wins-dramatic-bahrain-grand-prix-malaysia-ahead-antonelli-and-hamilton",
+            "https://www.fia.com/news/f1-antonelli-wins-spanish-grand-ahead-verstappen-vsc-costs-norris",
+            "https://api.jolpi.ca/ergast/f1/2026/races/?limit=40"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a Formula 1 circuit or Grand Prix.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a Formula 1 circuit or Grand Prix."
+      },
+      {
+        "prompt": "Name a shoe brand listed in APMA’s adult Running categories as of December 29, 2026.",
+        "pack": "brands",
+        "before": 0,
+        "after": 20,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-shoe-or-sneaker-brand.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "33b032d38b4d4e88e6ad91b0101d552fd0c1adf37fc531596a270415b6738b68",
+          "reviewedGitBytesSha256": "33b032d38b4d4e88e6ad91b0101d552fd0c1adf37fc531596a270415b6738b68",
+          "payloadFingerprint": "5173374d52282ebb55b77d5ed7b2a3507017753b9496b48069bb41c9417208c4",
+          "canonicalVerified": 20,
+          "aliasesVerified": 5,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 6,
+            "deepcut": 3,
+            "krillion": 1
+          },
+          "verification": "Complete dated APMA adult Running acceptance filters, with 154 men's and 140 women's product card appearances joining to 168 unique product IDs and 20 independently documented retail labels. Five sourced aliases and the distinct Top Glory submitted brands verified. Qualified Altra and Vionic routes reject the separate footwear brands and running labels, while the ordinary true brands select their correct qualified owners. 25 exact/plural, 25 ordinary, 290 prior and 12 focused exclusions verified against final saved bytes. Checking only because the bounded result has 20 answers, below the Dev/Prod compilation minimum of 21.",
+          "sources": [
+            "https://www.apma.org/seal-db/search-results/?scid=35&sscid=15",
+            "https://www.apma.org/seal-db/search-results/?scid=36&sscid=110",
+            "https://www.altrarunning.com/en-us/products/mens-escalante-4-al0a85ne",
+            "https://www.vionicshoes.com/the-gabby-sneaker.html",
+            "https://www.nortiv8.com/products/womens-trail-running-shoes-wide-toe-box-snrs26003w"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a shoe or sneaker brand.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a shoe or sneaker brand."
+      },
+      {
+        "prompt": "Name a Buddhist or Hindu temple in the APSARA directory for Cambodia’s Angkor region. Choose the full temple name if prompted.",
+        "pack": "history",
+        "before": 0,
+        "after": 35,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-buddhist-or-hindu-temple.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "80d5e8c396caaed9fb1c188297c77f565c18dd6b5b1cad35ca3411a744667578",
+          "reviewedGitBytesSha256": "80d5e8c396caaed9fb1c188297c77f565c18dd6b5b1cad35ca3411a744667578",
+          "payloadFingerprint": "518df5ecf5e7186fe57885e359c15ba95b0cf6271e210f0093294e6bcdfc6c10",
+          "canonicalVerified": 35,
+          "aliasesVerified": 18,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 11,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Independently reconciled 46 cards on six official APSARA English visitor directory pages to all 35 eligible individual Angkor temples and all 11 named exclusions. All 18 aliases substantiated. Release limit one independently confirms 53 exact and plural keys, all 35 printed directory choices, 103 positives, 88 exclusions, 17 focused and 79 additional qualified controls. Both caps pass, original unapproved History Idea retained. Bare Angkor may offer explicitly named Angkor Wat without direct scoring. APSARA alternative spellings Prasat Banteay Prei and Prasat Krol Kor lack a route; printed Banteay Prei and Krol Ko each select correctly. Direct directory transport failed and the reviewer corroborated official indexed pages and individual records.",
+          "sources": [
+            "https://apsaraauthority.gov.kh/temples/",
+            "https://apsaraauthority.gov.kh/temples/2/",
+            "https://apsaraauthority.gov.kh/temples/3/",
+            "https://apsaraauthority.gov.kh/temples/4/",
+            "https://apsaraauthority.gov.kh/temples/5/",
+            "https://apsaraauthority.gov.kh/temples/6/",
+            "https://apsaraauthority.gov.kh/2026/08/24/prei-monti-temple-2/",
+            "https://napv.gov.kh/archaeological-sites/related-sites/Preah-Khan-Kampong-Svay-Temple.html?lang=en"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a Buddhist or Hindu temple.",
+            "pack": "history",
+            "proposedAt": "2026-12-13T06:01:28+02:00"
+          }
+        },
+        "previousPrompt": "Name a Buddhist or Hindu temple."
+      },
+      {
+        "prompt": "Name a U.S. Navy battleship, aircraft carrier, or cruiser on the Navy’s WWII loss list (Dec. 1941–Oct. 1945) that sank or capsized and never returned to service. Escort carriers count. Use the ship’s name at the time of loss and choose the matching hull.",
+        "pack": "history",
+        "before": 0,
+        "after": 23,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-real-ship-sunk-during-world-war-ii.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "156e800ac15135a2e8090fb9f3f29e133fd2f4ab8a506241423070fa4e91d72f",
+          "reviewedGitBytesSha256": "156e800ac15135a2e8090fb9f3f29e133fd2f4ab8a506241423070fa4e91d72f",
+          "payloadFingerprint": "8e9a82535772bf9bfae31f4276d72d38daa5af296e4fa87231bfb1648e5d525e",
+          "canonicalVerified": 23,
+          "aliasesVerified": 29,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "King report Appendix C inventory and 23 individual Dictionary of American Naval Fighting Ships histories independently joined every eligible hull. Visible name-at-time-of-loss rule distinguishes St. Lo from its earlier Midway name. Four sourced qualified aliases, all 52 exact/plural/compiler keys, 631 inherited outcomes, 27 authentic protected negatives and 24 added independent controls pass at released limit one. Accurate alternate hulls, museum vessels and the 1947 Oklahoma tow loss fully reject. Six of seven deliberately contradictory historical hull and loss-date combinations still fuzzy-correct as on the predecessor. Original History Idea, tier assignment and both rarity caps verified.",
+          "sources": [
+            "https://www.history.navy.mil/research/histories/ship-histories/danfs/o/oklahoma.html",
+            "https://www.nps.gov/thingstodo/visit-the-uss-oklahoma-memorial.htm",
+            "https://www.history.navy.mil/browse-by-topic/ships/aircraft-carriers/uss-lexington.html",
+            "https://www.history.navy.mil/research/histories/ship-histories/danfs/m/midway-ii.html"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a real ship sunk during World War II.",
+            "pack": "history",
+            "proposedAt": "2026-12-11T19:10:44+02:00"
+          }
+        },
+        "previousPrompt": "Name a real ship sunk during World War II."
+      },
+      {
+        "prompt": "Name a laptop brand listed in ENERGY STAR’s certified computer directory on December 29, 2026.",
+        "pack": "brands",
+        "before": 0,
+        "after": 34,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-hardware-or-pc-brand.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "4f2e69e9eca869b2ee6117f1a5e20c5603aaa64bd6bddb0cfdbbbbc65971499c",
+          "reviewedGitBytesSha256": "4f2e69e9eca869b2ee6117f1a5e20c5603aaa64bd6bddb0cfdbbbbc65971499c",
+          "payloadFingerprint": "546a63fea7b7a5a07d8950a56fdd1e0ae6eb7701650677b2f2b6349c66879e2e",
+          "canonicalVerified": 34,
+          "aliasesVerified": 3,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 10,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independently reconciled the December 29 EPA Energy Star Computers 9.0 file: 1,858 overall product IDs, 1,203 records in three notebook types, 1,201 after excluding two Ceibal educational-program labels, and all 34 marketed owners. All 34 certificates, three same-owner aliases and one exact Ace Computers display repair independently verified. Release limit one replayed 37 exact/plural keys, 36 registry plus 17 familiar routes, 3,339 original and 19 focused exclusions. Genuine Acer Computer(s) namesakes now fully reject. Invented Acer with the Ace-specific U.S. notebook qualifier still fuzzy-corrects. Both caps and original unapproved legacy Idea verified.",
+          "sources": [
+            "https://www.energystar.gov/productfinder/product/certified-computers/results",
+            "https://data.energystar.gov/resource/rxdj-2c88.json?$limit=10000&$order=pd_id",
+            "https://www.acer.com/au-en/about/contacts",
+            "https://www.acer.com/de-de/about/contacts"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a hardware or PC brand.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a hardware or PC brand."
+      },
+      {
+        "prompt": "Name a brand or line of physical toys from this selection of The Strong’s National Toy Hall of Fame inductees through 2026.",
+        "pack": "brands",
+        "before": 0,
+        "after": 37,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-toy-brand.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "73cafae46a3e0c861a23d9375f9a5f8b3b396bc09388345d6fb448c6b35b26c8",
+          "reviewedGitBytesSha256": "73cafae46a3e0c861a23d9375f9a5f8b3b396bc09388345d6fb448c6b35b26c8",
+          "payloadFingerprint": "d9015498679a8ce428ec54390d3759dc62b8e729fefbdce0cb363ba111dda464",
+          "canonicalVerified": 37,
+          "aliasesVerified": 17,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 11,
+            "rare": 11,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "All 94 contemporary Strong National Toy Hall of Fame inductions reconciled to the visible representative selection of 37 marketed physical lines and 17 same-owner aliases. The independently verified successor adds the admitted 2018 Magic 8 Ball marketed by Mattel, a Barbie Dolls alias and a qualified Wiffle Ball display. Independently replays 54 exact, plural and compiler keys, inherited outcomes and 39 extra named exclusions at released limit one. Authentic Wiffle Bat and other actual product competitors fully reject. Contradictory Mrs. Potato Head with an original Hasbro brand qualifier retains a disclosed fuzzy credit. Original Ideas date and both rarity caps verified.",
+          "sources": [
+            "https://www.museumofplay.org/exhibits/toy-hall-of-fame/",
+            "https://www.museumofplay.org/toys/magic-8-ball/",
+            "https://shop.mattel.com/products/magic-8-ball-dhw39",
+            "https://shop.mattel.com/collections/barbie-dolls",
+            "https://wiffle.com/shop?cat=Bats"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a toy brand.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a toy brand."
+      },
+      {
+        "prompt": "Name a living tradition inscribed on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity at its 2023 Kasane session. Choose the place or tradition if the name is shared.",
+        "pack": "geography",
+        "before": 0,
+        "after": 45,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-living-tradition-inscribed-on-unesco-s-represen.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "7704da8bd2a7a96cfd00785e2c6bc2221d40cd2eb85803b0bfd983584e2c329a",
+          "reviewedGitBytesSha256": "7704da8bd2a7a96cfd00785e2c6bc2221d40cd2eb85803b0bfd983584e2c329a",
+          "payloadFingerprint": "8ee08584e7c47d3f4508dcf9ea3a72bf2030c7050b34a5bb55a0a3fb727bc344",
+          "canonicalVerified": 45,
+          "aliasesVerified": 59,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 6,
+            "schooler": 13,
+            "rare": 14,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "All 45 elements in the historical 2023 Kasane Representative List decisions independently reconciled to UNESCO's archive and current Datahub. Two historical nominations that were later replaced carry their original files 01744 and 01964. All 59 aliases, 104 exact and plural keys, 45 ordinary and 45 official routes, 11 historical positives, 955 inherited named exclusions and all 33 genuine 2026 replacement probes verified on saved bytes at release limit one. Thirty generic controls score zero directly and twenty suggest a labeled entry. Three contradictory 2026 phrases paired with an original file ID still fuzzy-score. Correct 2026 nomination numbers and names fully reject. Both rarity caps and exact original Idea verified.",
+          "sources": [
+            "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023",
+            "https://ich.unesco.org/en/decisions/18.COM/8.B.12",
+            "https://ich.unesco.org/en/decisions/18.COM/8.B.14",
+            "https://ich.unesco.org/en/decisions/21.COM/7.B.58",
+            "https://ich.unesco.org/en/decisions/21.COM/7.B.59"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a living tradition inscribed on UNESCOâs Representative List of the Intangible Cultural Heritage of Humanity.",
+            "pack": "geography",
+            "proposedAt": "2026-12-11T19:10:44+02:00"
+          }
+        },
+        "previousPrompt": "Name a living tradition inscribed on UNESCOâs Representative List of the Intangible Cultural Heritage of Humanity."
+      },
+      {
+        "prompt": "Name a concert album featured in Official Charts’ 2020 guide to UK No. 1 and best-selling live albums.",
+        "pack": "music",
+        "before": 0,
+        "after": 25,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-live-concert-album.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "c6273cb8012576eea67ac862abcda26319a2b4fe9faf3acec07d9b663fee8630",
+          "reviewedGitBytesSha256": "c6273cb8012576eea67ac862abcda26319a2b4fe9faf3acec07d9b663fee8630",
+          "payloadFingerprint": "5f828bcd35e57ea9a8e8b3a4d373026c2b9615e0403dc3eb82a8d8666593e652",
+          "canonicalVerified": 25,
+          "aliasesVerified": 36,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 9,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independently reconciled the Official Charts June 2020 list and sales references to 28 distinct releases, with 25 qualifying live concert audio albums. Excludes a BBC radio-sessions compilation, a studio/live hybrid anthology and an EP. Independently approved exact three-alias Rome 1990 repair preserved all 449 inherited cases except the intended first choice for the printed In Concert. The 1994 Dodger Stadium route remains distinct and film/TV/DVD, Paris 1998 and other genuine excluded releases all miss. All 61 exact/plural keys and both rarity caps verified. Recorded occasional contradictory invented year and format labels separately. Source checks used public chart and release metadata.",
+          "sources": [
+            "https://www.deccaclassics.com/en/catalogue/products/carreras-domingo-pavarotti-in-concertrome-1990-10957",
+            "https://www.prestomusic.com/classical/products/7923548--three-tenors-carreras-domingo-pavarotti-in-concert-1990",
+            "https://www.warnerclassics.com/release/3tenors"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a live concert album.",
+            "pack": "music",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a live concert album."
+      },
+      {
+        "prompt": "Name a novel from this round’s selection first published in English under a pen name before 1950. Choose the title with its author.",
+        "pack": "words",
+        "before": 0,
+        "after": 35,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-novel-first-published-under-a-pen-name.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "81fe2be6585363332e429ad15b9f991429fce8e59d32ad8600c9ddb9639be07e",
+          "reviewedGitBytesSha256": "81fe2be6585363332e429ad15b9f991429fce8e59d32ad8600c9ddb9639be07e",
+          "payloadFingerprint": "93298f38c67cb2f8bb29530575233a5a63d328ad3bd0d574c2932ee983ad9b9f",
+          "canonicalVerified": 35,
+          "aliasesVerified": 28,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 11,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent first-edition and imprint checks confirmed 35 representative English book-form novels from 1847–1949 across eleven pen names and all 28 title/byline variants. Middlemarch cloth-bound parts appeared from 1871 into 1872; date refers to first parts. Independent released limit-one verification covered 63 exact/plural keys, 114 positives including 51 selections, 136 zero-direct exclusions and 182 added named controls. Every ordinary title reaches its correct owner. Some title plus correct author plus year strings and Rupert of Hentzau's extended subtitle do not route. Both caps and original unapproved Words Idea verified.",
+          "sources": [
+            "https://www.nls.uk/collections/stories/literature-and-poetry/pen-names/",
+            "https://www.ucl.ac.uk/library/special-collections/a-z/orwell-book-collection",
+            "https://www.themorgan.org/exhibitions/online/alice",
+            "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/mar2000.html",
+            "https://static-prod.lib.princeton.edu/scsites/parrish/04-Brontes.pdf",
+            "https://www.agathachristie.com/en/stories/mary-westmacott"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a novel first published under a pen name.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T19:10:44+02:00"
+          }
+        },
+        "previousPrompt": "Name a novel first published under a pen name."
+      },
+      {
+        "prompt": "Name a distinct marketed snack label in the PepsiCo UK or KP Snacks catalogues as of December 29, 2026. Skip nuts, biscuits, and recipe or format variants such as Walkers Baked and Walkers MAX.",
+        "pack": "brands",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-snack-food-or-chip-brand.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "78d817a3433c0b4b4e946607c75b22254421206e77ac419ab2e77314a82cf3d1",
+          "reviewedGitBytesSha256": "78d817a3433c0b4b4e946607c75b22254421206e77ac419ab2e77314a82cf3d1",
+          "payloadFingerprint": "0f8d912606aefec960871e4b2e9ffe3762519dba2b0a4eab4fbe3f5d962c13be",
+          "canonicalVerified": 32,
+          "aliasesVerified": 15,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 10,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independently reconciled all 52 printed PepsiCo UK and KP Snacks catalogue labels to 32 qualifying marketed snack brands and 20 accounted exclusions, with 15 sourced same-owner aliases. Visible prompt names both catalogues, the date and the exclusion of nuts, biscuits and branded recipe/format variants. The exact label lines and 399 released limit-one checks are identical to the previous data snapshot. Sensations is a distinct marketed line and clearly selects its owner; Walkers Baked/MAX, KP Nuts, Choc-Dips and off-catalogue competitors fully reject. Both rarity caps and original unapproved Idea verified. PepsiCo direct fetch failed during review, so its official indexed roster and related product pages corroborated the full set.",
+          "sources": [
+            "https://www.pepsico.co.uk/our-brands",
+            "https://www.kpsnacks.com/our-brands/",
+            "https://www.pepsico.co.uk/our-stories/story/popworks-doritos-dippers-and-walkers-baked-move-to-non-hfss"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a snack food or chip brand.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a snack food or chip brand."
+      },
+      {
+        "prompt": "Name a print newspaper that won the Pulitzer Prize for Public Service from 1990 through 2026. Add the city or region if the title is shared.",
+        "pack": "words",
+        "before": 0,
+        "after": 23,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-newspaper-published-in-print.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "47df9808739c9b896e0cfd0780a19fb05eef21189ae838639cec483acf47875f",
+          "reviewedGitBytesSha256": "47df9808739c9b896e0cfd0780a19fb05eef21189ae838639cec483acf47875f",
+          "payloadFingerprint": "13df41e7c5877d860cdb83daa6e9b28b39ed0074aac3f26b4cd0c78579a7a5fa",
+          "canonicalVerified": 23,
+          "aliasesVerified": 18,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independently reconciled all 37 Pulitzer years, 40 cards and 42 formal recipient appearances to 23 eligible print mastheads and 18 sourced aliases. Three saved label changes qualify Anchorage ADN and distinguish the 1919 Patterson tabloid; all 56 genuine historical namesake variants and both foreign ADN namesakes fully reject. The saved release replay compares 323 proof cases, including 41 exact/plural keys, 77 practical routes, 205 zero-direct exclusions and 89 focused outcomes. Bare shared mastheads require explicit selection. Some short locality qualifiers and the inaugural Illustrated Daily News title miss. A deliberately contradictory older date paired with the modern tabloid founder can still fuzzy-credit. Both caps and original unapproved Idea verified.",
+          "sources": [
+            "https://www.pulitzer.org/prize-winners-by-category/204",
+            "https://s-media.nyc.gov/agencies/lpc/lp/1982.pdf#page=2",
+            "https://s-media.nyc.gov/agencies/lpc/lp/1049.pdf#page=2",
+            "https://www.library.illinois.edu/hpnl/newspapers/results_full.php?bib_id=3849",
+            "https://www.ktoo.org/2017/11/19/adn-will-mean-anchorage-daily-news/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a newspaper published in print.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a newspaper published in print."
+      },
+      {
+        "prompt": "Name a permanent dairy ice cream scoop flavor in Baskin-Robbins’ November 17, 2026 U.S. Nutrition Guide.",
+        "pack": "food",
+        "before": 0,
+        "after": 35,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-ice-cream-flavor.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "a9b3e0489ddaa7168aeba75bec0d0cbde7e65fd3214189b1b78b0b372eaf0b4f",
+          "reviewedGitBytesSha256": "a9b3e0489ddaa7168aeba75bec0d0cbde7e65fd3214189b1b78b0b372eaf0b4f",
+          "payloadFingerprint": "0d6df13d80e02f023ae8f017f08a72d4603d52ce38d7f50997feea62b134f055",
+          "canonicalVerified": 35,
+          "aliasesVerified": 11,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 10,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Complete U.S. Baskin-Robbins November 17, 2026 permanent-flavor guide pages 5–9 independently reconciled to 43 names and all 35 eligible standard dairy scoops. Eight excluded water ice, sherbet, non-dairy, no-sugar-added and mixed sorbet formats reject. A sole new same-owner alias preserves the literal printed Creole Cream Chese spelling with a clearly qualified selection, while the corrected display remains. OREO and Cold Brew evidence now cites page 7. Independent released replay verified 46 exact/plural keys, all 35 literal printed routes, 45 ordinary cases, 220 inherited exclusions and 15 focused actual alternatives. Both rank caps and original unapproved Idea verified.",
+          "sources": [
+            "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=5",
+            "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=6",
+            "https://www.baskinrobbins.com/content/dam/br/pdf/BRNutrition.pdf#page=7",
+            "https://news.baskinrobbins.com/blog/oreo-cold-brew"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a type of ice cream flavor.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a type of ice cream flavor."
+      },
+      {
+        "prompt": "Name a traditional filled dumpling from Asia or Europe.",
+        "pack": "food",
+        "before": 0,
+        "after": 32,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-dumpling.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "71762cbe586d14e15db7220ab0258fd01c0c3d6ca0b6a575bb24be1c3f800789",
+          "reviewedGitBytesSha256": "71762cbe586d14e15db7220ab0258fd01c0c3d6ca0b6a575bb24be1c3f800789",
+          "payloadFingerprint": "de48ce0af43522041245623b485bdd3b5709069624b6fc83035c328a6c2987a8",
+          "canonicalVerified": 32,
+          "aliasesVerified": 24,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 8,
+            "rare": 10,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Verified 32 representative Asian and European traditional unyeasted filled dumpling types. A three-row saved correction distinguishes the unfilled versions of Tang yuan, rejects the separate Afghan noodle soup Aush while preserving the genuine Aushak route, and correctly sources Czech curd or potato dough. All 56 exact/plural keys, 64 practical, 919 inherited and 35 focused exclusions independently checked at release limit one. Two former Tang qualifiers intentionally retired. Tvaroh as a bare ingredient gets zero direct and can offer the visibly qualified Czech dish. Some documented longer Vietnamese names and Thai alternate transliterations remain unlisted. Original Food Idea and both rarity thresholds verified.",
+          "sources": [
+            "https://www.smithsonianmag.com/travel/a-lunar-new-year-staple-tang-yuan-are-a-dose-of-luck-and-sweetness-180983739/",
+            "https://www.sbs.com.au/food/recipe/ashak-boiled-chive-dumplings/8qf8c5rkp",
+            "https://brno.rozhlas.cz/tvarohove-ovocne-knedliky-6459582",
+            "https://english.radio.cz/czech-fruit-dumplings-traditional-sweet-treat-8153310"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a type of dumpling.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-11T21:31:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a type of dumpling."
+      }
+    ],
+    "wave": 10,
+    "batch": 14,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 179,
+    "rawPopulatedDev": 78,
+    "redundantUnapprovedIdeasRemoved": [],
+    "canonicalScopeSelections": []
+  },
+  {
     "timestamp": "2026-12-29T09:53:10Z",
     "type": "protected factual QA metadata",
     "processed": 0,

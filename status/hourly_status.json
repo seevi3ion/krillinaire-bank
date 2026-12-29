@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T09:53:10Z",
+  "updatedAt": "2026-12-29T10:05:07Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-29T10:05:07Z",
+      "batchSize": 15,
+      "autoPushedOver10k": 0,
+      "stagedNew": 15,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-29T09:11:35Z",
       "batchSize": 22,
@@ -291,13 +298,13 @@
     }
   ],
   "unapprovedIdeasCount": 199,
-  "stagedForVettingCount": 209,
+  "stagedForVettingCount": 224,
   "packCounts": {
     "brands": {
-      "independentlyVerifiedChecking": 5,
+      "independentlyVerifiedChecking": 9,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 5,
-      "rawPopulatedChecking": 5,
+      "independentlyVerifiedTotal": 9,
+      "rawPopulatedChecking": 9,
       "rawPopulatedDev": 0
     },
     "cinema": {
@@ -315,10 +322,10 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 12,
+      "independentlyVerifiedChecking": 14,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 12,
-      "rawPopulatedChecking": 12,
+      "independentlyVerifiedTotal": 14,
+      "rawPopulatedChecking": 14,
       "rawPopulatedDev": 0
     },
     "food-brands": {
@@ -329,10 +336,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 12,
+      "independentlyVerifiedChecking": 13,
       "independentlyVerifiedDev": 2,
-      "independentlyVerifiedTotal": 14,
-      "rawPopulatedChecking": 12,
+      "independentlyVerifiedTotal": 15,
+      "rawPopulatedChecking": 13,
       "rawPopulatedDev": 9
     },
     "general": {
@@ -343,24 +350,24 @@
       "rawPopulatedDev": 11
     },
     "geography": {
-      "independentlyVerifiedChecking": 19,
+      "independentlyVerifiedChecking": 21,
       "independentlyVerifiedDev": 3,
-      "independentlyVerifiedTotal": 22,
-      "rawPopulatedChecking": 20,
+      "independentlyVerifiedTotal": 24,
+      "rawPopulatedChecking": 22,
       "rawPopulatedDev": 14
     },
     "history": {
-      "independentlyVerifiedChecking": 8,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 8,
-      "rawPopulatedChecking": 8,
+      "independentlyVerifiedTotal": 10,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 3
     },
     "music": {
-      "independentlyVerifiedChecking": 13,
+      "independentlyVerifiedChecking": 14,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 13,
-      "rawPopulatedChecking": 17,
+      "independentlyVerifiedTotal": 14,
+      "rawPopulatedChecking": 18,
       "rawPopulatedDev": 6
     },
     "science": {
@@ -371,36 +378,36 @@
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 18,
+      "independentlyVerifiedChecking": 19,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 18,
-      "rawPopulatedChecking": 20,
+      "independentlyVerifiedTotal": 19,
+      "rawPopulatedChecking": 21,
       "rawPopulatedDev": 2
     },
     "words": {
-      "independentlyVerifiedChecking": 18,
+      "independentlyVerifiedChecking": 20,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 18,
-      "rawPopulatedChecking": 20,
+      "independentlyVerifiedTotal": 20,
+      "rawPopulatedChecking": 22,
       "rawPopulatedDev": 4
     }
   },
   "waveTotals": {
-    "wavesPublished": 9,
-    "latestWave": 9,
-    "latestBatch": 13,
-    "latestWaveVerified": 22,
+    "wavesPublished": 10,
+    "latestWave": 10,
+    "latestBatch": 14,
+    "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 145,
+    "independentlyVerifiedChecking": 160,
     "independentlyVerifiedDev": 5,
-    "independentlyVerifiedTotal": 150,
+    "independentlyVerifiedTotal": 165,
     "target": 1000,
-    "rawPopulatedChecking": 164,
+    "rawPopulatedChecking": 179,
     "rawPopulatedDev": 78,
-    "rawPopulatedTotal": 242,
+    "rawPopulatedTotal": 257,
     "zeroAnswerStaging": 45,
-    "regularWavesPublished": 9,
+    "regularWavesPublished": 10,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -408,7 +415,7 @@
     ],
     "standardWaveTargetMin": 15,
     "standardWaveTargetMax": 25,
-    "latestBatchVerified": 22
+    "latestBatchVerified": 15
   },
   "qaSummary": {
     "baselineStatus": "completed",
@@ -428,17 +435,24 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 9,
-      "batch": 13,
-      "rawCanonicalVerified": 853,
-      "rawAliasesVerified": 487,
-      "questionsVerified": 22,
+      "wave": 10,
+      "batch": 14,
+      "rawCanonicalVerified": 492,
+      "rawAliasesVerified": 415,
+      "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 22,
+      "scopeNotesUpdated": 15,
       "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
-      "belowDevProdTechnicalMinimum": []
+      "belowDevProdTechnicalMinimum": [
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-shoe-or-sneaker-brand.json",
+          "prompt": "Name a shoe brand listed in APMA’s adult Running categories as of December 29, 2026.",
+          "answers": 20,
+          "technicalMinimum": 21
+        }
+      ]
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,
@@ -904,6 +918,12 @@
       {
         "file": "staging/hourly-vetting/remake-movie-with-a-one-word-title.json",
         "prompt": "Name a movie with a one-word title as listed in the American Film Institute’s 2007 Top 100. Punctuation within a word counts. Select the correct version for shared titles.",
+        "answers": 20,
+        "technicalMinimum": 21
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-shoe-or-sneaker-brand.json",
+        "prompt": "Name a shoe brand listed in APMA’s adult Running categories as of December 29, 2026.",
         "answers": 20,
         "technicalMinimum": 21
       }

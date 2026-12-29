@@ -1,0 +1,220 @@
+{
+  "prompt": "Name a circuit that hosted a 2026 Formula 1 Grand Prix, or name the Grand Prix held there.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the 23 Formula 1 World Championship Grands Prix run in 2026, from Australia through Abu Dhabi. A circuit and its 2026 race name count as one answer. Use the usual race title without its sponsor or year. Verified former names of the same circuit count. Earlier race titles absent from the 2026 records, distinct older layouts, testing, and canceled or unrun venues are excluded. The Bahrain Grand Prix in Malaysia counts for Sepang. Use the 2026 event title to distinguish the Spanish Grand Prix in Madrid from the Barcelona-Catalunya Grand Prix.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 23,
+  "answers": [
+    {
+      "text": "Circuit de Monaco",
+      "aliases": [
+        "Monaco Grand Prix",
+        "Grand Prix de Monaco"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1286/monaco/race-result",
+      "tier": "plankton"
+    },
+    {
+      "text": "Silverstone Circuit",
+      "aliases": [
+        "British Grand Prix",
+        "Silverstone"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1289/great-britain/race-result",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Autodromo Nazionale Monza",
+      "aliases": [
+        "Italian Grand Prix",
+        "Gran Premio d’Italia",
+        "Monza",
+        "Autodromo Nazionale di Monza"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1293/italy/race-result",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Circuit de Spa-Francorchamps",
+      "aliases": [
+        "Belgian Grand Prix",
+        "Spa-Francorchamps"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1290/belgium/race-result",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Suzuka Circuit",
+      "aliases": [
+        "Japanese Grand Prix",
+        "Suzuka",
+        "Suzuka International Racing Course"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1281/japan/race-result",
+      "tier": "schooler"
+    },
+    {
+      "text": "Las Vegas Strip Circuit",
+      "aliases": [
+        "Las Vegas Grand Prix",
+        "Las Vegas Strip Street Circuit"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result",
+      "tier": "schooler"
+    },
+    {
+      "text": "Circuit of The Americas",
+      "aliases": [
+        "United States Grand Prix",
+        "COTA"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1297/united-states/race-result",
+      "tier": "schooler"
+    },
+    {
+      "text": "Autódromo José Carlos Pace",
+      "aliases": [
+        "São Paulo Grand Prix",
+        "Grande Prêmio de São Paulo",
+        "Interlagos",
+        "Brazilian Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1299/brazil/race-result",
+      "tier": "schooler"
+    },
+    {
+      "text": "Albert Park Grand Prix Circuit",
+      "aliases": [
+        "Australian Grand Prix",
+        "Albert Park"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1279/australia/race-result",
+      "tier": "schooler"
+    },
+    {
+      "text": "Marina Bay Street Circuit",
+      "aliases": [
+        "Singapore Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1296/singapore/race-result",
+      "tier": "schooler"
+    },
+    {
+      "text": "Circuit Gilles-Villeneuve",
+      "aliases": [
+        "Canadian Grand Prix",
+        "Grand Prix du Canada"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1285/canada/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Red Bull Ring (Spielberg circuit)",
+      "aliases": [
+        "Austrian Grand Prix",
+        "A1-Ring"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1288/austria/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Sepang International Circuit",
+      "aliases": [
+        "Bahrain Grand Prix in Malaysia",
+        "Sepang"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1308/bahrain/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Circuit Zandvoort",
+      "aliases": [
+        "Dutch Grand Prix",
+        "Circuit Park Zandvoort",
+        "Zandvoort"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1292/netherlands/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Circuit de Barcelona-Catalunya",
+      "aliases": [
+        "Barcelona-Catalunya Grand Prix",
+        "Gran Premio de Barcelona-Catalunya",
+        "Circuit de Catalunya",
+        "Barcelona Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1287/barcelona-catalunya/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Yas Marina Circuit",
+      "aliases": [
+        "Abu Dhabi Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Autódromo Hermanos Rodríguez",
+      "aliases": [
+        "Mexico City Grand Prix",
+        "Gran Premio de la Ciudad de México"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1298/mexico/race-result",
+      "tier": "rare"
+    },
+    {
+      "text": "Shanghai International Circuit",
+      "aliases": [
+        "Chinese Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1280/china/race-result",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hungaroring",
+      "aliases": [
+        "Hungarian Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1291/hungary/race-result",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Baku City Circuit",
+      "aliases": [
+        "Azerbaijan Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1295/azerbaijan/race-result",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Miami International Autodrome",
+      "aliases": [
+        "Miami Grand Prix"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1284/miami/race-result",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lusail International Circuit",
+      "aliases": [
+        "Qatar Grand Prix",
+        "Losail International Circuit"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Madring (IFEMA street circuit)",
+      "aliases": [
+        "Spanish Grand Prix",
+        "Gran Premio de España"
+      ],
+      "source": "https://www.formula1.com/en/results/2026/races/1294/spain/race-result",
+      "tier": "krillion"
+    }
+  ]
+}
