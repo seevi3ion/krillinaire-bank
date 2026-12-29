@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T08:20:00.000Z",
+  "weekly": {
+    "id": "week-2026-12-29",
+    "title": "WEEKLY LIMITED SPOTLIGHT",
+    "subtitle": "7-Day Exclusive Drop — Leaves Store When Timer Ends!",
+    "startsAt": "2026-12-29T00:00:00+02:00",
+    "endsAt": "2027-01-05T00:00:00+02:00",
+    "skinIds": [
+      "emerald-mosasaur",
+      "cyber-sawfish"
+    ],
+    "themeIds": [
+      "arctic"
+    ],
+    "autoVaultAfterEnd": true
+  },
+  "upcomingWeeks": [
+    {
+      "id": "week-2027-01-05",
+      "title": "ABYSSAL APEX DROP",
+      "subtitle": "7-Day Exclusive Drop — Leaves Store When Timer Ends!",
+      "startsAt": "2027-01-05T00:00:00+02:00",
+      "endsAt": "2027-01-12T00:00:00+02:00",
+      "skinIds": [
+        "solar-phoenix-jellyfish",
+        "phantom-frilled-shark"
+      ],
+      "themeIds": [
+        "volcano"
+      ],
+      "autoVaultAfterEnd": true
+    }
+  ],
+  "dailyConfig": {
+    "skinSlots": 6,
+    "themeSlots": 2,
+    "dealDiscountPct": 20,
+    "alwaysAvailableIds": [
+      "krill-classic",
+      "cobalt-sunfish",
+      "frostbite-beluga",
+      "glacier-leopard-seal"
+    ],
+    "pinnedByDate": {}
+  },
+  "vaultedSkinIds": []
+}

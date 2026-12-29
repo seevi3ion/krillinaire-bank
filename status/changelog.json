@@ -1,11 +1,64 @@
 {
   "entries": [
     {
+      "id": "upd-v11-78-dynamic-store",
+      "date": "2026-12-29T08:20:00.000Z",
+      "audience": "player",
+      "badge": "MAJOR UPDATE",
+      "version": "v11.78",
+      "title": "The Rotating Trench Store!",
+      "summary": "Check the Store every day for fresh skins, a -20% Daily Deal, and exclusive 7-Day Weekly Drops!",
+      "notify": true,
+      "highlights": [
+        {
+          "icon": "crown",
+          "title": "7-Day Weekly Limited Spotlight",
+          "body": "Featured skins stay in the Store for 1 week only before heading into the Vault — keep them forever once unlocked!"
+        },
+        {
+          "icon": "bolt",
+          "title": "Daily Rotating Shop + -20% Deal",
+          "body": "6 fresh skins and 2 themes rotate every midnight (Israel time), including one discounted Daily Deal."
+        },
+        {
+          "icon": "sparkles",
+          "title": "Sharper Deep-Sea Arcade UI",
+          "body": "Cleaner Home menu layout, collapsible Daily Quests, tactile pixel buttons, and upgraded Trench Dispatches."
+        }
+      ],
+      "addedSkins": [
+        {
+          "id": "emerald-mosasaur",
+          "name": "Emerald Mosasaur",
+          "rarity": "legendary",
+          "price": 1500,
+          "tag": "WEEKLY DROP",
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-emerald-mosasaur.png"
+        },
+        {
+          "id": "cyber-sawfish",
+          "name": "Cyber Sawfish",
+          "rarity": "epic",
+          "price": 750,
+          "tag": "WEEKLY DROP",
+          "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-cyber-sawfish.png"
+        }
+      ],
+      "addedThemes": [],
+      "updatedSkins": [],
+      "removedSkins": [],
+      "fixes": [
+        "Cleaner thumb-zone Home menu on phones, foldables, and widescreen",
+        "Tapping any skin or theme in What's New jumps straight to preview or Store"
+      ]
+    },
+    {
       "id": "chg-1797547378867",
       "date": "2026-12-17T22:42:58.867Z",
+      "audience": "internal",
       "title": "Trench Store Update",
       "note": "",
-      "notify": true,
+      "notify": false,
       "addedSkins": [],
       "updatedSkins": [
         {
@@ -28,9 +81,12 @@
     {
       "id": "chg-1797547332870",
       "date": "2026-12-17T22:42:12.870Z",
-      "title": "New Skins in Trench Store!",
+      "audience": "player",
+      "badge": "NEW SKINS",
+      "title": "Reef Wave: 4 New Skins!",
+      "summary": "Four colorful new reef swimmers joined the Trench Store.",
       "note": "",
-      "notify": true,
+      "notify": false,
       "addedSkins": [
         {
           "id": "skin-pennant-coralfish",
@@ -41,14 +97,14 @@
         },
         {
           "id": "skin-new-skin-2",
-          "name": "New Skin 2",
+          "name": "Yellow Seahorse",
           "rarity": "common",
           "price": 120,
           "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-new-skin-2.png"
         },
         {
           "id": "skin-new-skin-3",
-          "name": "New Skin 3",
+          "name": "Spotted Stingray",
           "rarity": "common",
           "price": 120,
           "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-new-skin-3.png"
@@ -67,6 +123,7 @@
     {
       "id": "chg-1797460584876",
       "date": "2026-12-16T22:36:24.876Z",
+      "audience": "internal",
       "title": "Trench Store Update",
       "note": "",
       "notify": false,
@@ -85,9 +142,12 @@
     {
       "id": "chg-1797460558955",
       "date": "2026-12-16T22:35:58.955Z",
-      "title": "New Skins in Trench Store!",
+      "audience": "player",
+      "badge": "NEW SKINS",
+      "title": "Yin & Yang Balance Pack!",
+      "summary": "Collect Yin, Yang, and the rare Yin Yang skin in the Trench Store.",
       "note": "",
-      "notify": true,
+      "notify": false,
       "addedSkins": [
         {
           "id": "skin-yin",
@@ -98,7 +158,7 @@
         },
         {
           "id": "skin-new-skin-1",
-          "name": "New Skin 1",
+          "name": "Yang",
           "rarity": "common",
           "price": 120,
           "imageUrl": "https://raw.githubusercontent.com/seevi3ion/krillinaire-bank/main/skins/prod/skin-new-skin-1.png"
@@ -117,9 +177,12 @@
     {
       "id": "chg-1797271819865",
       "date": "2026-12-14T18:10:19.865Z",
-      "title": "New Skins in Trench Store!",
+      "audience": "player",
+      "badge": "NEW SKINS",
+      "title": "Deep Swimmers Pack!",
+      "summary": "Pleco, Mullet, Mackerel, and Grouper arrived in the Trench Store.",
       "note": "",
-      "notify": true,
+      "notify": false,
       "addedSkins": [
         {
           "id": "skin-pleco",
