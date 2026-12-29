@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T08:05:32Z",
+  "updatedAt": "2026-12-29T08:28:07Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -535,9 +535,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 2508,
+        "supported": 810,
         "rejected": 14,
-        "unresolved": 5670
+        "unresolved": 7333
       },
       "aliases": {
         "supported": 0,
@@ -550,9 +550,9 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 185,
+      "activeFlaggedQuestions": 186,
       "activeFlagsBySeverity": {
-        "MEDIUM": 103,
+        "MEDIUM": 104,
         "HIGH": 74,
         "CRITICAL": 8
       },
@@ -560,7 +560,7 @@
         "staging": 39,
         "checking": 27,
         "dev": 53,
-        "prod": 66
+        "prod": 67
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -744,6 +744,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name a country singer.",
           "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "reviewedBytesSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4"
+        },
+        {
+          "file": "source/questions/v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "reviewedBytesSha256": "272622521619a086d3438244cd39afe11718f3c5cbf25e6a070699c49571fa22"
+        },
+        {
+          "file": "source/questions/029-v11-expansion-029.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a movie sequel.",
+          "reviewedBytesSha256": "96733770694c1774eb4ab09942eb2bd3051ba1ecd1038ed3810c13961a040c0d"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -899,6 +917,7 @@
     "The protected documentary source roster has 1,033 Plankton, 983 above the limit, and six confirmed out-of-scope rows. Every Plankton for the protected curry question is out of scope, and strategy games retain an invalid pack and unresolved exact titles.",
     "Protected audit found 2,016 Plankton in the city-ending-in-O question against 50 allowed, and 12 Plankton plus all four Krillion ineligible in the newly promoted professional sports-league question. The horror TV roster also carries a series-only eligibility and rank hold.",
     "Protected book adaptations retain 202 factual exclusions and three exact ownership collisions. Freshwater fish has seven verified invalid labels, one spliced alias and four same-taxon duplicate-owner groups. Wearable devices needs a named device scope and review of the excess Krillion slot.",
-    "Protected hospital-area and -ing sport inventories have 2,462 and 3,136 unresolved labels respectively. Country singer has 14 confirmed media or group substitutions and four unresolved Krillion entries."
+    "Protected hospital-area and -ing sport inventories have 2,462 and 3,136 unresolved labels respectively. Country singer has 14 confirmed media or group substitutions and four unresolved Krillion entries.",
+    "Protected movie sequels have 11 confirmed out-of-scope labels and 3,224 unresolved titles. The single-word parts roster includes Yacht in Krillion, and garment styles retain an ineligible collar and one excess Krillion slot."
   ]
 }

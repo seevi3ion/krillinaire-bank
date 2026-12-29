@@ -4686,14 +4686,20 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'words').",
-        "All 3163 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3163 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "All 3,163 printed labels contain one token. A bounded WordNet and dictionary review supports only 135 exact part senses and leaves 3,026 unresolved. Slither and Yacht fail the sense test. Yacht also occupies a Krillion slot. All 10 Plankton fit the stated sense.",
+        "Yacht is outside the piece or component sense and occupies one of the four Krillion slots. The other three Krillion remain unresolved."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "sampleBadAnswers": [
+        "Slither",
+        "Yacht"
+      ],
+      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify exact documented noun senses and replace out-of-scope labels in an authorized repair. Check tier evidence before promotion.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4708,7 +4714,56 @@
           "issue": "All 3163 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "All 3,163 printed labels contain one token. A bounded WordNet and dictionary review supports only 135 exact part senses and leaves 3,026 unresolved. Slither and Yacht fail the sense test. Yacht also occupies a Krillion slot. All 10 Plankton fit the stated sense.",
+          "action": "Verify exact documented noun senses and replace out-of-scope labels in an authorized repair. Check tier evidence before promotion.",
+          "samples": [
+            "Slither",
+            "Yacht"
+          ],
+          "sources": [
+            "https://wordnet.princeton.edu/",
+            "https://dictionary.cambridge.org/dictionary/english/slither",
+            "https://dictionary.cambridge.org/dictionary/english/morsel",
+            "https://dictionary.cambridge.org/dictionary/english/sliver"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Yacht is outside the piece or component sense and occupies one of the four Krillion slots. The other three Krillion remain unresolved.",
+          "action": "Verify exact documented noun senses and replace out-of-scope labels in an authorized repair. Check tier evidence before promotion.",
+          "samples": [],
+          "sources": [
+            "https://wordnet.princeton.edu/",
+            "https://dictionary.cambridge.org/dictionary/english/slither",
+            "https://dictionary.cambridge.org/dictionary/english/morsel",
+            "https://dictionary.cambridge.org/dictionary/english/sliver"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4",
+        "decisionLedgerSha256": "4cf1297761b9bfbdb2d42dd1cfbbdb79d9bffbd365af3d2e493de6db653de197",
+        "canonical": {
+          "supported": 135,
+          "rejected": 2,
+          "unresolved": 3026
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://wordnet.princeton.edu/",
+        "https://dictionary.cambridge.org/dictionary/english/slither",
+        "https://dictionary.cambridge.org/dictionary/english/morsel",
+        "https://dictionary.cambridge.org/dictionary/english/sliver"
       ]
     },
     {
@@ -7425,10 +7480,14 @@
       "issues": [
         "All 1136 answer records lack an answer-specific URL (generic, missing, or malformed).",
         "krillion contains 4 of 1136; expected 2–3.",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
+        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+        "The Getty and garment sources support 52 exact styles and leave 1,083 unresolved. The named Van Dyke collar is a separate garment component. The legacy general pack and generic citations still need review.",
+        "Four Krillion exceed the three-entry limit, with Van Dyke collar ineligible and one additional Krillion unresolved. All 11 Plankton have supported garment-style identities."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
+      "sampleBadAnswers": [
+        "Van Dyke collar"
+      ],
+      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication. Confirm garment-style eligibility and pack assignment. Supply exact garment sources and reassess the affected tiers.",
       "findings": [
         {
           "category": "ANSWER_TEXT",
@@ -7450,7 +7509,55 @@
           "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "The Getty and garment sources support 52 exact styles and leave 1,083 unresolved. The named Van Dyke collar is a separate garment component. The legacy general pack and generic citations still need review.",
+          "action": "Confirm garment-style eligibility and pack assignment. Supply exact garment sources and reassess the affected tiers.",
+          "samples": [
+            "Van Dyke collar"
+          ],
+          "sources": [
+            "https://data.getty.edu/vocab/sparql",
+            "https://www.getty.edu/vow/AATFullDisplay?subjectid=300264615",
+            "https://www.levi.com/US/en_US/clothing/women/shorts/baggy-dad-jorts/p/000MJ0011",
+            "https://www.gap.com/shop/henley-top"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Four Krillion exceed the three-entry limit, with Van Dyke collar ineligible and one additional Krillion unresolved. All 11 Plankton have supported garment-style identities.",
+          "action": "Confirm garment-style eligibility and pack assignment. Supply exact garment sources and reassess the affected tiers.",
+          "samples": [],
+          "sources": [
+            "https://data.getty.edu/vocab/sparql",
+            "https://www.getty.edu/vow/AATFullDisplay?subjectid=300264615",
+            "https://www.levi.com/US/en_US/clothing/women/shorts/baggy-dad-jorts/p/000MJ0011",
+            "https://www.gap.com/shop/henley-top"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "272622521619a086d3438244cd39afe11718f3c5cbf25e6a070699c49571fa22",
+        "decisionLedgerSha256": "e6630c2640e0300fd7def5c6f02fd18a341d0341972a2e07283f620162f78894",
+        "canonical": {
+          "supported": 52,
+          "rejected": 1,
+          "unresolved": 1083
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://data.getty.edu/vocab/sparql",
+        "https://www.getty.edu/vow/AATFullDisplay?subjectid=300264615",
+        "https://www.levi.com/US/en_US/clothing/women/shorts/baggy-dad-jorts/p/000MJ0011",
+        "https://www.gap.com/shop/henley-top"
       ]
     },
     {
@@ -9225,6 +9332,86 @@
         "https://www.tiberiusiskindofaband.com/about",
         "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
         "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
+      ]
+    },
+    {
+      "file": "source/questions/029-v11-expansion-029.json",
+      "stage": "prod",
+      "prompt": "Name a movie sequel.",
+      "severity": "MEDIUM",
+      "categories": [
+        "ANSWER_TEXT",
+        "RANKING"
+      ],
+      "issues": [
+        "The review supports 623 named feature films as sequels, identifies 11 ineligible entries, and leaves 3,224 unresolved. Rejected records include prequels, spin-offs, TV continuations, songs, a first feature adaptation and a combined label for two distinct films. Release sequence alone cannot establish the same continuity.",
+        "One of 12 Plankton and one of four Krillion are confirmed ineligible, and one entry in each tier remains unresolved. Numeric caps pass."
+      ],
+      "sampleBadAnswers": [
+        "Doctor Who",
+        "El Camino: A Breaking Bad Movie",
+        "Furiosa: A Mad Max Saga",
+        "Friends"
+      ],
+      "recommendedAction": "Verify the prior feature and the explicitly documented sequel relationship for each label before an owner-approved roster and rarity repair.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "The review supports 623 named feature films as sequels, identifies 11 ineligible entries, and leaves 3,224 unresolved. Rejected records include prequels, spin-offs, TV continuations, songs, a first feature adaptation and a combined label for two distinct films. Release sequence alone cannot establish the same continuity.",
+          "action": "Verify the prior feature and the explicitly documented sequel relationship for each label before an owner-approved roster and rarity repair.",
+          "samples": [
+            "Doctor Who",
+            "El Camino: A Breaking Bad Movie",
+            "Furiosa: A Mad Max Saga",
+            "Friends"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Property:P155",
+            "https://www.amc.com/blogs/breaking-bad-movie-release-date-el-camino-netflix--1004389",
+            "https://time.com/6975716/george-miller-furiosa-interview/",
+            "https://www.starwars.com/films/solo",
+            "https://www.nintendo.co.jp/corporate/release/en/2025/250912.html",
+            "https://www.viz.com/anime/movie/pokemon-movie-video/video-unit/269"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "One of 12 Plankton and one of four Krillion are confirmed ineligible, and one entry in each tier remains unresolved. Numeric caps pass.",
+          "action": "Verify the prior feature and the explicitly documented sequel relationship for each label before an owner-approved roster and rarity repair.",
+          "samples": [],
+          "sources": [
+            "https://www.wikidata.org/wiki/Property:P155",
+            "https://www.amc.com/blogs/breaking-bad-movie-release-date-el-camino-netflix--1004389",
+            "https://time.com/6975716/george-miller-furiosa-interview/",
+            "https://www.starwars.com/films/solo",
+            "https://www.nintendo.co.jp/corporate/release/en/2025/250912.html",
+            "https://www.viz.com/anime/movie/pokemon-movie-video/video-unit/269"
+          ]
+        }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "96733770694c1774eb4ab09942eb2bd3051ba1ecd1038ed3810c13961a040c0d",
+        "decisionLedgerSha256": "ca649550f943a5d6028f0004ec7e263d7fa3c8b7da8a6ef77998a2d97bb27f8f",
+        "canonical": {
+          "supported": 623,
+          "rejected": 11,
+          "unresolved": 3224
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.wikidata.org/wiki/Property:P155",
+        "https://www.amc.com/blogs/breaking-bad-movie-release-date-el-camino-netflix--1004389",
+        "https://time.com/6975716/george-miller-furiosa-interview/",
+        "https://www.starwars.com/films/solo",
+        "https://www.nintendo.co.jp/corporate/release/en/2025/250912.html",
+        "https://www.viz.com/anime/movie/pokemon-movie-video/video-unit/269"
       ]
     }
   ],
@@ -25593,6 +25780,193 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "ddad938e10f645dcf41d7fbe9a142a7a4384eb91",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 810,
+          "rejected": 14,
+          "unresolved": 7333
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
+          "stage": "dev",
+          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "reviewedGitBlob": "64a4c7da3f410e7ab0aea3c2086ff09cb0540042",
+          "reviewedBytesSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4",
+          "decisionLedgerSha256": "4cf1297761b9bfbdb2d42dd1cfbbdb79d9bffbd365af3d2e493de6db653de197",
+          "canonical": {
+            "supported": 135,
+            "rejected": 2,
+            "unresolved": 3026
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 440,
+            "schooler": 944,
+            "rare": 1073,
+            "deepcut": 692,
+            "krillion": 4
+          },
+          "note": "All 3,163 printed labels contain one token. A bounded WordNet and dictionary review supports only 135 exact part senses and leaves 3,026 unresolved. Slither and Yacht fail the sense test. Yacht also occupies a Krillion slot. All 10 Plankton fit the stated sense.",
+          "sources": [
+            "https://wordnet.princeton.edu/",
+            "https://dictionary.cambridge.org/dictionary/english/slither",
+            "https://dictionary.cambridge.org/dictionary/english/morsel",
+            "https://dictionary.cambridge.org/dictionary/english/sliver"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 10,
+              "rejected": 0,
+              "unresolved": 0
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 1,
+              "unresolved": 3
+            }
+          },
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [
+            14,
+            3160
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
+          "stage": "prod",
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "reviewedGitBlob": "cc2b0a8bdedcdc5d5faa8db703e4145a885f9755",
+          "reviewedBytesSha256": "272622521619a086d3438244cd39afe11718f3c5cbf25e6a070699c49571fa22",
+          "decisionLedgerSha256": "e6630c2640e0300fd7def5c6f02fd18a341d0341972a2e07283f620162f78894",
+          "canonical": {
+            "supported": 52,
+            "rejected": 1,
+            "unresolved": 1083
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 11,
+            "tooclever": 156,
+            "schooler": 336,
+            "rare": 383,
+            "deepcut": 246,
+            "krillion": 4
+          },
+          "note": "The Getty and garment sources support 52 exact styles and leave 1,083 unresolved. The named Van Dyke collar is a separate garment component. The legacy general pack and generic citations still need review.",
+          "sources": [
+            "https://data.getty.edu/vocab/sparql",
+            "https://www.getty.edu/vow/AATFullDisplay?subjectid=300264615",
+            "https://www.levi.com/US/en_US/clothing/women/shorts/baggy-dad-jorts/p/000MJ0011",
+            "https://www.gap.com/shop/henley-top"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 11,
+              "rejected": 0,
+              "unresolved": 0
+            },
+            "krillion": {
+              "supported": 2,
+              "rejected": 1,
+              "unresolved": 1
+            }
+          },
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [
+            1133
+          ]
+        },
+        {
+          "file": "source/questions/029-v11-expansion-029.json",
+          "stage": "prod",
+          "prompt": "Name a movie sequel.",
+          "reviewedGitBlob": "de8e2282ecde7a1eb964dd17b90ca996adda5c9b",
+          "reviewedBytesSha256": "96733770694c1774eb4ab09942eb2bd3051ba1ecd1038ed3810c13961a040c0d",
+          "decisionLedgerSha256": "ca649550f943a5d6028f0004ec7e263d7fa3c8b7da8a6ef77998a2d97bb27f8f",
+          "canonical": {
+            "supported": 623,
+            "rejected": 11,
+            "unresolved": 3224
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 12,
+            "tooclever": 537,
+            "schooler": 1152,
+            "rare": 1308,
+            "deepcut": 845,
+            "krillion": 4
+          },
+          "note": "The review supports 623 named feature films as sequels, identifies 11 ineligible entries, and leaves 3,224 unresolved. Rejected records include prequels, spin-offs, TV continuations, songs, a first feature adaptation and a combined label for two distinct films. Release sequence alone cannot establish the same continuity.",
+          "sources": [
+            "https://www.wikidata.org/wiki/Property:P155",
+            "https://www.amc.com/blogs/breaking-bad-movie-release-date-el-camino-netflix--1004389",
+            "https://time.com/6975716/george-miller-furiosa-interview/",
+            "https://www.starwars.com/films/solo",
+            "https://www.nintendo.co.jp/corporate/release/en/2025/250912.html",
+            "https://www.viz.com/anime/movie/pokemon-movie-video/video-unit/269"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 10,
+              "rejected": 1,
+              "unresolved": 1
+            },
+            "krillion": {
+              "supported": 2,
+              "rejected": 1,
+              "unresolved": 1
+            }
+          },
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [
+            2,
+            15,
+            16,
+            27,
+            28,
+            31,
+            33,
+            34,
+            154,
+            1478,
+            3856
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -26151,9 +26525,9 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 185,
+    "activeFlaggedQuestions": 186,
     "activeFlagsBySeverity": {
-      "MEDIUM": 103,
+      "MEDIUM": 104,
       "HIGH": 74,
       "CRITICAL": 8
     },
@@ -26161,7 +26535,7 @@
       "staging": 39,
       "checking": 27,
       "dev": 53,
-      "prod": 66
+      "prod": 67
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -26345,6 +26719,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a country singer.",
         "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a word for a piece of something (like “slice”, single words only)",
+        "reviewedBytesSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4"
+      },
+      {
+        "file": "source/questions/v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+        "reviewedBytesSha256": "272622521619a086d3438244cd39afe11718f3c5cbf25e6a070699c49571fa22"
+      },
+      {
+        "file": "source/questions/029-v11-expansion-029.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a movie sequel.",
+        "reviewedBytesSha256": "96733770694c1774eb4ab09942eb2bd3051ba1ecd1038ed3810c13961a040c0d"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

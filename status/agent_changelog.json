@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T08:28:07Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a word for a piece of something (like “slice”, single words only)",
+        "reviewedBytesSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4"
+      },
+      {
+        "file": "source/questions/v11-vetted-163-style-of-shirt-pants-or-shorts-fabric-alone-does.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+        "reviewedBytesSha256": "272622521619a086d3438244cd39afe11718f3c5cbf25e6a070699c49571fa22"
+      },
+      {
+        "file": "source/questions/029-v11-expansion-029.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a movie sequel.",
+        "reviewedBytesSha256": "96733770694c1774eb4ab09942eb2bd3051ba1ecd1038ed3810c13961a040c0d"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 104,
+      "HIGH": 74,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 810,
+        "rejected": 14,
+        "unresolved": 7333
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T08:05:32Z",
     "type": "protected factual QA metadata",
     "processed": 0,
