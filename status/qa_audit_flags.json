@@ -5474,15 +5474,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 807 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 807 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "The bounded source comparison supports 34 named brown or black sauces, dips and condiments. It leaves 773 unresolved. Generic sauce types can vary in color or use, so a sauce name or broad product family alone cannot establish both criteria.",
+        "Six of eight Plankton meet the factual test. Two Plankton and all three Krillion remain unresolved. The size bands pass."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm both characteristic color and condiment use per named identity, then review the legacy food-brands category and tier evidence.",
       "findings": [
         {
           "category": "PROMPT",
@@ -5504,7 +5507,52 @@
           "issue": "All 807 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "The bounded source comparison supports 34 named brown or black sauces, dips and condiments. It leaves 773 unresolved. Generic sauce types can vary in color or use, so a sauce name or broad product family alone cannot establish both criteria.",
+          "action": "Confirm both characteristic color and condiment use per named identity, then review the legacy food-brands category and tier evidence.",
+          "samples": [],
+          "sources": [
+            "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
+            "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
+            "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Six of eight Plankton meet the factual test. Two Plankton and all three Krillion remain unresolved. The size bands pass.",
+          "action": "Confirm both characteristic color and condiment use per named identity, then review the legacy food-brands category and tier evidence.",
+          "samples": [],
+          "sources": [
+            "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
+            "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
+            "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "72ea572ab92ed5463e7aec2e6805a49d2cda248cc2db3b70a089aac1cc47dce5",
+        "decisionLedgerSha256": "bf16ec1513419af56d434a593930515116fb981ee4c1afbaea196f2dd0675330",
+        "decisionVectorSha256": "e139d2299ace6b79a95ed661f61f6977d236b6d5617cc4ecc2b5ecdf261f595a",
+        "sourceIndexSha256": "04b2f9d964bf7607769a9cbd7f757a304c2bd35f4a9550561b59359fe7f7f020",
+        "canonical": {
+          "supported": 34,
+          "rejected": 0,
+          "unresolved": 773
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
+        "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
+        "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
       ]
     },
     {
@@ -6790,23 +6838,30 @@
       "stage": "prod",
       "file": "source/questions/krillion-io-2026-12-25-01.json",
       "prompt": "Name a Christmas film",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'cinema').",
         "4 normalized canonical collision group(s), covering 8 records. Distinct entities can share a label.",
-        "All 3934 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3934 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "The review supports 486 film identities, rejects four and leaves 3,444 unresolved. Rejections include a non-holiday Home Alone sequel, a regular television episode, a wedding-set film and a Sinterklaas film. Two separately released holiday films, Christmas with a Prince and Christmas with the Prince, share the compiler key christmas with prince. Four older loose-text groups are separate from the single current compiler collision.",
+        "One of 12 Plankton and one of four Krillion are ineligible, and one in each tier remains unresolved. The numeric size bands pass."
       ],
       "sampleBadAnswers": [
         "Christmas Everyday / Christmas Every Day",
         "A Christmas Fairytale / A Christmas Fairy Tale",
         "Worst. Christmas. Ever. / #WorstChristmasEver",
-        "Homeless for the Holidays / Home-less for the Holidays"
+        "Homeless for the Holidays / Home-less for the Holidays",
+        "Home Alone 3",
+        "Phineas and Ferb Christmas Vacation",
+        "Ghosts of Girlfriends Past",
+        "Zot van A."
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm Christmas plot or official holiday-film framing alongside exact release identity, and resolve the shared compiler key within a separately authorized payload repair.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6833,7 +6888,63 @@
           "issue": "All 3934 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The review supports 486 film identities, rejects four and leaves 3,444 unresolved. Rejections include a non-holiday Home Alone sequel, a regular television episode, a wedding-set film and a Sinterklaas film. Two separately released holiday films, Christmas with a Prince and Christmas with the Prince, share the compiler key christmas with prince. Four older loose-text groups are separate from the single current compiler collision.",
+          "action": "Confirm Christmas plot or official holiday-film framing alongside exact release identity, and resolve the shared compiler key within a separately authorized payload repair.",
+          "samples": [
+            "Home Alone 3",
+            "Phineas and Ferb Christmas Vacation",
+            "Ghosts of Girlfriends Past",
+            "Zot van A."
+          ],
+          "sources": [
+            "https://www.bfi.org.uk/lists/great-christmas-film-every-year-from-1925-now",
+            "https://www.hallmarkchannel.com/christmas/countdown-to-christmas-2026-preview/",
+            "https://tv.apple.com/us/movie/christmas-with-a-prince/umc.cmc.67wh93rhdljj5dczraidawc",
+            "https://www.primevideo.com/detail/0K9T56904JP81NHFVVJ0203HG9",
+            "https://www.flandersimage.com/titles/crazy-about-ya"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "One of 12 Plankton and one of four Krillion are ineligible, and one in each tier remains unresolved. The numeric size bands pass.",
+          "action": "Confirm Christmas plot or official holiday-film framing alongside exact release identity, and resolve the shared compiler key within a separately authorized payload repair.",
+          "samples": [],
+          "sources": [
+            "https://www.bfi.org.uk/lists/great-christmas-film-every-year-from-1925-now",
+            "https://www.hallmarkchannel.com/christmas/countdown-to-christmas-2026-preview/",
+            "https://tv.apple.com/us/movie/christmas-with-a-prince/umc.cmc.67wh93rhdljj5dczraidawc",
+            "https://www.primevideo.com/detail/0K9T56904JP81NHFVVJ0203HG9",
+            "https://www.flandersimage.com/titles/crazy-about-ya"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "6fff91ac444487e27507d0431bea6b0f0091ebe55b9631c74018f8c50abf6756",
+        "decisionLedgerSha256": "c44649a484084ce51aea541a63310f2b05e9c4b96d381664e6cb12a7e1583754",
+        "decisionVectorSha256": "43b3ff9c41831275568381119a053dfa104505a44598facba5b5a2a2ad6f1668",
+        "sourceIndexSha256": "b494ed0ec7e3c6b57cb56704ef558e86d997cd710f7f6aeb2eea30387f031c62",
+        "canonical": {
+          "supported": 486,
+          "rejected": 4,
+          "unresolved": 3444
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.bfi.org.uk/lists/great-christmas-film-every-year-from-1925-now",
+        "https://www.hallmarkchannel.com/christmas/countdown-to-christmas-2026-preview/",
+        "https://tv.apple.com/us/movie/christmas-with-a-prince/umc.cmc.67wh93rhdljj5dczraidawc",
+        "https://www.primevideo.com/detail/0K9T56904JP81NHFVVJ0203HG9",
+        "https://www.flandersimage.com/titles/crazy-about-ya"
       ]
     },
     {
@@ -8223,17 +8334,27 @@
       "stage": "prod",
       "file": "source/questions/v11-vetted-179-stew.json",
       "prompt": "Name a stew.",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "categories": [
         "RANKING",
-        "PROMPT"
+        "PROMPT",
+        "ANSWER_TEXT"
       ],
       "issues": [
         "krillion contains 1 of 319; expected 2–3.",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
+        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+        "The review supports 80 prepared stews, rejects 23 labels and leaves 216 unresolved. The first three rejected records identify band albums. The fourth repeats the category. Other rejected records include documented soups and spice or brand labels. A named preparation with both soup and stew forms needs source evidence for its stew identity.",
+        "Four of five Plankton fail the membership test. The sole Krillion is supported for membership, with one entry below the required two-to-three count. Rank evidence remains open."
       ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication.",
+      "sampleBadAnswers": [
+        "Dare to Dream",
+        "New Tomorrow",
+        "So Many Words...",
+        "Stew",
+        "Gomguk",
+        "Guk"
+      ],
+      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication. Verify named stew preparations, reconcile the legacy general category and correct the affected tiers in a narrowly authorized repair.",
       "findings": [
         {
           "category": "RANKING",
@@ -8248,7 +8369,62 @@
           "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "The review supports 80 prepared stews, rejects 23 labels and leaves 216 unresolved. The first three rejected records identify band albums. The fourth repeats the category. Other rejected records include documented soups and spice or brand labels. A named preparation with both soup and stew forms needs source evidence for its stew identity.",
+          "action": "Verify named stew preparations, reconcile the legacy general category and correct the affected tiers in a narrowly authorized repair.",
+          "samples": [
+            "Dare to Dream",
+            "New Tomorrow",
+            "So Many Words...",
+            "Stew",
+            "Gomguk",
+            "Guk"
+          ],
+          "sources": [
+            "https://www.irishstew.net/albums/dare-to-dream",
+            "https://guide.michelin.com/kr/en/article/features/guk-tang-jjigae-jeongol-know-korean-soup",
+            "https://folkency.nfm.go.kr/en/topic/detail/12025",
+            "https://www.sbs.com.au/food/recipe/sindhi-sai-bhaji-spinach-and-lentil-curry/y38m576m6"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "Four of five Plankton fail the membership test. The sole Krillion is supported for membership, with one entry below the required two-to-three count. Rank evidence remains open.",
+          "action": "Verify named stew preparations, reconcile the legacy general category and correct the affected tiers in a narrowly authorized repair.",
+          "samples": [],
+          "sources": [
+            "https://www.irishstew.net/albums/dare-to-dream",
+            "https://guide.michelin.com/kr/en/article/features/guk-tang-jjigae-jeongol-know-korean-soup",
+            "https://folkency.nfm.go.kr/en/topic/detail/12025",
+            "https://www.sbs.com.au/food/recipe/sindhi-sai-bhaji-spinach-and-lentil-curry/y38m576m6"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "c470cdf6b5c8cafca0936164c3d30c68449363dd9f378adaa9cd903438047516",
+        "decisionLedgerSha256": "aa6545ceb6c6c02803224f99702e2beeed6d30ad29cec141ddff37c513292a30",
+        "decisionVectorSha256": "3b12f458274c35a048b75c02e48eb1136749b5c311f343074a8f4fa39aa0cf9c",
+        "sourceIndexSha256": "ae4fee3be481a97e91b078b9fe2d28d47a0abfa2f065d8dccc6cf39a2b488907",
+        "canonical": {
+          "supported": 80,
+          "rejected": 23,
+          "unresolved": 216
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.irishstew.net/albums/dare-to-dream",
+        "https://guide.michelin.com/kr/en/article/features/guk-tang-jjigae-jeongol-know-korean-soup",
+        "https://folkency.nfm.go.kr/en/topic/detail/12025",
+        "https://www.sbs.com.au/food/recipe/sindhi-sai-bhaji-spinach-and-lentil-curry/y38m576m6"
       ]
     },
     {
@@ -26630,6 +26806,313 @@
           "rejectedAliasCoordinates": []
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "9fcc56b46eae6192ef77a20c1438d12d9a3aae7f",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 600,
+          "rejected": 27,
+          "unresolved": 4433
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+          "prompt": "Name a brown or black sauce, dip, or condiment",
+          "stage": "dev",
+          "reviewedGitBlob": "a106e665992afbb1d31a90b49ccb60c0a70276cb",
+          "reviewedBytesSha256": "72ea572ab92ed5463e7aec2e6805a49d2cda248cc2db3b70a089aac1cc47dce5",
+          "decisionLedgerSha256": "bf16ec1513419af56d434a593930515116fb981ee4c1afbaea196f2dd0675330",
+          "decisionVectorSha256": "e139d2299ace6b79a95ed661f61f6977d236b6d5617cc4ecc2b5ecdf261f595a",
+          "sourceIndexSha256": "04b2f9d964bf7607769a9cbd7f757a304c2bd35f4a9550561b59359fe7f7f020",
+          "canonical": {
+            "supported": 34,
+            "rejected": 0,
+            "unresolved": 773
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 8,
+            "tooclever": 111,
+            "schooler": 238,
+            "rare": 272,
+            "deepcut": 175,
+            "krillion": 3
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 5,
+              "maximum": 18,
+              "stored": 8,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 2,
+              "maximum": 3,
+              "stored": 3,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 6,
+              "rejected": 0,
+              "unresolved": 2
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 3
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [],
+          "fullyQaCleared": false,
+          "note": "The bounded source comparison supports 34 named brown or black sauces, dips and condiments. It leaves 773 unresolved. Generic sauce types can vary in color or use, so a sauce name or broad product family alone cannot establish both criteria.",
+          "sources": [
+            "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
+            "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
+            "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
+          ]
+        },
+        {
+          "file": "source/questions/v11-vetted-179-stew.json",
+          "prompt": "Name a stew.",
+          "stage": "prod",
+          "reviewedGitBlob": "32e4475b012c710bef22fa83e3a6e6c47ece3ba8",
+          "reviewedBytesSha256": "c470cdf6b5c8cafca0936164c3d30c68449363dd9f378adaa9cd903438047516",
+          "decisionLedgerSha256": "aa6545ceb6c6c02803224f99702e2beeed6d30ad29cec141ddff37c513292a30",
+          "decisionVectorSha256": "3b12f458274c35a048b75c02e48eb1136749b5c311f343074a8f4fa39aa0cf9c",
+          "sourceIndexSha256": "ae4fee3be481a97e91b078b9fe2d28d47a0abfa2f065d8dccc6cf39a2b488907",
+          "canonical": {
+            "supported": 80,
+            "rejected": 23,
+            "unresolved": 216
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 43,
+            "schooler": 93,
+            "rare": 109,
+            "deepcut": 68,
+            "krillion": 1
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 5,
+              "maximum": 18,
+              "stored": 5,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 2,
+              "maximum": 3,
+              "stored": 1,
+              "passes": false
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 4,
+              "unresolved": 0
+            },
+            "krillion": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 0
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [
+            0,
+            1,
+            2,
+            3,
+            76,
+            77,
+            78,
+            86,
+            92,
+            103,
+            105,
+            108,
+            114,
+            124,
+            129,
+            137,
+            158,
+            168,
+            169,
+            186,
+            189,
+            192,
+            271
+          ],
+          "fullyQaCleared": false,
+          "note": "The review supports 80 prepared stews, rejects 23 labels and leaves 216 unresolved. The first three rejected records identify band albums. The fourth repeats the category. Other rejected records include documented soups and spice or brand labels. A named preparation with both soup and stew forms needs source evidence for its stew identity.",
+          "sources": [
+            "https://www.irishstew.net/albums/dare-to-dream",
+            "https://guide.michelin.com/kr/en/article/features/guk-tang-jjigae-jeongol-know-korean-soup",
+            "https://folkency.nfm.go.kr/en/topic/detail/12025",
+            "https://www.sbs.com.au/food/recipe/sindhi-sai-bhaji-spinach-and-lentil-curry/y38m576m6"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-25-01.json",
+          "prompt": "Name a Christmas film",
+          "stage": "prod",
+          "reviewedGitBlob": "81492bf9f08193d15c9f41e815578bf7a3947fa0",
+          "reviewedBytesSha256": "6fff91ac444487e27507d0431bea6b0f0091ebe55b9631c74018f8c50abf6756",
+          "decisionLedgerSha256": "c44649a484084ce51aea541a63310f2b05e9c4b96d381664e6cb12a7e1583754",
+          "decisionVectorSha256": "43b3ff9c41831275568381119a053dfa104505a44598facba5b5a2a2ad6f1668",
+          "sourceIndexSha256": "b494ed0ec7e3c6b57cb56704ef558e86d997cd710f7f6aeb2eea30387f031c62",
+          "canonical": {
+            "supported": 486,
+            "rejected": 4,
+            "unresolved": 3444
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 12,
+            "tooclever": 548,
+            "schooler": 1175,
+            "rare": 1334,
+            "deepcut": 861,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 12,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 10,
+              "rejected": 1,
+              "unresolved": 1
+            },
+            "krillion": {
+              "supported": 2,
+              "rejected": 1,
+              "unresolved": 1
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "christmas with prince": [
+              {
+                "row": 1555,
+                "label": "Christmas with a Prince"
+              },
+              {
+                "row": 2650,
+                "label": "Christmas with the Prince"
+              }
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "homelessforholidays": [
+              {
+                "row": 638,
+                "label": "Homeless for the Holidays"
+              },
+              {
+                "row": 3015,
+                "label": "Home-less for the Holidays"
+              }
+            ],
+            "worstchristmasever": [
+              {
+                "row": 1047,
+                "label": "Worst. Christmas. Ever."
+              },
+              {
+                "row": 2548,
+                "label": "#WorstChristmasEver"
+              }
+            ],
+            "christmaseveryday": [
+              {
+                "row": 1195,
+                "label": "Christmas Everyday"
+              },
+              {
+                "row": 1808,
+                "label": "Christmas Every Day"
+              }
+            ],
+            "christmasfairytale": [
+              {
+                "row": 1396,
+                "label": "A Christmas Fairytale"
+              },
+              {
+                "row": 1956,
+                "label": "A Christmas Fairy Tale"
+              }
+            ],
+            "christmaswithprince": [
+              {
+                "row": 1555,
+                "label": "Christmas with a Prince"
+              },
+              {
+                "row": 2650,
+                "label": "Christmas with the Prince"
+              }
+            ]
+          },
+          "zeroBasedRejectedCanonicalRows": [
+            5,
+            226,
+            614,
+            3931
+          ],
+          "fullyQaCleared": false,
+          "note": "The review supports 486 film identities, rejects four and leaves 3,444 unresolved. Rejections include a non-holiday Home Alone sequel, a regular television episode, a wedding-set film and a Sinterklaas film. Two separately released holiday films, Christmas with a Prince and Christmas with the Prince, share the compiler key christmas with prince. Four older loose-text groups are separate from the single current compiler collision.",
+          "sources": [
+            "https://www.bfi.org.uk/lists/great-christmas-film-every-year-from-1925-now",
+            "https://www.hallmarkchannel.com/christmas/countdown-to-christmas-2026-preview/",
+            "https://tv.apple.com/us/movie/christmas-with-a-prince/umc.cmc.67wh93rhdljj5dczraidawc",
+            "https://www.primevideo.com/detail/0K9T56904JP81NHFVVJ0203HG9",
+            "https://www.flandersimage.com/titles/crazy-about-ya"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -27190,8 +27673,8 @@
     "historicalFlaggedQuestions": 205,
     "activeFlaggedQuestions": 186,
     "activeFlagsBySeverity": {
-      "MEDIUM": 102,
-      "HIGH": 76,
+      "MEDIUM": 100,
+      "HIGH": 78,
       "CRITICAL": 8
     },
     "activeFlagsByStage": {
@@ -27418,6 +27901,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a dish made with potatoes.",
         "reviewedBytesSha256": "e43a8b1aab263ef32db5c67f69f8a526fea3e68204228659e7d13fe1f4ac9eac"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a brown or black sauce, dip, or condiment",
+        "reviewedBytesSha256": "72ea572ab92ed5463e7aec2e6805a49d2cda248cc2db3b70a089aac1cc47dce5"
+      },
+      {
+        "file": "source/questions/v11-vetted-179-stew.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a stew.",
+        "reviewedBytesSha256": "c470cdf6b5c8cafca0936164c3d30c68449363dd9f378adaa9cd903438047516"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-25-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a Christmas film",
+        "reviewedBytesSha256": "6fff91ac444487e27507d0431bea6b0f0091ebe55b9631c74018f8c50abf6756"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

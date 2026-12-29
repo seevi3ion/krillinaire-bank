@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T09:11:35Z",
+  "updatedAt": "2026-12-29T09:15:02Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -542,14 +542,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 306,
-        "rejected": 123,
-        "unresolved": 3530
+        "supported": 600,
+        "rejected": 27,
+        "unresolved": 4433
       },
       "aliases": {
-        "supported": 15,
-        "rejected": 2,
-        "unresolved": 16
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
       },
       "fullyQaCleared": 0
     },
@@ -559,8 +559,8 @@
       "historicalFlaggedQuestions": 205,
       "activeFlaggedQuestions": 186,
       "activeFlagsBySeverity": {
-        "MEDIUM": 102,
-        "HIGH": 76,
+        "MEDIUM": 100,
+        "HIGH": 78,
         "CRITICAL": 8
       },
       "activeFlagsByStage": {
@@ -787,6 +787,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a dish made with potatoes.",
           "reviewedBytesSha256": "e43a8b1aab263ef32db5c67f69f8a526fea3e68204228659e7d13fe1f4ac9eac"
+        },
+        {
+          "file": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a brown or black sauce, dip, or condiment",
+          "reviewedBytesSha256": "72ea572ab92ed5463e7aec2e6805a49d2cda248cc2db3b70a089aac1cc47dce5"
+        },
+        {
+          "file": "source/questions/v11-vetted-179-stew.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a stew.",
+          "reviewedBytesSha256": "c470cdf6b5c8cafca0936164c3d30c68449363dd9f378adaa9cd903438047516"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-25-01.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a Christmas film",
+          "reviewedBytesSha256": "6fff91ac444487e27507d0431bea6b0f0091ebe55b9631c74018f8c50abf6756"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -944,6 +962,7 @@
     "Protected book adaptations retain 202 factual exclusions and three exact ownership collisions. Freshwater fish has seven verified invalid labels, one spliced alias and four same-taxon duplicate-owner groups. Wearable devices needs a named device scope and review of the excess Krillion slot.",
     "Protected hospital-area and -ing sport inventories have 2,462 and 3,136 unresolved labels respectively. Country singer has 14 confirmed media or group substitutions and four unresolved Krillion entries.",
     "Protected movie sequels have 11 confirmed out-of-scope labels and 3,224 unresolved titles. The single-word parts roster includes Yacht in Krillion, and garment styles retain an ineligible collar and one excess Krillion slot.",
-    "The protected cookie roster has four bank compiler collisions and falls below its Krillion floor. The protected potato-dish roster has 103 ineligible entries, including four Plankton and two Krillion. The protected 2026 film actor roster has 2,654 unresolved role or theatrical release entries."
+    "The protected cookie roster has four bank compiler collisions and falls below its Krillion floor. The protected potato-dish roster has 103 ineligible entries, including four Plankton and two Krillion. The protected 2026 film actor roster has 2,654 unresolved role or theatrical release entries.",
+    "The protected stew roster has 23 ineligible labels, including four of five Plankton, and its Krillion count is below the required range. The protected Christmas film roster has one current compiler collision between separately supported films. The brown or black condiment roster has 773 unresolved color or use checks."
   ]
 }
