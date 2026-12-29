@@ -4812,21 +4812,24 @@
       ]
     },
     {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-26-02.json",
+      "stage": "prod",
+      "file": "source/questions/krillion-io-2026-12-26-02.json",
       "prompt": "Name something that has an electric version and a non-electric version",
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 7627 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 7627 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Paired public product records support 12 ordinary product kinds with electric and non-electric versions. A further 7,615 entries remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The compiler finds no canonical key collisions.",
+        "The numeric tier bands pass. Four of 23 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact product kind in both power configurations before resolving membership and saved ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4848,7 +4851,52 @@
           "issue": "All 7627 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Paired public product records support 12 ordinary product kinds with electric and non-electric versions. A further 7,615 entries remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The compiler finds no canonical key collisions.",
+          "action": "Verify the exact product kind in both power configurations before resolving membership and saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://oralb.com/en-us/manual-toothbrushes/",
+            "https://oralb.com/en-us/oral-health/why-oral-b/electric-toothbrushes/types-of-toothbrushes/",
+            "https://electra.trekbikes.com/us/en_US/new-to-e-bikes/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Four of 23 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact product kind in both power configurations before resolving membership and saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://oralb.com/en-us/manual-toothbrushes/",
+            "https://oralb.com/en-us/oral-health/why-oral-b/electric-toothbrushes/types-of-toothbrushes/",
+            "https://electra.trekbikes.com/us/en_US/new-to-e-bikes/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "8b2ca53c4094d38bf5ce8cc3ee72ec3dae614d70c93be3502bff989618939f4d",
+        "decisionLedgerSha256": "ace9a688b895ad2119a33fd4a505f297fd912cfe562c8586cbf8bc466cdeae7f",
+        "decisionVectorSha256": "5ee47c861d4fffd727be29320c78d4ce67716765690a5d53e6fab9a6ffea252a",
+        "sourceIndexSha256": "68a3e7e1dd237f0a19fccaf9e8058e236cff7035166c810054bad9eeacb6f5b5",
+        "canonical": {
+          "supported": 12,
+          "rejected": 0,
+          "unresolved": 7615
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://oralb.com/en-us/manual-toothbrushes/",
+        "https://oralb.com/en-us/oral-health/why-oral-b/electric-toothbrushes/types-of-toothbrushes/",
+        "https://electra.trekbikes.com/us/en_US/new-to-e-bikes/"
       ]
     },
     {
@@ -6675,18 +6723,21 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 8039 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 8039 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public production and venue references support 15 named fictional restaurants, cafes, or bars. A further 8,024 entries remain unresolved. The pinned compiler finds one exact duplicate scoring key covering two rows and retains the earlier owner under deployed precedence.",
+        "The numeric tier bands pass. Seven of 24 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "The Roadhouse / The Road House"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the name, fictional production, and exact dining or drinking venue role. Resolve distinct identity or duplicate ownership before assessing the saved ranks.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6717,7 +6768,52 @@
           "issue": "All 8039 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public production and venue references support 15 named fictional restaurants, cafes, or bars. A further 8,024 entries remain unresolved. The pinned compiler finds one exact duplicate scoring key covering two rows and retains the earlier owner under deployed precedence.",
+          "action": "Verify the name, fictional production, and exact dining or drinking venue role. Resolve distinct identity or duplicate ownership before assessing the saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://www.pixar.com/ratatouille",
+            "https://www.starwars.com/databank/mos-eisley-cantina",
+            "https://www.harrypotter.com/fact-file/locations/the-leaky-cauldron"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Seven of 24 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the name, fictional production, and exact dining or drinking venue role. Resolve distinct identity or duplicate ownership before assessing the saved ranks.",
+          "samples": [],
+          "sources": [
+            "https://www.pixar.com/ratatouille",
+            "https://www.starwars.com/databank/mos-eisley-cantina",
+            "https://www.harrypotter.com/fact-file/locations/the-leaky-cauldron"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "0e9df018ee52c0cc68032cd27f3c792fa7713a8dfc921a7e2b1718980f90ef46",
+        "decisionLedgerSha256": "fba8a6f39a28decef9bf911876d982b8cc1ef5e54289b8f27a9e038e9cfaa4cc",
+        "decisionVectorSha256": "b96f59ce26c9eaa6a23efb9fec7d3b5991d378c4653369f777e628ec8318af2c",
+        "sourceIndexSha256": "53c93236c992ceac8f2808aa19711fc9d82d2c8c6ec975c686f99955781c9dd3",
+        "canonical": {
+          "supported": 15,
+          "rejected": 0,
+          "unresolved": 8024
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.pixar.com/ratatouille",
+        "https://www.starwars.com/databank/mos-eisley-cantina",
+        "https://www.harrypotter.com/fact-file/locations/the-leaky-cauldron"
       ]
     },
     {
@@ -7507,16 +7603,19 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Chewy candy is a subset of types of candy.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 5574 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 5574 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Retail product specifications and lexical references support 22 exact chewy candy types or products. A further 5,552 entries remain unresolved. The current Checking hard-candy question expressly excludes chewy candy, and earlier scorer comparisons supplied no chewy-candy row evidence. The compiler finds no canonical key collisions.",
+        "The numeric tier bands pass. Four of 17 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact candy identity and the documented chewy texture before resolving remaining membership and rank.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7548,10 +7647,55 @@
           "issue": "All 5574 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Retail product specifications and lexical references support 22 exact chewy candy types or products. A further 5,552 entries remain unresolved. The current Checking hard-candy question expressly excludes chewy candy, and earlier scorer comparisons supplied no chewy-candy row evidence. The compiler finds no canonical key collisions.",
+          "action": "Verify the exact candy identity and the documented chewy texture before resolving remaining membership and rank.",
+          "samples": [],
+          "sources": [
+            "https://www.ferrara.com/us/en/laffy-taffy",
+            "https://dictionary.cambridge.org/dictionary/english/taffy",
+            "https://www.haribo.com/en-us/products/twin-snakes"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Four of 17 Plankton have factual support and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify the exact candy identity and the documented chewy texture before resolving remaining membership and rank.",
+          "samples": [],
+          "sources": [
+            "https://www.ferrara.com/us/en/laffy-taffy",
+            "https://dictionary.cambridge.org/dictionary/english/taffy",
+            "https://www.haribo.com/en-us/products/twin-snakes"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/remake-type-of-candy.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "5a666216aba8523f159792464f6b6a581311fb3ec49769baea35056426e23416",
+        "decisionLedgerSha256": "0dd22123a43f31865e6b6cc03ec6478c2cf2365c020ba39cda41dde502198ba9",
+        "decisionVectorSha256": "d1b5e3800ddf03fac8b49755adf104bf2a590cc36920f1ee501b78e4676097e6",
+        "sourceIndexSha256": "414efde09f3cefc1882daeae1ad55cfa9dce8fb50698d98d75c6dfe99760a9ad",
+        "canonical": {
+          "supported": 22,
+          "rejected": 0,
+          "unresolved": 5552
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.ferrara.com/us/en/laffy-taffy",
+        "https://dictionary.cambridge.org/dictionary/english/taffy",
+        "https://www.haribo.com/en-us/products/twin-snakes"
       ]
     },
     {
@@ -31278,6 +31422,267 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "c15008eb70eaa8635ef031f8ed32f89513721c49",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "e8c0871689407768080152050d024f4d0c164f28063f9b07d412d78bb85d277c",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 49,
+          "rejected": 0,
+          "unresolved": 21191
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-26-02.json",
+          "prompt": "Name something that has an electric version and a non-electric version",
+          "stage": "prod",
+          "reviewedGitBlob": "15856a7507a9b52e7fce01ee926e51a7b651eeca",
+          "reviewedBytesSha256": "8b2ca53c4094d38bf5ce8cc3ee72ec3dae614d70c93be3502bff989618939f4d",
+          "decisionLedgerSha256": "ace9a688b895ad2119a33fd4a505f297fd912cfe562c8586cbf8bc466cdeae7f",
+          "decisionVectorSha256": "5ee47c861d4fffd727be29320c78d4ce67716765690a5d53e6fab9a6ffea252a",
+          "sourceIndexSha256": "68a3e7e1dd237f0a19fccaf9e8058e236cff7035166c810054bad9eeacb6f5b5",
+          "canonical": {
+            "supported": 12,
+            "rejected": 0,
+            "unresolved": 7615
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 23,
+            "tooclever": 1064,
+            "schooler": 2280,
+            "rare": 2584,
+            "deepcut": 1672,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 23,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 4,
+              "rejected": 0,
+              "unresolved": 19
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 7627,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Paired public product records support 12 ordinary product kinds with electric and non-electric versions. A further 7,615 entries remain unresolved. The payload moved byte for byte from Dev to Prod at 0582d0f. The compiler finds no canonical key collisions.",
+          "sources": [
+            "https://oralb.com/en-us/manual-toothbrushes/",
+            "https://oralb.com/en-us/oral-health/why-oral-b/electric-toothbrushes/types-of-toothbrushes/",
+            "https://electra.trekbikes.com/us/en_US/new-to-e-bikes/"
+          ],
+          "auditedFile": "source/dev/questions/krillion-io-2026-12-26-02.json"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-15-06.json",
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "stage": "prod",
+          "reviewedGitBlob": "f38a45525bc466980334a9b09c3847e2dd52ffec",
+          "reviewedBytesSha256": "0e9df018ee52c0cc68032cd27f3c792fa7713a8dfc921a7e2b1718980f90ef46",
+          "decisionLedgerSha256": "fba8a6f39a28decef9bf911876d982b8cc1ef5e54289b8f27a9e038e9cfaa4cc",
+          "decisionVectorSha256": "b96f59ce26c9eaa6a23efb9fec7d3b5991d378c4653369f777e628ec8318af2c",
+          "sourceIndexSha256": "53c93236c992ceac8f2808aa19711fc9d82d2c8c6ec975c686f99955781c9dd3",
+          "canonical": {
+            "supported": 15,
+            "rejected": 0,
+            "unresolved": 8024
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 24,
+            "tooclever": 1121,
+            "schooler": 2403,
+            "rare": 2725,
+            "deepcut": 1762,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 24,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 7,
+              "rejected": 0,
+              "unresolved": 17
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "ff19ebbe0ae6d20f17db88c2ce133407c7585b1bcc8f37c19866409cd8d104a8": [
+              1155,
+              1745
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "28fa21061a016f68744f882c259461f647235003127b5307c69f8f6cd6dac053": [
+              115,
+              555
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 1,
+            "canonicalCollisionRows": 2,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 1,
+            "canonicalRowsRetainedByCompiler": 8038,
+            "looseCanonicalGroups": 1,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public production and venue references support 15 named fictional restaurants, cafes, or bars. A further 8,024 entries remain unresolved. The pinned compiler finds one exact duplicate scoring key covering two rows and retains the earlier owner under deployed precedence.",
+          "sources": [
+            "https://www.pixar.com/ratatouille",
+            "https://www.starwars.com/databank/mos-eisley-cantina",
+            "https://www.harrypotter.com/fact-file/locations/the-leaky-cauldron"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-24-01.json",
+          "prompt": "Name a chewy candy",
+          "stage": "prod",
+          "reviewedGitBlob": "b8f55bf289842f4ea39d5d0bca6811b690efed18",
+          "reviewedBytesSha256": "5a666216aba8523f159792464f6b6a581311fb3ec49769baea35056426e23416",
+          "decisionLedgerSha256": "0dd22123a43f31865e6b6cc03ec6478c2cf2365c020ba39cda41dde502198ba9",
+          "decisionVectorSha256": "d1b5e3800ddf03fac8b49755adf104bf2a590cc36920f1ee501b78e4676097e6",
+          "sourceIndexSha256": "414efde09f3cefc1882daeae1ad55cfa9dce8fb50698d98d75c6dfe99760a9ad",
+          "canonical": {
+            "supported": 22,
+            "rejected": 0,
+            "unresolved": 5552
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 17,
+            "tooclever": 777,
+            "schooler": 1665,
+            "rare": 1890,
+            "deepcut": 1221,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 17,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 4,
+              "rejected": 0,
+              "unresolved": 13
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 5574,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Retail product specifications and lexical references support 22 exact chewy candy types or products. A further 5,552 entries remain unresolved. The current Checking hard-candy question expressly excludes chewy candy, and earlier scorer comparisons supplied no chewy-candy row evidence. The compiler finds no canonical key collisions.",
+          "sources": [
+            "https://www.ferrara.com/us/en/laffy-taffy",
+            "https://dictionary.cambridge.org/dictionary/english/taffy",
+            "https://www.haribo.com/en-us/products/twin-snakes"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -31845,8 +32250,8 @@
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 27,
-      "dev": 52,
-      "prod": 68
+      "dev": 51,
+      "prod": 69
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -32246,6 +32651,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
         "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-26-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something that has an electric version and a non-electric version",
+        "reviewedBytesSha256": "8b2ca53c4094d38bf5ce8cc3ee72ec3dae614d70c93be3502bff989618939f4d"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-15-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a fictional restaurant, café, or bar",
+        "reviewedBytesSha256": "0e9df018ee52c0cc68032cd27f3c792fa7713a8dfc921a7e2b1718980f90ef46"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-24-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a chewy candy",
+        "reviewedBytesSha256": "5a666216aba8523f159792464f6b6a581311fb3ec49769baea35056426e23416"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

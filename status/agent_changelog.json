@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T11:39:10Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/krillion-io-2026-12-26-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something that has an electric version and a non-electric version",
+        "reviewedBytesSha256": "8b2ca53c4094d38bf5ce8cc3ee72ec3dae614d70c93be3502bff989618939f4d"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-15-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a fictional restaurant, café, or bar",
+        "reviewedBytesSha256": "0e9df018ee52c0cc68032cd27f3c792fa7713a8dfc921a7e2b1718980f90ef46"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-24-01.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a chewy candy",
+        "reviewedBytesSha256": "5a666216aba8523f159792464f6b6a581311fb3ec49769baea35056426e23416"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 49,
+        "rejected": 0,
+        "unresolved": 21191
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T11:25:06Z",
     "type": "protected factual QA metadata",
     "processed": 0,

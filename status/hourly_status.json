@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T11:25:06Z",
+  "updatedAt": "2026-12-29T11:39:10Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 553,
-        "rejected": 2,
-        "unresolved": 11595
+        "supported": 49,
+        "rejected": 0,
+        "unresolved": 21191
       },
       "aliases": {
         "supported": 0,
@@ -580,8 +580,8 @@
       "activeFlagsByStage": {
         "staging": 39,
         "checking": 27,
-        "dev": 52,
-        "prod": 68
+        "dev": 51,
+        "prod": 69
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -981,6 +981,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
           "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-26-02.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something that has an electric version and a non-electric version",
+          "reviewedBytesSha256": "8b2ca53c4094d38bf5ce8cc3ee72ec3dae614d70c93be3502bff989618939f4d"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-15-06.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a fictional restaurant, café, or bar",
+          "reviewedBytesSha256": "0e9df018ee52c0cc68032cd27f3c792fa7713a8dfc921a7e2b1718980f90ef46"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-24-01.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a chewy candy",
+          "reviewedBytesSha256": "5a666216aba8523f159792464f6b6a581311fb3ec49769baea35056426e23416"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1154,6 +1172,7 @@
     "The protected city wildlife, seafood dish, and hinged-object cohorts still need exact membership and rank evidence. The hinged-object review supports only four named entries from the available bounded sources.",
     "The protected kinds-of-bar, internal-target and animal-markings cohorts still need exact membership and rank evidence. The existing scope holds remain.",
     "The protected film cohort requires permitted dated vote evidence, and the manufactured-object and brush-material cohorts still need exact membership and rank evidence. The objects cohort has four Krillion against a maximum of three.",
-    "The protected repeated-letter animal, round-object and Christmas food cohorts still need exact membership and rank evidence. The animal review found two failures of the literal adjacent-letter rule."
+    "The protected repeated-letter animal, round-object and Christmas food cohorts still need exact membership and rank evidence. The animal review found two failures of the literal adjacent-letter rule.",
+    "The protected electric/non-electric product, fictional venue, and chewy candy questions still need exact membership and rank evidence. The fictional venue compiler suppresses one duplicate scoring key."
   ]
 }
