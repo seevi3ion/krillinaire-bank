@@ -1,5 +1,90 @@
 [
   {
+    "file": "krillion-io-2026-12-29-02.json",
+    "prompt": "Name an international brand based in Europe",
+    "pack": "food-brands",
+    "totalDistinct": 60016,
+    "tierCounts": {
+      "plankton": 50,
+      "tooclever": 8394,
+      "schooler": 17988,
+      "rare": 20389,
+      "deepcut": 13191,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-29-05.json",
+    "prompt": "Name a restaurant chain that serves burgers",
+    "pack": "food-brands",
+    "totalDistinct": 11726,
+    "tierCounts": {
+      "plankton": 35,
+      "tooclever": 1636,
+      "schooler": 3506,
+      "rare": 3974,
+      "deepcut": 2571,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-29-04.json",
+    "prompt": "Name a pro sports team with yellow in its logo",
+    "pack": "food-brands",
+    "totalDistinct": 8120,
+    "tierCounts": {
+      "plankton": 24,
+      "tooclever": 1132,
+      "schooler": 2427,
+      "rare": 2753,
+      "deepcut": 1780,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-29-01.json",
+    "prompt": "Name something that gives off light without electricity",
+    "pack": "general",
+    "totalDistinct": 7205,
+    "tierCounts": {
+      "plankton": 22,
+      "tooclever": 1005,
+      "schooler": 2153,
+      "rare": 2442,
+      "deepcut": 1579,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-29-03.json",
+    "prompt": "Name a mental health condition",
+    "pack": "general",
+    "totalDistinct": 1878,
+    "tierCounts": {
+      "plankton": 18,
+      "tooclever": 259,
+      "schooler": 556,
+      "rare": 633,
+      "deepcut": 408,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
+  },
+  {
     "file": "krillion-io-2026-12-25-05.json",
     "prompt": "Name a type of place you pay to temporarily stay overnight",
     "pack": "general",
@@ -1279,6 +1364,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "krillion-io-2026-12-29-06.json",
+    "prompt": "Name a chemical element with 7 or more letters",
+    "pack": "science",
+    "totalDistinct": 92,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 12,
+      "schooler": 26,
+      "rare": 32,
+      "deepcut": 19,
+      "krillion": 1
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
+  },
+  {
     "file": "auto-staged-name-a-children-s-picture-book.json",
     "prompt": "Name a picture book that won the Caldecott Medal from 1938 through 2026. Select by creator if needed.",
     "pack": "words",
@@ -1638,6 +1740,23 @@
     },
     "scope": "Complete sport-level cohort for the official sporting medal programmes of the completed modern Summer and Winter Olympic Games through Milano Cortina 2026. Includes historical medal sports. Uses IOC sport groups through 2026, including the combined baseball and softball category and the umbrella groups for aquatics, skating, skiing and bobsleigh. Disciplines, demonstrations, honorary or arts awards and future programmes are outside this cohort.",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-29-07.json",
+    "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+    "pack": "geography",
+    "totalDistinct": 51,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 14,
+      "rare": 18,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "krillion.io 2026-12-29",
+    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "flare": "from krillion.io"
   },
   {
     "file": "auto-staged-name-a-handheld-video-game-console.json",
