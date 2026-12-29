@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T10:58:23Z",
+  "updatedAt": "2026-12-29T11:10:44Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 293,
+        "supported": 23,
         "rejected": 0,
-        "unresolved": 25573
+        "unresolved": 19633
       },
       "aliases": {
         "supported": 0,
@@ -945,6 +945,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name an animal with spots or stripes",
           "reviewedBytesSha256": "f94c0da271de900fed19cc66037cb984d1b56d3dc306f89c96d3729563c13145"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-15-02.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "reviewedBytesSha256": "41f2871d3be54bfc85a94584119e986aff1760e5c45812b21d115b59e6769e8b"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a man-made object with legs",
+          "reviewedBytesSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name something you apply with a brush",
+          "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1116,6 +1134,7 @@
     "The protected fruit question exceeds its Plankton cap. The Christmas-title question has 22 duplicate canonical rows and one empty scoring key. All three Batch 28 cohorts require fuller membership and rank evidence.",
     "The protected green-icon and makeup or haircare questions have seven compiler collision groups in total and two empty brand keys. All three Batch 29 cohorts require fuller membership and rank evidence.",
     "The protected city wildlife, seafood dish, and hinged-object cohorts still need exact membership and rank evidence. The hinged-object review supports only four named entries from the available bounded sources.",
-    "The protected kinds-of-bar, internal-target and animal-markings cohorts still need exact membership and rank evidence. The existing scope holds remain."
+    "The protected kinds-of-bar, internal-target and animal-markings cohorts still need exact membership and rank evidence. The existing scope holds remain.",
+    "The protected film cohort requires permitted dated vote evidence, and the manufactured-object and brush-material cohorts still need exact membership and rank evidence. The objects cohort has four Krillion against a maximum of three."
   ]
 }

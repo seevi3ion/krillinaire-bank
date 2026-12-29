@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T11:10:44Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/krillion-io-2026-12-15-02.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+        "reviewedBytesSha256": "41f2871d3be54bfc85a94584119e986aff1760e5c45812b21d115b59e6769e8b"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a man-made object with legs",
+        "reviewedBytesSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something you apply with a brush",
+        "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 23,
+        "rejected": 0,
+        "unresolved": 19633
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T10:58:23Z",
     "type": "protected factual QA metadata",
     "processed": 0,

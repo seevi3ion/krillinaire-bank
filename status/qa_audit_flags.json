@@ -3618,10 +3618,12 @@
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "All 1887 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "krillion contains 4 of 1887; expected 2–3."
+        "krillion contains 4 of 1887; expected 2–3.",
+        "Museum and maker records support 14 named manufactured objects with physical support legs. The remaining 1,873 entries are unresolved. The compiler finds no canonical collisions.",
+        "The 18 Plankton meet the numeric band and five have factual support. Four saved Krillion exceed the band of two to three, and all four are factually unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Verify the exact named object and its documented physical support legs before reassessing the Krillion assignments.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3650,7 +3652,52 @@
           "issue": "krillion contains 4 of 1887; expected 2–3.",
           "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Museum and maker records support 14 named manufactured objects with physical support legs. The remaining 1,873 entries are unresolved. The compiler finds no canonical collisions.",
+          "action": "Verify the exact named object and its documented physical support legs before reassessing the Krillion assignments.",
+          "samples": [],
+          "sources": [
+            "https://collections.vam.ac.uk/",
+            "https://www.getty.edu/research/vocabularies/aat/300040773",
+            "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The 18 Plankton meet the numeric band and five have factual support. Four saved Krillion exceed the band of two to three, and all four are factually unresolved. Rank provenance remains held.",
+          "action": "Verify the exact named object and its documented physical support legs before reassessing the Krillion assignments.",
+          "samples": [],
+          "sources": [
+            "https://collections.vam.ac.uk/",
+            "https://www.getty.edu/research/vocabularies/aat/300040773",
+            "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e",
+        "decisionLedgerSha256": "b37a96574f5c58087f182e08583409bb2b33da89204b52be25e073962b322fea",
+        "decisionVectorSha256": "e2f0a034cc5e3fa1bf6c5b2f0f2436d1cf8303c87aeca731bf335e992e5938bc",
+        "sourceIndexSha256": "0c5f957281a842d2f8c7700fd1b00f54763c4c94753b1123e71bdb3be2a5d037",
+        "canonical": {
+          "supported": 14,
+          "rejected": 0,
+          "unresolved": 1873
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://collections.vam.ac.uk/",
+        "https://www.getty.edu/research/vocabularies/aat/300040773",
+        "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
       ]
     },
     {
@@ -4453,15 +4500,18 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 4062 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 4062 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Materials references and maker descriptions support nine named materials explicitly applied with a brush. The remaining 4,053 entries are unresolved. The compiler finds no canonical collisions.",
+        "The numeric tier bands pass. One of 12 Plankton has factual support, and all four Krillion remain unresolved. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify brush application for each named material or formulation before reviewing its rank.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4483,7 +4533,49 @@
           "issue": "All 4062 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Materials references and maker descriptions support nine named materials explicitly applied with a brush. The remaining 4,053 entries are unresolved. The compiler finds no canonical collisions.",
+          "action": "Verify brush application for each named material or formulation before reviewing its rank.",
+          "samples": [],
+          "sources": [
+            "https://cameo.mfa.org/wiki/Main_Page",
+            "https://cameo.mfa.org/wiki/Coating"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. One of 12 Plankton has factual support, and all four Krillion remain unresolved. Rank provenance remains held.",
+          "action": "Verify brush application for each named material or formulation before reviewing its rank.",
+          "samples": [],
+          "sources": [
+            "https://cameo.mfa.org/wiki/Main_Page",
+            "https://cameo.mfa.org/wiki/Coating"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada",
+        "decisionLedgerSha256": "33efcb15e9f15e36ee3c953c42e5ee7f2d5ce49ab62bcc7f1e98e4d6b2dadff4",
+        "decisionVectorSha256": "b5eb5b95ce23dfb81518e2f08231e4794973356dc75d60c029de7df61c77325a",
+        "sourceIndexSha256": "e023d045fb844cfc3f08a46a803d4e54fd4f8acf4064365034fa796f240c56d2",
+        "canonical": {
+          "supported": 9,
+          "rejected": 0,
+          "unresolved": 4053
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://cameo.mfa.org/wiki/Main_Page",
+        "https://cameo.mfa.org/wiki/Coating"
       ]
     },
     {
@@ -6247,14 +6339,17 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'cinema').",
         "An IMDb vote threshold is mutable and an ensemble lead is ambiguous.",
         "16 normalized canonical collision group(s), covering 32 records. Distinct entities can share a label.",
         "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 13707 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 13707 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public film catalogs provide protagonist evidence for 11 rows and title or release evidence alone for 27 more. The review had no authorized dated vote snapshot, leaving all 13,707 entries unresolved under the combined eligibility rule. Five compiler collision groups suppress five rows.",
+        "The numeric tier bands pass. All 41 Plankton and four Krillion remain unresolved, and rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "The Y / They",
@@ -6265,7 +6360,7 @@
         "The Boogeyman / The Boogey Man",
         "Rape Zombie: Lust of the Dead"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a dated IMDb vote source and document the lead-character rule. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a dated IMDb vote source and document the lead-character rule. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Obtain permitted dated vote evidence for the exact editions and pair it with documented fictional protagonist evidence before revisiting eligibility or rank.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6310,7 +6405,52 @@
           "issue": "All 13707 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Public film catalogs provide protagonist evidence for 11 rows and title or release evidence alone for 27 more. The review had no authorized dated vote snapshot, leaving all 13,707 entries unresolved under the combined eligibility rule. Five compiler collision groups suppress five rows.",
+          "action": "Obtain permitted dated vote evidence for the exact editions and pair it with documented fictional protagonist evidence before revisiting eligibility or rank.",
+          "samples": [],
+          "sources": [
+            "https://catalog.afi.com/",
+            "https://www.bfi.org.uk/bfi-national-archive/search-bfi-archive/bfi-filmography/bfi-filmography-project-overview",
+            "https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. All 41 Plankton and four Krillion remain unresolved, and rank provenance remains held.",
+          "action": "Obtain permitted dated vote evidence for the exact editions and pair it with documented fictional protagonist evidence before revisiting eligibility or rank.",
+          "samples": [],
+          "sources": [
+            "https://catalog.afi.com/",
+            "https://www.bfi.org.uk/bfi-national-archive/search-bfi-archive/bfi-filmography/bfi-filmography-project-overview",
+            "https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "41f2871d3be54bfc85a94584119e986aff1760e5c45812b21d115b59e6769e8b",
+        "decisionLedgerSha256": "cbd3eef81f53607eff071c6810bbeec7ef7f4ecc2137629c2b9a6f73bef2847a",
+        "decisionVectorSha256": "29f183506377fc90ba4ef4890daeb8e12ef386706923db581b1e074171fc1e80",
+        "sourceIndexSha256": "17dd40b16ed5b47af02ddeaa50fdcbfb7edda68a2d2f6a420ba67395bf6d6228",
+        "canonical": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 13707
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://catalog.afi.com/",
+        "https://www.bfi.org.uk/bfi-national-archive/search-bfi-archive/bfi-filmography/bfi-filmography-project-overview",
+        "https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX"
       ]
     },
     {
@@ -30417,6 +30557,341 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "8a2a6b9a006bec395c68a656a1344b9e75c5f7a9",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "8e06416bc454214d596b1f03eda4d22c0a326b95738919af0e392de65a478c20",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 23,
+          "rejected": 0,
+          "unresolved": 19633
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-15-02.json",
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "stage": "prod",
+          "reviewedGitBlob": "db353d2d0292c1d7e6b9c07e8bf8de4362dfebcd",
+          "reviewedBytesSha256": "41f2871d3be54bfc85a94584119e986aff1760e5c45812b21d115b59e6769e8b",
+          "decisionLedgerSha256": "cbd3eef81f53607eff071c6810bbeec7ef7f4ecc2137629c2b9a6f73bef2847a",
+          "decisionVectorSha256": "29f183506377fc90ba4ef4890daeb8e12ef386706923db581b1e074171fc1e80",
+          "sourceIndexSha256": "17dd40b16ed5b47af02ddeaa50fdcbfb7edda68a2d2f6a420ba67395bf6d6228",
+          "canonical": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 13707
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 41,
+            "tooclever": 1912,
+            "schooler": 4098,
+            "rare": 4647,
+            "deepcut": 3005,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 41,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 41
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "97c10efe01d5c9c88704a12d361d8429b3a6aa2412290a0773109d5d2d603d5e": [
+              127,
+              3075
+            ],
+            "a8f02a600c285d13fbd7264f1869f95015c10a20f301063d890d3264d2e7d2b8": [
+              1619,
+              11832
+            ],
+            "c5283f04f070e47a55ee83f2f0e5dd749a5948ddac959fc0012975dd232686f3": [
+              3945,
+              9184
+            ],
+            "2222bda98254cf0284e77ddfcc8f0653a11899ba260348b3780d2cfa66cea77d": [
+              4229,
+              11218
+            ],
+            "f9784de2b6bb589b26980507e059820a2d1eb5d8ad5cad2cc1e8f2efcbc72c81": [
+              5246,
+              11152
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "ccb711f092ac8ef1805b5045fab7e8a6189cb97ad04565e21b5fbcfc9e542e42": [
+              525,
+              7610
+            ],
+            "c0d19e4483571ff07cb01a4d3f5484102d7f333c4cafa64a2821f55031ea6041": [
+              595,
+              11250
+            ],
+            "79a6a933dfc9b1975e444d4e8481c64c771d8ab40b7ac72f8bc1a1bca1718bef": [
+              1255,
+              5320
+            ],
+            "f7536f4cc5d1aa129e3a473ed92ac6652e7accaccab11cf81e3265c32e126b70": [
+              1348,
+              3062
+            ],
+            "151e58a831306903b282edb477bb6c4b713887cdd2b0353c84aff6f43da8e95d": [
+              1672,
+              1987
+            ],
+            "c4d39d810781edffcaa4155f16cd655f0fedbb2cf731ccccfcc63253f2261179": [
+              2748,
+              3159
+            ],
+            "8afcc2c0fd156d54776c28d421407f92098bc844f766a23f6a2b46a26f3cf618": [
+              2941,
+              5939
+            ],
+            "6a4143d49b8c165d60790abc8e374d9799bd10e50b51096178d77f370dfbd058": [
+              3133,
+              6325
+            ],
+            "a36f74417f126dc01040a857e4e7e2e4b604e97dbb9b827a55a8d5a876cc021c": [
+              3483,
+              7374
+            ],
+            "733616010ece97b25ccc81d1a2668b1afd76e052c29a1092b2dbf2b06f8e4457": [
+              3914,
+              4181
+            ],
+            "95bca449226ca2735ba4998c769c3c1db6a38ce24ec7e94834d37fc0d68635da": [
+              5610,
+              9372
+            ],
+            "a18bd471c857e9a650ac2aa680414cba2458cdc437c773dc3eeed733f5c11ef5": [
+              5683,
+              8721
+            ],
+            "b679c8f484c5691c674eaaeb8f0539081b01b30bddefe90fde3eef55f3332e41": [
+              5980,
+              12772
+            ],
+            "30cce014727386344ef954b48eaef95010f6a1b65fbb4758890fb272c9470b68": [
+              6063,
+              6586
+            ],
+            "e7a95e664b4f31d56e5ae636fc496a728c888a604cfc97916696b2dcb31dfa7a": [
+              6783,
+              10731
+            ],
+            "18f69abd8cc2d56a4911d870e44308ec8ee99db53d9b556d103b0e3f83aac1af": [
+              7252,
+              10292
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 5,
+            "canonicalCollisionRows": 10,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 5,
+            "canonicalRowsRetainedByCompiler": 13702,
+            "looseCanonicalGroups": 16,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public film catalogs provide protagonist evidence for 11 rows and title or release evidence alone for 27 more. The review had no authorized dated vote snapshot, leaving all 13,707 entries unresolved under the combined eligibility rule. Five compiler collision groups suppress five rows.",
+          "sources": [
+            "https://catalog.afi.com/",
+            "https://www.bfi.org.uk/bfi-national-archive/search-bfi-archive/bfi-filmography/bfi-filmography-project-overview",
+            "https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
+          "prompt": "Name a man-made object with legs",
+          "stage": "dev",
+          "reviewedGitBlob": "81b1a4a374fb874100401409e7f397d145fc5e08",
+          "reviewedBytesSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e",
+          "decisionLedgerSha256": "b37a96574f5c58087f182e08583409bb2b33da89204b52be25e073962b322fea",
+          "decisionVectorSha256": "e2f0a034cc5e3fa1bf6c5b2f0f2436d1cf8303c87aeca731bf335e992e5938bc",
+          "sourceIndexSha256": "0c5f957281a842d2f8c7700fd1b00f54763c4c94753b1123e71bdb3be2a5d037",
+          "canonical": {
+            "supported": 14,
+            "rejected": 0,
+            "unresolved": 1873
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 18,
+            "tooclever": 261,
+            "schooler": 559,
+            "rare": 635,
+            "deepcut": 410,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 5,
+              "maximum": 18,
+              "stored": 18,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 2,
+              "maximum": 3,
+              "stored": 4,
+              "passes": false
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 5,
+              "rejected": 0,
+              "unresolved": 13
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 1887,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Museum and maker records support 14 named manufactured objects with physical support legs. The remaining 1,873 entries are unresolved. The compiler finds no canonical collisions.",
+          "sources": [
+            "https://collections.vam.ac.uk/",
+            "https://www.getty.edu/research/vocabularies/aat/300040773",
+            "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
+          ]
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
+          "prompt": "Name something you apply with a brush",
+          "stage": "dev",
+          "reviewedGitBlob": "a381934cb2b82577718729a9dd628348ecce08c8",
+          "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada",
+          "decisionLedgerSha256": "33efcb15e9f15e36ee3c953c42e5ee7f2d5ce49ab62bcc7f1e98e4d6b2dadff4",
+          "decisionVectorSha256": "b5eb5b95ce23dfb81518e2f08231e4794973356dc75d60c029de7df61c77325a",
+          "sourceIndexSha256": "e023d045fb844cfc3f08a46a803d4e54fd4f8acf4064365034fa796f240c56d2",
+          "canonical": {
+            "supported": 9,
+            "rejected": 0,
+            "unresolved": 4053
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 12,
+            "tooclever": 566,
+            "schooler": 1213,
+            "rare": 1377,
+            "deepcut": 890,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 12,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 11
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 4062,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Materials references and maker descriptions support nine named materials explicitly applied with a brush. The remaining 4,053 entries are unresolved. The compiler finds no canonical collisions.",
+          "sources": [
+            "https://cameo.mfa.org/wiki/Main_Page",
+            "https://cameo.mfa.org/wiki/Coating"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -31349,6 +31824,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name an animal with spots or stripes",
         "reviewedBytesSha256": "f94c0da271de900fed19cc66037cb984d1b56d3dc306f89c96d3729563c13145"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-15-02.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+        "reviewedBytesSha256": "41f2871d3be54bfc85a94584119e986aff1760e5c45812b21d115b59e6769e8b"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a man-made object with legs",
+        "reviewedBytesSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name something you apply with a brush",
+        "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
