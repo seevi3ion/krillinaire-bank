@@ -1,5 +1,557 @@
 [
   {
+    "timestamp": "2026-12-29T07:42:09Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 10,
+    "items": [
+      {
+        "prompt": "Name a film from BBC Culture’s 2019 list of the 100 greatest films directed by women.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 100,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-movie-directed-by-a-woman.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "883721c7576762118b375ae8bd5ff71eefb0af3a2362540a4d5411c46ebce769",
+          "reviewedGitBytesSha256": "883721c7576762118b375ae8bd5ff71eefb0af3a2362540a4d5411c46ebce769",
+          "payloadFingerprint": "fb2738378036c025bda1a99557e8a8fcc42d06a9c7bf89c33b07d98a5c6d2fa7",
+          "canonicalVerified": 100,
+          "aliasesVerified": 28,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 14,
+            "schooler": 30,
+            "rare": 32,
+            "deepcut": 21,
+            "krillion": 1
+          },
+          "verification": "Independent all-100 BBC catalogue and directing-credit join, 128 exact keys, 127 ordinary first choices and 324 negative controls. BBC's duplicate printed rank 23 does not omit a film.",
+          "sources": [
+            "https://www.bbc.com/culture/article/20191125-the-100-greatest-films-directed-by-women-poll",
+            "https://catalog.afi.com/Film/61230-THE-MATRIX",
+            "https://iffr.com/en/iffr/1988/films/long-farewells"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a movie directed by a woman.",
+            "pack": "cinema",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a movie directed by a woman."
+      },
+      {
+        "prompt": "Name a stadium that hosted a men’s FIFA World Cup match in 2014, 2018, 2022 or 2026. If a name is ambiguous, select the full venue.",
+        "pack": "sports",
+        "before": 0,
+        "after": 48,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-fifa-world-cup-stadium.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "56be5141c7b972ddfe89bed369f2ea1de444a76458ecc782b1f9330ddd02e2ea",
+          "reviewedGitBytesSha256": "56be5141c7b972ddfe89bed369f2ea1de444a76458ecc782b1f9330ddd02e2ea",
+          "payloadFingerprint": "1a04640c18dc810451d6c2237b6153add8b9f4f5b0ca8b512f9d0657abb05b11",
+          "canonicalVerified": 48,
+          "aliasesVerified": 50,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 15,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Independent complete physical venue join of 296 completed men's FIFA fixtures in four editions. Exact qualified Rio and Santa Clara and Rostec alias correction cleared 98 exact keys, 48 official and 35 ordinary routes, 666 prior and 16 focused exclusions.",
+          "sources": [
+            "https://www.fifa.com/en/tournaments/mens/worldcup",
+            "https://www.crvenazvezdafk.com/en/klub/stadion-rajko-mitic",
+            "https://levisstadium.com/contact-us/",
+            "https://www.rostec-arena.ru/en/pages/about-stadium/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a FIFA World Cup stadium.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a FIFA World Cup stadium."
+      },
+      {
+        "prompt": "Name a garden site or arboretum in BGCI’s ‘Accredited Botanic Gardens’ list as of December 28, 2026. Choose the full site if prompted.",
+        "pack": "geography",
+        "before": 0,
+        "after": 97,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-botanical-garden.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "803e7f5ea07ebbda1e6de1a72968213117d871decfc0ba3aead4753941312b2d",
+          "reviewedGitBytesSha256": "803e7f5ea07ebbda1e6de1a72968213117d871decfc0ba3aead4753941312b2d",
+          "payloadFingerprint": "d2757205a1c969456f477a7f995bfdf6fc7c1004e561cf3d647f6fe2057d5f70",
+          "canonicalVerified": 97,
+          "aliasesVerified": 39,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 13,
+            "schooler": 29,
+            "rare": 31,
+            "deepcut": 21,
+            "krillion": 1
+          },
+          "verification": "Independent BGCI first-panel 106 cards yields 97 named physical sites after nine exclusions. Two official short forms now give explicit same-site first choices and exact qualified scores. All 136 stored keys, 235 ordinary routes, 1,095 inherited outcomes and 16 outgroup probes passed.",
+          "sources": [
+            "https://www.bgci.org/our-work/sharing-knowledge-and-resources/bgci-accreditation-scheme/about-the-bgci-accreditation-scheme/bgci-accredited-botanic-gardens/",
+            "https://www.inhotim.org.br/institucional/natureza/",
+            "https://www.tourismthailand.org/Attraction/queen-sirikit-botanical-garden"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a botanical garden.",
+            "pack": "geography",
+            "proposedAt": "2026-12-13T06:01:28+02:00"
+          }
+        },
+        "previousPrompt": "Name a botanical garden."
+      },
+      {
+        "prompt": "Name a film first released after 1960 that was nominated for the Oscar for black-and-white cinematography (1962–1967 ceremonies). Select the film version if prompted.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 30,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-movie-filmed-in-black-and-white-after-1960.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "1cdab38ecad30a000a3c6c789ef8835f5ba77fb12f56f9cfd1b3f2d401de654f",
+          "reviewedGitBytesSha256": "1cdab38ecad30a000a3c6c789ef8835f5ba77fb12f56f9cfd1b3f2d401de654f",
+          "payloadFingerprint": "256c1a19e6b38e727012d978099a8118e81cdf4d56775e34ecc3952ae0ba83a5",
+          "canonicalVerified": 30,
+          "aliasesVerified": 8,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 9,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Complete Academy monochrome cinematography nominee cohort from the 1962–1967 ceremonies. Independent 38 exact and 42 ordinary routes, 132 inherited exclusions and 26 separate stage/TV controls. Robert Wise title is visibly qualified and retains its points. Source ledger 7d36525cdfbfd6dc2f8a6fa06863329bb18894076ce7704467219da20da1972d.",
+          "sources": [
+            "https://www.oscars.org/oscars/ceremonies/1967",
+            "https://catalog.afi.com/Film/23377-TWO-FORTHESEESAW",
+            "https://catalog.afi.com/Film/23754-IS-PARISBURNING"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a movie filmed in black and white after 1960.",
+            "pack": "cinema",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a movie filmed in black and white after 1960."
+      },
+      {
+        "prompt": "Name a picture book that won the Caldecott Medal from 1938 through 2026. Select by creator if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 89,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-children-s-picture-book.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "469b3cb01964f63ae1703b367574c5fb02e7a19a99940c2748e6871f4a843899",
+          "reviewedGitBytesSha256": "469b3cb01964f63ae1703b367574c5fb02e7a19a99940c2748e6871f4a843899",
+          "payloadFingerprint": "2f7f1b109f37918e2ed80a93d78c9f6afd29301196a7a5323728603515105106",
+          "canonicalVerified": 89,
+          "aliasesVerified": 32,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 10,
+            "schooler": 22,
+            "rare": 36,
+            "deepcut": 18,
+            "krillion": 1
+          },
+          "verification": "Complete 89 annual Caldecott medal titles, 1938–2026. Independently exact trial is identical to saved successor. 121 exact and 89 official routes, 369 negatives and 281 Honor records. Chris Van Allsburg Jumanji qualifies by creator and distinct Scholastic edition misses. Reviewer proof da3aefe28c9a176190c5619b6db39b852c83245224f129534765da5681e58d6b.",
+          "sources": [
+            "https://www.ala.org/sites/default/files/2025-09/caldecott-medal-honors-to-present.pdf",
+            "https://www.ala.org/winner/jumanji",
+            "https://www.ala.org/news/2026/01/renee-watson-catia-chien-win-newbery-caldecott-medals"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a children's picture book.",
+            "pack": "words",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a children's picture book."
+      },
+      {
+        "prompt": "Name a song that won the Academy Award for Original Song at a ceremony from 1935 through 2026. For a shared title, choose the right film.",
+        "pack": "music",
+        "before": 0,
+        "after": 92,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-movie-soundtrack-song.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "f099648b2b1c4b77cc01e501cf5cbb6ff83a574657ac0cd98fb80782b4435d2b",
+          "reviewedGitBytesSha256": "f099648b2b1c4b77cc01e501cf5cbb6ff83a574657ac0cd98fb80782b4435d2b",
+          "payloadFingerprint": "9b4a64c0761521eacc24539afe1291de6581027e9a2d1aec66b96a514e23baa2",
+          "canonicalVerified": 92,
+          "aliasesVerified": 91,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 12,
+            "schooler": 27,
+            "rare": 29,
+            "deepcut": 21,
+            "krillion": 1
+          },
+          "verification": "Complete Academy Original Song winning compositions at 92 ceremonies, 1935–2026. 183 exact labels, 92 official/song plus film routes, 100 picker checks and 825 direct exclusions. Frozen sequel no longer scores and four shared titles correctly require film selection. Reviewer proof 4d0da004a9adac8514133c5e5ac7b48c6ccdf76b9c7749c1dd4807f411dce9bb.",
+          "sources": [
+            "https://awardsdatabase.oscars.org/",
+            "https://www.oscars.org/oscars/ceremonies/2014",
+            "https://www.oscars.org/oscars/ceremonies/2026"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a movie soundtrack song.",
+            "pack": "music",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a movie soundtrack song."
+      },
+      {
+        "prompt": "Name a lead artist who won a Grammy for Best Reggae Recording (1985–1991) or Best Reggae Album (1992–2026). Choose the matching artist if a name is shared.",
+        "pack": "music",
+        "before": 0,
+        "after": 27,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-reggae-artist.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "a6d09b27971eec73e5792a389971601e747d0b88f05fe01677337c14ccf99159",
+          "reviewedGitBytesSha256": "a6d09b27971eec73e5792a389971601e747d0b88f05fe01677337c14ccf99159",
+          "payloadFingerprint": "f81ff76283b45a27d3792384b685af2c6f014988fb39f2eba442cc207d30390e",
+          "canonicalVerified": 27,
+          "aliasesVerified": 16,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 10,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Complete lead artists on 42 Grammys for reggae, including the recording and album award names. Official archive and 42 year cards independently joined. 27 identities and 16 aliases, 43 stored exacts, 36 ordinary award routes, 156 exclusions and 135 additional probes. Separately named leads count; generic Various Artists credit adds none. Matcher evidence 38e57c2b36551bda5089102fafc5b6d9d50ed0705156cdbf81a3aaa2f8826e01.",
+          "sources": [
+            "https://www.grammy.com/awards/categories/best-reggae-recording/",
+            "https://www.grammy.com/awards/categories/best-reggae-album/",
+            "https://www.grammy.com/awards/categories/best-reggae-album/2025/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a reggae artist.",
+            "pack": "music",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a reggae artist."
+      },
+      {
+        "prompt": "Name a novel that took first place in the John W. Campbell Memorial Award (1973–2019), including the retrospective winner. Choose by author if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 50,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-sci-fi-novel.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "127c515b1c46db6c3b3477e0f55919ca79507c1f08c785113d0cea510c22194c",
+          "reviewedGitBytesSha256": "127c515b1c46db6c3b3477e0f55919ca79507c1f08c785113d0cea510c22194c",
+          "payloadFingerprint": "812d196a390cf0e0aeb4f7dcb2c2834cbb1e61a11937fe583156ffdbf1aaf0f6",
+          "canonicalVerified": 50,
+          "aliasesVerified": 58,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 15,
+            "rare": 16,
+            "deepcut": 9,
+            "krillion": 1
+          },
+          "verification": "Complete 50 Campbell Memorial Award winning novels, verified against 47 annual award records, four ties and no 1994 winner. Independent 108 stored keys, all 50 title-only author choices, 113 positives and 807 negatives. Same-title controls retain correct distinct authors. Crosswalk SHA 245d265e50583716cd16cadd8edbd3245a7ef1ffb0128e3450a8fc250189dbc8.",
+          "sources": [
+            "https://www.sfadb.com/John_W_Campbell_Memorial_Award"
+          ],
+          "priorGitBytesSha256": "e64858cb8260e3d0921a17b2e88a2d5f3dfa6f7c25915aa9b7237decd50c043f"
+        },
+        "previousPrompt": "Name a sci-fi novel."
+      },
+      {
+        "prompt": "Name a book that won the RITA Award for Romantic Suspense from 1990 through 2019. Select the title with the winning author.",
+        "pack": "words",
+        "before": 0,
+        "after": 30,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-romance-novel.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "60f73f88298dc61244bc90cc5ea42f64cdc0a8d484bda3da79f7197fb8928a77",
+          "reviewedGitBytesSha256": "60f73f88298dc61244bc90cc5ea42f64cdc0a8d484bda3da79f7197fb8928a77",
+          "payloadFingerprint": "7fa540a717dab02e26b5afae785966fc4ffc6eacc8ab7af7496fd4465c2668f4",
+          "canonicalVerified": 30,
+          "aliasesVerified": 2,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 10,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "All 30 Romantic Suspense RITA winners from 1990 through 2019 and two same-work aliases independently verified. All 32 saved keys, 36 ordinary routes, 654 other award inputs and 99 protected Pulitzer forms. Part one of Remember When is correctly routed by published winning half Hot Rocks. Matching title The Fixer uses its proper distinct author. Reviewer proof 12a6f94552378dce8e3c941407c81ef3aa79c7dd93be7e80dd58b675024d5dc9.",
+          "sources": [
+            "https://www.rwa.org/past-rita-winners",
+            "https://www.rwa.org/rita-award",
+            "https://www.penguinrandomhouse.com/books/306845/hot-rocks-by-nora-roberts/"
+          ],
+          "priorGitBytesSha256": "eb8d58c5b875f2ec388d004a7b63ce7d9fb083eb10f5f838ab54ccdabea12a40"
+        },
+        "previousPrompt": "Name a romance novel."
+      },
+      {
+        "prompt": "Name a manufacturer listed by the U.S. EPA for model-year 2026 Class III highway motorcycles.",
+        "pack": "brands",
+        "before": 0,
+        "after": 35,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-motorcycle-manufacturer.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "e59ddb2d556f4dc1ed0459e63d0793cb670e7a7d4d91f3033d18e11975ae2cbd",
+          "reviewedGitBytesSha256": "e59ddb2d556f4dc1ed0459e63d0793cb670e7a7d4d91f3033d18e11975ae2cbd",
+          "payloadFingerprint": "d7102e822848e4a83085e7af0cd29ccea1cfe3b6b520b9c29eeeb6f8b8f92150",
+          "canonicalVerified": 35,
+          "aliasesVerified": 20,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 11,
+            "rare": 11,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Complete 35 listed makers and importers in EPA MY2026 Class III workbook, verified from 277 records and 211 families. All 55 exact keys, 26 ordinary routes, shared brand selection and 924 inherited exclusions. Honda selector works and real Vamoose Hondo model names miss. Deliberately conflicting Hondo (American Honda) corrects to the named American Honda; explicit real Vamoose names remain excluded. Corrected ledger 96129ed14107492604c0cfcfca7183c1576b5266a696033349c75ed2902fa6b7.",
+          "sources": [
+            "https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment",
+            "https://corporate.honda.com/",
+            "https://vamoosecycle.com/pages/hondo-selection"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a motorcycle manufacturer.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a motorcycle manufacturer."
+      },
+      {
+        "prompt": "Name a book that won the World Fantasy Award for Best Novel (1975–2026). Select by author if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 58,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-fantasy-novel.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "6c61240dd499556d1b39dea4a5ef857545bddeeb20dad6282f3278d914381e38",
+          "reviewedGitBytesSha256": "6c61240dd499556d1b39dea4a5ef857545bddeeb20dad6282f3278d914381e38",
+          "payloadFingerprint": "30f9fe5cf20246360f966ae9a97e881b9794a7a1cc13f15b6f3506521f078086",
+          "canonicalVerified": 58,
+          "aliasesVerified": 10,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 8,
+            "schooler": 17,
+            "rare": 18,
+            "deepcut": 12,
+            "krillion": 1
+          },
+          "verification": "Complete World Fantasy Award Best Novel 1975–2026, 58 winning works and 10 edition aliases. Independent 68 exact/plural, 58 award or standalone name routes, 32 practical editions, 3,175 inherited and 49 focused exclusions. Madouc as separately published is playable; the prefixed Lyonesse labels are withheld to prevent claims for distinct earlier volumes or collections. Replay 1bec38a49776272b19391972ceac01be61295199d2cbf1161dec119502fab4ae.",
+          "sources": [
+            "https://worldfantasy.org/awards/",
+            "https://www.jackvance.com/ebooks/shop/?q22_action=view&q22_id=66",
+            "https://search.worldcat.org/title/12505649"
+          ],
+          "priorGitBytesSha256": "bc21a30ffaa94ee5df64c7473988ea2c357e44d98af985ce389334b1f394c076"
+        },
+        "previousPrompt": "Name a fantasy novel."
+      },
+      {
+        "prompt": "Name an architect who won the Pritzker Architecture Prize from 1979 through 2026.",
+        "pack": "words",
+        "before": 0,
+        "after": 55,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-architect.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "11d4a0b60a41acf5fd5796f364c3860a96b5ec1edc1c70ee7faf638cac28b9c3",
+          "reviewedGitBytesSha256": "11d4a0b60a41acf5fd5796f364c3860a96b5ec1edc1c70ee7faf638cac28b9c3",
+          "payloadFingerprint": "04d890ab618a3e940a59ec7a35fcecbea945291d850e5e3d42a6ff0ad0aa7424",
+          "canonicalVerified": 55,
+          "aliasesVerified": 36,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 20,
+            "deepcut": 11,
+            "krillion": 1
+          },
+          "verification": "Complete 55 named Pritzker laureates from 48 award years, 1979–2026, with joint recipients resolved individually. Independent 91 stored exact/plural keys, 55 official and 41 ordinary routes, 73 negatives. Official honorific routes work with explicit identity choices for namesakes. Evidence 39284dc4f1facac0af29d19166d4be9d9fddcbbc3a86669e927d500d4372e194.",
+          "sources": [
+            "https://www.pritzkerprize.com/laureates",
+            "https://www.riba.org/royalgoldmedal",
+            "https://visitorcenter.yale.edu/about-us/exhibits/groundbreakers-game-changers/visionaries"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a famous architect.",
+            "pack": "words",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a famous architect."
+      },
+      {
+        "prompt": "Name a traditional turn-based roguelike video game.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 43,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-roguelike-video-game.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "a93a359f25111176b6a8556fea78e1ed32aaf1edefdfb3b842d8b6e7054e4359",
+          "reviewedGitBytesSha256": "a93a359f25111176b6a8556fea78e1ed32aaf1edefdfb3b842d8b6e7054e4359",
+          "payloadFingerprint": "8e8061b9a6a6b1bd09d25ecb59f79c51015742c9d84e4cea5860dd708b28ba77",
+          "canonicalVerified": 43,
+          "aliasesVerified": 24,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 6,
+            "schooler": 12,
+            "rare": 15,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Representative traditional roguelike scope with verified qualifying grid turns, generated maps and run-ending defeat. Five targeted owner changes distinguish named ports, unrelated titles, forks and sequels. Independent 67 exact/plural keys, 58 ordinary routes, 152 inherited and 25 focused exclusions. Documented deliberately mixed original/sequel labels separately.",
+          "sources": [
+            "https://www.mobygames.com/game/4892/unreal-gold/",
+            "https://github.com/dirkz/iNetHack",
+            "https://umoria.org/history/",
+            "https://www.kongregate.com/en/games/justin_wang123/the-rogue-fable"
+          ],
+          "priorGitBytesSha256": "707d435bc3c56924ed7e537e47adee431ccce4b0b07fe3382ab9900d0180efd9"
+        },
+        "previousPrompt": "Name a roguelike video game."
+      },
+      {
+        "prompt": "Name an ancient Egyptian god, goddess, or other named mythic figure featured in The Met’s 2025 Divine Egypt exhibition guide. Select the full figure if prompted.",
+        "pack": "history",
+        "before": 0,
+        "after": 82,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-figure-from-egyptian-mythology.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "4254d4b6d38e4cd208135290cb4bc2e90799554d3cd88bc63f91cca935dce06c",
+          "reviewedGitBytesSha256": "4254d4b6d38e4cd208135290cb4bc2e90799554d3cd88bc63f91cca935dce06c",
+          "payloadFingerprint": "72eb1d58a001e966d871d3e5125ab81de857780f071870763f07b1178a2481ba",
+          "canonicalVerified": 82,
+          "aliasesVerified": 68,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 11,
+            "schooler": 24,
+            "rare": 29,
+            "deepcut": 15,
+            "krillion": 1
+          },
+          "verification": "82 named figures in the Met Divine Egypt guide and 68 sourced aliases. Independent 150 exact/plural keys, 154 positives, 237 exclusions, and 39 direct/first assertions. Amun-Kamutef is explicitly qualified, Min remains separately playable, and documented Min-Kamutef guesses now miss. Heka and Mehyt distinguish separate namesakes and the two Ptah forms route separately. Proof dc960dddc75a8873ed01836041fc54c32c7ddac6778922c8b4f115e864f108c8.",
+          "sources": [
+            "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf",
+            "https://www.artic.edu/pdf/static/download-collection.publications.digital-publications-articles.show-160.pdf#page=5",
+            "https://dia.org/collection/ptah-seker-osiris-figure/44031",
+            "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah15220"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a figure from Egyptian mythology.",
+            "pack": "history",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a figure from Egyptian mythology."
+      },
+      {
+        "prompt": "Name a book that won the Edgar Award for Best Novel from 1954 through 2026. Select by author if needed.",
+        "pack": "words",
+        "before": 0,
+        "after": 73,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-mystery-or-thriller-novel.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "df54b2c2a60c6bff3fe41b56b67aa2e2b386e73039529be95df79ba10a70c933",
+          "reviewedGitBytesSha256": "df54b2c2a60c6bff3fe41b56b67aa2e2b386e73039529be95df79ba10a70c933",
+          "payloadFingerprint": "5feff9f6f6ba84cb08ac9bc7089ce7f503dc7b0f06990ea047722dcc0d1379cd",
+          "canonicalVerified": 73,
+          "aliasesVerified": 10,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 17,
+            "rare": 31,
+            "deepcut": 15,
+            "krillion": 1
+          },
+          "verification": "Complete 73 Edgar Best Novel winners, 1954–2026, reconciled across both official award archives. Independent 83 exact/plural keys, 73 winning title selection routes, 879 finalist direct exclusions and 22 real wrong-author or adaptation controls. All six reported title collisions now reject direct credit, with author-qualified selections documented. Successor proof e94ed0c7cf825e6852014202f966576949dc97ed1454ff8c5324e17b92e29caf.",
+          "sources": [
+            "https://edgarawards.com/category-list-best-novel/",
+            "https://edgarawards.com/all-winners/",
+            "https://mysterywriters.org/2026-edgar-award-winners/"
+          ],
+          "priorGitBytesSha256": "adebd9d5a1930c0726ba706d0ac3efc0ee3df6985ef130c78d2b0cab3b79cb8b"
+        },
+        "previousPrompt": "Name a mystery or thriller novel."
+      }
+    ],
+    "wave": 8,
+    "batch": 12,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 142,
+    "rawPopulatedDev": 78,
+    "redundantUnapprovedIdeasRemoved": [],
+    "canonicalScopeSelections": []
+  },
+  {
     "timestamp": "2026-12-29T07:37:23Z",
     "type": "protected factual QA metadata",
     "processed": 0,

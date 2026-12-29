@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T07:37:23Z",
+  "updatedAt": "2026-12-29T07:42:09Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-29T07:42:09Z",
+      "batchSize": 15,
+      "autoPushedOver10k": 0,
+      "stagedNew": 10,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-28T12:55:30Z",
       "batchSize": 15,
@@ -277,20 +284,20 @@
     }
   ],
   "unapprovedIdeasCount": 199,
-  "stagedForVettingCount": 178,
+  "stagedForVettingCount": 188,
   "packCounts": {
     "brands": {
-      "independentlyVerifiedChecking": 3,
+      "independentlyVerifiedChecking": 4,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 3,
-      "rawPopulatedChecking": 3,
+      "independentlyVerifiedTotal": 4,
+      "rawPopulatedChecking": 4,
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 19,
+      "independentlyVerifiedChecking": 21,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 19,
-      "rawPopulatedChecking": 19,
+      "independentlyVerifiedTotal": 21,
+      "rawPopulatedChecking": 21,
       "rawPopulatedDev": 6
     },
     "daily": {
@@ -315,10 +322,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 9,
+      "independentlyVerifiedChecking": 10,
       "independentlyVerifiedDev": 2,
-      "independentlyVerifiedTotal": 11,
-      "rawPopulatedChecking": 9,
+      "independentlyVerifiedTotal": 12,
+      "rawPopulatedChecking": 10,
       "rawPopulatedDev": 9
     },
     "general": {
@@ -329,24 +336,24 @@
       "rawPopulatedDev": 11
     },
     "geography": {
-      "independentlyVerifiedChecking": 18,
+      "independentlyVerifiedChecking": 19,
       "independentlyVerifiedDev": 3,
-      "independentlyVerifiedTotal": 21,
-      "rawPopulatedChecking": 19,
+      "independentlyVerifiedTotal": 22,
+      "rawPopulatedChecking": 20,
       "rawPopulatedDev": 14
     },
     "history": {
-      "independentlyVerifiedChecking": 4,
+      "independentlyVerifiedChecking": 5,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 4,
-      "rawPopulatedChecking": 4,
+      "independentlyVerifiedTotal": 5,
+      "rawPopulatedChecking": 5,
       "rawPopulatedDev": 3
     },
     "music": {
-      "independentlyVerifiedChecking": 7,
+      "independentlyVerifiedChecking": 9,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 7,
-      "rawPopulatedChecking": 11,
+      "independentlyVerifiedTotal": 9,
+      "rawPopulatedChecking": 13,
       "rawPopulatedDev": 6
     },
     "science": {
@@ -357,36 +364,36 @@
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 11,
+      "independentlyVerifiedChecking": 12,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 11,
-      "rawPopulatedChecking": 13,
+      "independentlyVerifiedTotal": 12,
+      "rawPopulatedChecking": 14,
       "rawPopulatedDev": 2
     },
     "words": {
-      "independentlyVerifiedChecking": 7,
+      "independentlyVerifiedChecking": 13,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 7,
-      "rawPopulatedChecking": 9,
+      "independentlyVerifiedTotal": 13,
+      "rawPopulatedChecking": 15,
       "rawPopulatedDev": 4
     }
   },
   "waveTotals": {
-    "wavesPublished": 7,
-    "latestWave": 7,
-    "latestBatch": 11,
+    "wavesPublished": 8,
+    "latestWave": 8,
+    "latestBatch": 12,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 108,
+    "independentlyVerifiedChecking": 123,
     "independentlyVerifiedDev": 5,
-    "independentlyVerifiedTotal": 113,
+    "independentlyVerifiedTotal": 128,
     "target": 1000,
-    "rawPopulatedChecking": 127,
+    "rawPopulatedChecking": 142,
     "rawPopulatedDev": 78,
-    "rawPopulatedTotal": 205,
-    "zeroAnswerStaging": 51,
-    "regularWavesPublished": 7,
+    "rawPopulatedTotal": 220,
+    "zeroAnswerStaging": 46,
+    "regularWavesPublished": 8,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -414,23 +421,17 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 7,
-      "batch": 11,
-      "rawCanonicalVerified": 960,
-      "rawAliasesVerified": 412,
+      "wave": 8,
+      "batch": 12,
+      "rawCanonicalVerified": 909,
+      "rawAliasesVerified": 492,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
-      "scopeNotesUpdated": 14,
-      "redundantIdeasReconciled": 1,
+      "scopeNotesUpdated": 15,
+      "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
-      "belowDevProdTechnicalMinimum": [
-        {
-          "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
-          "answers": 20,
-          "technicalMinimum": 21
-        }
-      ]
+      "belowDevProdTechnicalMinimum": []
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,

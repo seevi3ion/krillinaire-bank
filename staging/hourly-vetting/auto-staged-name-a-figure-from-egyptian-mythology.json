@@ -1,0 +1,611 @@
+{
+  "prompt": "Name an ancient Egyptian god, goddess, or other named mythic figure featured in The Met’s 2025 Divine Egypt exhibition guide. Select the full figure if prompted.",
+  "scope": "A representative roster from the English large-print guide to the Metropolitan Museum of Art exhibition Divine Egypt, October 12, 2025 to January 19, 2026. Named divine and mythic figures count, including separately identified forms or fusions such as Horus the Child and Amun-Ra. Alternate spellings count for the same figure. Historical rulers and object owners, unnamed figures, groups, and names mentioned only as cross-cultural comparisons are excluded.",
+  "pack": "history",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf",
+  "limitedScopeAtLimit": false,
+  "totalDistinct": 82,
+  "answers": [
+    {
+      "text": "Ra",
+      "aliases": [
+        "Re"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=36",
+      "tier": "plankton"
+    },
+    {
+      "text": "Anubis",
+      "aliases": [
+        "Anpu",
+        "Inpu"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=167",
+      "tier": "plankton"
+    },
+    {
+      "text": "Horus",
+      "aliases": [
+        "Heru",
+        "Horus of Behdet",
+        "Horus of Edfu",
+        "Harnedjitef",
+        "Harendotes",
+        "Horus Avenger of His Father"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=22",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Osiris",
+      "aliases": [
+        "Wasayar",
+        "Wennefer",
+        "Osiris Wennefer",
+        "Osiris, Foremost of the Westerners"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=177",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Isis",
+      "aliases": [
+        "Aset"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=138",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Thoth",
+      "aliases": [
+        "Djehuty"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=54",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Set",
+      "aliases": [
+        "Seth",
+        "Sutekh"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=71",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bastet",
+      "aliases": [
+        "Bast"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=76",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hathor",
+      "aliases": [
+        "Het-Heru",
+        "Hathor of Memphis"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=7",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Amun",
+      "aliases": [
+        "Amon",
+        "Ammon",
+        "Amun the Hidden One"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=90",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sekhmet",
+      "aliases": [
+        "Sakhmet",
+        "Sekhet"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=86",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Amun-Ra",
+      "aliases": [
+        "Amun-Re",
+        "Amon-Re",
+        "Amon-Ra"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=88",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Ma’at",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=47",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Aten",
+      "aliases": [
+        "Aton"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=44",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ptah",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=114",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sobek",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Apep",
+      "aliases": [
+        "Apophis"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=42",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ammit",
+      "aliases": [
+        "Ammut",
+        "Amut",
+        "Ammit the Devourer"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=184",
+      "tier": "schooler"
+    },
+    {
+      "text": "Aha (Bes form)",
+      "aliases": [
+        "Aha",
+        "Bes (Aha form)"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=133",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nephthys",
+      "aliases": [
+        "Nebt-Het"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=172",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nut",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=97",
+      "tier": "schooler"
+    },
+    {
+      "text": "Geb",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=97",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khnum",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=124",
+      "tier": "schooler"
+    },
+    {
+      "text": "Atum",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=98",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khepri",
+      "aliases": [
+        "Khepri the Scarab Beetle God",
+        "Kheper",
+        "Khepry"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=40",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shu",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=98",
+      "tier": "schooler"
+    },
+    {
+      "text": "Neith",
+      "aliases": [
+        "Neit"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=51",
+      "tier": "schooler"
+    },
+    {
+      "text": "Taweret",
+      "aliases": [
+        "Taweret of Thebes"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=129",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khonsu",
+      "aliases": [
+        "Khons"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=94",
+      "tier": "schooler"
+    },
+    {
+      "text": "Heka (god of magic)",
+      "aliases": [
+        "Hekau (god of magic)"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=70",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tefnut",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=98",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mut",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=93",
+      "tier": "schooler"
+    },
+    {
+      "text": "Apis",
+      "aliases": [
+        "Apis bull"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=19",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wadjet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=63",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horus the Child",
+      "aliases": [
+        "Harpocrates",
+        "Harpokrates",
+        "Her-pa-khered"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=138",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horus the Elder",
+      "aliases": [
+        "Haroeris",
+        "Her-wer"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=161",
+      "tier": "schooler"
+    },
+    {
+      "text": "Nun",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=98",
+      "tier": "schooler"
+    },
+    {
+      "text": "Min",
+      "aliases": [
+        "Min of Koptos"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=109",
+      "tier": "rare"
+    },
+    {
+      "text": "Ra-Horakhty",
+      "aliases": [
+        "Re-Harakhty",
+        "Re-Horakhty"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=36",
+      "tier": "rare"
+    },
+    {
+      "text": "Sobek-Re",
+      "aliases": [
+        "Sobek-Ra"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=121",
+      "tier": "rare"
+    },
+    {
+      "text": "Sokar",
+      "aliases": [
+        "Seker"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=178",
+      "tier": "rare"
+    },
+    {
+      "text": "Nekhbet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=64",
+      "tier": "rare"
+    },
+    {
+      "text": "Wepwawet",
+      "aliases": [
+        "Upuaut"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=170",
+      "tier": "rare"
+    },
+    {
+      "text": "Serket",
+      "aliases": [
+        "Selqet",
+        "Selket"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=173",
+      "tier": "rare"
+    },
+    {
+      "text": "Anhur",
+      "aliases": [
+        "Onuris",
+        "Inheret"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=160",
+      "tier": "rare"
+    },
+    {
+      "text": "Montu",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=32",
+      "tier": "rare"
+    },
+    {
+      "text": "Nefertum",
+      "aliases": [
+        "Nefertem"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=117",
+      "tier": "rare"
+    },
+    {
+      "text": "Mehen",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=69",
+      "tier": "rare"
+    },
+    {
+      "text": "Renenutet",
+      "aliases": [
+        "Renenet (harvest goddess)",
+        "Thermuthis"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=66",
+      "tier": "rare"
+    },
+    {
+      "text": "Meretseger",
+      "aliases": [
+        "Meresger"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=67",
+      "tier": "rare"
+    },
+    {
+      "text": "Bat",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=13",
+      "tier": "rare"
+    },
+    {
+      "text": "Mnevis",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=18",
+      "tier": "rare"
+    },
+    {
+      "text": "Ipy",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=131",
+      "tier": "rare"
+    },
+    {
+      "text": "Tatenen",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=116",
+      "tier": "rare"
+    },
+    {
+      "text": "Mehetweret",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=16",
+      "tier": "rare"
+    },
+    {
+      "text": "Sia",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=70",
+      "tier": "rare"
+    },
+    {
+      "text": "Heryshef",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=127",
+      "tier": "rare"
+    },
+    {
+      "text": "Astarte",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=73",
+      "tier": "rare"
+    },
+    {
+      "text": "Reret",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=129",
+      "tier": "rare"
+    },
+    {
+      "text": "Nemty",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=74",
+      "tier": "rare"
+    },
+    {
+      "text": "Mehyt (consort of Anhur)",
+      "aliases": [
+        "Mehit (consort of Anhur)"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=85",
+      "tier": "rare"
+    },
+    {
+      "text": "Ptah-Sokar-Osiris",
+      "aliases": [
+        "Ptah-Seker-Osiris"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=182",
+      "tier": "rare"
+    },
+    {
+      "text": "Re-Atum",
+      "aliases": [
+        "Ra-Atum"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=70",
+      "tier": "rare"
+    },
+    {
+      "text": "Isis-Hathor",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=176",
+      "tier": "rare"
+    },
+    {
+      "text": "Seth-Nemty",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=74",
+      "tier": "rare"
+    },
+    {
+      "text": "Anhur-Shu",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=85",
+      "tier": "rare"
+    },
+    {
+      "text": "Ptah-Sokar",
+      "aliases": [
+        "Ptah-Seker"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=178",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ptah-Tatenen",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=116",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Amun-Kamutef (form of Amun)",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=110",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Amun-Re-Harakhty",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=45",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Horus, son of Wadjet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=84",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Soknopaios",
+      "aliases": [
+        "Sobek, Lord of the Island"
+      ],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=121",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hedj-wer",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=59",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Werethekau",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=57",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hathor-Meresger",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=21",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hathor-Nebethetepet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=21",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Isis-Selqet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=146",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wehat",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=146",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hedjedet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=146",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shepsi",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=29",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nebethetepet",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=155",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Heneb",
+      "aliases": [],
+      "source": "https://cdn.sanity.io/files/cctd4ker/production/14b04832c834797764b660e8a1ce7a67550fba30.pdf#page=68",
+      "tier": "krillion"
+    }
+  ]
+}

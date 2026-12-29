@@ -1,7 +1,418 @@
 {
-  "prompt": "Name a sci-fi novel.",
+  "prompt": "Name a novel that took first place in the John W. Campbell Memorial Award (1973–2019), including the retrospective winner. Choose by author if needed.",
   "pack": "words",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Use the jury’s first-place novels from the 1973–2019 awards, including every tied winner and the 1976 retrospective first prize. There was no award in 1994. Separate awards for writing, nonfiction and new writers, and books that only placed or were finalists, are excluded. Each winning novel counts once. Choose the entry with the winning author for shared titles.",
+  "totalDistinct": 50,
+  "answers": [
+    {
+      "text": "Rendezvous with Rama (Arthur C. Clarke)",
+      "aliases": [
+        "Rendezvous with Rama by Arthur C. Clarke"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1974",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Postman (David Brin)",
+      "aliases": [
+        "The Postman by David Brin"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1986",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Windup Girl (Paolo Bacigalupi)",
+      "aliases": [
+        "The Windup Girl by Paolo Bacigalupi",
+        "The Wind-Up Girl (Paolo Bacigalupi)"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2010",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Little Brother (Cory Doctorow)",
+      "aliases": [
+        "Little Brother by Cory Doctorow"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2009",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gateway (Frederik Pohl)",
+      "aliases": [
+        "Gateway by Frederik Pohl"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1978",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The First Fifteen Lives of Harry August (Claire North)",
+      "aliases": [
+        "The First Fifteen Lives of Harry August by Claire North",
+        "The First Fifteen Lives of Harry August by Catherine Webb"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2015",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Flow My Tears, the Policeman Said (Philip K. Dick)",
+      "aliases": [
+        "Flow My Tears, the Policeman Said by Philip K. Dick"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1975",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Riddley Walker (Russell Hoban)",
+      "aliases": [
+        "Riddley Walker by Russell Hoban"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1982",
+      "tier": "tooclever"
+    },
+    {
+      "text": "A Deepness in the Sky (Vernor Vinge)",
+      "aliases": [
+        "A Deepness in the Sky by Vernor Vinge"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2000",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Permutation City (Greg Egan)",
+      "aliases": [
+        "Permutation City by Greg Egan"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1995",
+      "tier": "schooler"
+    },
+    {
+      "text": "Forever Peace (Joe Haldeman)",
+      "aliases": [
+        "Forever Peace by Joe Haldeman"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1998",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Time Ships (Stephen Baxter)",
+      "aliases": [
+        "The Time Ships by Stephen Baxter"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1996",
+      "tier": "schooler"
+    },
+    {
+      "text": "Blackfish City (Sam J. Miller)",
+      "aliases": [
+        "Blackfish City by Sam J. Miller"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2019",
+      "tier": "schooler"
+    },
+    {
+      "text": "Timescape (Gregory Benford)",
+      "aliases": [
+        "Timescape by Gregory Benford"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1981",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Islanders (Christopher Priest)",
+      "aliases": [
+        "The Islanders by Christopher Priest"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2012",
+      "tier": "schooler"
+    },
+    {
+      "text": "Helliconia Spring (Brian W. Aldiss)",
+      "aliases": [
+        "Helliconia Spring by Brian W. Aldiss"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1983",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gloriana (Michael Moorcock)",
+      "aliases": [
+        "Gloriana by Michael Moorcock",
+        "Gloriana; or, The Unfulfill'd Queen (Michael Moorcock)"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1979",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Citadel of the Autarch (Gene Wolfe)",
+      "aliases": [
+        "The Citadel of the Autarch by Gene Wolfe"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1984",
+      "tier": "schooler"
+    },
+    {
+      "text": "Central Station (Lavie Tidhar)",
+      "aliases": [
+        "Central Station by Lavie Tidhar"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2017",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jack Glass (Adam Roberts)",
+      "aliases": [
+        "Jack Glass by Adam Roberts",
+        "Jack Glass: A Golden Age Story (Adam Roberts)",
+        "Jack Glass: The Story of a Murderer (Adam Roberts)"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2013",
+      "tier": "schooler"
+    },
+    {
+      "text": "Islands in the Net (Bruce Sterling)",
+      "aliases": [
+        "Islands in the Net by Bruce Sterling"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1989",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Child Garden (Geoff Ryman)",
+      "aliases": [
+        "The Child Garden by Geoff Ryman",
+        "The Child Garden or A Low Comedy (Geoff Ryman)"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1990",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Dervish House (Ian McDonald)",
+      "aliases": [
+        "The Dervish House by Ian McDonald"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2011",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lincoln's Dreams (Connie Willis)",
+      "aliases": [
+        "Lincoln's Dreams by Connie Willis"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1988",
+      "tier": "schooler"
+    },
+    {
+      "text": "Titan (Ben Bova)",
+      "aliases": [
+        "Titan by Ben Bova"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2007",
+      "tier": "rare"
+    },
+    {
+      "text": "Fairyland (Paul J. McAuley)",
+      "aliases": [
+        "Fairyland by Paul J. McAuley",
+        "Fairyland by Paul McAuley"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1997",
+      "tier": "rare"
+    },
+    {
+      "text": "The Alteration (Kingsley Amis)",
+      "aliases": [
+        "The Alteration by Kingsley Amis"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1977",
+      "tier": "rare"
+    },
+    {
+      "text": "Pacific Edge (Kim Stanley Robinson)",
+      "aliases": [
+        "Pacific Edge by Kim Stanley Robinson"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1991",
+      "tier": "rare"
+    },
+    {
+      "text": "The Chronoliths (Robert Charles Wilson)",
+      "aliases": [
+        "The Chronoliths by Robert Charles Wilson"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2002",
+      "tier": "rare"
+    },
+    {
+      "text": "A Door Into Ocean (Joan Slonczewski)",
+      "aliases": [
+        "A Door Into Ocean by Joan Slonczewski"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1987",
+      "tier": "rare"
+    },
+    {
+      "text": "Malevil (Robert Merle)",
+      "aliases": [
+        "Malevil by Robert Merle"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1974",
+      "tier": "rare"
+    },
+    {
+      "text": "Omega (Jack McDevitt)",
+      "aliases": [
+        "Omega by Jack McDevitt"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2004",
+      "tier": "rare"
+    },
+    {
+      "text": "Market Forces (Richard K. Morgan)",
+      "aliases": [
+        "Market Forces by Richard K. Morgan",
+        "Market Forces by Richard Morgan"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2005",
+      "tier": "rare"
+    },
+    {
+      "text": "Mindscan (Robert J. Sawyer)",
+      "aliases": [
+        "Mindscan by Robert J. Sawyer"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2006",
+      "tier": "rare"
+    },
+    {
+      "text": "Song of Time (Ian R. MacLeod)",
+      "aliases": [
+        "Song of Time by Ian R. MacLeod"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2009",
+      "tier": "rare"
+    },
+    {
+      "text": "Strange Bodies (Marcel Theroux)",
+      "aliases": [
+        "Strange Bodies by Marcel Theroux"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2014",
+      "tier": "rare"
+    },
+    {
+      "text": "The Highest Frontier (Joan Slonczewski)",
+      "aliases": [
+        "The Highest Frontier by Joan Slonczewski"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2012",
+      "tier": "rare"
+    },
+    {
+      "text": "Probability Space (Nancy Kress)",
+      "aliases": [
+        "Probability Space by Nancy Kress"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2003",
+      "tier": "rare"
+    },
+    {
+      "text": "Genesis (Poul Anderson)",
+      "aliases": [
+        "Genesis by Poul Anderson"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2001",
+      "tier": "rare"
+    },
+    {
+      "text": "Terraforming Earth (Jack Williamson)",
+      "aliases": [
+        "Terraforming Earth by Jack Williamson"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2002",
+      "tier": "rare"
+    },
+    {
+      "text": "The Genius Plague (David Walton)",
+      "aliases": [
+        "The Genius Plague by David Walton"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2018",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Beyond Apollo (Barry N. Malzberg)",
+      "aliases": [
+        "Beyond Apollo by Barry N. Malzberg"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1973",
+      "tier": "deepcut"
+    },
+    {
+      "text": "In War Times (Kathleen Ann Goonan)",
+      "aliases": [
+        "In War Times by Kathleen Ann Goonan"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2008",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Radiomen (Eleanor Lerman)",
+      "aliases": [
+        "Radiomen by Eleanor Lerman"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_2016",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Buddy Holly Is Alive and Well on Ganymede (Bradley Denton)",
+      "aliases": [
+        "Buddy Holly Is Alive and Well on Ganymede by Bradley Denton"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1992",
+      "tier": "deepcut"
+    },
+    {
+      "text": "On Wings of Song (Thomas M. Disch)",
+      "aliases": [
+        "On Wings of Song by Thomas M. Disch"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1980",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Year of the Quiet Sun (Wilson Tucker)",
+      "aliases": [
+        "The Year of the Quiet Sun by Wilson Tucker"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1976",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Brother to Dragons (Charles Sheffield)",
+      "aliases": [
+        "Brother to Dragons by Charles Sheffield"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1993",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Years of the City (Frederik Pohl)",
+      "aliases": [
+        "The Years of the City by Frederik Pohl"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1985",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Brute Orbits (George Zebrowski)",
+      "aliases": [
+        "Brute Orbits by George Zebrowski"
+      ],
+      "source": "https://www.sfadb.com/John_W_Campbell_Memorial_Award_1999",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true,
+  "source": "https://christopher-mckitterick.com/Sturgeon-Campbell/campbell.htm#winners"
 }

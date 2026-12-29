@@ -1,0 +1,315 @@
+{
+  "prompt": "Name a manufacturer listed by the U.S. EPA for model-year 2026 Class III highway motorcycles.",
+  "pack": "brands",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the Manufacturer Name column of the U.S. EPA’s October 2026 highway motorcycle certification workbook, filtering Model Year to 2026 and Category to Class III (normally 280 cc and up). Each listed company name counts once. The EPA class includes qualifying three-wheelers. U.S. importers or distributors qualify when they are the listed manufacturer. Select the matching company if a make is shared. Model names, other classes, the separate electric motorcycle list, and parent companies or makes without their own entry are outside this roster.",
+  "source": "https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 35,
+  "answers": [
+    {
+      "text": "American Honda Motor Co., Inc.",
+      "aliases": [
+        "Honda (American Honda)"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "plankton",
+      "aliasSources": {
+        "Honda (American Honda)": "https://corporate.honda.com/"
+      }
+    },
+    {
+      "text": "Yamaha Motor Corporation",
+      "aliases": [
+        "Yamaha",
+        "Yamaha Motor"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "plankton",
+      "aliasSources": {
+        "Yamaha": "https://careers.yamaha-motor.com/Who-We-Are/Company",
+        "Yamaha Motor": "https://yamaha-motor.com/overview"
+      }
+    },
+    {
+      "text": "Harley-Davidson Motor Company",
+      "aliases": [
+        "Harley-Davidson",
+        "Harley"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Harley-Davidson": "https://www.harley-davidson.com/us/en/content/expert-advice/where-are-harleys-made.html",
+        "Harley": "https://www.harley-davidson.com/us/en/content/expert-advice/where-are-harleys-made.html"
+      }
+    },
+    {
+      "text": "Kawasaki Motors Corp., U.S.A.",
+      "aliases": [
+        "Kawasaki"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Kawasaki": "https://www.kawasaki.com/en-US/about/heritage"
+      }
+    },
+    {
+      "text": "Suzuki Motor Corporation",
+      "aliases": [
+        "Suzuki"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Suzuki": "https://suzukicycles.com/about/about-suzuki"
+      }
+    },
+    {
+      "text": "BMW",
+      "aliases": [
+        "BMW Motorrad"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "tooclever",
+      "aliasSources": {
+        "BMW Motorrad": "https://www.bmwmotorcycles.com/en/models/modeloverview.html"
+      }
+    },
+    {
+      "text": "Ducati North America, Inc.",
+      "aliases": [
+        "Ducati"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Ducati": "https://mediahouse.ducati.com/ducati-announces-leadership-transition-in-north-america"
+      }
+    },
+    {
+      "text": "Triumph Motorcycles America Ltd",
+      "aliases": [
+        "Triumph Motorcycles"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "Triumph Motorcycles": "https://www.triumphmotorcycles.com/support-and-legal/contact-us"
+      }
+    },
+    {
+      "text": "KTM North America, Inc.",
+      "aliases": [
+        "KTM"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "KTM": "https://www.ktm.com/en-us/careers-ktm-na.html"
+      }
+    },
+    {
+      "text": "Royal Enfield North America Limited",
+      "aliases": [
+        "Royal Enfield"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "Royal Enfield": "https://www.royalenfield.com/us/en/legal/terms-and-conditions/"
+      }
+    },
+    {
+      "text": "Indian Motorcycle LLC",
+      "aliases": [
+        "Indian Motorcycle"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "Indian Motorcycle": "https://www.indianmotorcycle.com/en-us/"
+      }
+    },
+    {
+      "text": "Bombardier Recreational Products Inc.",
+      "aliases": [
+        "BRP"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "BRP": "https://www.brp.com/en/legal-notice.html"
+      }
+    },
+    {
+      "text": "Piaggio Group Americas, Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler"
+    },
+    {
+      "text": "Polaris Industries Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler"
+    },
+    {
+      "text": "CFMOTO Powersports, Inc.",
+      "aliases": [
+        "CFMOTO"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "CFMOTO": "https://www.cpsc.gov/Recalls/2025/CFMOTO-Recalls-All-Terrain-Vehicles-Due-to-Crash-Hazards"
+      }
+    },
+    {
+      "text": "KYMCO USA",
+      "aliases": [
+        "KYMCO"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler",
+      "aliasSources": {
+        "KYMCO": "https://kymcousa.com/about/"
+      }
+    },
+    {
+      "text": "MV Agusta USA, LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler"
+    },
+    {
+      "text": "MV Agusta Motorcycles North America, Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "schooler"
+    },
+    {
+      "text": "Classic Legends Pvt. LTD",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "Arch Motorcycle Company, LLC",
+      "aliases": [
+        "ARCH Motorcycle"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare",
+      "aliasSources": {
+        "ARCH Motorcycle": "https://archmotorcycle.com/about/"
+      }
+    },
+    {
+      "text": "Betamotor S.P.A.",
+      "aliases": [
+        "Betamotor"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare",
+      "aliasSources": {
+        "Betamotor": "https://www.betamotor.com/en/bikes/"
+      }
+    },
+    {
+      "text": "Erik Buell Racing LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "American Lifan, Inc.",
+      "aliases": [
+        "American Lifan"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare",
+      "aliasSources": {
+        "American Lifan": "https://www.americanlifan.com/contact"
+      }
+    },
+    {
+      "text": "Moto Morini Motorcycle, Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "The Campagna Corporation",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "Paragon Motorcycles, LLC (dba Janus Motorcycles)",
+      "aliases": [
+        "Janus Motorcycles"
+      ],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare",
+      "aliasSources": {
+        "Janus Motorcycles": "https://janusmotorcycles.com/2026/02/14/paragon-motorcycles-llc-janus-motorcycles-history/"
+      }
+    },
+    {
+      "text": "QJ North America Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "REWACO USA LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "Regal Raptor Motor Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "rare"
+    },
+    {
+      "text": "USA Motortoys, LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saturn Power Technology Inc.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hua Mei Motor USA LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Williams Custom Bikes Ltd.",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ricky Power Sports, LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Lonstar Powersports LLC",
+      "aliases": [],
+      "source": "https://www.epa.gov/system/files/documents/2026-03/on-hwymc-2006-present.xlsx",
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "prompt": "Name a garden site or arboretum in BGCI’s ‘Accredited Botanic Gardens’ list as of December 28, 2026. Choose the full site if prompted.",
+  "pack": "geography",
+  "scope": "Use the directory’s ‘BGCI Accredited Botanic Gardens’ section as displayed on December 28, 2026, from Botanic Gardens Conservation International. Count each geographically identifiable named garden, arboretum or botanical collection once. A botanical collection that is named on its card at a zoo, park, campus or other venue can qualify. Exclude operator-only entries covering several unlisted branches, venue-only records without a separately named garden, and separate accreditation categories. The map and other accreditation panels serve as related references. BGCI’s standard requires public access at regular times or by appointment.",
+  "proposedAt": "2026-12-13T06:01:28+02:00",
+  "source": "https://www.bgci.org/our-work/sharing-knowledge-and-resources/bgci-accreditation-scheme/about-the-bgci-accreditation-scheme/bgci-accredited-botanic-gardens/",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 97,
+  "answers": [
+    {
+      "text": "Kew Gardens (London)",
+      "aliases": [
+        "Royal Botanic Gardens, Kew (London)"
+      ],
+      "source": "https://www.kew.org/kew-gardens",
+      "tier": "plankton"
+    },
+    {
+      "text": "Eden Project (Cornwall)",
+      "aliases": [],
+      "source": "https://www.edenproject.com/visit",
+      "tier": "plankton"
+    },
+    {
+      "text": "Huntington Botanical Gardens (San Marino, California)",
+      "aliases": [
+        "Huntington Library, Art Collections and Botanical Gardens (San Marino, California)"
+      ],
+      "source": "https://www.huntington.org/botanical-gardens",
+      "tier": "tooclever"
+    },
+    {
+      "text": "United States Botanic Garden (Washington, DC)",
+      "aliases": [
+        "US Botanic Garden (Washington, DC)"
+      ],
+      "source": "https://www.usbg.gov/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Gothenburg Botanical Garden (Sweden)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4348",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hortus Botanicus Amsterdam (Netherlands)",
+      "aliases": [
+        "Hortus Amsterdam (Netherlands)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4170",
+      "tier": "tooclever"
+    },
+    {
+      "text": "National Botanic Garden of Wales (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4565",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cambridge University Botanic Garden (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4564",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Australian National Botanic Gardens (Australia)",
+      "aliases": [
+        "ANBG (Australia)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/5451",
+      "tier": "tooclever"
+    },
+    {
+      "text": "San Diego Zoo Botanic Garden (San Diego)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4702",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cincinnati Zoo & Botanical Garden (Cincinnati, Ohio)",
+      "aliases": [
+        "Cincinnati Zoo and Botanical Garden (Cincinnati, Ohio)",
+        "Cincinnati Zoo and Botanical Gardens (Cincinnati, Ohio)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/5724",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Inhotim Botanical Garden (Brumadinho, Brazil)",
+      "aliases": [
+        "Instituto Inhotim (Brumadinho, Brazil)",
+        "Jardim Botânico Inhotim (Brumadinho, Brazil)"
+      ],
+      "source": "https://www.inhotim.org.br/en/institutional/botanical-garden/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jardín Botánico de Bogotá José Celestino Mutis (Colombia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3863",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jardín Botánico de Medellín (Medellín, Colombia)",
+      "aliases": [
+        "Jardín Botánico Joaquín Antonio Uribe de Medellín (Medellín, Colombia)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/3864",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Queen Sirikit Botanic Garden (Mae Rim, Chiang Mai)",
+      "aliases": [
+        "Queen Sirikit Botanical Garden (Mae Rim, Chiang Mai)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4372",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Auckland Botanic Gardens (Auckland, New Zealand)",
+      "aliases": [
+        "Auckland Botanic Garden (Auckland, New Zealand)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4186",
+      "tier": "schooler"
+    },
+    {
+      "text": "Phipps Conservatory and Botanical Gardens (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4637",
+      "tier": "schooler"
+    },
+    {
+      "text": "Minnesota Landscape Arboretum (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4620",
+      "tier": "schooler"
+    },
+    {
+      "text": "U.S. National Arboretum (Washington, DC)",
+      "aliases": [
+        "United States National Arboretum (Washington, DC)",
+        "US National Arboretum (Washington, DC)"
+      ],
+      "source": "https://www.usna.usda.gov/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chelsea Physic Garden (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4559",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jardín Botánico Carlos Thays (Buenos Aires)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4419",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oklahoma City Zoo and Botanical Garden (Oklahoma City)",
+      "aliases": [
+        "Oklahoma City Zoo & Botanical Garden (Oklahoma City)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4700",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rotterdam Zoo and Botanical Garden (Rotterdam)",
+      "aliases": [
+        "Rotterdam Zoo and Botanic Gardens (Rotterdam)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4172",
+      "tier": "schooler"
+    },
+    {
+      "text": "Birmingham Botanical Gardens (Birmingham, England)",
+      "aliases": [
+        "Birmingham Botanical Gardens, Edgbaston (Birmingham, England)"
+      ],
+      "source": "https://birminghambotanicalgardens.org.uk/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Royal Park Rajapruek (Thailand)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/7111",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fort Worth Botanic Garden (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/5584",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bergius Botanic Garden (Sweden)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4350",
+      "tier": "schooler"
+    },
+    {
+      "text": "Lund University Botanical Garden (Lund, Sweden)",
+      "aliases": [
+        "Botanical Garden Lund University (Lund, Sweden)"
+      ],
+      "source": "https://www.botan.lu.se/en",
+      "tier": "schooler"
+    },
+    {
+      "text": "Botanical Garden of the Natural History Museum of Denmark (Copenhagen)",
+      "aliases": [
+        "Botanic Garden of the Natural History Museum of Denmark (Copenhagen)",
+        "Copenhagen Botanical Garden (Copenhagen)"
+      ],
+      "source": "https://snm.ku.dk/english/botanical-garden/",
+      "tier": "schooler"
+    },
+    {
+      "text": "University of Oslo Botanical Garden (Oslo)",
+      "aliases": [
+        "Botanic Garden of the Natural History Museum of the University of Oslo (Oslo)",
+        "Oslo Botanical Garden (Oslo)"
+      ],
+      "source": "https://www.nhm.uio.no/english/botanical-garden/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Botanical Garden of the University of Bern (Switzerland)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4360",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stellenbosch University Botanical Gardens (South Africa)",
+      "aliases": [
+        "Stellenbosch University Botanical Garden (South Africa)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4305",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Dawes Arboretum (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4751",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bedgebury National Pinetum (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4552",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bayard Cutting Arboretum (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4734",
+      "tier": "schooler"
+    },
+    {
+      "text": "Coastal Maine Botanical Gardens (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4601",
+      "tier": "schooler"
+    },
+    {
+      "text": "Huntsville Botanical Garden (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4652",
+      "tier": "schooler"
+    },
+    {
+      "text": "University of Guelph Arboretum (Guelph, Ontario)",
+      "aliases": [
+        "The Arboretum, University of Guelph (Guelph, Ontario)"
+      ],
+      "source": "https://arboretum.uoguelph.ca/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fruit & Spice Park (Homestead, Florida)",
+      "aliases": [
+        "Preston B. Bird and Mary Heinlein Fruit and Spice Park (Homestead, Florida)",
+        "Fruit and Spice Park (Homestead, Florida)"
+      ],
+      "source": "https://www.miamidade.gov/parks/fruit-spice.asp",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ness Botanic Gardens, University of Liverpool (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4568",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bicton Park Botanical Gardens (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4518",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sculpture by the Lakes (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6796",
+      "tier": "schooler"
+    },
+    {
+      "text": "Zürich Succulent Plant Collection (Switzerland)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4361",
+      "tier": "schooler"
+    },
+    {
+      "text": "University of Exeter Botanic Garden (Streatham Campus)",
+      "aliases": [
+        "Grounds and Gardens, University of Exeter (Streatham Campus)"
+      ],
+      "source": "https://www.exeter.ac.uk/about/gardens/thegrounds/accreditedbotanicgarden-bgci/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Key West Tropical Forest & Botanical Garden (United States)",
+      "aliases": [
+        "Key West Botanical Garden (United States)",
+        "Key West Tropical Forest and Botanical Garden (United States)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4717",
+      "tier": "rare"
+    },
+    {
+      "text": "Red Butte Garden and Arboretum (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4730",
+      "tier": "rare"
+    },
+    {
+      "text": "Teplice Botanical Garden (Czechia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3908",
+      "tier": "rare"
+    },
+    {
+      "text": "Brackenhurst Botanic Garden and Forest (Kenya)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4137",
+      "tier": "rare"
+    },
+    {
+      "text": "Gullele Botanic Garden (Ethiopia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4483",
+      "tier": "rare"
+    },
+    {
+      "text": "Ghent University Botanical Garden (Belgium)",
+      "aliases": [
+        "Ghent University Botanic Garden (Belgium)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/3817",
+      "tier": "rare"
+    },
+    {
+      "text": "St. Andrews Botanic Garden (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4527",
+      "tier": "rare"
+    },
+    {
+      "text": "Argotti Botanic Gardens & Resource Centre (Malta)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4156",
+      "tier": "rare"
+    },
+    {
+      "text": "Stone Lane Gardens (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4547",
+      "tier": "rare"
+    },
+    {
+      "text": "The Botanic Garden of Smith College (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4750",
+      "tier": "rare"
+    },
+    {
+      "text": "Spring Grove Cemetery and Arboretum (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4623",
+      "tier": "rare"
+    },
+    {
+      "text": "Betty Ford Alpine Gardens (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4630",
+      "tier": "rare"
+    },
+    {
+      "text": "University of Hawaiʻi at Hilo Botanical Garden (Hilo)",
+      "aliases": [
+        "Botanical Garden at University Hawaii - Hilo (Hilo)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/7049",
+      "tier": "rare"
+    },
+    {
+      "text": "Botanischer Garten der Universität Kiel (Germany)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6649",
+      "tier": "rare"
+    },
+    {
+      "text": "Château Pérouse (France)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3950",
+      "tier": "rare"
+    },
+    {
+      "text": "Gold Coast Regional Botanic Garden (Australia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3737",
+      "tier": "rare"
+    },
+    {
+      "text": "Queen Sirikit Park (Bangkok)",
+      "aliases": [
+        "H.M. Queen Sirikit Park (Bangkok)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/7033",
+      "tier": "rare"
+    },
+    {
+      "text": "Jardín Botánico de Cali (Colombia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3878",
+      "tier": "rare"
+    },
+    {
+      "text": "Jardín Botánico de Cartagena \"Guillermo Piñeres\" (Colombia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3866",
+      "tier": "rare"
+    },
+    {
+      "text": "Jardín Botánico de Quito (Ecuador)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3916",
+      "tier": "rare"
+    },
+    {
+      "text": "Jardín Botánico Francisco Javier Clavijero (Mexico)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/40",
+      "tier": "rare"
+    },
+    {
+      "text": "Jardín Botánico del Parque de las Leyendas (Lima)",
+      "aliases": [
+        "Jardín Botánico - Parque de Las Leyendas (Lima)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4214",
+      "tier": "rare"
+    },
+    {
+      "text": "Jardin botanique de l'Université de Fribourg (Switzerland)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/5571",
+      "tier": "rare"
+    },
+    {
+      "text": "Klaipėda University Botanic Garden (Lithuania)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4149",
+      "tier": "rare"
+    },
+    {
+      "text": "Leon Levy Native Plant Preserve (Bahamas)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3804",
+      "tier": "rare"
+    },
+    {
+      "text": "Nezahat Gökyiğit Botanik Bahçesi (Turkey)",
+      "aliases": [
+        "Nezahat Gökyiğit Botanic Garden (Turkey)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/4382",
+      "tier": "rare"
+    },
+    {
+      "text": "Pruhonice Botanic Garden (Czechia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3906",
+      "tier": "rare"
+    },
+    {
+      "text": "Takeda Garden for Medicinal Plant Conservation (Kyoto)",
+      "aliases": [
+        "Takeda Garden for Medicinal Plant Conservation, Kyoto (Kyoto)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/5550",
+      "tier": "rare"
+    },
+    {
+      "text": "Treborth Botanic Garden (United Kingdom)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4553",
+      "tier": "rare"
+    },
+    {
+      "text": "University Botanic Gardens Ljubljana (Slovenia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4293",
+      "tier": "rare"
+    },
+    {
+      "text": "Wollongong Botanic Garden (Australia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/5494",
+      "tier": "rare"
+    },
+    {
+      "text": "Beal Botanical Garden (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4626",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Barnes Arboretum at Saint Joseph's University (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4684",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Bernheim Arboretum and Research Forest (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4735",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Fossil Plants (United Kingdom)",
+      "aliases": [
+        "FossilPlants (United Kingdom)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/6553",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Giardino Botanico Montano di Oropa (Italy)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4109",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Greenway Botanical Garden at the Naval Cemetery (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/7194",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Knowledge Garden at the Swedish University of Agricultural Sciences (Sweden)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4351",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Inala Jurassic Garden (Australia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/3738",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardim Botânico Municipal de Bauru (Brazil)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/5814",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardín Botánico de Aguas Antofagasta (Chile)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6996",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardín Botánico Mapulemu (Chile)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6619",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardín Botánico Padre Julio Marrero (Ecuador)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6163",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardín Botánico Regional de Cadereyta (Mexico)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/46",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardín Botánico Universitario de la Benemérita Universidad Autónoma de Puebla (JBU-BUAP) (Mexico)",
+      "aliases": [
+        "JBU-BUAP (Mexico)",
+        "Jardín Botánico Universitario – BUAP (Mexico)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/51",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kebun Raya Itera (Indonesia)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/7210",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Maranoa Botanic Gardens (Australia)",
+      "aliases": [
+        "Maranoa Gardens (Australia)"
+      ],
+      "source": "https://gardensearch.bgci.org/garden/3731",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Orchard of Flavours (Portugal)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6755",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Shuttleworth Botanic Garden (Isle of Man)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6555",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sireeruckhachati Nature Learning Park (Thailand)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/4373",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Tohono Chul Park (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/5278",
+      "tier": "deepcut"
+    },
+    {
+      "text": "WashU Arboretum (United States)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/6942",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Jardín Botánico Quilapilún (Chile)",
+      "aliases": [],
+      "source": "https://gardensearch.bgci.org/garden/7213",
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "prompt": "Name a film from BBC Culture’s 2019 list of the 100 greatest films directed by women.",
+  "pack": "cinema",
+  "proposedAt": "2026-12-11T22:48:00+02:00",
+  "scope": "The 100 distinct films printed in BBC Culture’s November 26, 2019 poll results. The list includes features, shorts, documentaries and animation. A listed film with shared directing credit counts once. Enter the film title and select the credited director’s version when a title is shared.",
+  "source": "https://www.bbc.com/culture/article/20191125-the-100-greatest-films-directed-by-women-poll",
+  "totalDistinct": 100,
+  "limitedScopeAtLimit": true,
+  "answers": [
+    {
+      "text": "The Matrix (Wachowskis’ original film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/61230-THE-MATRIX",
+      "tier": "plankton"
+    },
+    {
+      "text": "American Psycho (Mary Harron film)",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/film/617435ea-c40d-5570-b27a-b7e29be05a07/american-psycho",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Hurt Locker",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q183066",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lost in Translation (Sofia Coppola film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q107270",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Piano (Jane Campion film)",
+      "aliases": [],
+      "source": "https://www.festival-cannes.com/f/the-piano/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sleepless in Seattle",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q107167",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Lady Bird (Greta Gerwig film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q27480769",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Zero Dark Thirty",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q152531",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Monster (Patty Jenkins film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q459057",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Clueless (Amy Heckerling film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q931165",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Big (Penny Marshall film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q858467",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Point Break (Kathryn Bigelow film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1146552",
+      "tier": "tooclever"
+    },
+    {
+      "text": "A League of Their Own (Penny Marshall film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1306472",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Selma (Ava DuVernay film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q17183770",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Portrait of a Lady on Fire",
+      "aliases": [
+        "Portrait de la jeune fille en feu"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q63246568",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Babadook",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q16011764",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Fast Times at Ridgemont High",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1302846",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Virgin Suicides (Sofia Coppola film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1423971",
+      "tier": "schooler"
+    },
+    {
+      "text": "Capernaum",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q51803319",
+      "tier": "schooler"
+    },
+    {
+      "text": "13th (Ava DuVernay documentary)",
+      "aliases": [],
+      "source": "https://media.netflix.com/en/only-on-netflix/80091741",
+      "tier": "schooler"
+    },
+    {
+      "text": "Triumph of the Will",
+      "aliases": [
+        "Triumph des Willens"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q156497",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boys Don’t Cry (Kimberly Peirce film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q465646",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Kids Are All Right (Lisa Cholodenko film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q380841",
+      "tier": "schooler"
+    },
+    {
+      "text": "Marie Antoinette (Sofia Coppola film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q829695",
+      "tier": "schooler"
+    },
+    {
+      "text": "Winter’s Bone",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q301049",
+      "tier": "schooler"
+    },
+    {
+      "text": "Salaam Bombay!",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1637390",
+      "tier": "schooler"
+    },
+    {
+      "text": "On Body and Soul",
+      "aliases": [
+        "Testről és lélekről"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q28127581",
+      "tier": "schooler"
+    },
+    {
+      "text": "Toni Erdmann",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q23838395",
+      "tier": "schooler"
+    },
+    {
+      "text": "We Need to Talk About Kevin",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q247470",
+      "tier": "schooler"
+    },
+    {
+      "text": "Olympia (Leni Riefenstahl film)",
+      "aliases": [],
+      "source": "https://www.criterion.com/channel/films?decade=1930s%2C1940s%2C1960s",
+      "tier": "schooler"
+    },
+    {
+      "text": "Europa Europa",
+      "aliases": [
+        "Hitlerjunge Salomon"
+      ],
+      "source": "https://www.criterion.com/films/28040",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cléo from 5 to 7",
+      "aliases": [
+        "Cléo de 5 à 7"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q1199628",
+      "tier": "schooler"
+    },
+    {
+      "text": "Strange Days (Kathryn Bigelow film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q550529",
+      "tier": "schooler"
+    },
+    {
+      "text": "Wadjda",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q5474120",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1686012",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Night Porter",
+      "aliases": [
+        "Il portiere di notte"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q312565",
+      "tier": "schooler"
+    },
+    {
+      "text": "Desperately Seeking Susan",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1420421",
+      "tier": "schooler"
+    },
+    {
+      "text": "Whale Rider",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q19393",
+      "tier": "schooler"
+    },
+    {
+      "text": "Daisies (Věra Chytilová film)",
+      "aliases": [
+        "Sedmikrásky"
+      ],
+      "source": "https://www.festival-cannes.com/en/f/sedmikrasky/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Ascent (Larisa Shepitko film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q760053",
+      "tier": "schooler"
+    },
+    {
+      "text": "You Were Never Really Here",
+      "aliases": [],
+      "source": "https://www.festival-cannes.com/en/f/you-were-never-really-here/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Adventures of Prince Achmed",
+      "aliases": [
+        "Die Abenteuer des Prinzen Achmed"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q567591",
+      "tier": "schooler"
+    },
+    {
+      "text": "Raw (Julia Ducournau film)",
+      "aliases": [
+        "Grave (Julia Ducournau film)"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q21427355",
+      "tier": "schooler"
+    },
+    {
+      "text": "Somewhere (Sofia Coppola film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1338368",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fish Tank (Andrea Arnold film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q557596",
+      "tier": "schooler"
+    },
+    {
+      "text": "Vagabond (Agnès Varda film)",
+      "aliases": [
+        "Sans toit ni loi"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q2298257",
+      "tier": "schooler"
+    },
+    {
+      "text": "Leave No Trace (Debra Granik film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q47470782",
+      "tier": "rare"
+    },
+    {
+      "text": "Beau Travail",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1193562",
+      "tier": "rare"
+    },
+    {
+      "text": "Monsoon Wedding",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q945586",
+      "tier": "rare"
+    },
+    {
+      "text": "Near Dark",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q386164",
+      "tier": "rare"
+    },
+    {
+      "text": "Happy as Lazzaro",
+      "aliases": [
+        "Lazzaro felice"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q52988787",
+      "tier": "rare"
+    },
+    {
+      "text": "Seven Beauties",
+      "aliases": [
+        "Pasqualino Settebellezze"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q1634805",
+      "tier": "rare"
+    },
+    {
+      "text": "Orlando (Sally Potter film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q188384",
+      "tier": "rare"
+    },
+    {
+      "text": "Bright Star (Jane Campion film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1190988",
+      "tier": "rare"
+    },
+    {
+      "text": "The German Sisters",
+      "aliases": [
+        "Marianne and Juliane",
+        "Die bleierne Zeit"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q703966",
+      "tier": "rare"
+    },
+    {
+      "text": "Tomboy (Céline Sciamma film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q926083",
+      "tier": "rare"
+    },
+    {
+      "text": "American Honey (Andrea Arnold film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q20001112",
+      "tier": "rare"
+    },
+    {
+      "text": "Zama",
+      "aliases": [],
+      "source": "https://www.labiennale.org/en/cinema/2017/program-cinema-2017-press/lucrecia-martel-zama-2",
+      "tier": "rare"
+    },
+    {
+      "text": "Paris Is Burning (Jennie Livingston documentary)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q7137311",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hitch-Hiker (Ida Lupino film)",
+      "aliases": [],
+      "source": "https://kinolorberedu.com/film/the-hitch-hiker-blu-ray-download",
+      "tier": "rare"
+    },
+    {
+      "text": "Harlan County, USA",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1752675",
+      "tier": "rare"
+    },
+    {
+      "text": "Wendy and Lucy",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1811058",
+      "tier": "rare"
+    },
+    {
+      "text": "A Girl Walks Home Alone at Night",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q17061299",
+      "tier": "rare"
+    },
+    {
+      "text": "Adoption (Márta Mészáros film)",
+      "aliases": [
+        "Örökbefogadás"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q1475202",
+      "tier": "rare"
+    },
+    {
+      "text": "Wanda (Barbara Loden film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q381528",
+      "tier": "rare"
+    },
+    {
+      "text": "An Angel at My Table",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q1304431",
+      "tier": "rare"
+    },
+    {
+      "text": "The Rider (Chloé Zhao film)",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/corp/press_releases/2017/05_17/052317_therider.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Girlhood (Céline Sciamma film)",
+      "aliases": [
+        "Bande de filles"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q17003709",
+      "tier": "rare"
+    },
+    {
+      "text": "Le Bonheur (Agnès Varda film)",
+      "aliases": [
+        "Happiness (Agnès Varda film)"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q1168501",
+      "tier": "rare"
+    },
+    {
+      "text": "Red Road (Andrea Arnold film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q63366",
+      "tier": "rare"
+    },
+    {
+      "text": "The Gleaners and I",
+      "aliases": [
+        "Les Glaneurs et la Glaneuse"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q2493884",
+      "tier": "rare"
+    },
+    {
+      "text": "The Headless Woman",
+      "aliases": [
+        "La mujer sin cabeza"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q2636960",
+      "tier": "rare"
+    },
+    {
+      "text": "Chocolat (Claire Denis film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q591780",
+      "tier": "rare"
+    },
+    {
+      "text": "The Apple (Samira Makhmalbaf film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q595660",
+      "tier": "rare"
+    },
+    {
+      "text": "The Silences of the Palace",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q2746780",
+      "tier": "rare"
+    },
+    {
+      "text": "The House Is Black",
+      "aliases": [
+        "Khaneh siah ast"
+      ],
+      "source": "https://www.labiennale.org/en/cinema/2019/venice-classics/khaneh-siah-ast-house-black",
+      "tier": "rare"
+    },
+    {
+      "text": "The Asthenic Syndrome",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3553801",
+      "tier": "rare"
+    },
+    {
+      "text": "India Song",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3007766",
+      "tier": "rare"
+    },
+    {
+      "text": "Eve’s Bayou",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3284333",
+      "tier": "deepcut"
+    },
+    {
+      "text": "One Sings, the Other Doesn’t",
+      "aliases": [
+        "L’une chante, l’autre pas"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q3205011",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Beaches of Agnès",
+      "aliases": [
+        "Les Plages d’Agnès"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q2709504",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Daughters of the Dust",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3285003",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Stories We Tell",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q7620031",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Meek’s Cutoff",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3067606",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Swamp (Lucrecia Martel film)",
+      "aliases": [
+        "La Ciénaga"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q3214034",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Long Farewell (Kira Muratova film)",
+      "aliases": [
+        "Dolgie provody",
+        "Long Farewells"
+      ],
+      "source": "https://www.criterion.com/films/33329",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Seashell and the Clergyman",
+      "aliases": [
+        "La Coquille et le Clergyman"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q934068",
+      "tier": "deepcut"
+    },
+    {
+      "text": "White Material",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3007676",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Souvenir (Joanna Hogg’s first Souvenir film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q59551553",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Morvern Callar",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q2943636",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ratcatcher (Lynne Ramsay film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q2036318",
+      "tier": "deepcut"
+    },
+    {
+      "text": "35 Shots of Rum",
+      "aliases": [
+        "35 rhums"
+      ],
+      "source": "https://www.wikidata.org/wiki/Q2816310",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Shoes (Lois Weber film)",
+      "aliases": [],
+      "source": "https://www.loc.gov/item/prn-15-006/packard-february-film-series/2015-01-12/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "News from Home (Chantal Akerman film)",
+      "aliases": [],
+      "source": "https://www.criterion.com/films/20978-news-from-home",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Outrage (Ida Lupino film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q3283741",
+      "tier": "deepcut"
+    },
+    {
+      "text": "At Land (Maya Deren short)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q4310901",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Meetings of Anna",
+      "aliases": [
+        "Les Rendez-vous d’Anna"
+      ],
+      "source": "https://www.criterion.com/films/20204-les-rendez-vous-danna",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Portrait of Jason",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q15052466",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Connection (Shirley Clarke film)",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q2993435",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Ritual in Transfigured Time",
+      "aliases": [],
+      "source": "https://www.wikidata.org/wiki/Q59645623",
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,7 +1,200 @@
 {
-  "prompt": "Name a romance novel.",
+  "prompt": "Name a book that won the RITA Award for Romantic Suspense from 1990 through 2019. Select the title with the winning author.",
   "pack": "words",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All 30 winning book identities in the exact Romantic Suspense category of the Romance Writers of America’s RITA Awards, from 1990 through the final 2019 awards. Use the award year and the winning title. In 2004 only Part 1 of Remember When won. It was later published as Hot Rocks. Editions and reissues of the same winning book share an answer. Other award categories, finalists, author names alone and separate works with the same title are outside the roster.",
+  "totalDistinct": 30,
+  "answers": [
+    {
+      "text": "The Surgeon (Tess Gerritsen)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20The%20Surgeon",
+      "tier": "plankton"
+    },
+    {
+      "text": "Carolina Moon (Nora Roberts)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Carolina%20Moon",
+      "tier": "tooclever"
+    },
+    {
+      "text": "New York to Dallas (J.D. Robb)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20New%20York%20to%20Dallas",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Three Fates (Nora Roberts)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Three%20Fates",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Night Shift (Nora Roberts)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Night%20Shift",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Nightshade (Nora Roberts, Colt Nightshade novel)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Nightshade",
+      "tier": "schooler"
+    },
+    {
+      "text": "Remember When, Part 1: Hot Rocks (Nora Roberts)",
+      "aliases": [
+        "Hot Rocks (Nora Roberts)"
+      ],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Remember%20When%20-%20Part%201",
+      "tier": "schooler",
+      "aliasSources": {
+        "Hot Rocks (Nora Roberts)": "https://www.penguinrandomhouse.com/books/306845/hot-rocks-by-nora-roberts/"
+      }
+    },
+    {
+      "text": "Concealed in Death (J.D. Robb)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Concealed%20in%20Death",
+      "tier": "schooler"
+    },
+    {
+      "text": "Divine Evil (Nora Roberts)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Divine%20Evil",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hidden Riches (Nora Roberts)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Hidden%20Riches",
+      "tier": "schooler"
+    },
+    {
+      "text": "Silent Scream (Karen Rose)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Silent%20Scream",
+      "tier": "schooler"
+    },
+    {
+      "text": "I'm Watching You (Karen Rose)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20I'm%20Watching%20You",
+      "tier": "schooler"
+    },
+    {
+      "text": "Survivor in Death (J.D. Robb)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Survivor%20in%20Death",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Fixer (HelenKay Dimon)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20The%20Fixer",
+      "tier": "schooler"
+    },
+    {
+      "text": "Scorched (Laura Griffin)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Scorched",
+      "tier": "rare"
+    },
+    {
+      "text": "Whisper of Warning (Laura Griffin)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Whisper%20of%20Warning",
+      "tier": "rare"
+    },
+    {
+      "text": "Repressed (Elisabeth Naughton)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Repressed",
+      "tier": "rare"
+    },
+    {
+      "text": "Take No Prisoners (Cindy Gerard)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Take%20No%20Prisoners",
+      "tier": "rare"
+    },
+    {
+      "text": "Ice Blue (Anne Stuart)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Ice%20Blue",
+      "tier": "rare"
+    },
+    {
+      "text": "Blackout (Annie Solomon)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Blackout",
+      "tier": "rare"
+    },
+    {
+      "text": "See How They Run (Bethany Campbell)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20See%20How%20They%20Run",
+      "tier": "rare"
+    },
+    {
+      "text": "Fearless (Elizabeth Dyer)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Fearless",
+      "tier": "rare"
+    },
+    {
+      "text": "Off the Edge (Carolyn Crane)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Off%20the%20Edge",
+      "tier": "rare"
+    },
+    {
+      "text": "Winter’s Edge (Anne Stuart)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Winter%E2%80%99s%20Edge",
+      "tier": "rare"
+    },
+    {
+      "text": "Flash Fire (Dana Marton)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Flash%20Fire",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Bride's Protector (Gayle Wilson)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20The%20Bride's%20Protector",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cool Shade (Theresa Weir)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Cool%20Shade",
+      "tier": "deepcut"
+    },
+    {
+      "text": "On the Way to a Wedding (Ingrid Weaver)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20On%20the%20Way%20to%20a%20Wedding",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Perchance to Dream (Kathleen Korbel)",
+      "aliases": [
+        "Perchance to Dream (Eileen Dreyer)"
+      ],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Perchance%20to%20Dream",
+      "tier": "deepcut",
+      "aliasSources": {
+        "Perchance to Dream (Eileen Dreyer)": "https://eileendreyer.com/book/perchance-to-dream/"
+      }
+    },
+    {
+      "text": "Night Spice (Karen Keast)",
+      "aliases": [],
+      "source": "https://www.rwa.org/past-rita-winners#:~:text=Romantic%20Suspense%3A%20Night%20Spice",
+      "tier": "krillion"
+    }
+  ],
+  "source": "https://www.rwa.org/past-rita-winners",
+  "limitedScopeAtLimit": true
 }

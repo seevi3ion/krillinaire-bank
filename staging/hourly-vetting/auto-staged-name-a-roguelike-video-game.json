@@ -1,7 +1,310 @@
 {
-  "prompt": "Name a roguelike video game.",
+  "prompt": "Name a traditional turn-based roguelike video game.",
   "pack": "gaming",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "A representative set of publicly playable traditional roguelikes. Exploration and combat take turns on a tile grid, the game generates playable maps, and defeat ends the current run or dungeon expedition. Optional easier modes and progress between runs are allowed. Ports and updates of the same game count together. Sequels, remakes and separately named forks require their own title. Select the matching edition if prompted.",
+  "totalDistinct": 43,
+  "answers": [
+    {
+      "text": "Pokémon Mystery Dungeon: Rescue Team DX",
+      "aliases": [
+        "Rescue Team DX"
+      ],
+      "source": "https://mysterydungeon.pokemon.com/en-au/gameplay/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Rogue (1980 dungeon game)",
+      "aliases": [
+        "Rogue: Exploring the Dungeons of Doom"
+      ],
+      "source": "https://epyxgames.com/titles/rogue/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "NetHack (DevTeam roguelike)",
+      "aliases": [
+        "iNetHack (iOS port)",
+        "iNetHack2 (iOS port)"
+      ],
+      "source": "https://nethack.org/v501/Guidebook.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Caves of Qud",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/333640/Caves_of_Qud/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shattered Pixel Dungeon",
+      "aliases": [],
+      "source": "https://play.google.com/store/apps/details?id=com.shatteredpixel.shatteredpixeldungeon",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Pokémon Mystery Dungeon: Explorers of Sky",
+      "aliases": [
+        "Explorers of Sky"
+      ],
+      "source": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_ds_21/Manual_NintendoDS_PokemonMysteryDungeonExplorersOfSky_EN.pdf#page=13",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Angband (original game)",
+      "aliases": [],
+      "source": "https://angband.readthedocs.io/en/stable/index.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Dungeon Crawl Stone Soup",
+      "aliases": [
+        "DCSS"
+      ],
+      "source": "https://crawl.develz.org/wordpress/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tales of Maj'Eyal",
+      "aliases": [
+        "ToME4 (Tales of Maj'Eyal)"
+      ],
+      "source": "https://te4.org/?crumb=true",
+      "tier": "schooler"
+    },
+    {
+      "text": "ADOM (Ancient Domains of Mystery)",
+      "aliases": [
+        "ADOM",
+        "Ancient Domains of Mystery"
+      ],
+      "source": "https://store.steampowered.com/app/333300/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pixel Dungeon (Watabou original)",
+      "aliases": [],
+      "source": "https://watabou.itch.io/pixel-dungeon",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island",
+      "aliases": [
+        "The Mystery Dungeon of Serpentcoil Island"
+      ],
+      "source": "https://www.spike-chunsoft.com/games/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dungeons of Dredmor",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/98800/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cogmind",
+      "aliases": [],
+      "source": "https://www.gridsagegames.com/cogmind/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Brogue (Brian Walker game)",
+      "aliases": [],
+      "source": "https://sites.google.com/site/broguegame/home",
+      "tier": "schooler"
+    },
+    {
+      "text": "Cataclysm: Dark Days Ahead",
+      "aliases": [
+        "CDDA",
+        "Cataclysm DDA"
+      ],
+      "source": "https://cataclysmdda.org/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Jupiter Hell (original game)",
+      "aliases": [],
+      "source": "https://jupiterhell.com/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hoplite (Magma Fortress game)",
+      "aliases": [],
+      "source": "https://magmafortress.com/hoplite",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Dungeons of Moria",
+      "aliases": [
+        "Umoria (Unix port)"
+      ],
+      "source": "https://umoria.org/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tangledeep (first game)",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/628770/",
+      "tier": "rare"
+    },
+    {
+      "text": "DRL",
+      "aliases": [
+        "D, the Roguelike",
+        "DoomRL",
+        "Doom, the Roguelike"
+      ],
+      "source": "https://drl.chaosforge.org/",
+      "tier": "rare"
+    },
+    {
+      "text": "Shiren the Wanderer: The Tower of Fortune and the Dice of Fate",
+      "aliases": [
+        "The Tower of Fortune and the Dice of Fate"
+      ],
+      "source": "https://www.spike-chunsoft.com/games/shiren5/",
+      "tier": "rare"
+    },
+    {
+      "text": "Chocobo’s Mystery Dungeon EVERY BUDDY!",
+      "aliases": [
+        "Chocobo Mystery Dungeon Every Buddy"
+      ],
+      "source": "https://www.square-enix-games.com/en_EU/games/chocobos-mystery-dungeon-every-buddy",
+      "tier": "rare"
+    },
+    {
+      "text": "Rift Wizard (first game)",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/1271280/",
+      "tier": "rare"
+    },
+    {
+      "text": "Rift Wizard 2 (Dylan White sequel)",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/2058570/",
+      "tier": "rare"
+    },
+    {
+      "text": "Path of Achra",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/2128270/",
+      "tier": "rare"
+    },
+    {
+      "text": "Dungeonmans",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/288120/",
+      "tier": "rare"
+    },
+    {
+      "text": "UnReal World (survival roguelike)",
+      "aliases": [],
+      "source": "https://www.urw.fi/",
+      "tier": "rare"
+    },
+    {
+      "text": "HyperRogue",
+      "aliases": [],
+      "source": "https://roguetemple.com/z/hyper/press.php",
+      "tier": "rare"
+    },
+    {
+      "text": "Zorbus",
+      "aliases": [],
+      "source": "https://www.zorbus.net/manual/Zorbus.pdf#page=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Golden Krone Hotel",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/497800/",
+      "tier": "rare"
+    },
+    {
+      "text": "MidBoss (Kitsune Games)",
+      "aliases": [],
+      "source": "https://midboss.net/",
+      "tier": "rare"
+    },
+    {
+      "text": "Pathos (Contrary Games roguelike)",
+      "aliases": [
+        "Pathos: Nethack Codex"
+      ],
+      "source": "https://store.steampowered.com/app/5062560/",
+      "tier": "rare"
+    },
+    {
+      "text": "Jupiter Hell Classic (ChaosForge release)",
+      "aliases": [],
+      "source": "https://store.steampowered.com/app/3126530/",
+      "tier": "rare"
+    },
+    {
+      "text": "Rogue Fable III (third game)",
+      "aliases": [
+        "Rogue Fable 3"
+      ],
+      "source": "https://store.steampowered.com/app/956450/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rogue Fable IV (fourth game)",
+      "aliases": [
+        "Rogue Fable 4"
+      ],
+      "source": "https://store.steampowered.com/app/2720010/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rogue Fable II (2017 sequel)",
+      "aliases": [
+        "Rogue Fable 2"
+      ],
+      "source": "https://justin-wang123.itch.io/rogue-fable-ii",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Rogue Fable (original)",
+      "aliases": [
+        "Rogue Fable I (Justin Wang original)",
+        "Rogue Fable 1 (Justin Wang original)"
+      ],
+      "source": "https://www.kongregate.com/en/games/justin_wang123/the-rogue-fable",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Larn",
+      "aliases": [],
+      "source": "https://larn.org/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hack (Brouwer roguelike)",
+      "aliases": [],
+      "source": "https://ww2.nethack.org/download/LICENSE_HISTORY.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Infra Arcana",
+      "aliases": [],
+      "source": "https://sites.google.com/site/infraarcana/home",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sil (Half and Scatha game)",
+      "aliases": [],
+      "source": "https://www.amirrorclear.net/flowers/game/sil/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Ground Gives Way",
+      "aliases": [],
+      "source": "https://www.thegroundgivesway.com/manual/",
+      "tier": "krillion"
+    }
+  ],
+  "source": "https://www.gridsagegames.com/blog/2020/02/traditional-roguelike/",
+  "limitedScopeAtLimit": false
 }

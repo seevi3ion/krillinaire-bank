@@ -1102,6 +1102,22 @@
     "scope": "Name a brand that operates at least two permanent, staffed coffee-shop locations under the same name as of December 28, 2026. Dedicated cafés and staffed drive-through coffee shops count. Coffee must be a core part of the format. Packaged brands without coffee shops, ordinary restaurant counters, kiosk-only networks, unattended machines, parent companies, and single-site cafés are excluded. This is a representative worldwide selection. Use a qualified name for brands that share a name."
   },
   {
+    "file": "auto-staged-name-a-movie-directed-by-a-woman.json",
+    "prompt": "Name a film from BBC Culture’s 2019 list of the 100 greatest films directed by women.",
+    "pack": "cinema",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 14,
+      "schooler": 30,
+      "rare": 32,
+      "deepcut": 21,
+      "krillion": 1
+    },
+    "scope": "The 100 distinct films printed in BBC Culture’s November 26, 2019 poll results. The list includes features, shorts, documentaries and animation. A listed film with shared directing credit counts once. Enter the film title and select the credited director’s version when a title is shared.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-22-07.json",
     "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
     "pack": "geography",
@@ -1152,6 +1168,22 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "auto-staged-name-a-botanical-garden.json",
+    "prompt": "Name a garden site or arboretum in BGCI’s ‘Accredited Botanic Gardens’ list as of December 28, 2026. Choose the full site if prompted.",
+    "pack": "geography",
+    "totalDistinct": 97,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 29,
+      "rare": 31,
+      "deepcut": 21,
+      "krillion": 1
+    },
+    "scope": "Use the directory’s ‘BGCI Accredited Botanic Gardens’ section as displayed on December 28, 2026, from Botanic Gardens Conservation International. Count each geographically identifiable named garden, arboretum or botanical collection once. A botanical collection that is named on its card at a zoo, park, campus or other venue can qualify. Exclude operator-only entries covering several unlisted branches, venue-only records without a separately named garden, and separate accreditation categories. The map and other accreditation panels serve as related references. BGCI’s standard requires public access at regular times or by appointment.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-disney-animated-movie.json",
     "prompt": "Name a film released by December 28, 2026, from the official Walt Disney Animation Studios or Pixar feature catalog.",
     "pack": "cinema",
@@ -1200,6 +1232,39 @@
     "flare": "remake (0 ans)"
   },
   {
+    "file": "auto-staged-name-a-movie-soundtrack-song.json",
+    "prompt": "Name a song that won the Academy Award for Original Song at a ceremony from 1935 through 2026. For a shared title, choose the right film.",
+    "pack": "music",
+    "totalDistinct": 92,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 12,
+      "schooler": 27,
+      "rare": 29,
+      "deepcut": 21,
+      "krillion": 1
+    },
+    "scope": "The winning compositions in the Academy’s Song and Original Song category from the 7th Academy Awards in 1935 through the 98th Academy Awards in 2026, inclusive. Years are ceremony years. Count each winning composition once. Film labels identify the winning song when titles are shared. Other soundtrack songs, nominated songs that lost, full scores and separately titled compositions are outside this roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-children-s-picture-book.json",
+    "prompt": "Name a picture book that won the Caldecott Medal from 1938 through 2026. Select by creator if needed.",
+    "pack": "words",
+    "totalDistinct": 89,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 10,
+      "schooler": 22,
+      "rare": 36,
+      "deepcut": 18,
+      "krillion": 1
+    },
+    "scope": "Use the ALA’s medal year and winning book. The author or illustrator distinguishes books with shared titles. Caldecott Honor books, other retellings, separately illustrated editions, and film titles are outside this scope.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "krillion-io-2026-12-25-07.json",
     "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
     "pack": "geography",
@@ -1217,6 +1282,21 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "auto-staged-name-a-figure-from-egyptian-mythology.json",
+    "prompt": "Name an ancient Egyptian god, goddess, or other named mythic figure featured in The Met’s 2025 Divine Egypt exhibition guide. Select the full figure if prompted.",
+    "pack": "history",
+    "totalDistinct": 82,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 11,
+      "schooler": 24,
+      "rare": 29,
+      "deepcut": 15,
+      "krillion": 1
+    },
+    "scope": "A representative roster from the English large-print guide to the Metropolitan Museum of Art exhibition Divine Egypt, October 12, 2025 to January 19, 2026. Named divine and mythic figures count, including separately identified forms or fusions such as Horus the Child and Amun-Ra. Alternate spellings count for the same figure. Historical rulers and object owners, unnamed figures, groups, and names mentioned only as cross-cultural comparisons are excluded."
+  },
+  {
     "file": "v11-vetted-025-batman-villain.json",
     "prompt": "Name a villain from the original Batman: The Animated Series (1992–1995).",
     "pack": "cinema",
@@ -1230,6 +1310,22 @@
       "krillion": 2
     },
     "scope": "Named villains and accomplices who knowingly take part in an on-screen criminal or hostile plot in the original 85 episodes, including the episodes aired as The Adventures of Batman & Robin. Use a distinguishing name when different characters share an identity label."
+  },
+  {
+    "file": "auto-staged-name-a-mystery-or-thriller-novel.json",
+    "prompt": "Name a book that won the Edgar Award for Best Novel from 1954 through 2026. Select by author if needed.",
+    "pack": "words",
+    "totalDistinct": 73,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 17,
+      "rare": 31,
+      "deepcut": 15,
+      "krillion": 1
+    },
+    "scope": "Use the Mystery Writers of America award year and the winning work. Choose the winning author when titles are shared. The same novel under a documented alternate title qualifies. Finalists, other Edgar categories, and separately authored adaptations are outside this scope.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "auto-staged-name-a-pulitzer-prize-winning-book.json",
@@ -1349,6 +1445,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-fantasy-novel.json",
+    "prompt": "Name a book that won the World Fantasy Award for Best Novel (1975–2026). Select by author if needed.",
+    "pack": "words",
+    "totalDistinct": 58,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 8,
+      "schooler": 17,
+      "rare": 18,
+      "deepcut": 12,
+      "krillion": 1
+    },
+    "scope": "Use the 52 completed World Fantasy Award ceremonies from 1975 through 2026. Include both winners in the six tied years. Score each winning work once, including the linked-story volume Nifft the Lean. Use the winning book title or a documented edition title for the same work. Finalists, other award categories, sequels, rewritten retellings and adaptations are outside this roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "remake-name-something-that-comes-in-pairs.json",
     "prompt": "Name sports gear designed to be used as a matched pair by one athlete.",
     "pack": "sports",
@@ -1363,6 +1475,23 @@
     },
     "scope": "Name a sport-specific equipment design whose two counterpart pieces are normally worn, handled or attached together by one participant. Recognized paired footwear, protective gear and implements count. Give the sport or design if the gear name is shared. A single piece used alone, two unrelated objects, a retail multipack, an item merely called a pair, everyday clothing, bodies, people, and events or actions are outside this scope. Representative selection.",
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "auto-staged-name-a-famous-architect.json",
+    "prompt": "Name an architect who won the Pritzker Architecture Prize from 1979 through 2026.",
+    "pack": "words",
+    "totalDistinct": 55,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 20,
+      "deepcut": 11,
+      "krillion": 1
+    },
+    "scope": "Use the official prize year. Each named person counts individually in years with more than one recipient. Choose the architect by the distinguishing detail if a name is shared. Firms, teams, collaborators and other architecture awards are outside this scope.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "remake-mobile-phone-model.json",
@@ -1431,6 +1560,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-sci-fi-novel.json",
+    "prompt": "Name a novel that took first place in the John W. Campbell Memorial Award (1973–2019), including the retrospective winner. Choose by author if needed.",
+    "pack": "words",
+    "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 15,
+      "rare": 16,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Use the jury’s first-place novels from the 1973–2019 awards, including every tied winner and the 1976 retrospective first prize. There was no award in 1994. Separate awards for writing, nonfiction and new writers, and books that only placed or were finalists, are excluded. Each winning novel counts once. Choose the entry with the winning author for shared titles.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-town-or-city-in-spain.json",
     "prompt": "Name one of Spain’s 50 provincial capitals as listed by INE on January 1, 2026. Ceuta and Melilla do not count. Choose the full city if prompted.",
     "pack": "geography",
@@ -1479,6 +1624,23 @@
     "scope": "Use the English display names in the UN member-state list as displayed on December 28, 2026. Count the whole name, including letters in parentheses. Treat accented letters as their base A–Z letters. Spacing, punctuation and case do not affect the letter count. The game may correct minor spelling differences in submitted guesses.",
     "updatedAt": "2026-12-27T06:24:42.186978+00:00",
     "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-fifa-world-cup-stadium.json",
+    "prompt": "Name a stadium that hosted a men’s FIFA World Cup match in 2014, 2018, 2022 or 2026. If a name is ambiguous, select the full venue.",
+    "pack": "sports",
+    "totalDistinct": 48,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 15,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Physical stadiums with a completed match in one of the four specified men’s FIFA World Cup final tournaments. Each ground scores once, including documented tournament and public names of the same ground. Match venue names supplied by FIFA may use a host-market label that differs from the ground’s municipality. Training grounds, bids, teams, bare host cities, other tournaments and superseded stadiums on the same site are excluded.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -1648,6 +1810,21 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-roguelike-video-game.json",
+    "prompt": "Name a traditional turn-based roguelike video game.",
+    "pack": "gaming",
+    "totalDistinct": 43,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 6,
+      "schooler": 12,
+      "rare": 15,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "A representative set of publicly playable traditional roguelikes. Exploration and combat take turns on a tile grid, the game generates playable maps, and defeat ends the current run or dungeon expedition. Optional easier modes and progress between runs are allowed. Ports and updates of the same game count together. Sequels, remakes and separately named forks require their own title. Select the matching edition if prompted."
+  },
+  {
     "file": "remake-type-of-pepper.json",
     "prompt": "Name a species in the pepper genus Capsicum accepted by Kew’s Plants of the World Online as of December 28, 2026. Common pepper names count when they identify one species.",
     "pack": "science",
@@ -1748,6 +1925,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-motorcycle-manufacturer.json",
+    "prompt": "Name a manufacturer listed by the U.S. EPA for model-year 2026 Class III highway motorcycles.",
+    "pack": "brands",
+    "totalDistinct": 35,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 11,
+      "rare": 11,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the Manufacturer Name column of the U.S. EPA’s October 2026 highway motorcycle certification workbook, filtering Model Year to 2026 and Category to Class III (normally 280 cc and up). Each listed company name counts once. The EPA class includes qualifying three-wheelers. U.S. importers or distributors qualify when they are the listed manufacturer. Select the matching company if a make is shared. Model names, other classes, the separate electric motorcycle list, and parent companies or makes without their own entry are outside this roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-fortress-or-citadel.json",
     "prompt": "Name a fort, fortress or citadel listed under its own name in Parks Canada’s National Historic Sites directory on December 28, 2026. Choose the full site if prompted.",
     "pack": "history",
@@ -1798,6 +1991,38 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-movie-filmed-in-black-and-white-after-1960.json",
+    "prompt": "Name a film first released after 1960 that was nominated for the Oscar for black-and-white cinematography (1962–1967 ceremonies). Select the film version if prompted.",
+    "pack": "cinema",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 9,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Features first publicly released on or after January 1, 1961, nominated in the Academy’s separate Cinematography (Black-and-White) category at the 34th–39th Oscars, held in 1962–1967. Winners count. Use the original, predominantly black-and-white theatrical version. Later colorizations, monochrome transfers of color films, remakes and other award categories do not create eligible answers.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-romance-novel.json",
+    "prompt": "Name a book that won the RITA Award for Romantic Suspense from 1990 through 2019. Select the title with the winning author.",
+    "pack": "words",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "All 30 winning book identities in the exact Romantic Suspense category of the Romance Writers of America’s RITA Awards, from 1990 through the final 2019 awards. Use the award year and the winning title. In 2004 only Part 1 of Remember When won. It was later published as Hot Rocks. Editions and reissues of the same winning book share an answer. Other award categories, finalists, author names alone and separate works with the same title are outside the roster.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-pc-indie-game.json",
     "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
     "pack": "gaming",
@@ -1828,6 +2053,22 @@
     },
     "scope": "The FDA’s U.S. Prescription to Nonprescription Switch List as checked December 28, 2026. Each distinct active ingredient or full fixed combination from a listed true switch scores once. Distinct named esters remain separate. Repeated brands and switch records for the same ingredient share one answer. Supported exact U.S. product names also score. This is a historical FDA roster, which includes discontinued products. The FDA’s explicitly footnoted non-switch approvals, unlisted products and monograph-only drugs are outside this roster.",
     "flare": "submitted by seevi3ion",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-reggae-artist.json",
+    "prompt": "Name a lead artist who won a Grammy for Best Reggae Recording (1985–1991) or Best Reggae Album (1992–2026). Choose the matching artist if a name is shared.",
+    "pack": "music",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the Recording Academy’s winning main artist credits for Best Reggae Recording in 1985–1991 and its successor Best Reggae Album in 1992–2026. Named co-leads of one-off collaborations count individually. A band or established duo counts under its billed act name. Group members, guests, producers without a main artist credit, nominees who never won either award and the unnamed 2025 Various Artists credit are outside this roster.",
     "limitedScopeAtLimit": true
   },
   {
@@ -2139,20 +2380,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-fantasy-novel.json",
-    "prompt": "Name a fantasy novel.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-game-boy-game.json",
     "prompt": "Name a Game Boy game.",
     "pack": "gaming",
@@ -2195,20 +2422,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-mystery-or-thriller-novel.json",
-    "prompt": "Name a mystery or thriller novel.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-nintendo-switch-game.json",
     "prompt": "Name a Nintendo Switch game.",
     "pack": "gaming",
@@ -2239,48 +2452,6 @@
   {
     "file": "auto-staged-name-a-pulitzer-prize-winning-book-1.json",
     "prompt": "Name a Pulitzer Prize-winning book.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-roguelike-video-game.json",
-    "prompt": "Name a roguelike video game.",
-    "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-romance-novel.json",
-    "prompt": "Name a romance novel.",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-sci-fi-novel.json",
-    "prompt": "Name a sci-fi novel.",
     "pack": "words",
     "totalDistinct": 0,
     "tierCounts": {

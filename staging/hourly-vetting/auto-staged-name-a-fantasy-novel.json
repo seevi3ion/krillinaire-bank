@@ -1,7 +1,375 @@
 {
-  "prompt": "Name a fantasy novel.",
+  "prompt": "Name a book that won the World Fantasy Award for Best Novel (1975–2026). Select by author if needed.",
   "pack": "words",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Use the 52 completed World Fantasy Award ceremonies from 1975 through 2026. Include both winners in the six tied years. Score each winning work once, including the linked-story volume Nifft the Lean. Use the winning book title or a documented edition title for the same work. Finalists, other award categories, sequels, rewritten retellings and adaptations are outside this roster.",
+  "totalDistinct": 58,
+  "answers": [
+    {
+      "text": "Perfume (Patrick Süskind)",
+      "aliases": [
+        "Perfume: The Story of a Murderer (Patrick Süskind)",
+        "Das Parfum (Patrick Süskind)",
+        "Das Parfum: Die Geschichte eines Mörders (Patrick Süskind)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "plankton"
+    },
+    {
+      "text": "Kafka on the Shore (Haruki Murakami)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Prestige (Christopher Priest)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jonathan Strange & Mr Norrell (Susanna Clarke)",
+      "aliases": [
+        "Jonathan Strange and Mr Norrell (Susanna Clarke)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The City & The City (China Miéville)",
+      "aliases": [
+        "The City and the City (China Miéville)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jade City (Fonda Lee)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Little, Big (John Crowley)",
+      "aliases": [
+        "Little, Big, or The Fairies’ Parliament (John Crowley)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Changeling (Victor LaValle)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Shadow of the Torturer (Gene Wolfe)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Bone Clocks (David Mitchell)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bid Time Return (Richard Matheson)",
+      "aliases": [
+        "Somewhere in Time (Richard Matheson)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Forgotten Beasts of Eld (Patricia A. McKillip)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mythago Wood (Robert Holdstock)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Reformatory (Tananarive Due)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/2024-world-fantasy-nominations-and-winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Tainted Cup (Robert Jackson Bennett)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/2025-wfc-nominations-and-winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Who Fears Death (Nnedi Okorafor)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Other Wind (Ursula K. Le Guin)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Boy’s Life (Robert R. McCammon)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Replay (Ken Grimwood)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bridge of Birds (Barry Hughart)",
+      "aliases": [
+        "Bridge of Birds: A Novel of an Ancient China That Never Was (Barry Hughart)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Antelope Wife (Louise Erdrich)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Jasmine Throne (Tasha Suri)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Witchmark (C.L. Polk)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Song of Kali (Dan Simmons)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tender Morsels (Margo Lanagan)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Koko (Peter Straub)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Once Was Willem (M. R. Carey)",
+      "aliases": [],
+      "source": "https://www.hachettebookgroup.com/orbit-books/every-orbit-book-coming-in-winter-2025/?lens=twelve",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Stranger in Olondria (Sofia Samatar)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Alif the Unseen (G. Willow Wilson)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Dragon Waiting (John M. Ford)",
+      "aliases": [
+        "The Dragon Waiting: A Masque of History (John M. Ford)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Gloriana (Michael Moorcock)",
+      "aliases": [
+        "Gloriana, or The Unfulfill’d Queen (Michael Moorcock)"
+      ],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Thomas the Rhymer (Ellen Kushner)",
+      "aliases": [],
+      "source": "https://www.sfadb.com/World_Fantasy_Awards_1991",
+      "tier": "rare"
+    },
+    {
+      "text": "Our Lady of Darkness (Fritz Leiber)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Tooth and Claw (Jo Walton)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Towing Jehovah (James Morrow)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Declare (Tim Powers)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Last Call (Tim Powers)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ombria in Shadow (Patricia A. McKillip)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Sudden Appearance of Hope (Claire North)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Saint Death’s Daughter (C.S.E. Cooney)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Queen of the Conquered (Kacen Callender)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Trouble the Saints (Alaya Dawn Johnson)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Osama (Lavie Tidhar)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Ysabel (Guy Gavriel Kay)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "Madouc (Jack Vance)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "rare"
+    },
+    {
+      "text": "The Chimes (Anna Smaill)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Galveston (Sean Stewart)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Glimpses (Lewis Shiner)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Shadow Year (Jeffrey Ford)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Facts of Life (Graham Joyce)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Physiognomy (Jeffrey Ford)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Watchtower (Elizabeth A. Lynn)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Thraxas (Martin Scott)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Soldier of Sidon (Gene Wolfe)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nifft the Lean (Michael Shea)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Doctor Rat (William Kotzwinkle)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Only Begotten Daughter (James Morrow)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Godmother Night (Rachel Pollack)",
+      "aliases": [],
+      "source": "https://worldfantasy.org/awards/winners/",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

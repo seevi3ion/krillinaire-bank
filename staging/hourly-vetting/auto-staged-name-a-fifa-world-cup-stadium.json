@@ -1,0 +1,383 @@
+{
+  "prompt": "Name a stadium that hosted a men’s FIFA World Cup match in 2014, 2018, 2022 or 2026. If a name is ambiguous, select the full venue.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Physical stadiums with a completed match in one of the four specified men’s FIFA World Cup final tournaments. Each ground scores once, including documented tournament and public names of the same ground. Match venue names supplied by FIFA may use a host-market label that differs from the ground’s municipality. Training grounds, bids, teams, bare host cities, other tournaments and superseded stadiums on the same site are excluded.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 48,
+  "answers": [
+    {
+      "text": "Maracanã (Rio de Janeiro)",
+      "aliases": [
+        "Maracanã - Estádio Jornalista Mário Filho",
+        "Estádio Jornalista Mário Filho",
+        "Estádio do Maracanã (Rio de Janeiro)",
+        "Maracanã Stadium (Rio de Janeiro)"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255959/300186501",
+      "tier": "plankton"
+    },
+    {
+      "text": "Estadio Azteca",
+      "aliases": [
+        "Mexico City Stadium",
+        "Estadio Ciudad de México",
+        "Estadio Banorte"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289288/400021531",
+      "tier": "plankton"
+    },
+    {
+      "text": "Lusail Stadium",
+      "aliases": [
+        "Lusail Iconic Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285077/400128145",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Luzhniki Stadium",
+      "aliases": [
+        "Luzhniki"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275101/300331552",
+      "tier": "tooclever"
+    },
+    {
+      "text": "MetLife Stadium",
+      "aliases": [
+        "New York/New Jersey Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289292/400021543",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mineirão",
+      "aliases": [
+        "Estádio Mineirão"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255955/300186474",
+      "tier": "tooclever"
+    },
+    {
+      "text": "SoFi Stadium",
+      "aliases": [
+        "Los Angeles Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289289/400021538",
+      "tier": "tooclever"
+    },
+    {
+      "text": "AT&T Stadium",
+      "aliases": [
+        "Dallas Stadium",
+        "AT and T Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289290/400021541",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Arena Corinthians",
+      "aliases": [
+        "Neo Química Arena",
+        "Arena de São Paulo",
+        "Arena Itaquera"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255955/300186490",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Al Bayt Stadium",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285075/400128142",
+      "tier": "schooler"
+    },
+    {
+      "text": "Khalifa International Stadium",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285076/400128144",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arrowhead Stadium",
+      "aliases": [
+        "Kansas City Stadium",
+        "GEHA Field at Arrowhead Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289289/400021537",
+      "tier": "schooler"
+    },
+    {
+      "text": "Saint Petersburg Stadium",
+      "aliases": [
+        "Gazprom Arena",
+        "Krestovsky Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275099/300331536",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kazan Arena",
+      "aliases": [
+        "Ak Bars Arena"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275095/300331538",
+      "tier": "schooler"
+    },
+    {
+      "text": "Stadium 974 (Ras Abu Aboud)",
+      "aliases": [
+        "Ras Abu Aboud Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285073/400128133",
+      "tier": "schooler"
+    },
+    {
+      "text": "Estádio Nacional Mané Garrincha",
+      "aliases": [
+        "Estádio Nacional de Brasília Mané Garrincha"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255957/300186502",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arena Fonte Nova",
+      "aliases": [
+        "Fonte Nova Arena"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255953/300186488",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fisht Olympic Stadium",
+      "aliases": [
+        "Fisht Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275095/300331504",
+      "tier": "schooler"
+    },
+    {
+      "text": "Hard Rock Stadium",
+      "aliases": [
+        "Miami Stadium (Hard Rock Stadium)"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289291/400021542",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gillette Stadium",
+      "aliases": [
+        "Boston Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289289/400021536",
+      "tier": "schooler"
+    },
+    {
+      "text": "Estádio Beira-Rio",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255951/300186460",
+      "tier": "schooler"
+    },
+    {
+      "text": "Estadio BBVA",
+      "aliases": [
+        "Monterrey Stadium",
+        "Estadio Monterrey",
+        "BBVA Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289287/400021522",
+      "tier": "schooler"
+    },
+    {
+      "text": "Mercedes-Benz Stadium",
+      "aliases": [
+        "Atlanta Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289290/400021540",
+      "tier": "schooler"
+    },
+    {
+      "text": "Arena Castelão (Fortaleza)",
+      "aliases": [
+        "Arena Castelão",
+        "Estádio Castelão (Fortaleza)",
+        "Estádio Governador Plácido Castelo"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255953/300186461",
+      "tier": "rare"
+    },
+    {
+      "text": "Spartak Stadium",
+      "aliases": [
+        "Otkritie Arena",
+        "Lukoil Arena"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275093/300331542",
+      "tier": "rare"
+    },
+    {
+      "text": "Arena da Baixada",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255931/300186506",
+      "tier": "rare"
+    },
+    {
+      "text": "Ahmad Bin Ali Stadium",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285073/400128131",
+      "tier": "rare"
+    },
+    {
+      "text": "Education City Stadium",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285074/400128141",
+      "tier": "rare"
+    },
+    {
+      "text": "BC Place",
+      "aliases": [
+        "BC Place Vancouver"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289288/400021535",
+      "tier": "rare"
+    },
+    {
+      "text": "Levi’s Stadium (Santa Clara)",
+      "aliases": [
+        "San Francisco Bay Area Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289287/400021524",
+      "tier": "rare"
+    },
+    {
+      "text": "Lumen Field",
+      "aliases": [
+        "Seattle Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289288/400021534",
+      "tier": "rare"
+    },
+    {
+      "text": "Estadio Akron",
+      "aliases": [
+        "Guadalajara Stadium",
+        "Estadio Guadalajara"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289273/400021484",
+      "tier": "rare"
+    },
+    {
+      "text": "Lincoln Financial Field",
+      "aliases": [
+        "Philadelphia Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289288/400021533",
+      "tier": "rare"
+    },
+    {
+      "text": "NRG Stadium",
+      "aliases": [
+        "Houston Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289288/400021530",
+      "tier": "rare"
+    },
+    {
+      "text": "Al Janoub Stadium",
+      "aliases": [
+        "Al Wakrah Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285073/400128132",
+      "tier": "rare"
+    },
+    {
+      "text": "Ekaterinburg Arena",
+      "aliases": [
+        "Yekaterinburg Arena"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275073/300331548",
+      "tier": "rare"
+    },
+    {
+      "text": "Samara Arena",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275095/300331541",
+      "tier": "rare"
+    },
+    {
+      "text": "Al Thumama Stadium",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/255711/285074/400128140",
+      "tier": "rare"
+    },
+    {
+      "text": "BMO Field",
+      "aliases": [
+        "Toronto Stadium"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/285023/289287/400021526",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Nizhny Novgorod Stadium",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275095/300331543",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Rostov Arena",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275093/300331551",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arena Pernambuco",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255951/300186459",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Estádio das Dunas",
+      "aliases": [
+        "Arena das Dunas"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255931/300186465",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arena da Amazônia",
+      "aliases": [
+        "Arena Amazonia"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255931/300186482",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kaliningrad Stadium",
+      "aliases": [
+        "Rostec Arena"
+      ],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275073/300340182",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Volgograd Arena",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275073/300331507",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mordovia Arena",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/254645/275073/300331520",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Arena Pantanal",
+      "aliases": [],
+      "source": "https://www.fifa.com/en/match-centre/match/17/251164/255931/300186457",
+      "tier": "krillion"
+    }
+  ]
+}

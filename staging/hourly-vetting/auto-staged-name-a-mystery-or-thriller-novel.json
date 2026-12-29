@@ -1,7 +1,466 @@
 {
-  "prompt": "Name a mystery or thriller novel.",
+  "prompt": "Name a book that won the Edgar Award for Best Novel from 1954 through 2026. Select by author if needed.",
   "pack": "words",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "Use the Mystery Writers of America award year and the winning work. Choose the winning author when titles are shared. The same novel under a documented alternate title qualifies. Finalists, other Edgar categories, and separately authored adaptations are outside this scope.",
+  "totalDistinct": 73,
+  "answers": [
+    {
+      "text": "The Spy Who Came in from the Cold",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Day of the Jackal",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "plankton"
+    },
+    {
+      "text": "The Long Goodbye (Raymond Chandler)",
+      "aliases": [
+        "The Long Good-Bye (Raymond Chandler)"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Eye of the Needle",
+      "aliases": [
+        "Storm Island (Ken Follett)"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Mr. Mercedes",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Live by Night",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Quiller Memorandum",
+      "aliases": [
+        "The Berlin Memorandum"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "tooclever"
+    },
+    {
+      "text": "The Laughing Policeman",
+      "aliases": [
+        "Den skrattande polisen"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Hopscotch (Brian Garfield)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "tooclever"
+    },
+    {
+      "text": "A Case of Need",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "schooler"
+    },
+    {
+      "text": "LaBrava",
+      "aliases": [
+        "La Brava"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "schooler"
+    },
+    {
+      "text": "Briarpatch (Ross Thomas)",
+      "aliases": [
+        "Briar Patch (Ross Thomas)"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ordinary Grace",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Before the Fall (Noah Hawley)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bluebird, Bluebird",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Stranger Diaries",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Djinn Patrol on the Purple Line",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Notes on an Execution",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Big Empty (Robert Crais)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Last Child (John Hart)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Resurrection Men (Ian Rankin)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Gone (Mo Hayder)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dance Hall of the Dead",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "schooler"
+    },
+    {
+      "text": "A Dark-Adapted Eye",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Light of Day (Eric Ambler)",
+      "aliases": [
+        "Topkapi: The Light of Day (Eric Ambler)",
+        "Topkapi (Eric Ambler)"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "schooler"
+    },
+    {
+      "text": "Promised Land (Robert B. Parker)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "schooler"
+    },
+    {
+      "text": "The In Crowd (Charlotte Vassell)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Flags on the Bayou",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Five Decembers",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Down the River Unto the Sea",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Let Me Die in His Footsteps",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "rare"
+    },
+    {
+      "text": "The Lock Artist",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=1",
+      "tier": "rare"
+    },
+    {
+      "text": "Blue Heaven (C. J. Box)",
+      "aliases": [
+        "Blue Heaven (CJ Box)"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Down River (John Hart)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "The Janissary Tree",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Citizen Vince",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "California Girl (T. Jefferson Parker)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Winter and Night",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Silent Joe",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "The Bottoms",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Bones (Jan Burke)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Cimarron Rose",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Come to Grief",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "The Sculptress (Minette Walters)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Bootlegger's Daughter",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "A Dance at the Slaughterhouse",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Black Cherry Blues",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Old Bones (Aaron Elkins)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "rare"
+    },
+    {
+      "text": "The Suspect (L. R. Wright)",
+      "aliases": [
+        "The Suspect (LR Wright)"
+      ],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Peregrine (William Bayer)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Whip Hand (Dick Francis)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "rare"
+    },
+    {
+      "text": "Forfeit (Dick Francis)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "rare"
+    },
+    {
+      "text": "God Save the Mark",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Death and the Joyful Woman",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "rare"
+    },
+    {
+      "text": "The Progress of a Crime",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Beast in View",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Beat Not the Bones",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Mr. White's Confession",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Chatham School Affair",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Red Scream (Mary Willis Walker)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "New Orleans Mourning",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "A Cold Red Sunrise",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Billingsgate Shoal",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Catch Me: Kill Me",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Peter's Pence",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Lingala Code",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The King of the Rainy Country (Nicolas Freeling)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Gideon's Fire",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Hours Before Dawn",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Eighth Circle (Stanley Ellin)",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Room to Swing",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "A Dram of Poison",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=4",
+      "tier": "deepcut"
+    },
+    {
+      "text": "The Rheingold Route",
+      "aliases": [],
+      "source": "https://edgarawards.com/category-list-best-novel/?instance=1&listpage=3",
+      "tier": "krillion"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }
