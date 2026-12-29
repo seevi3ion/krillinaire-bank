@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T07:49:27Z",
+  "updatedAt": "2026-12-29T08:05:32Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -535,14 +535,14 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 5729,
-        "rejected": 209,
-        "unresolved": 3643
+        "supported": 2508,
+        "rejected": 14,
+        "unresolved": 5670
       },
       "aliases": {
-        "supported": 732,
-        "rejected": 1,
-        "unresolved": 1730
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
       },
       "fullyQaCleared": 0
     },
@@ -550,9 +550,9 @@
       "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
       "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
       "historicalFlaggedQuestions": 205,
-      "activeFlaggedQuestions": 184,
+      "activeFlaggedQuestions": 185,
       "activeFlagsBySeverity": {
-        "MEDIUM": 102,
+        "MEDIUM": 103,
         "HIGH": 74,
         "CRITICAL": 8
       },
@@ -560,7 +560,7 @@
         "staging": 39,
         "checking": 27,
         "dev": 53,
-        "prod": 65
+        "prod": 66
       },
       "retiredRankingDocumentationReasons": 84,
       "removedRowsWithoutOtherFindings": 27,
@@ -726,6 +726,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a freshwater fish.",
           "reviewedBytesSha256": "6872d2daede0e0c50d1aba295994ee81c8ea79656b19965d29774f8fb5cdb52f"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-24-03.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a room or area in a hospital",
+          "reviewedBytesSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-24-02.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a sport that ends in -ing",
+          "reviewedBytesSha256": "8b758e2006e6bfa1d3a2d2a1dd33d4c10cceec9bf743109531f6b528fa952bfb"
+        },
+        {
+          "file": "source/questions/v11-vetted-160-country-singer.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a country singer.",
+          "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -880,6 +898,7 @@
     "Japan municipalities in Dev is excluded from the verified count. Both Esashi towns share an app key and one drops at compilation. Repair requires separate protected scope authorization and independent exact verification.",
     "The protected documentary source roster has 1,033 Plankton, 983 above the limit, and six confirmed out-of-scope rows. Every Plankton for the protected curry question is out of scope, and strategy games retain an invalid pack and unresolved exact titles.",
     "Protected audit found 2,016 Plankton in the city-ending-in-O question against 50 allowed, and 12 Plankton plus all four Krillion ineligible in the newly promoted professional sports-league question. The horror TV roster also carries a series-only eligibility and rank hold.",
-    "Protected book adaptations retain 202 factual exclusions and three exact ownership collisions. Freshwater fish has seven verified invalid labels, one spliced alias and four same-taxon duplicate-owner groups. Wearable devices needs a named device scope and review of the excess Krillion slot."
+    "Protected book adaptations retain 202 factual exclusions and three exact ownership collisions. Freshwater fish has seven verified invalid labels, one spliced alias and four same-taxon duplicate-owner groups. Wearable devices needs a named device scope and review of the excess Krillion slot.",
+    "Protected hospital-area and -ing sport inventories have 2,462 and 3,136 unresolved labels respectively. Country singer has 14 confirmed media or group substitutions and four unresolved Krillion entries."
   ]
 }

@@ -4066,10 +4066,11 @@
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'sports').",
-        "All 3197 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3197 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "All 3,197 displayed labels end in -ing. Published sport and discipline records establish 61 of them, leaving 3,136 unresolved. Two Plankton and three Krillion labels lack sufficient evidence for exact eligibility. All stored sources are generic and category review remains open."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Define recognized sport and discipline eligibility. Verify sources and tiers for each included label before promoting.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4084,7 +4085,40 @@
           "issue": "All 3197 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "All 3,197 displayed labels end in -ing. Published sport and discipline records establish 61 of them, leaving 3,136 unresolved. Two Plankton and three Krillion labels lack sufficient evidence for exact eligibility. All stored sources are generic and category review remains open.",
+          "action": "Define recognized sport and discipline eligibility. Verify sources and tiers for each included label before promoting.",
+          "samples": [],
+          "sources": [
+            "https://www.sportengland.org/guidance-and-support/national-governing-bodies",
+            "https://sport.wales/partners/recognised-sports",
+            "https://www.theworldgames.org/members",
+            "https://www.uim.sport/NewsList.aspx?num=551"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "8b758e2006e6bfa1d3a2d2a1dd33d4c10cceec9bf743109531f6b528fa952bfb",
+        "decisionLedgerSha256": "89811b723a55d3458eeb59e4766eb76a3e05c0bf7b701bcd6793b6510a6d2138",
+        "canonical": {
+          "supported": 61,
+          "rejected": 0,
+          "unresolved": 3136
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.sportengland.org/guidance-and-support/national-governing-bodies",
+        "https://sport.wales/partners/recognised-sports",
+        "https://www.theworldgames.org/members",
+        "https://www.uim.sport/NewsList.aspx?num=551"
       ]
     },
     {
@@ -4100,13 +4134,14 @@
         "Import still records needsCategoryReview=true (pack 'general').",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
         "2 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 2511 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 2511 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public hospital facility guidance and services support 49 distinct room or area labels. The other 2,462 need answer-specific evidence or an owner decision on adjacent areas. Three Plankton and two Krillion entries remain unresolved. All stored sources are generic, and the legacy general pack and audience-review rows still need owner review."
       ],
       "sampleBadAnswers": [
         "Sexual assault examination room",
         "Sexual assault referral centre"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm the intended hospital-area and pack boundaries, review the two audience flags, and verify source and tier evidence before promoting.",
       "findings": [
         {
           "category": "PROMPT",
@@ -4138,7 +4173,40 @@
           "issue": "All 2511 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Public hospital facility guidance and services support 49 distinct room or area labels. The other 2,462 need answer-specific evidence or an owner decision on adjacent areas. Three Plankton and two Krillion entries remain unresolved. All stored sources are generic, and the legacy general pack and audience-review rows still need owner review.",
+          "action": "Confirm the intended hospital-area and pack boundaries, review the two audience flags, and verify source and tier evidence before promoting.",
+          "samples": [],
+          "sources": [
+            "https://healthfacilityguidelines.com.au/standard-components",
+            "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
+            "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
+            "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9",
+        "decisionLedgerSha256": "a99d4d9c45dab59156d0839a2ec4351f148a1b106f96c5f658cfaf596bba7a51",
+        "canonical": {
+          "supported": 49,
+          "rejected": 0,
+          "unresolved": 2462
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://healthfacilityguidelines.com.au/standard-components",
+        "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
+        "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
+        "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
       ]
     },
     {
@@ -9096,6 +9164,67 @@
         "https://www.umesc.usgs.gov/reports_publications/ltrmp/fish/2003/table01species_list.html",
         "https://www.fws.gov/species/guppy-poecilia-reticulata",
         "https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=3294"
+      ]
+    },
+    {
+      "file": "source/questions/v11-vetted-160-country-singer.json",
+      "stage": "prod",
+      "prompt": "Name a country singer.",
+      "severity": "MEDIUM",
+      "categories": [
+        "ANSWER_TEXT"
+      ],
+      "issues": [
+        "Published vocalist credits support 2,398 people. Fourteen labels identify separate releases, songs or a band, with 72 labels unresolved. The four Krillion entries all still need an exact country-vocalist identity and rank evidence."
+      ],
+      "sampleBadAnswers": [
+        "Hummingbird",
+        "Tiberius",
+        "Heartaches by the Number",
+        "Play"
+      ],
+      "recommendedAction": "Remove confirmed media and act substitutions in an owner-authorized repair, verify unresolved vocalist credits, and then reassess the ranks.",
+      "findings": [
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Published vocalist credits support 2,398 people. Fourteen labels identify separate releases, songs or a band, with 72 labels unresolved. The four Krillion entries all still need an exact country-vocalist identity and rank evidence.",
+          "action": "Remove confirmed media and act substitutions in an owner-authorized repair, verify unresolved vocalist credits, and then reassess the ranks.",
+          "samples": [
+            "Hummingbird",
+            "Tiberius",
+            "Heartaches by the Number",
+            "Play"
+          ],
+          "sources": [
+            "https://www.opry.com/artists/membership",
+            "https://www.countrymusichalloffame.org/hall-of-fame/elvis-presley",
+            "https://www.tiberiusiskindofaband.com/about",
+            "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
+            "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
+          ]
+        }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846",
+        "decisionLedgerSha256": "164c2322941cab0e6a6d475505a9cd47b628741002f948f272284a107f7a4690",
+        "canonical": {
+          "supported": 2398,
+          "rejected": 14,
+          "unresolved": 72
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.opry.com/artists/membership",
+        "https://www.countrymusichalloffame.org/hall-of-fame/elvis-presley",
+        "https://www.tiberiusiskindofaband.com/about",
+        "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
+        "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
       ]
     }
   ],
@@ -25282,6 +25411,188 @@
           }
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "7105486be8bd70d4303d5d88c717cc767c6f8a0a",
+      "reviewer": "krillionaire-3",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 2508,
+          "rejected": 14,
+          "unresolved": 5670
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-24-03.json",
+          "stage": "dev",
+          "prompt": "Name a room or area in a hospital",
+          "reviewedGitBlob": "caea62950d9cd60485c7d655795ea47c2139fefc",
+          "reviewedBytesSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9",
+          "decisionLedgerSha256": "a99d4d9c45dab59156d0839a2ec4351f148a1b106f96c5f658cfaf596bba7a51",
+          "canonical": {
+            "supported": 49,
+            "rejected": 0,
+            "unresolved": 2462
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 349,
+            "schooler": 749,
+            "rare": 850,
+            "deepcut": 549,
+            "krillion": 4
+          },
+          "note": "Public hospital facility guidance and services support 49 distinct room or area labels. The other 2,462 need answer-specific evidence or an owner decision on adjacent areas. Three Plankton and two Krillion entries remain unresolved. All stored sources are generic, and the legacy general pack and audience-review rows still need owner review.",
+          "sources": [
+            "https://healthfacilityguidelines.com.au/standard-components",
+            "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
+            "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
+            "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 7,
+              "rejected": 0,
+              "unresolved": 3
+            },
+            "krillion": {
+              "supported": 2,
+              "rejected": 0,
+              "unresolved": 2
+            }
+          },
+          "loosePunctuationCollisionGroups": {}
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-24-02.json",
+          "stage": "dev",
+          "prompt": "Name a sport that ends in -ing",
+          "reviewedGitBlob": "b4ac44d87464e5f85826f77f56c7f3c09d703e82",
+          "reviewedBytesSha256": "8b758e2006e6bfa1d3a2d2a1dd33d4c10cceec9bf743109531f6b528fa952bfb",
+          "decisionLedgerSha256": "89811b723a55d3458eeb59e4766eb76a3e05c0bf7b701bcd6793b6510a6d2138",
+          "canonical": {
+            "supported": 61,
+            "rejected": 0,
+            "unresolved": 3136
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 445,
+            "schooler": 954,
+            "rare": 1084,
+            "deepcut": 700,
+            "krillion": 4
+          },
+          "note": "All 3,197 displayed labels end in -ing. Published sport and discipline records establish 61 of them, leaving 3,136 unresolved. Two Plankton and three Krillion labels lack sufficient evidence for exact eligibility. All stored sources are generic and category review remains open.",
+          "sources": [
+            "https://www.sportengland.org/guidance-and-support/national-governing-bodies",
+            "https://sport.wales/partners/recognised-sports",
+            "https://www.theworldgames.org/members",
+            "https://www.uim.sport/NewsList.aspx?num=551"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 8,
+              "rejected": 0,
+              "unresolved": 2
+            },
+            "krillion": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 3
+            }
+          },
+          "loosePunctuationCollisionGroups": {}
+        },
+        {
+          "file": "source/questions/v11-vetted-160-country-singer.json",
+          "stage": "prod",
+          "prompt": "Name a country singer.",
+          "reviewedGitBlob": "a07867f1d6c6530e888d2869ea796da22f32fc08",
+          "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846",
+          "decisionLedgerSha256": "164c2322941cab0e6a6d475505a9cd47b628741002f948f272284a107f7a4690",
+          "canonical": {
+            "supported": 2398,
+            "rejected": 14,
+            "unresolved": 72
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 10,
+            "tooclever": 345,
+            "schooler": 741,
+            "rare": 841,
+            "deepcut": 543,
+            "krillion": 4
+          },
+          "note": "Published vocalist credits support 2,398 people. Fourteen labels identify separate releases, songs or a band, with 72 labels unresolved. The four Krillion entries all still need an exact country-vocalist identity and rank evidence.",
+          "sources": [
+            "https://www.opry.com/artists/membership",
+            "https://www.countrymusichalloffame.org/hall-of-fame/elvis-presley",
+            "https://www.tiberiusiskindofaband.com/about",
+            "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
+            "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
+          ],
+          "compilerOwnerCollisionGroups": {},
+          "fullyQaCleared": false,
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 8,
+              "rejected": 0,
+              "unresolved": 2
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "loosePunctuationCollisionGroups": {},
+          "zeroBasedRejectedCanonicalRows": [
+            11,
+            69,
+            795,
+            923,
+            1015,
+            1027,
+            1248,
+            1260,
+            1368,
+            1370,
+            1373,
+            1392,
+            1425,
+            1492
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -25840,9 +26151,9 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 184,
+    "activeFlaggedQuestions": 185,
     "activeFlagsBySeverity": {
-      "MEDIUM": 102,
+      "MEDIUM": 103,
       "HIGH": 74,
       "CRITICAL": 8
     },
@@ -25850,7 +26161,7 @@
       "staging": 39,
       "checking": 27,
       "dev": 53,
-      "prod": 65
+      "prod": 66
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -26016,6 +26327,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a freshwater fish.",
         "reviewedBytesSha256": "6872d2daede0e0c50d1aba295994ee81c8ea79656b19965d29774f8fb5cdb52f"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-03.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a room or area in a hospital",
+        "reviewedBytesSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a sport that ends in -ing",
+        "reviewedBytesSha256": "8b758e2006e6bfa1d3a2d2a1dd33d4c10cceec9bf743109531f6b528fa952bfb"
+      },
+      {
+        "file": "source/questions/v11-vetted-160-country-singer.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a country singer.",
+        "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

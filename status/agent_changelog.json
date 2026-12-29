@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T08:05:32Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-03.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a room or area in a hospital",
+        "reviewedBytesSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-02.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a sport that ends in -ing",
+        "reviewedBytesSha256": "8b758e2006e6bfa1d3a2d2a1dd33d4c10cceec9bf743109531f6b528fa952bfb"
+      },
+      {
+        "file": "source/questions/v11-vetted-160-country-singer.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a country singer.",
+        "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 103,
+      "HIGH": 74,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 2508,
+        "rejected": 14,
+        "unresolved": 5670
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T07:49:27Z",
     "type": "protected factual QA metadata",
     "processed": 0,
