@@ -6590,14 +6590,17 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "App icon colors can change by platform, release and theme.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
         "20 normalized canonical collision group(s), covering 40 records. Distinct entities can share a label.",
-        "All 8606 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 8606 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Dated public store icon listings support 12 app identities and leave 8,594 unresolved. Eligibility requires the documented default icon for the exact app and listing version. Two compiler collision groups suppress two canonical rows. Twenty loose-text groups were examined separately.",
+        "The numeric tier bands pass. Three Plankton meet the factual test, with 23 Plankton and all four Krillion unresolved. Rank provenance is held."
       ],
       "sampleBadAnswers": [
         "1234 Player Games / 1 2 3 4 Player Games",
@@ -6607,7 +6610,7 @@
         "Moneycontrol / Money Control",
         "Team Sheet / Teamsheet"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a platform and asset date, and define minimum visible color coverage. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a platform and asset date, and define minimum visible color coverage. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact app ID and dated default icon using public publisher or store catalog evidence, then review scoring and rank independently.",
       "findings": [
         {
           "category": "PROMPT",
@@ -6650,7 +6653,49 @@
           "issue": "All 8606 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Dated public store icon listings support 12 app identities and leave 8,594 unresolved. Eligibility requires the documented default icon for the exact app and listing version. Two compiler collision groups suppress two canonical rows. Twenty loose-text groups were examined separately.",
+          "action": "Verify the exact app ID and dated default icon using public publisher or store catalog evidence, then review scoring and rank independently.",
+          "samples": [],
+          "sources": [
+            "https://performance-partners.apple.com/search-api",
+            "https://f-droid.org/repo/index-v2.json"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. Three Plankton meet the factual test, with 23 Plankton and all four Krillion unresolved. Rank provenance is held.",
+          "action": "Verify the exact app ID and dated default icon using public publisher or store catalog evidence, then review scoring and rank independently.",
+          "samples": [],
+          "sources": [
+            "https://performance-partners.apple.com/search-api",
+            "https://f-droid.org/repo/index-v2.json"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "501615c1f221558595974e6ae04ade1ebcc84607f5f9ad8be40aa4d0fa571664",
+        "decisionLedgerSha256": "d8f6e1c11c5c2ab36c22c6c2b618ef16198f1b5c325082940698f453a3c14790",
+        "decisionVectorSha256": "c2bcb1db7987fb9a17c7bef60c0d4dcfd892f6cd01e67b6b550e463a123ae71d",
+        "sourceIndexSha256": "80907799b6af512fac606728a4997d1eda43a7c768aa438003085c7c39c009bd",
+        "canonical": {
+          "supported": 12,
+          "rejected": 0,
+          "unresolved": 8594
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://performance-partners.apple.com/search-api",
+        "https://f-droid.org/repo/index-v2.json"
       ]
     },
     {
@@ -7072,16 +7117,19 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'general').",
         "A sacred text and translation corpus is unspecified, so the same place can have differing transliterations or identifications.",
         "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 5261 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 5261 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Edition and passage indices support 735 stored names in a place role and leave 4,526 unresolved. The review distinguishes textual mention from modern geographical identification. Rank provenance remains open, and the compiler has no canonical collisions.",
+        "The numeric tier bands pass. Twelve Plankton and two Krillion meet the factual test. Four Plankton and two Krillion remain unresolved."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Define a source corpus and separate equivalent aliases from conflicting identifications. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Define a source corpus and separate equivalent aliases from conflicting identifications. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the precise geographic use in a named edition and indexed passage. Handle edition variants and rank evidence separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7110,7 +7158,52 @@
           "issue": "All 5261 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Edition and passage indices support 735 stored names in a place role and leave 4,526 unresolved. The review distinguishes textual mention from modern geographical identification. Rank provenance remains open, and the compiler has no canonical collisions.",
+          "action": "Verify the precise geographic use in a named edition and indexed passage. Handle edition variants and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://www.openbible.info/geo/",
+            "https://corpus.quran.com/ontology.jsp",
+            "https://gretil.sub.uni-goettingen.de/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "The numeric tier bands pass. Twelve Plankton and two Krillion meet the factual test. Four Plankton and two Krillion remain unresolved.",
+          "action": "Verify the precise geographic use in a named edition and indexed passage. Handle edition variants and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://www.openbible.info/geo/",
+            "https://corpus.quran.com/ontology.jsp",
+            "https://gretil.sub.uni-goettingen.de/"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "6d861693ecd70dd7ff6a7ec740b29d5aa4ae93a4e208b6cbc474326b48629452",
+        "decisionLedgerSha256": "698d97e92d604366515b14226302589a8b59433de63fd51403fc2e0b5d7d6b21",
+        "decisionVectorSha256": "a5b22c2dc5318a4f17d55e673e89c263806f2d6a900835e76fd156cbe7338576",
+        "sourceIndexSha256": "13717af6a29234d329cffd31f9607c33e11d60e59625a24fae7d2218194e84bd",
+        "canonical": {
+          "supported": 735,
+          "rejected": 0,
+          "unresolved": 4526
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.openbible.info/geo/",
+        "https://corpus.quran.com/ontology.jsp",
+        "https://gretil.sub.uni-goettingen.de/"
       ]
     },
     {
@@ -7460,13 +7553,16 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
         "15 normalized canonical collision group(s), covering 30 records. Distinct entities can share a label.",
-        "All 22161 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 22161 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Published brand and product catalogs support 93 named makeup or haircare brands and leave 22,068 unresolved. Five compiler collision groups suppress six canonical rows, and two additional rows have empty score keys. Fifteen loose-text groups were examined separately.",
+        "The numeric tier bands pass. Twelve Plankton meet the factual test, and 38 Plankton and all four Krillion remain unresolved. Rank provenance is held."
       ],
       "sampleBadAnswers": [
         "D'one / &Done",
@@ -7476,7 +7572,7 @@
         "AC / A&C",
         "A-Bena / Abena"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify exact marketed brand identity and the documented presence of a qualifying product. Review the eight suppressed canonical rows and rank evidence separately.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7512,7 +7608,49 @@
           "issue": "All 22161 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "Published brand and product catalogs support 93 named makeup or haircare brands and leave 22,068 unresolved. Five compiler collision groups suppress six canonical rows, and two additional rows have empty score keys. Fifteen loose-text groups were examined separately.",
+          "action": "Verify exact marketed brand identity and the documented presence of a qualifying product. Review the eight suppressed canonical rows and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://www.ulta.com/brand/all",
+            "https://www.sephora.com/brands-list"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "The numeric tier bands pass. Twelve Plankton meet the factual test, and 38 Plankton and all four Krillion remain unresolved. Rank provenance is held.",
+          "action": "Verify exact marketed brand identity and the documented presence of a qualifying product. Review the eight suppressed canonical rows and rank evidence separately.",
+          "samples": [],
+          "sources": [
+            "https://www.ulta.com/brand/all",
+            "https://www.sephora.com/brands-list"
+          ]
         }
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "b358ea8533505ed62a8410140237345f717f2009e412762dd27459cd1d91c62b",
+        "decisionLedgerSha256": "0b36dfce9769f6033a28246603514a96e551d598e1ab10e37e5f675bfebda5a5",
+        "decisionVectorSha256": "1c44946a8c4dbe59c72a2846763a9e65024f9b216db1bf5c49b25231186b7eb1",
+        "sourceIndexSha256": "e9caef0fe91b4bc1c581ecf571f3719c3184177db6c53a64887e9034f5e4ba15",
+        "canonical": {
+          "supported": 93,
+          "rejected": 0,
+          "unresolved": 22068
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.ulta.com/brand/all",
+        "https://www.sephora.com/brands-list"
       ]
     },
     {
@@ -28982,6 +29120,427 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "5211d223b7d4e0774b854d7bc806d8af9fee51b3",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "a2d96931c00efc3028b0c7dd7583fb7d285f63c1e7cd6b3a28c24d52fdf101dd",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 840,
+          "rejected": 0,
+          "unresolved": 35188
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/questions/krillion-io-2026-12-20-02.json",
+          "prompt": "Name an app with green in its icon",
+          "stage": "prod",
+          "reviewedGitBlob": "ed70269985212ec3a8c2b510a1417bcc08888c2d",
+          "reviewedBytesSha256": "501615c1f221558595974e6ae04ade1ebcc84607f5f9ad8be40aa4d0fa571664",
+          "decisionLedgerSha256": "d8f6e1c11c5c2ab36c22c6c2b618ef16198f1b5c325082940698f453a3c14790",
+          "decisionVectorSha256": "c2bcb1db7987fb9a17c7bef60c0d4dcfd892f6cd01e67b6b550e463a123ae71d",
+          "sourceIndexSha256": "80907799b6af512fac606728a4997d1eda43a7c768aa438003085c7c39c009bd",
+          "canonical": {
+            "supported": 12,
+            "rejected": 0,
+            "unresolved": 8594
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 26,
+            "tooclever": 1200,
+            "schooler": 2572,
+            "rare": 2918,
+            "deepcut": 1886,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 26,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 3,
+              "rejected": 0,
+              "unresolved": 23
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "c530fec4d701952c3f628a9acc74aed99b08ffdd08f76a67f41a979434b64655": [
+              905,
+              8064
+            ],
+            "62796679977b04e19cd55a81d2207731d6f08c3812e2484d413cfe25d6e980bc": [
+              2521,
+              3389
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "fe11bac53065527462a961a83456b55e5c6d0036744074830651074fdc4c2583": [
+              302,
+              315
+            ],
+            "f3d16fe818ea9e4e134f26c203ebdd4620f65a0acc51f5086c3deb09899c068e": [
+              871,
+              6646
+            ],
+            "dd7542063e5c036da87af520890a903a9c3952d2940dd1d932ac6b285331f9b1": [
+              1231,
+              1724
+            ],
+            "084ad99446397ff553f75f86af9eeee95b4834633e310a79c58b679e2f875d10": [
+              1540,
+              2212
+            ],
+            "605622d8af3afba9896b733d11e345c6b728e7a22274bc7c24f614cd06e75f2b": [
+              1608,
+              2771
+            ],
+            "1a1064d4ef58fcfd7fe104573b4cd6bccd233fd449256d10fec0a52666e6fffa": [
+              1680,
+              2208
+            ],
+            "6eab0e274e371766f4059712ef12a7892ca6e205046e3b633dc9f351340a5dbd": [
+              1951,
+              4068
+            ],
+            "a6f3be52eb265ead5a127fa6a6061d240775dabe5908ab9a4003658142057945": [
+              1988,
+              3652
+            ],
+            "7de168c6f47cef4b7bda0bdf7eea53ec1d57a779bf5849ef12ebeb2154a08854": [
+              2429,
+              8263
+            ],
+            "b3a074fc73b4fce12792b620db307927522e73d379164327fc57053d4c85283a": [
+              2578,
+              7642
+            ],
+            "993f104bf1fe76660d942fbb277e65b0d200ee008d8b72db3f5704b63a56a83e": [
+              3073,
+              4078
+            ],
+            "5ba7dd696a5e09e6625f64ffc3237d520c7ecd5d3c13645295d161e643ab0899": [
+              3583,
+              5461
+            ],
+            "4b181308804047bdf0042e7a22393a9e1420ca4f16c1bd47f9efd15df1ca5bbf": [
+              3596,
+              3597
+            ],
+            "db115e44760fe39e95910a44dfc5bf83de235cf2ecfadea23391c547c9152033": [
+              3611,
+              5534
+            ],
+            "096f9cb181fed931ba2903270e2a50b4ac83eebb066aac6a1cb2f37a9240827d": [
+              4556,
+              6070
+            ],
+            "f34b0a0c0171e568da3225e7b77e91a904ac175100a6ae01cf5f412a154a42d0": [
+              5006,
+              7125
+            ],
+            "969b6f7e9e7fff5df483a706b37b5afdcec3ca2175cac15afa852638e6d2f17b": [
+              5261,
+              5262
+            ],
+            "f7e95de5ec103787d55998b045ae5e167a4d714201a3c2d2da609159e555dbda": [
+              5263,
+              7711
+            ],
+            "3322532d8589f95c912a7c956aecd5b0d8847263b9021438c72a126041f612e8": [
+              6129,
+              6137
+            ],
+            "1b09a76faa74b89f0794cf6c49d1b561bfd5112be6491e31d0479b665c8c81da": [
+              6734,
+              6738
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 2,
+            "canonicalCollisionRows": 4,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 2,
+            "canonicalRowsRetainedByCompiler": 8604,
+            "looseCanonicalGroups": 20,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Dated public store icon listings support 12 app identities and leave 8,594 unresolved. Eligibility requires the documented default icon for the exact app and listing version. Two compiler collision groups suppress two canonical rows. Twenty loose-text groups were examined separately.",
+          "sources": [
+            "https://performance-partners.apple.com/search-api",
+            "https://f-droid.org/repo/index-v2.json"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-24-06.json",
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "stage": "prod",
+          "reviewedGitBlob": "38f9a2d1be6913507c93be9341961bb660eaf03f",
+          "reviewedBytesSha256": "6d861693ecd70dd7ff6a7ec740b29d5aa4ae93a4e208b6cbc474326b48629452",
+          "decisionLedgerSha256": "698d97e92d604366515b14226302589a8b59433de63fd51403fc2e0b5d7d6b21",
+          "decisionVectorSha256": "a5b22c2dc5318a4f17d55e673e89c263806f2d6a900835e76fd156cbe7338576",
+          "sourceIndexSha256": "13717af6a29234d329cffd31f9607c33e11d60e59625a24fae7d2218194e84bd",
+          "canonical": {
+            "supported": 735,
+            "rejected": 0,
+            "unresolved": 4526
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 16,
+            "tooclever": 733,
+            "schooler": 1572,
+            "rare": 1783,
+            "deepcut": 1153,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 16,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 12,
+              "rejected": 0,
+              "unresolved": 4
+            },
+            "krillion": {
+              "supported": 2,
+              "rejected": 0,
+              "unresolved": 2
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 5261,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Edition and passage indices support 735 stored names in a place role and leave 4,526 unresolved. The review distinguishes textual mention from modern geographical identification. Rank provenance remains open, and the compiler has no canonical collisions.",
+          "sources": [
+            "https://www.openbible.info/geo/",
+            "https://corpus.quran.com/ontology.jsp",
+            "https://gretil.sub.uni-goettingen.de/"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-26-01.json",
+          "prompt": "Name a makeup or haircare brand",
+          "stage": "prod",
+          "reviewedGitBlob": "4193615eacad93cebcb4f50b9403ccc00bc91ad0",
+          "reviewedBytesSha256": "b358ea8533505ed62a8410140237345f717f2009e412762dd27459cd1d91c62b",
+          "decisionLedgerSha256": "0b36dfce9769f6033a28246603514a96e551d598e1ab10e37e5f675bfebda5a5",
+          "decisionVectorSha256": "1c44946a8c4dbe59c72a2846763a9e65024f9b216db1bf5c49b25231186b7eb1",
+          "sourceIndexSha256": "e9caef0fe91b4bc1c581ecf571f3719c3184177db6c53a64887e9034f5e4ba15",
+          "canonical": {
+            "supported": 93,
+            "rejected": 0,
+            "unresolved": 22068
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 50,
+            "tooclever": 3094,
+            "schooler": 6632,
+            "rare": 7518,
+            "deepcut": 4863,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 50,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 12,
+              "rejected": 0,
+              "unresolved": 38
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "80688fc3d5f88a06909e3ff7575018a520bfdb239cc0f95aee985007254423da": [
+              444,
+              1847
+            ],
+            "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6": [
+              906,
+              7448,
+              10626
+            ],
+            "a4c3ed04a95a3da14a9d235c83d868bed7c0f45cf7f3faa751ee8f50598d2211": [
+              1764,
+              3104
+            ],
+            "5f4d44dfaa1b1ed72a8a3e963500a05d0f55829ac42af044e33f39c9f6f71a3a": [
+              5134,
+              9390
+            ],
+            "642c320ffd48b2061433c34a682ca292a5a922c5231aa9625a3299c1c3f16b89": [
+              5591,
+              8178
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "961b6dd3ede3cb8ecbaacbd68de040cd78eb2ed5889130cceb4c49268ea4d506": [
+              1030,
+              6873
+            ],
+            "d3038f35f15e94aca0f00df12468ec7632a1a4a24bc7bb61d1e2d43d3481c0f1": [
+              1123,
+              3968
+            ],
+            "19503ea6785ee1243cd3373fe0d201404089fb7c559d2cd4b025585ee36ff3c3": [
+              1659,
+              13977
+            ],
+            "a4c3ed04a95a3da14a9d235c83d868bed7c0f45cf7f3faa751ee8f50598d2211": [
+              1764,
+              3104
+            ],
+            "84a47f61dd341ce731390149a904abcd58a6044263071abf44a475cf91563029": [
+              1955,
+              17162
+            ],
+            "6959097001d10501ac7d54c0bdb8db61420f658f2922cc26e46d536119a31126": [
+              2386,
+              10626
+            ],
+            "f45de51cdef30991551e41e882dd7b5404799648a0a00753f44fc966e6153fc1": [
+              3105,
+              7448
+            ],
+            "05a9bf223fedf80a9d0da5f73f5c191a665bf4a0a4a3e608f2f9e7d5ff23959c": [
+              3124,
+              5446
+            ],
+            "8a210eb4a9643b2c03ae33fce504b101814292ea833ef17b95dfbe72d40e2610": [
+              3293,
+              10145
+            ],
+            "faae0a57fbcd6748349b906473e9c76ead65b36d3b5507e73d6742c7117a1cd5": [
+              3967,
+              9118
+            ],
+            "90a805f80a93494e8f8542eb46166952ea8a4a33ad1bf9647e215a1b6c31ea72": [
+              4673,
+              10523
+            ],
+            "9b77025017e3507233feb0b6aee5b5d6e698f820bec50e55741f0332cee94452": [
+              6139,
+              9564
+            ],
+            "62738ad8eae5e5a074153900d35b0b560e1d0bff958f54b77e5f573d904ee3b9": [
+              8180,
+              8183
+            ],
+            "e2df734099ecfa03331befa03d4c03a2a3129a66196b4df8b358ea7099056be7": [
+              9243,
+              10515
+            ],
+            "114ad5ad7e277e6618171a4cc915fddce964271359bfd9a43067e2ad929b8562": [
+              14521,
+              14522
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 5,
+            "canonicalCollisionRows": 11,
+            "exactEmptyCanonicalKeys": 2,
+            "canonicalRowsSuppressedForDuplication": 6,
+            "canonicalRowsRetainedByCompiler": 22153,
+            "looseCanonicalGroups": 15,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Published brand and product catalogs support 93 named makeup or haircare brands and leave 22,068 unresolved. Five compiler collision groups suppress six canonical rows, and two additional rows have empty score keys. Fifteen loose-text groups were examined separately.",
+          "sources": [
+            "https://www.ulta.com/brand/all",
+            "https://www.sephora.com/brands-list"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -29860,6 +30419,24 @@
         "severity": "HIGH",
         "previewPrompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
         "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-20-02.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name an app with green in its icon",
+        "reviewedBytesSha256": "501615c1f221558595974e6ae04ade1ebcc84607f5f9ad8be40aa4d0fa571664"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-24-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+        "reviewedBytesSha256": "6d861693ecd70dd7ff6a7ec740b29d5aa4ae93a4e208b6cbc474326b48629452"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-26-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a makeup or haircare brand",
+        "reviewedBytesSha256": "b358ea8533505ed62a8410140237345f717f2009e412762dd27459cd1d91c62b"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

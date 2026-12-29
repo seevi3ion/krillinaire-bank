@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T10:24:53Z",
+  "updatedAt": "2026-12-29T10:37:21Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 411,
+        "supported": 840,
         "rejected": 0,
-        "unresolved": 25560
+        "unresolved": 35188
       },
       "aliases": {
         "supported": 0,
@@ -891,6 +891,24 @@
           "severity": "HIGH",
           "previewPrompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
           "reviewedBytesSha256": "d062f69836ec038f68a56688f3800c92e040d3e56e0390429db2e9c738e7402e"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-20-02.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name an app with green in its icon",
+          "reviewedBytesSha256": "501615c1f221558595974e6ae04ade1ebcc84607f5f9ad8be40aa4d0fa571664"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-24-06.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "reviewedBytesSha256": "6d861693ecd70dd7ff6a7ec740b29d5aa4ae93a4e208b6cbc474326b48629452"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-26-01.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a makeup or haircare brand",
+          "reviewedBytesSha256": "b358ea8533505ed62a8410140237345f717f2009e412762dd27459cd1d91c62b"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1059,6 +1077,7 @@
     "The protected fizzy-drink roster has 864 Plankton against a ceiling of 50 and two unresolved entries sharing one compiler key. The single-use design and small-bird rosters retain open membership and rank checks.",
     "The protected fishing-game roster gives a tier to the Roblox platform and has six compiler collision groups. The one-word dessert and in-home service rosters still need more exact membership and rank evidence.",
     "The protected mapping-app and manga questions exceed their Plankton caps. Manga also has canonical and alias compiler omissions. All three Batch 27 cohorts still require fuller membership and rank evidence.",
-    "The protected fruit question exceeds its Plankton cap. The Christmas-title question has 22 duplicate canonical rows and one empty scoring key. All three Batch 28 cohorts require fuller membership and rank evidence."
+    "The protected fruit question exceeds its Plankton cap. The Christmas-title question has 22 duplicate canonical rows and one empty scoring key. All three Batch 28 cohorts require fuller membership and rank evidence.",
+    "The protected green-icon and makeup or haircare questions have seven compiler collision groups in total and two empty brand keys. All three Batch 29 cohorts require fuller membership and rank evidence."
   ]
 }

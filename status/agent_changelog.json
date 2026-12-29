@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T10:37:21Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/questions/krillion-io-2026-12-20-02.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name an app with green in its icon",
+        "reviewedBytesSha256": "501615c1f221558595974e6ae04ade1ebcc84607f5f9ad8be40aa4d0fa571664"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-24-06.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+        "reviewedBytesSha256": "6d861693ecd70dd7ff6a7ec740b29d5aa4ae93a4e208b6cbc474326b48629452"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-26-01.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a makeup or haircare brand",
+        "reviewedBytesSha256": "b358ea8533505ed62a8410140237345f717f2009e412762dd27459cd1d91c62b"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 840,
+        "rejected": 0,
+        "unresolved": 35188
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T10:24:53Z",
     "type": "protected factual QA metadata",
     "processed": 0,
