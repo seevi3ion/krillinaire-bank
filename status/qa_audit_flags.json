@@ -3525,16 +3525,19 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'food-brands').",
         "Cheese scope is contained in the cheese or yogurt prompt.",
         "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 3582 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 3582 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Public yogurt classifications support seven stored entries. Another 3,575 entries remain unresolved, including 141 possible matches to the separate protected cheese cohort.",
+        "One of 11 Plankton has factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held."
       ],
       "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact yogurt classification without inferring eligibility from flavor, fermentation alone, or a similar cheese label.",
       "findings": [
         {
           "category": "PROMPT",
@@ -3566,10 +3569,52 @@
           "issue": "All 3582 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Public yogurt classifications support seven stored entries. Another 3,575 entries remain unresolved, including 141 possible matches to the separate protected cheese cohort.",
+          "action": "Verify the exact yogurt classification without inferring eligibility from flavor, fermentation alone, or a similar cheese label.",
+          "samples": [],
+          "sources": [
+            "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
+            "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "One of 11 Plankton has factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held.",
+          "action": "Verify the exact yogurt classification without inferring eligibility from flavor, fermentation alone, or a similar cheese label.",
+          "samples": [],
+          "sources": [
+            "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
+            "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
+          ]
         }
       ],
       "relatedFiles": [
         "staging/hourly-vetting/v11-vetted-027-cheese.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07",
+        "decisionLedgerSha256": "bfca35dcd04e6448752b95606413ae09acd1803f85ef1c918dc707d9b3dd70b7",
+        "decisionVectorSha256": "7d7526822849cf4230821636422e972a93bb0ca73fcf9dac3a21f75dc61d527b",
+        "sourceIndexSha256": "07cfca8e481187e1c6235e21e90050f23f0fbfb476e8547bc7f719ee8369c228",
+        "canonical": {
+          "supported": 7,
+          "rejected": 0,
+          "unresolved": 3575
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
+        "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
       ]
     },
     {
@@ -7580,13 +7625,16 @@
       "severity": "HIGH",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'geography').",
         "The three-country prompt contains both the Canadian draft and the published Australian question.",
         "7 normalized canonical collision group(s), covering 14 records. Distinct entities can share a label.",
-        "All 6361 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 6361 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "LINZ and Stats NZ records support 132 New Zealand towns or cities under the bounded comparison. Another 6,229 entries remain unresolved, including 507 neighboring country keys and ten ambiguous localities. The seven looser groups do not establish shared identity or exact scoring-key collisions.",
+        "One of 19 Plankton has factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Gin Gin / Gingin",
@@ -7596,7 +7644,7 @@
         "Red Hill / Redhill",
         "Springhill / Spring Hill"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm the named town or city by official feature identity and distinguish suburbs, districts, and ambiguous near names. Preserve the Canada and Australia cohorts.",
       "findings": [
         {
           "category": "PROMPT",
@@ -7636,11 +7684,53 @@
           "issue": "All 6361 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "HIGH",
+          "issue": "LINZ and Stats NZ records support 132 New Zealand towns or cities under the bounded comparison. Another 6,229 entries remain unresolved, including 507 neighboring country keys and ten ambiguous localities. The seven looser groups do not establish shared identity or exact scoring-key collisions.",
+          "action": "Confirm the named town or city by official feature identity and distinguish suburbs, districts, and ambiguous near names. Preserve the Canada and Australia cohorts.",
+          "samples": [],
+          "sources": [
+            "https://data.linz.govt.nz/layer/51681-nz-place-names-nzgb/",
+            "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/Urban_Rural_Areas_2026/FeatureServer/0"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "HIGH",
+          "issue": "One of 19 Plankton has factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held.",
+          "action": "Confirm the named town or city by official feature identity and distinguish suburbs, districts, and ambiguous near names. Preserve the Canada and Australia cohorts.",
+          "samples": [],
+          "sources": [
+            "https://data.linz.govt.nz/layer/51681-nz-place-names-nzgb/",
+            "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/Urban_Rural_Areas_2026/FeatureServer/0"
+          ]
         }
       ],
       "relatedFiles": [
         "source/questions/v11-vetted-157-town-or-city-in-australia.json",
         "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-canada.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "41eadedd277ba3010a81676be4f50689e84b8f0dc2fec419eea0fc7cecc4175a",
+        "decisionLedgerSha256": "b7a1efd1ef4643464b0cfb27c6e3c2d384dca3cb419cab0a68ead997b22cbd6e",
+        "decisionVectorSha256": "f3e3e7dc712e6162e9df3cf7d5cfd008a2e2f5ccd254cd500c016ff85d2a7b8e",
+        "sourceIndexSha256": "2f347547d70a98cdfffc51f504614fcf866ab370e97b639443b6c422f785b05c",
+        "canonical": {
+          "supported": 132,
+          "rejected": 0,
+          "unresolved": 6229
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://data.linz.govt.nz/layer/51681-nz-place-names-nzgb/",
+        "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/Urban_Rural_Areas_2026/FeatureServer/0"
       ]
     },
     {
@@ -8610,18 +8700,21 @@
       "severity": "MEDIUM",
       "categories": [
         "PROMPT",
-        "ANSWER_TEXT"
+        "ANSWER_TEXT",
+        "RANKING"
       ],
       "issues": [
         "Import still records needsCategoryReview=true (pack 'geography').",
         "Bay and gulf scope is contained within the sea, gulf or bay prompt.",
         "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 8816 answer records lack an answer-specific URL (generic, missing, or malformed)."
+        "All 8816 answer records lack an answer-specific URL (generic, missing, or malformed).",
+        "Named-sea sources support 72 entries. Another 8,744 remain unresolved, including excluded feature names, peer-scope labels and nine ambiguous or contested labels. The compiler keeps stored row 5669 and suppresses row 8060 on the same normalized key. Both rows remain unresolved and outside this sea-only comparison.",
+        "Seven of 26 Plankton have factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held."
       ],
       "sampleBadAnswers": [
         "Torbay / Tor Bay"
       ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact feature class for named seas and keep neighboring gulfs, bays and harbors out of this evidence slice. Resolve the duplicated scoring key separately from the unresolved factual identity.",
       "findings": [
         {
           "category": "PROMPT",
@@ -8655,10 +8748,52 @@
           "issue": "All 8816 answer records lack an answer-specific URL (generic, missing, or malformed).",
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
+        },
+        {
+          "category": "ANSWER_TEXT",
+          "severity": "MEDIUM",
+          "issue": "Named-sea sources support 72 entries. Another 8,744 remain unresolved, including excluded feature names, peer-scope labels and nine ambiguous or contested labels. The compiler keeps stored row 5669 and suppresses row 8060 on the same normalized key. Both rows remain unresolved and outside this sea-only comparison.",
+          "action": "Verify the exact feature class for named seas and keep neighboring gulfs, bays and harbors out of this evidence slice. Resolve the duplicated scoring key separately from the unresolved factual identity.",
+          "samples": [],
+          "sources": [
+            "https://www.marineregions.org/rest/getGazetteerRecordsByType.json/Sea/?offset=0",
+            "https://vocab.nerc.ac.uk/collection/C19/current/"
+          ]
+        },
+        {
+          "category": "RANKING",
+          "severity": "MEDIUM",
+          "issue": "Seven of 26 Plankton have factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held.",
+          "action": "Verify the exact feature class for named seas and keep neighboring gulfs, bays and harbors out of this evidence slice. Resolve the duplicated scoring key separately from the unresolved factual identity.",
+          "samples": [],
+          "sources": [
+            "https://www.marineregions.org/rest/getGazetteerRecordsByType.json/Sea/?offset=0",
+            "https://vocab.nerc.ac.uk/collection/C19/current/"
+          ]
         }
       ],
       "relatedFiles": [
         "source/dev/questions/301-idea-301.json"
+      ],
+      "factualReview": {
+        "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7",
+        "decisionLedgerSha256": "49253ff3ead5701716bf9448aedbbe7c43b8f40eff81dab1b895c9aa33ab21af",
+        "decisionVectorSha256": "56ceba85243af75b20008ada78afb81a3a49fad00f874c208544627287d87de2",
+        "sourceIndexSha256": "be8fc48f305960f418b37c9d3ba28f0d627a4228901106f2bd19dc08029657a1",
+        "canonical": {
+          "supported": 72,
+          "rejected": 0,
+          "unresolved": 8744
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        }
+      },
+      "sources": [
+        "https://www.marineregions.org/rest/getGazetteerRecordsByType.json/Sea/?offset=0",
+        "https://vocab.nerc.ac.uk/collection/C19/current/"
       ]
     },
     {
@@ -33510,6 +33645,292 @@
           ]
         }
       ]
+    },
+    {
+      "sourceSnapshot": "ac5dee319a5319d66f646fc82e8b87186fd3bf2e",
+      "liveReference": "92b2405e12e57cc452bdda89e1a809a8b044a77c",
+      "reviewer": "krillionaire-3",
+      "proofSha256": "89fadc6cbbe3837f6da16dad3b2984de61573a7fc2bd9452faaeb081b37dfd56",
+      "summary": {
+        "questionsCompared": 3,
+        "canonical": {
+          "supported": 211,
+          "rejected": 0,
+          "unresolved": 18548
+        },
+        "aliases": {
+          "supported": 0,
+          "rejected": 0,
+          "unresolved": 0
+        },
+        "fullyQaCleared": 0
+      },
+      "cohorts": [
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
+          "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+          "stage": "dev",
+          "reviewedGitBlob": "140f3d89feca426e47b07581ebabea7ca9717f5e",
+          "reviewedBytesSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07",
+          "decisionLedgerSha256": "bfca35dcd04e6448752b95606413ae09acd1803f85ef1c918dc707d9b3dd70b7",
+          "decisionVectorSha256": "7d7526822849cf4230821636422e972a93bb0ca73fcf9dac3a21f75dc61d527b",
+          "sourceIndexSha256": "07cfca8e481187e1c6235e21e90050f23f0fbfb476e8547bc7f719ee8369c228",
+          "canonical": {
+            "supported": 7,
+            "rejected": 0,
+            "unresolved": 3575
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 11,
+            "tooclever": 499,
+            "schooler": 1070,
+            "rare": 1214,
+            "deepcut": 784,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 11,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 10
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {},
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 3582,
+            "looseCanonicalGroups": 0,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Public yogurt classifications support seven stored entries. Another 3,575 entries remain unresolved, including 141 possible matches to the separate protected cheese cohort.",
+          "sources": [
+            "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
+            "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-20-04.json",
+          "prompt": "Name a city or town in Canada, Australia or New Zealand",
+          "stage": "prod",
+          "reviewedGitBlob": "3a7adf336aaec00d2c4cccfb0dfeebd89a114925",
+          "reviewedBytesSha256": "41eadedd277ba3010a81676be4f50689e84b8f0dc2fec419eea0fc7cecc4175a",
+          "decisionLedgerSha256": "b7a1efd1ef4643464b0cfb27c6e3c2d384dca3cb419cab0a68ead997b22cbd6e",
+          "decisionVectorSha256": "f3e3e7dc712e6162e9df3cf7d5cfd008a2e2f5ccd254cd500c016ff85d2a7b8e",
+          "sourceIndexSha256": "2f347547d70a98cdfffc51f504614fcf866ab370e97b639443b6c422f785b05c",
+          "canonical": {
+            "supported": 132,
+            "rejected": 0,
+            "unresolved": 6229
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 19,
+            "tooclever": 887,
+            "schooler": 1901,
+            "rare": 2156,
+            "deepcut": 1394,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 19,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 1,
+              "rejected": 0,
+              "unresolved": 18
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {},
+          "loosePunctuationCollisionGroups": {
+            "e0ac91e86c60364ac4427850402d664b869ed12b376830923b42fc467b64e1fa": [
+              1069,
+              3211
+            ],
+            "2b44af1cbbbc4a771ce854e09dfdfeb35b1e552a6c41dd1e0963e31e826cf3ce": [
+              1518,
+              1519
+            ],
+            "e47f4d69b4209312eda012553f03b55be48c51a3fea7b73571d647a49f95c470": [
+              2265,
+              4201
+            ],
+            "cebb4a2a3e682c15dbbaa959b35c10ca02edd6d0c6eca0f84dda11cd237ede85": [
+              2286,
+              6312
+            ],
+            "80a51911e171a132994c8ba34588a48a79f5db932e90f1fde0a1511824175948": [
+              2318,
+              2814
+            ],
+            "63313a334bec1b5121ab8b33cc6a480054735efd8ac5eec1d2b448b4d6500034": [
+              2886,
+              3144
+            ],
+            "e55de5a7790adb21f44ac04e22eb72fc39483a669ff3defbf8547bf68292b788": [
+              3248,
+              4132
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 0,
+            "canonicalCollisionRows": 0,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 0,
+            "canonicalRowsRetainedByCompiler": 6361,
+            "looseCanonicalGroups": 7,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "LINZ and Stats NZ records support 132 New Zealand towns or cities under the bounded comparison. Another 6,229 entries remain unresolved, including 507 neighboring country keys and ten ambiguous localities. The seven looser groups do not establish shared identity or exact scoring-key collisions.",
+          "sources": [
+            "https://data.linz.govt.nz/layer/51681-nz-place-names-nzgb/",
+            "https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/Urban_Rural_Areas_2026/FeatureServer/0"
+          ]
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-25-03.json",
+          "prompt": "Name a sea, gulf or bay",
+          "stage": "prod",
+          "reviewedGitBlob": "827a83df58bf0fca668004bbf76b060e8cb9aad3",
+          "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7",
+          "decisionLedgerSha256": "49253ff3ead5701716bf9448aedbbe7c43b8f40eff81dab1b895c9aa33ab21af",
+          "decisionVectorSha256": "56ceba85243af75b20008ada78afb81a3a49fad00f874c208544627287d87de2",
+          "sourceIndexSha256": "be8fc48f305960f418b37c9d3ba28f0d627a4228901106f2bd19dc08029657a1",
+          "canonical": {
+            "supported": 72,
+            "rejected": 0,
+            "unresolved": 8744
+          },
+          "aliases": {
+            "supported": 0,
+            "rejected": 0,
+            "unresolved": 0
+          },
+          "tierCounts": {
+            "plankton": 26,
+            "tooclever": 1230,
+            "schooler": 2635,
+            "rare": 2989,
+            "deepcut": 1932,
+            "krillion": 4
+          },
+          "numericUpperTierBands": {
+            "plankton": {
+              "minimum": 10,
+              "maximum": 50,
+              "stored": 26,
+              "passes": true
+            },
+            "krillion": {
+              "minimum": 3,
+              "maximum": 4,
+              "stored": 4,
+              "passes": true
+            }
+          },
+          "upperTierSourceCoverage": {
+            "plankton": {
+              "supported": 7,
+              "rejected": 0,
+              "unresolved": 19
+            },
+            "krillion": {
+              "supported": 0,
+              "rejected": 0,
+              "unresolved": 4
+            }
+          },
+          "compilerOwnerCollisionGroups": {
+            "ec8a15c81b768b3f834e33289909d12246d794dc140225cbb2bc4f3b118e1075": [
+              5668,
+              8059
+            ]
+          },
+          "loosePunctuationCollisionGroups": {
+            "db8b94a555fe283bd4f95b9280438aee516ae5bddf4594971e8c946fc1d16a82": [
+              539,
+              2062
+            ]
+          },
+          "compilerCounts": {
+            "exactCanonicalCollisionGroups": 1,
+            "canonicalCollisionRows": 2,
+            "exactEmptyCanonicalKeys": 0,
+            "canonicalRowsSuppressedForDuplication": 1,
+            "canonicalRowsRetainedByCompiler": 8815,
+            "looseCanonicalGroups": 1,
+            "compilerAliasDispositions": {},
+            "omittedAmbiguousAliasGroups": 0,
+            "repeatedOwnAliasGroups": 0
+          },
+          "zeroBasedRejectedCanonicalRows": [],
+          "zeroBasedRejectedAliasPositions": [],
+          "fullyQaCleared": false,
+          "note": "Named-sea sources support 72 entries. Another 8,744 remain unresolved, including excluded feature names, peer-scope labels and nine ambiguous or contested labels. The compiler keeps stored row 5669 and suppresses row 8060 on the same normalized key. Both rows remain unresolved and outside this sea-only comparison.",
+          "sources": [
+            "https://www.marineregions.org/rest/getGazetteerRecordsByType.json/Sea/?offset=0",
+            "https://vocab.nerc.ac.uk/collection/C19/current/"
+          ]
+        }
+      ]
     }
   ],
   "publishedScopedRepairCheckpoints": [
@@ -34568,6 +34989,24 @@
         "severity": "MEDIUM",
         "previewPrompt": "Name a non-human character from a Disney animation or Pixar movie",
         "reviewedBytesSha256": "2a2218b5a1d7b7931ec0fe391d1c428de084480fcaaa3ff95e760d7941db4612"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+        "reviewedBytesSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-20-04.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a city or town in Canada, Australia or New Zealand",
+        "reviewedBytesSha256": "41eadedd277ba3010a81676be4f50689e84b8f0dc2fec419eea0fc7cecc4175a"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-25-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a sea, gulf or bay",
+        "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7"
       }
     ],
     "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."

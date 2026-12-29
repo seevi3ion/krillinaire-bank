@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T12:34:07Z",
+  "updatedAt": "2026-12-29T12:49:25Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -556,9 +556,9 @@
     "latestProtectedFactualFollowup": {
       "questionsCompared": 3,
       "canonical": {
-        "supported": 824,
+        "supported": 211,
         "rejected": 0,
-        "unresolved": 51676
+        "unresolved": 18548
       },
       "aliases": {
         "supported": 0,
@@ -1071,6 +1071,24 @@
           "severity": "MEDIUM",
           "previewPrompt": "Name a non-human character from a Disney animation or Pixar movie",
           "reviewedBytesSha256": "2a2218b5a1d7b7931ec0fe391d1c428de084480fcaaa3ff95e760d7941db4612"
+        },
+        {
+          "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+          "reviewedBytesSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-20-04.json",
+          "severity": "HIGH",
+          "previewPrompt": "Name a city or town in Canada, Australia or New Zealand",
+          "reviewedBytesSha256": "41eadedd277ba3010a81676be4f50689e84b8f0dc2fec419eea0fc7cecc4175a"
+        },
+        {
+          "file": "source/questions/krillion-io-2026-12-25-03.json",
+          "severity": "MEDIUM",
+          "previewPrompt": "Name a sea, gulf or bay",
+          "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7"
         }
       ],
       "rankingRule": "Active ranking flags require an observed tier defect. The baseline snapshot and prior report preserve the historical evidence and counts."
@@ -1249,6 +1267,7 @@
     "The protected waiter-item, layered-thing, and fictional-couple questions still require exact membership and rank evidence. The waiter question also has four Krillion entries above the maximum of three.",
     "The protected red app icon, flat-and-round object, and trim-target questions still require row eligibility and rank evidence. The red app icon compiler suppresses two rows with exact duplicate scoring keys.",
     "The protected smaller-than-grape food, hand-swung object, and jurisdiction comparison questions still require exact row eligibility and rank evidence. The hand-swung object question has four Krillion entries above the maximum of three.",
-    "The protected five-country settlement, three-game franchise and non-human Disney or Pixar questions still require row-level eligibility and rank evidence. The documented Checking overlaps remain excluded from this factual review."
+    "The protected five-country settlement, three-game franchise and non-human Disney or Pixar questions still require row-level eligibility and rank evidence. The documented Checking overlaps remain excluded from this factual review.",
+    "The protected yogurt or cheese, three-country settlement and named sea questions still require exact row eligibility and rank evidence. The named sea compiler suppresses one row outside the scoped factual comparison."
   ]
 }

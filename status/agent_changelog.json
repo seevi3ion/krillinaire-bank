@@ -1,5 +1,51 @@
 [
   {
+    "timestamp": "2026-12-29T12:49:25Z",
+    "type": "protected factual QA metadata",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "updatedProtectedFlags": [
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+        "reviewedBytesSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-20-04.json",
+        "severity": "HIGH",
+        "previewPrompt": "Name a city or town in Canada, Australia or New Zealand",
+        "reviewedBytesSha256": "41eadedd277ba3010a81676be4f50689e84b8f0dc2fec419eea0fc7cecc4175a"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-25-03.json",
+        "severity": "MEDIUM",
+        "previewPrompt": "Name a sea, gulf or bay",
+        "reviewedBytesSha256": "3d0eef18b85f9db3eb1e49270a3993935fca0d746ed60ef41073bd096011d8e7"
+      }
+    ],
+    "activeFlagsBySeverity": {
+      "MEDIUM": 99,
+      "HIGH": 79,
+      "CRITICAL": 8
+    },
+    "protectedFactualFollowup": {
+      "questionsCompared": 3,
+      "canonical": {
+        "supported": 211,
+        "rejected": 0,
+        "unresolved": 18548
+      },
+      "aliases": {
+        "supported": 0,
+        "rejected": 0,
+        "unresolved": 0
+      },
+      "fullyQaCleared": 0
+    }
+  },
+  {
     "timestamp": "2026-12-29T12:34:07Z",
     "type": "protected factual QA metadata",
     "processed": 0,
