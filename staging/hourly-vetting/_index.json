@@ -1476,6 +1476,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-record-label.json",
+    "prompt": "Name a record label from this round’s selection of U.S. Record Store Day “RSD First” releases on April 12, 2025.",
+    "pack": "words",
+    "totalDistinct": 60,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 14,
+      "rare": 22,
+      "deepcut": 14,
+      "krillion": 1
+    },
+    "scope": "Use a releasing record label credited on the organizer’s printed U.S. RSD First list for April 12, 2025. The round uses a representative selection of label identities. Labels and imprints count once each, even with multiple records or formats. Use the imprint’s name or select the labeled suggestion. Identify the releasing label even when an artist, shop or company uses a similar name. Distributor or parent-company credit alone does not count. The separate RSD Exclusive and Limited Run / Regional Focus categories are outside this round’s source list.",
+    "flare": "auto-staged"
+  },
+  {
     "file": "auto-staged-name-a-famous-pianist.json",
     "prompt": "Name a pianist who won first, second or third prize at the Warsaw International Chopin Piano Competition from 1927 through 2025.",
     "pack": "music",
@@ -2000,6 +2016,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-traditional-festival-celebrated-in-a-specific-city-or-region.json",
+    "prompt": "Name a traditional local celebration featured in Turespaña’s Festivities in Spain guide. Give the place for shared names. Stand-alone plays, music festivals and sporting races are excluded.",
+    "pack": "geography",
+    "totalDistinct": 41,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 10,
+      "rare": 14,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "Use the English Turespaña guide (PDF dated January 2024, NIPO 086-17-054-7), pages 4–35. Count each recurring local celebration covered in its own entry or separately described within a shared entry. A festival jointly described for several communities counts once. Separately described local editions count individually. Public pilgrimages, parades, harvest celebrations and community fairs qualify when featured. Nationwide or generic calendar observances, incidental references, activities within a celebration, stand-alone plays, music festivals and sporting races are excluded.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "approved-wild-cat-species-1234.json",
     "prompt": "Name a living wild cat species on the IUCN Cat Specialist Group’s 40-species checklist.",
     "pack": "science",
@@ -2015,6 +2047,22 @@
     "scope": "All 40 living wild felid species on the IUCN SSC Cat Specialist Group checklist.",
     "flare": "approved idea",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-novel-whose-title-contains-a-place-name.json",
+    "prompt": "Name a novel from this round’s selection whose original English title names a real place. Choose the author or novel if titles are shared.",
+    "pack": "words",
+    "totalDistinct": 39,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 11,
+      "rare": 12,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "A representative selection of English-language novels, from historical fiction and classics to contemporary crime and literary fiction. A place in the original book title must refer to an actual geographic place on Earth, including documented historical place names, regions, waterways, and named public spaces. Imaginary places, publication locations, incidental word matches, demonyms alone, nonfiction, short stories and screen adaptations are outside this selection. Author or novel qualifiers in the answer picker distinguish works and are not part of the original title.",
+    "flare": "auto-staged"
   },
   {
     "file": "remake-tree.json",
@@ -2034,6 +2082,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-famous-racehorse.json",
+    "prompt": "Name a Kentucky Derby winner from 1901 through 2026 in the National Museum of Racing Hall of Fame.",
+    "pack": "sports",
+    "totalDistinct": 38,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 11,
+      "rare": 12,
+      "deepcut": 7,
+      "krillion": 1
+    },
+    "scope": "Use official Kentucky Derby winners from 1901 through 2026 that were inducted as horses into the National Museum of Racing and Hall of Fame by the end of 2026. A disqualified horse, a contestant who never won the Derby, and a winner outside this Hall of Fame do not qualify. Use the full horse name. Some results show the birthplace abbreviation and foaling year to identify the horse.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-toy-brand.json",
     "prompt": "Name a brand or line of physical toys from this selection of The Strong’s National Toy Hall of Fame inductees through 2026.",
     "pack": "brands",
@@ -2047,6 +2112,38 @@
       "krillion": 1
     },
     "scope": "This round uses a selection of physical toy brands and marketed toy lines from The Strong National Toy Hall of Fame inductees through 2026. Give the toy line name. A company name counts when it is also the line name. Individual models, character names, generic toy types, tabletop and card games, and video game hardware or software are outside this round. Choose the listed maker or line if a name is shared."
+  },
+  {
+    "file": "auto-staged-name-a-traditional-dance-form.json",
+    "prompt": "Name a historic social dance featured in the Library of Congress’s American Ballroom Companion demonstration catalog. Select the historical dance if a name is shared.",
+    "pack": "words",
+    "totalDistinct": 37,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 11,
+      "deepcut": 8,
+      "krillion": 1
+    },
+    "scope": "Use the named historical social dances in the Library of Congress American Ballroom Companion Video Directory. The 75 catalog entries cover dances and reconstructions from the Renaissance through the 1910s. A named social dance qualifies even when only part of it is demonstrated. Distinct named variants separately billed in the catalog count. Repeated demonstrations, camera angles, and partial figures of one dance count once. Standalone bows, steps, figures, theatrical pieces, and the music accompanying a dance are outside the roster. When a short name is shared, select the specific historical dance.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-video-game-featuring-a-playable-non-human-protagonist.json",
+    "prompt": "Name a game from this selection of Steam titles released by December 31, 2025 with a non-human playable lead in its main story. Use a standalone game title. Skip add-ons, bundles, optional skins and sidekicks.",
+    "pack": "gaming",
+    "totalDistinct": 37,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 11,
+      "rare": 12,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "A representative set of games released on the U.S. Steam store through December 31, 2025. The story must have a fixed playable lead, or one of its fixed co-leads, who is non-human. For example, the lead can be an animal, spirit or other non-human character. A character creator that can optionally make a non-human character, a vehicle, a companion and temporary guest play do not qualify. A port or enhanced edition of the same campaign counts once. Distinct sequels can count in their own right. Select the intended edition or qualified title when shown."
   },
   {
     "file": "auto-staged-name-a-shakespeare-play.json",
@@ -2176,6 +2273,23 @@
       "krillion": 1
     },
     "scope": "Use the ENERGY STAR Certified Computers v9.0 snapshot dated December 29, 2026, across all listed markets. Eligible brands have a certified Notebook, Two-In-One Notebook, or Ruggedized Notebook. Give the brand on the laptop. Model names, parent companies listed only as certification partners, and public-program distribution labels are excluded. Desktop, tablet, workstation, parts, and accessory records do not qualify a brand.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-fictional-character-who-is-a-doctor.json",
+    "prompt": "Name a physician from the main cast of the original TV series ER or House. Give the character’s name.",
+    "pack": "words",
+    "totalDistinct": 33,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Use the original 1994–2009 run of ER and the 2004–2012 run of House. A character qualifies if played by a series regular and shown practicing as a physician at some point in that original series. Doctors who start as medical students, nurses, or paramedics count once they become physicians. Medical students who never reach physician practice, nurses, physician assistants, characters with academic titles only, and guest or recurring roles outside the main cast are excluded. Use the fictional character’s name and select the correct series if prompted.",
     "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
@@ -2411,6 +2525,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-fictional-character-who-uses-magic.json",
+    "prompt": "Name a member of Dumbledore’s Army in the novel Harry Potter and the Order of the Phoenix.",
+    "pack": "words",
+    "totalDistinct": 29,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 5,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the named students who joined the Hogwarts club that practised defensive magic in the original fifth book, including Harry Potter as its teacher and students who joined later in that school year. Give one individual’s name. Members of the Order of the Phoenix and characters who only appear in adaptations or later versions of the club are outside this roster.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-pc-indie-game.json",
     "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
     "pack": "gaming",
@@ -2461,6 +2592,21 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-food-traditionally-made-by-fermentation.json",
+    "prompt": "Name a traditional fermented food made from vegetables, grains, beans, or other starchy plants.",
+    "pack": "food",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 8,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "This representative selection checked on December 29, 2026 covers finished foods based on the plants named in the question, such as kimchi. Breads and pancakes count when fermentation is characteristic of the named food itself. Drinks, dairy, condiments, starters, raw ingredients and quick vinegar pickles fall outside the selection."
+  },
+  {
     "file": "auto-staged-name-a-museum-dedicated-to-art.json",
     "prompt": "Name a New York State art museum in the Association of Art Museum Directors’ December 2026 directory.",
     "pack": "words",
@@ -2494,6 +2640,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-song-whose-title-contains-a-question-mark.json",
+    "prompt": "Name a song that reached the Billboard Hot 100 top five with a question mark in its chart title by the end of 2025. Add the artist for shared titles.",
+    "pack": "music",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the weekly US Billboard Hot 100 from its first issue on August 4, 1958 through December 31, 2025. The Billboard song title itself must include a literal question mark on a top-five week. The mark may appear before an edition credit or alongside an exclamation point. One answer per charted song; use the credited artist to distinguish songs or recordings with shared titles. Players can omit the punctuation and select a credited song from the suggestion.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-024-bird.json",
     "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
     "pack": "science",
@@ -2523,6 +2685,23 @@
       "krillion": 1
     },
     "scope": "Use the UK No. 1 table and the additional high-selling releases named in the sales section of Official Charts’ June 2020 live-albums feature. Include officially released audio albums whose main program captures music performed before a concert audience, including a filmed concert that also had an audio album, live lead vocals with studio accompaniment, and a live show mixing songs and spoken stories. Leave out EPs, studio-and-live anthologies, BBC radio-session collections, concerts without an eligible album, standalone films, bootlegs and unrelated releases. Enter the album title. Use the artist, year or live album label to distinguish shared titles and releases.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-ski-resort.json",
+    "prompt": "Name a ski resort that won its country’s Best Ski Resort title at the 2024 World Ski Awards.",
+    "pack": "sports",
+    "totalDistinct": 25,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the 25 national Best Ski Resort winners in the published 2024 results. Each named alpine resort destination counts once, including a multi-sector destination when it won under one name. Choose the full resort label if it shares a name with a town or natural feature. Nominees, other years, separate world-level categories, towns alone, parent companies, neighboring resorts, lifts and individual runs are outside this scope.",
+    "flare": "auto-staged",
     "limitedScopeAtLimit": true
   },
   {
@@ -2560,6 +2739,23 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-golf-course.json",
+    "prompt": "Name a golf course that hosted the men’s U.S. Open from 1975 through 2026.",
+    "pack": "sports",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the course played for the men’s U.S. Open championship rounds, from the 75th tournament in 1975 through the completed 2026 tournament. Count each named course once, including Brookline’s Composite Course across its championship routings. Use the specific course, such as the named, numbered, or directional layout at a club. Qualifying sites and venues known only for future editions are outside the date range.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-short-story.json",
     "prompt": "Name a story that won the Hugo Award for Best Short Story from 2002 through 2026. Select the original story if the title is shared.",
     "pack": "words",
@@ -2591,6 +2787,22 @@
     },
     "scope": "Use the American Library Association’s main Michael L. Printz Award and its award year. Fiction in prose, verse or graphic form and autobiographical novels qualify. Honor books, nonfiction, anthologies and separately authored adaptations are outside this list. Select the winning author if a title is shared.",
     "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-apple-cultivar.json",
+    "prompt": "Name an apple cultivar listed in Table 1 of University of Maryland Extension’s Important Apple Cultivars in the Mid-Atlantic Region (December 2023). Use the cultivar name for shared trademarks.",
+    "pack": "food",
+    "totalDistinct": 24,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 7,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use an apple cultivar from the publication’s 24-entry table. A retail or historic name counts where it identifies one listed cultivar. Separately named strains, multi-cultivar brands, other fruit and prepared apple foods are outside this round.",
     "limitedScopeAtLimit": true
   },
   {
@@ -2741,6 +2953,39 @@
       "krillion": 1
     },
     "scope": "Ovid’s Fasti, Books I and II, in James George Frazer’s 1931 Loeb edition. Count individually named gods, goddesses, and deified legendary figures that Ovid associates with a Roman offering, rite, or temple dedication in the two books, including movable feasts described there. Deities identified by a place or parentage in the poem are eligible where the edition or a scholarly reference identifies the individual. Use Roman names or documented alternative names of the same cult figure. The spelling Asclepius also qualifies for the god whose cult came from Epidaurus. Count a deified figure and that figure’s ordinary name as one answer. Groups, unnamed spirits, Greek counterparts, and figures mentioned only in stories or comparisons are outside the scope. Select the full name if prompted.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-marathon-event.json",
+    "prompt": "Name a full marathon listed in UK Athletics’ 2025 World Championships selection policy.",
+    "pack": "sports",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the 42.195 km events named in the Platinum and Gold marathon appendices (3 and 4) of UK Athletics’ August 2025 road selection policy for the Tokyo World Championships. The tables include editions from November 2023 through April 2025. Repeated editions and sponsor names of the same marathon count once. When a name is shared, choose the listed race and location. The listed Guadalajara half marathon, other half marathons, relays and the World Championships marathon itself are excluded.",
+    "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-sports-movie.json",
+    "prompt": "Name a sports movie released in the 1980s or 1990s from AFI’s 2008 10 Top 10 Sports ballot. For shared titles, check the cast or director on the suggested film.",
+    "pack": "cinema",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "All 22 distinct features first released from January 1, 1980 through December 31, 1999, inclusive, on the 50-title Sports ballot for the American Film Institute’s 2008 10 Top 10. Any nominee in those years qualifies, including finalists. The cast, director and release year identify the film. A separate sequel, remake, series or theatrical adaptation does not inherit a ballot entry.",
     "limitedScopeAtLimit": true
   },
   {
@@ -3069,20 +3314,6 @@
   {
     "file": "auto-staged-name-a-simpsons-character.json",
     "prompt": "Name a Simpsons character.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-sports-movie.json",
-    "prompt": "Name a sports movie.",
     "pack": "cinema",
     "totalDistinct": 0,
     "tierCounts": {

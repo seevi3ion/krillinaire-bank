@@ -1,0 +1,188 @@
+{
+  "prompt": "Name a traditional fermented food made from vegetables, grains, beans, or other starchy plants.",
+  "pack": "food",
+  "proposedAt": "2026-12-11T19:10:44+02:00",
+  "scope": "This representative selection checked on December 29, 2026 covers finished foods based on the plants named in the question, such as kimchi. Breads and pancakes count when fermentation is characteristic of the named food itself. Drinks, dairy, condiments, starters, raw ingredients and quick vinegar pickles fall outside the selection.",
+  "totalDistinct": 27,
+  "answers": [
+    {
+      "text": "Kimchi (traditional Korean ferment)",
+      "aliases": [
+        "Gimchi",
+        "Kimchee"
+      ],
+      "source": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881",
+      "tier": "plankton",
+      "aliasSources": {
+        "Gimchi": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=309553",
+        "Kimchee": "https://www.merriam-webster.com/dictionary/kimchi"
+      }
+    },
+    {
+      "text": "Sauerkraut",
+      "aliases": [],
+      "source": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-585750-sauerkraut-definition-adulteration-thrips",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Sourdough bread",
+      "aliases": [],
+      "source": "https://extension.colostate.edu/resource/understanding-and-selecting-sourdough-for-health-benefits/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tempeh",
+      "aliases": [
+        "Tempe"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Tempeh",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Tempe": "https://kemkes.go.id/app_asset/file_content_download/166563423563478fbb020b02.52774579.pdf#page=53"
+      }
+    },
+    {
+      "text": "Natto",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/dento_syoku/bunrui/mamerui-kakou.html",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Idli",
+      "aliases": [],
+      "source": "https://www.fao.org/4/x2184E/x2184e07.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Dosa",
+      "aliases": [],
+      "source": "https://www.fao.org/4/x2184E/x2184e07.htm",
+      "tier": "schooler"
+    },
+    {
+      "text": "Injera",
+      "aliases": [],
+      "source": "https://ethnomed.org/resource/more-about-ethiopian-food-teff/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kerala appam",
+      "aliases": [],
+      "source": "https://www.keralatourism.org/photo-gallery/appam-breakfast-dish/2887/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Attiéké",
+      "aliases": [],
+      "source": "https://ich.unesco.org/en/RL/skills-related-to-attieke-production-in-cote-d-ivoire-02086",
+      "tier": "schooler"
+    },
+    {
+      "text": "Kenkey",
+      "aliases": [],
+      "source": "https://ghanaculture.gov.gh/from-farm-forest-coast-and-savannah-the-cultural-foundations-of-ghanaian-cuisine/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Ogórki kiszone",
+      "aliases": [],
+      "source": "https://www.gov.pl/web/rolnictwo/ogorki-kiszone-w-studni",
+      "tier": "schooler"
+    },
+    {
+      "text": "Suan cai",
+      "aliases": [],
+      "source": "https://www.jstage.jst.go.jp/article/fstr/20/5/20_915/_html/-char/en",
+      "tier": "schooler"
+    },
+    {
+      "text": "Takuan (traditional fermented pickle)",
+      "aliases": [],
+      "source": "https://www.maff.go.jp/e/policies/market/dento_syoku/bunrui/tukemono.html",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sichuan paocai",
+      "aliases": [],
+      "source": "https://global.chinadaily.com.cn/a/202608/24/WS6a8b73a545ce1d0de951f091.html",
+      "tier": "rare"
+    },
+    {
+      "text": "Khatta dhokla",
+      "aliases": [
+        "White dhokla"
+      ],
+      "source": "https://www.vegrecipesofindia.com/khatta-dhokla-recipe-white-dhokla/",
+      "tier": "rare",
+      "aliasSources": {
+        "White dhokla": "https://www.vegrecipesofindia.com/khatta-dhokla-recipe-white-dhokla/"
+      }
+    },
+    {
+      "text": "Garri",
+      "aliases": [],
+      "source": "https://biblio.iita.org/documents/U90ManIitaCassavaNothomNodev.pdf-52ca5ad61b1fba9127fc406b6a6982a2.pdf#page=125",
+      "tier": "rare"
+    },
+    {
+      "text": "Ogi",
+      "aliases": [],
+      "source": "https://www.fao.org/4/x2184E/x2184e07.htm",
+      "tier": "rare"
+    },
+    {
+      "text": "Gundruk",
+      "aliases": [],
+      "source": "https://nepalitimes.com/a-kiwi-takes-to-gundruk",
+      "tier": "rare"
+    },
+    {
+      "text": "Shibazuke",
+      "aliases": [],
+      "source": "https://enjoy-kyoto.net/articles/foods/local-fermented-pickles/",
+      "tier": "rare"
+    },
+    {
+      "text": "Kinema",
+      "aliases": [],
+      "source": "https://lib.icimod.org/records/m6dd8-zgd51/files/icimod-gender_and_biodiversity_management_in_the_greater_himalayas.pdf?download=1#page=41",
+      "tier": "rare"
+    },
+    {
+      "text": "Peuyeum",
+      "aliases": [],
+      "source": "https://link.springer.com/article/10.1186/s42779-021-00079-3",
+      "tier": "rare"
+    },
+    {
+      "text": "Oncom",
+      "aliases": [],
+      "source": "https://repositori.kemendikdasmen.go.id/11084/1/Yuk%2C%20Mengenal%20Makanan%20Hasil%20Fermentasi-Esti%20Asmalia-Final.pdf#page=48",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Suguki zuke (Kamigamo specialty)",
+      "aliases": [],
+      "source": "https://kyo-tsukemono.com/en/feature/suguki.html",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Hawaijar",
+      "aliases": [],
+      "source": "https://www.sciencedirect.com/science/article/pii/S0963996923005288",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Sinki (Himalayan specialty)",
+      "aliases": [],
+      "source": "https://nscpolteksby.ac.id/ebook/files/Ebook/Hospitality/Nutritional%20and%20Health%20Aspects%20of%20Food%20in%20South%20Asian%20Countries/Chapter%202%20-%20Traditional%20fermented%20food%20of%20Nepal%20and%20their%20nutritional%20and%20nutraceutical%20potential.pdf#page=13",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Kocho bread",
+      "aliases": [],
+      "source": "https://www.fao.org/4/T0207E/T0207E06.HTM",
+      "tier": "krillion"
+    }
+  ]
+}

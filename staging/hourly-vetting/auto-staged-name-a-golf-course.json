@@ -1,0 +1,192 @@
+{
+  "prompt": "Name a golf course that hosted the men’s U.S. Open from 1975 through 2026.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the course played for the men’s U.S. Open championship rounds, from the 75th tournament in 1975 through the completed 2026 tournament. Count each named course once, including Brookline’s Composite Course across its championship routings. Use the specific course, such as the named, numbered, or directional layout at a club. Qualifying sites and venues known only for future editions are outside the date range.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 24,
+  "answers": [
+    {
+      "text": "Pebble Beach Golf Links",
+      "aliases": [],
+      "source": "https://pgatourmedia.pgatourhq.com/static-assets/page/files/tours/2019/pgatour/usopen/factsAndFigures/Facts_and_Figures.pdf#page=4",
+      "tier": "plankton"
+    },
+    {
+      "text": "Pinehurst No. 2 (opened 1907)",
+      "aliases": [
+        "Pinehurst Resort No. 2 (opened 1907)",
+        "Pinehurst Course No. 2 (opened 1907)",
+        "Pinehurst #2 (opened 1907)"
+      ],
+      "source": "https://www.europeantour.com/dpworld-tour/news/articles/detail/inside-pinehurst-no-2/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Oakmont Country Club (Oakmont, Pennsylvania)",
+      "aliases": [],
+      "source": "https://www.pgatour.com/tournaments/2025/u.s-open/R2025026/leaderboard",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Shinnecock Hills Golf Club",
+      "aliases": [],
+      "source": "https://www.pgatour.com/tournaments/2026/u.s-open/R2026026/leaderboard",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Torrey Pines Golf Course (South Course, 2008 host layout)",
+      "aliases": [
+        "Torrey Pines South Course (2008 host layout)"
+      ],
+      "source": "https://www.sandiego.gov/park-and-recreation/golf/torreypines/tournamentsevents/usopen",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Bethpage Black Course",
+      "aliases": [
+        "Bethpage State Park (Black Course)"
+      ],
+      "source": "https://parks.ny.gov/visit/golf-courses/bethpage-state-park-golf-courses",
+      "tier": "schooler"
+    },
+    {
+      "text": "Winged Foot Golf Club (West Course, 1929 host layout)",
+      "aliases": [
+        "Winged Foot West Course (1929 host layout)"
+      ],
+      "source": "https://wfgc.org/club-history",
+      "tier": "schooler"
+    },
+    {
+      "text": "Merion Golf Club (East Course, opened 1912)",
+      "aliases": [
+        "Merion East Course (opened 1912)"
+      ],
+      "source": "https://www.meriongolfclub.com/Club-Information/Merion-History.aspx",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Country Club (Brookline Composite Course)",
+      "aliases": [
+        "The Country Club Composite Course (Brookline)",
+        "The Country Club (Championship Course)",
+        "The Country Club (Open Course)"
+      ],
+      "source": "https://www.pgatour.com/tournaments/2022/u.s-open/R2022026/leaderboard",
+      "tier": "schooler"
+    },
+    {
+      "text": "Oakland Hills Country Club (South Course, opened 1918)",
+      "aliases": [
+        "Oakland Hills South Course (opened 1918)"
+      ],
+      "source": "https://www.oaklandhillscc.com/heritage",
+      "tier": "schooler"
+    },
+    {
+      "text": "Congressional Country Club (Blue Course)",
+      "aliases": [
+        "Congressional Blue Course"
+      ],
+      "source": "https://www.ccclub.org/history",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Olympic Club (Lake Course)",
+      "aliases": [
+        "Olympic Club Lake"
+      ],
+      "source": "https://www.olyclub.com/public-homepage/golf/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Baltusrol Golf Club (Lower Course)",
+      "aliases": [
+        "Baltusrol Lower Course"
+      ],
+      "source": "https://baltusrol.com/articles/major-championship-retrospectives-seven-us-opens-two-pga-championships",
+      "tier": "rare"
+    },
+    {
+      "text": "Oak Hill Country Club (East Course, 1989 host layout)",
+      "aliases": [
+        "Oak Hill East Course (1989 host layout)"
+      ],
+      "source": "https://www.pgatour.com/article/news/the-first-look/2023/05/15/course-field-preview-pga-championship-oak-hill-country-club-justin-thomas-jon-rahm-scheffler-mcilroy",
+      "tier": "rare"
+    },
+    {
+      "text": "Medinah Course No. 3 (1975 host layout)",
+      "aliases": [
+        "Medinah No. 3 (1975 host layout)",
+        "Medinah Country Club Course No. 3 (1975 host layout)",
+        "Medinah #3 (1975 host layout)"
+      ],
+      "source": "https://www.medinahcc.org/Staging/About/Club_History.aspx",
+      "tier": "rare"
+    },
+    {
+      "text": "Southern Hills Country Club (Championship Course, Tulsa)",
+      "aliases": [],
+      "source": "https://www.southernhillscc.com/our-club",
+      "tier": "rare"
+    },
+    {
+      "text": "Los Angeles Country Club (North Course, 2023 host layout)",
+      "aliases": [
+        "Los Angeles Country Club North (2023 host layout)",
+        "LACC North Course (2023 host layout)"
+      ],
+      "source": "https://www.pgatour.com/tournaments/2023/u.s-open/R2023026/leaderboard",
+      "tier": "rare"
+    },
+    {
+      "text": "Chambers Bay Golf Course",
+      "aliases": [],
+      "source": "https://www.chambersbaygolf.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Erin Hills Golf Course",
+      "aliases": [],
+      "source": "https://erinhills.com/",
+      "tier": "rare"
+    },
+    {
+      "text": "Hazeltine National Golf Club",
+      "aliases": [],
+      "source": "https://www.hazeltinenational.com/history",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Olympia Fields Country Club (North Course, 1923 design)",
+      "aliases": [
+        "Olympia Fields North Course (1923 design)"
+      ],
+      "source": "https://www.ofcc.org/golf/north-course",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Cherry Hills Country Club (Colorado)",
+      "aliases": [],
+      "source": "https://www.chcc.com/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Inverness Club (Toledo, Ohio)",
+      "aliases": [],
+      "source": "https://utrockets.com/sports/2018/4/16/inverness-club",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Atlanta Athletic Club (Highlands Course)",
+      "aliases": [
+        "Atlanta Athletic Club Highlands"
+      ],
+      "source": "https://atlantaathleticclub.org/History/1976_US_Open",
+      "tier": "krillion"
+    }
+  ]
+}

@@ -1,7 +1,144 @@
 {
-  "prompt": "Name a sports movie.",
+  "prompt": "Name a sports movie released in the 1980s or 1990s from AFI’s 2008 10 Top 10 Sports ballot. For shared titles, check the cast or director on the suggested film.",
   "pack": "cinema",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All 22 distinct features first released from January 1, 1980 through December 31, 1999, inclusive, on the 50-title Sports ballot for the American Film Institute’s 2008 10 Top 10. Any nominee in those years qualifies, including finalists. The cast, director and release year identify the film. A separate sequel, remake, series or theatrical adaptation does not inherit a ballot entry.",
+  "totalDistinct": 22,
+  "answers": [
+    {
+      "text": "The Karate Kid (Ralph Macchio 1984 film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/57123-THE-KARATE-KID",
+      "tier": "plankton"
+    },
+    {
+      "text": "Chariots of Fire (Hugh Hudson film)",
+      "aliases": [],
+      "source": "https://www.bfi.org.uk/film/602dd8c2-792b-5470-9735-ed7083c9bfa1/chariots-of-fire",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Raging Bull (Martin Scorsese boxing film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/54882-RAGING-BULL",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Cool Runnings",
+      "aliases": [],
+      "source": "https://d23.com/a-to-z/cool-runnings-film/",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Jerry Maguire",
+      "aliases": [],
+      "source": "https://www.sonypictures.com/movies/jerrymaguire",
+      "tier": "schooler"
+    },
+    {
+      "text": "Field of Dreams",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/58067-FIELD-OF-DREAMS",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Mighty Ducks (Emilio Estevez 1992 film)",
+      "aliases": [],
+      "source": "https://d23.com/a-to-z/mighty-ducks-the-film/",
+      "tier": "schooler"
+    },
+    {
+      "text": "A League of Their Own (Penny Marshall baseball film)",
+      "aliases": [],
+      "source": "https://www.afi.com/news/a-league-of-their-own-1992-afi-catalog-spotlight/",
+      "tier": "schooler"
+    },
+    {
+      "text": "White Men Can't Jump (Wesley Snipes basketball film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/67158-WHITE-MEN-CANT-JUMP",
+      "tier": "schooler"
+    },
+    {
+      "text": "Caddyshack (Harold Ramis 1980 film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/67021-CADDYSHACK",
+      "tier": "schooler"
+    },
+    {
+      "text": "The Color of Money (Martin Scorsese pool film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/57292-THE-COLOR-OF-MONEY",
+      "tier": "rare"
+    },
+    {
+      "text": "Any Given Sunday",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Catalog/moviedetails/67712",
+      "tier": "rare"
+    },
+    {
+      "text": "Hoosiers",
+      "aliases": [
+        "Best Shot (David Anspaugh film)"
+      ],
+      "source": "https://catalog.afi.com/Film/57365-HOOSIERS",
+      "tier": "rare"
+    },
+    {
+      "text": "The Natural (Robert Redford baseball film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/67313-THE-NATURAL",
+      "tier": "rare"
+    },
+    {
+      "text": "Major League (Tom Berenger 1989 film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Catalog/MovieDetails/68239",
+      "tier": "rare"
+    },
+    {
+      "text": "Rudy (Sean Astin football film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/59648-RUDY",
+      "tier": "rare"
+    },
+    {
+      "text": "The Hurricane (Denzel Washington boxing film)",
+      "aliases": [],
+      "source": "https://www.universalpicturesathome.com/movies/the-hurricane",
+      "tier": "rare"
+    },
+    {
+      "text": "Bull Durham",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/55721-BULL-DURHAM",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Eight Men Out",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/58676-EIGHT-MEN-OUT",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Mystery, Alaska",
+      "aliases": [],
+      "source": "https://d23.com/a-to-z/mystery-alaska-film/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Personal Best (Robert Towne film)",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/68241-PERSONAL-BEST",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Heart Like a Wheel",
+      "aliases": [],
+      "source": "https://catalog.afi.com/Film/57984-HEART-LIKE-A-WHEEL",
+      "tier": "krillion"
+    }
+  ],
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "limitedScopeAtLimit": true
 }

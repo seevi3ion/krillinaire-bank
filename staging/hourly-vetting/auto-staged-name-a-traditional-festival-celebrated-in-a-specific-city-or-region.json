@@ -1,0 +1,368 @@
+{
+  "prompt": "Name a traditional local celebration featured in Turespaña’s Festivities in Spain guide. Give the place for shared names. Stand-alone plays, music festivals and sporting races are excluded.",
+  "scope": "Use the English Turespaña guide (PDF dated January 2024, NIPO 086-17-054-7), pages 4–35. Count each recurring local celebration covered in its own entry or separately described within a shared entry. A festival jointly described for several communities counts once. Separately described local editions count individually. Public pilgrimages, parades, harvest celebrations and community fairs qualify when featured. Nationwide or generic calendar observances, incidental references, activities within a celebration, stand-alone plays, music festivals and sporting races are excluded.",
+  "pack": "geography",
+  "proposedAt": "2026-12-11T22:48:00+02:00",
+  "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 41,
+  "answers": [
+    {
+      "text": "La Tomatina (Buñol)",
+      "aliases": [
+        "Tomatina (Buñol)",
+        "La Tomatina Tomato Festival (Buñol)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=9",
+      "tier": "plankton"
+    },
+    {
+      "text": "San Fermín Festival (Pamplona)",
+      "aliases": [
+        "Festivities of San Fermín (Pamplona)",
+        "Fiestas de San Fermín (Pamplona)",
+        "Sanfermines (Pamplona)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=6",
+      "tier": "plankton"
+    },
+    {
+      "text": "Las Fallas (Valencia)",
+      "aliases": [
+        "Fallas de Valencia",
+        "Fallas de San José (Valencia)",
+        "Las Fallas Bonfire Festival (Valencia)",
+        "Las Fallas de Valencia"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=30",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Feria de Abril (Seville)",
+      "aliases": [
+        "April Fair (Seville)",
+        "Feria de Abril de Sevilla"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=33",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Carnival of Santa Cruz de Tenerife",
+      "aliases": [
+        "Carnaval de Santa Cruz de Tenerife",
+        "Tenerife Carnival",
+        "Carnaval de Tenerife"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=29",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Holy Week (Seville)",
+      "aliases": [
+        "Semana Santa de Sevilla",
+        "Easter Week (Seville)",
+        "Easter Week in Seville"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=32",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Festival of the Patios (Córdoba)",
+      "aliases": [
+        "Festival de los Patios de Córdoba",
+        "Fiesta de los Patios de Córdoba"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=34",
+      "tier": "schooler"
+    },
+    {
+      "text": "Carnival of Cádiz",
+      "aliases": [
+        "Carnaval de Cádiz"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=28",
+      "tier": "schooler"
+    },
+    {
+      "text": "Pilgrimage of El Rocío",
+      "aliases": [
+        "Romería del Rocío",
+        "Romería de la Virgen del Rocío",
+        "Pilgrimage to El Rocío (Almonte)",
+        "El Rocío Pilgrimage"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=35",
+      "tier": "schooler"
+    },
+    {
+      "text": "Fiestas del Pilar (Zaragoza)",
+      "aliases": [
+        "El Pilar Festivities (Zaragoza)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=25",
+      "tier": "schooler"
+    },
+    {
+      "text": "Festivities of Saint James the Apostle (Santiago de Compostela)",
+      "aliases": [
+        "Festas do Apóstolo Santiago",
+        "Fiestas de Santiago Apóstol (Santiago de Compostela)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=8",
+      "tier": "schooler"
+    },
+    {
+      "text": "Bonfires of San Juan (Alicante)",
+      "aliases": [
+        "Hogueras de San Juan (Alicante)",
+        "Fogueres de Sant Joan (Alicante)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=5",
+      "tier": "schooler"
+    },
+    {
+      "text": "Corpus Christi (Toledo)",
+      "aliases": [],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=35",
+      "tier": "schooler"
+    },
+    {
+      "text": "Moors and Christians (Alcoy)",
+      "aliases": [
+        "Moros y Cristianos de Alcoy"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=18",
+      "tier": "schooler"
+    },
+    {
+      "text": "Aste Nagusia (Bilbao)",
+      "aliases": [
+        "Semana Grande (Bilbao)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=13",
+      "tier": "schooler"
+    },
+    {
+      "text": "Horse Fair (Jerez de la Frontera)",
+      "aliases": [
+        "Feria del Caballo (Jerez)",
+        "Feria del Caballo de Jerez de la Frontera"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=34",
+      "tier": "schooler"
+    },
+    {
+      "text": "Burial of the Sardine (Murcia)",
+      "aliases": [
+        "Entierro de la Sardina (Murcia)",
+        "Burying the Sardine (Murcia)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=33",
+      "tier": "rare"
+    },
+    {
+      "text": "Romería Vikinga (Catoira)",
+      "aliases": [
+        "Viking Pilgrimage (Catoira)",
+        "Romería Vikinga de Catoira",
+        "Romaría Vikinga de Catoira"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=9",
+      "tier": "rare"
+    },
+    {
+      "text": "Cascamorras (Baza and Guadix)",
+      "aliases": [
+        "Cascamorras Festival (Baza and Guadix)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=20",
+      "tier": "rare"
+    },
+    {
+      "text": "Carthaginians and Romans Festival (Cartagena)",
+      "aliases": [
+        "Cartagineses y Romanos (Cartagena)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=22",
+      "tier": "rare"
+    },
+    {
+      "text": "Festes de Sant Joan (Ciutadella)",
+      "aliases": [
+        "San Juan (Ciutadella)",
+        "Sant Joan de Ciutadella",
+        "San Juan en Ciudadela"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=5",
+      "tier": "rare"
+    },
+    {
+      "text": "Santa Tecla Festivities (Tarragona)",
+      "aliases": [
+        "Festes de Santa Tecla (Tarragona)",
+        "Fiestas de Santa Tecla (Tarragona)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=21",
+      "tier": "rare"
+    },
+    {
+      "text": "Three Kings Parade (Alcoy)",
+      "aliases": [
+        "Cabalgata de Reyes Magos (Alcoy)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=26",
+      "tier": "rare"
+    },
+    {
+      "text": "Holy Week (Zamora, Castilla y León)",
+      "aliases": [
+        "Semana Santa de Zamora (Castilla y León)",
+        "Easter Week (Zamora, Castilla y León)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=32",
+      "tier": "rare"
+    },
+    {
+      "text": "San Mateo Festivities (Logroño)",
+      "aliases": [
+        "Fiestas de San Mateo (Logroño)",
+        "Grape Harvest Festival (Logroño)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=17",
+      "tier": "rare"
+    },
+    {
+      "text": "Cherry Blossom Festival (Jerte Valley)",
+      "aliases": [
+        "Fiesta del Cerezo en Flor (Valle del Jerte)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=31",
+      "tier": "rare"
+    },
+    {
+      "text": "Carnival of Águilas",
+      "aliases": [
+        "Carnaval de Águilas"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=29",
+      "tier": "rare"
+    },
+    {
+      "text": "Las Bodas de Isabel de Segura (Teruel)",
+      "aliases": [
+        "Fiesta de las Bodas de Isabel de Segura (Teruel)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=27",
+      "tier": "rare"
+    },
+    {
+      "text": "Festival of the Mutiny (Aranjuez)",
+      "aliases": [
+        "Fiestas del Motín (Aranjuez)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=19",
+      "tier": "rare"
+    },
+    {
+      "text": "Bonfires of San Juan (A Coruña)",
+      "aliases": [
+        "Hogueras de San Juan (A Coruña)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=5",
+      "tier": "rare"
+    },
+    {
+      "text": "Battle of the Flowers (Laredo)",
+      "aliases": [
+        "Batalla de Flores (Laredo)",
+        "Batalla de Flores de Laredo",
+        "Battle of the Flowers in Laredo",
+        "La Batalla de Flores de Laredo"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=15",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Holy Week (Cuenca, Castilla-La Mancha)",
+      "aliases": [
+        "Semana Santa de Cuenca (Castilla-La Mancha)",
+        "Easter Week (Cuenca, Castilla-La Mancha)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=32",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Seafood Festival (O Grove)",
+      "aliases": [
+        "Festa do Marisco (O Grove)",
+        "Fiesta del Marisco (O Grove)",
+        "Fiesta de la Exaltación del Marisco (O Grove)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=23",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Albariño Wine Festival (Cambados)",
+      "aliases": [
+        "Fiesta del Albariño (Cambados)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=13",
+      "tier": "deepcut"
+    },
+    {
+      "text": "El Cipotegato (Tarazona festivity)",
+      "aliases": [],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=14",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moors and Christians (Murcia)",
+      "aliases": [
+        "Moros y Cristianos (Murcia)"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=18",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Moors and Christians (Villena)",
+      "aliases": [
+        "Moros y Cristianos de Villena"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=18",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grape Harvest Festival (Jerez de la Frontera)",
+      "aliases": [
+        "Fiestas de la Vendimia (Jerez)",
+        "Fiestas de la Vendimia de Jerez"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=17",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Orujo Festival (Potes)",
+      "aliases": [
+        "Fiesta del Orujo (Potes)",
+        "Fiesta del Orujo en Potes"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=25",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Corpus Christi (Villa de Mazo)",
+      "aliases": [],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=35",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Three Kings Parade (Santillana del Mar)",
+      "aliases": [
+        "Cabalgata de Reyes Magos (Santillana del Mar)",
+        "Auto Sacramental y Cabalgata de Reyes de Santillana del Mar"
+      ],
+      "source": "https://www.spain.info/export/sites/segtur/.content/Folletos/folletos/Fiestas_de_Espana_EN.pdf#page=27",
+      "tier": "krillion"
+    }
+  ]
+}

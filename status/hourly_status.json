@@ -1,6 +1,6 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-29T11:55:06Z",
+  "updatedAt": "2026-12-29T11:59:38Z",
   "devCount": 78,
   "prodDay": 11,
   "prodDateKey": "2026-12-29",
@@ -8,6 +8,13 @@
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
   "recentRuns": [
+    {
+      "time": "2026-12-29T11:59:38Z",
+      "batchSize": 15,
+      "autoPushedOver10k": 0,
+      "stagedNew": 14,
+      "newUnapprovedIdeasAdded": 0
+    },
     {
       "time": "2026-12-29T10:05:07Z",
       "batchSize": 15,
@@ -298,7 +305,7 @@
     }
   ],
   "unapprovedIdeasCount": 199,
-  "stagedForVettingCount": 224,
+  "stagedForVettingCount": 238,
   "packCounts": {
     "brands": {
       "independentlyVerifiedChecking": 9,
@@ -308,10 +315,10 @@
       "rawPopulatedDev": 0
     },
     "cinema": {
-      "independentlyVerifiedChecking": 22,
+      "independentlyVerifiedChecking": 23,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 22,
-      "rawPopulatedChecking": 22,
+      "independentlyVerifiedTotal": 23,
+      "rawPopulatedChecking": 23,
       "rawPopulatedDev": 6
     },
     "daily": {
@@ -322,10 +329,10 @@
       "rawPopulatedDev": 3
     },
     "food": {
-      "independentlyVerifiedChecking": 14,
+      "independentlyVerifiedChecking": 16,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 14,
-      "rawPopulatedChecking": 14,
+      "independentlyVerifiedTotal": 16,
+      "rawPopulatedChecking": 16,
       "rawPopulatedDev": 0
     },
     "food-brands": {
@@ -336,10 +343,10 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 13,
+      "independentlyVerifiedChecking": 14,
       "independentlyVerifiedDev": 2,
-      "independentlyVerifiedTotal": 15,
-      "rawPopulatedChecking": 13,
+      "independentlyVerifiedTotal": 16,
+      "rawPopulatedChecking": 14,
       "rawPopulatedDev": 9
     },
     "general": {
@@ -350,10 +357,10 @@
       "rawPopulatedDev": 11
     },
     "geography": {
-      "independentlyVerifiedChecking": 21,
+      "independentlyVerifiedChecking": 22,
       "independentlyVerifiedDev": 3,
-      "independentlyVerifiedTotal": 24,
-      "rawPopulatedChecking": 22,
+      "independentlyVerifiedTotal": 25,
+      "rawPopulatedChecking": 23,
       "rawPopulatedDev": 14
     },
     "history": {
@@ -364,10 +371,10 @@
       "rawPopulatedDev": 3
     },
     "music": {
-      "independentlyVerifiedChecking": 14,
+      "independentlyVerifiedChecking": 15,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 14,
-      "rawPopulatedChecking": 18,
+      "independentlyVerifiedTotal": 15,
+      "rawPopulatedChecking": 19,
       "rawPopulatedDev": 6
     },
     "science": {
@@ -378,36 +385,36 @@
       "rawPopulatedDev": 9
     },
     "sports": {
-      "independentlyVerifiedChecking": 19,
+      "independentlyVerifiedChecking": 23,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 19,
-      "rawPopulatedChecking": 21,
+      "independentlyVerifiedTotal": 23,
+      "rawPopulatedChecking": 25,
       "rawPopulatedDev": 2
     },
     "words": {
-      "independentlyVerifiedChecking": 20,
+      "independentlyVerifiedChecking": 25,
       "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 20,
-      "rawPopulatedChecking": 22,
+      "independentlyVerifiedTotal": 25,
+      "rawPopulatedChecking": 27,
       "rawPopulatedDev": 4
     }
   },
   "waveTotals": {
-    "wavesPublished": 10,
-    "latestWave": 10,
-    "latestBatch": 14,
+    "wavesPublished": 11,
+    "latestWave": 11,
+    "latestBatch": 15,
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 160,
+    "independentlyVerifiedChecking": 175,
     "independentlyVerifiedDev": 5,
-    "independentlyVerifiedTotal": 165,
+    "independentlyVerifiedTotal": 180,
     "target": 1000,
-    "rawPopulatedChecking": 179,
+    "rawPopulatedChecking": 194,
     "rawPopulatedDev": 78,
-    "rawPopulatedTotal": 257,
-    "zeroAnswerStaging": 45,
-    "regularWavesPublished": 10,
+    "rawPopulatedTotal": 272,
+    "zeroAnswerStaging": 44,
+    "regularWavesPublished": 11,
     "starterVerified": 8,
     "starterBatches": [
       5,
@@ -435,24 +442,17 @@
     "baselineAliasesSupported": 3,
     "baselineIndependentlyVerifiedPopulated": 0,
     "latestWave": {
-      "wave": 10,
-      "batch": 14,
-      "rawCanonicalVerified": 492,
-      "rawAliasesVerified": 415,
+      "wave": 11,
+      "batch": 15,
+      "rawCanonicalVerified": 485,
+      "rawAliasesVerified": 305,
       "questionsVerified": 15,
       "canonicalOrAliasContradictionsInPublishedBatch": 0,
       "dedupeRemovals": 0,
       "scopeNotesUpdated": 15,
       "redundantIdeasReconciled": 0,
       "olderVerifiedFingerprintsAbsentOnCurrentBase": 0,
-      "belowDevProdTechnicalMinimum": [
-        {
-          "file": "staging/hourly-vetting/auto-staged-name-a-shoe-or-sneaker-brand.json",
-          "prompt": "Name a shoe brand listed in APMA’s adult Running categories as of December 29, 2026.",
-          "answers": 20,
-          "technicalMinimum": 21
-        }
-      ]
+      "belowDevProdTechnicalMinimum": []
     },
     "followupSourceAudit": {
       "questionsFullyVerified": 0,

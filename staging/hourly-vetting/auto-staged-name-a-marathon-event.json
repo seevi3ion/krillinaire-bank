@@ -1,0 +1,189 @@
+{
+  "prompt": "Name a full marathon listed in UK Athletics’ 2025 World Championships selection policy.",
+  "pack": "sports",
+  "flare": "auto-staged",
+  "proposedAt": "2026-12-07T00:32:19+02:00",
+  "scope": "Use the 42.195 km events named in the Platinum and Gold marathon appendices (3 and 4) of UK Athletics’ August 2025 road selection policy for the Tokyo World Championships. The tables include editions from November 2023 through April 2025. Repeated editions and sponsor names of the same marathon count once. When a name is shared, choose the listed race and location. The listed Guadalajara half marathon, other half marathons, relays and the World Championships marathon itself are excluded.",
+  "limitedScopeAtLimit": true,
+  "totalDistinct": 22,
+  "answers": [
+    {
+      "text": "Boston Marathon (B.A.A. race in Massachusetts)",
+      "aliases": [
+        "BAA Boston Marathon"
+      ],
+      "source": "https://www.worldathletics.org/en/news/lokedi-korir-boston-marathon-course-record-2025",
+      "tier": "plankton"
+    },
+    {
+      "text": "New York City Marathon",
+      "aliases": [
+        "TCS New York City Marathon",
+        "New York Marathon",
+        "TCS New York Marathon",
+        "NYC Marathon"
+      ],
+      "source": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/new-york-city-marathon-2024-nageeye-chepkirui",
+      "tier": "tooclever"
+    },
+    {
+      "text": "London Marathon",
+      "aliases": [
+        "TCS London Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7219841",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Tokyo Marathon",
+      "aliases": [],
+      "source": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/tokyo-marathon-2025-kebede-takele",
+      "tier": "tooclever"
+    },
+    {
+      "text": "Berlin Marathon",
+      "aliases": [
+        "BMW Berlin Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7207732",
+      "tier": "schooler"
+    },
+    {
+      "text": "Chicago Marathon",
+      "aliases": [
+        "Bank of America Chicago Marathon"
+      ],
+      "source": "https://aims-worldrunning.org/results/archive/2024.html#5822",
+      "tier": "schooler"
+    },
+    {
+      "text": "Sydney Marathon",
+      "aliases": [
+        "TCS Sydney Marathon",
+        "TCS Sydney Marathon presented by ASICS"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7207325",
+      "tier": "schooler"
+    },
+    {
+      "text": "Valencia Marathon",
+      "aliases": [
+        "Maratón Valencia Trinidad Alfonso",
+        "Maratón Valencia Trinidad Alfonso Zurich",
+        "Valencia Trinidad Alfonso Marathon",
+        "Maratón de Valencia"
+      ],
+      "source": "https://worldathletics.org/news/report/valencia-marathon-2024-sawe-alemu",
+      "tier": "schooler"
+    },
+    {
+      "text": "Amsterdam Marathon",
+      "aliases": [
+        "TCS Amsterdam Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7213024",
+      "tier": "schooler"
+    },
+    {
+      "text": "Seoul Marathon",
+      "aliases": [
+        "Seoul International Marathon"
+      ],
+      "source": "https://en.seoul-marathon.com/60/?bmode=view&idx=158727027",
+      "tier": "schooler"
+    },
+    {
+      "text": "Shanghai Marathon",
+      "aliases": [
+        "Shanghai International Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7207769",
+      "tier": "rare"
+    },
+    {
+      "text": "Osaka Marathon",
+      "aliases": [],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7220363",
+      "tier": "rare"
+    },
+    {
+      "text": "Mumbai Marathon (Tata race in India)",
+      "aliases": [
+        "Tata Mumbai Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7219903",
+      "tier": "rare"
+    },
+    {
+      "text": "Osaka Women’s Marathon",
+      "aliases": [
+        "Osaka International Women’s Marathon"
+      ],
+      "source": "https://www.osaka-marathon.jp/english/results/results_2025/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nagoya Women’s Marathon",
+      "aliases": [],
+      "source": "https://womens-marathon.nagoya/__assets/_womens/pdf/result/2025_result_list.pdf#page=4",
+      "tier": "rare"
+    },
+    {
+      "text": "Doha Marathon",
+      "aliases": [
+        "Doha Marathon by Ooredoo"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7219921",
+      "tier": "rare"
+    },
+    {
+      "text": "Xiamen Marathon (C&D race in Fujian)",
+      "aliases": [
+        "C&D Xiamen Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7219922",
+      "tier": "rare"
+    },
+    {
+      "text": "Daegu Marathon",
+      "aliases": [
+        "Daegu International Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7220469",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wuhan Marathon (Hubei race)",
+      "aliases": [
+        "Bank of China Wuhan Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7220360",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Chongqing Marathon",
+      "aliases": [
+        "Chang’an Automobile Chongqing Marathon"
+      ],
+      "source": "https://www.ichongqing.info/2025/03/03/chongqing-marathon-2025-a-record-breaking-spectacle/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wuxi Marathon (Jiangsu race)",
+      "aliases": [
+        "HLA Wuxi Marathon"
+      ],
+      "source": "https://worldathletics.org/competition/calendar-results/results/7220359",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Wan Jin Shi Marathon",
+      "aliases": [
+        "New Taipei City Wan Jin Shi Marathon",
+        "New Taipei City WJS Marathon"
+      ],
+      "source": "https://www.info.ntpc.gov.tw/2025/03/19/home-city-news-city-news-city-newss-m-l-printopen-a-new-window-post-to-facebookopen-a-new-window-post-to-lineopen-a-new-window-post-to-plurkopen-a-n/",
+      "tier": "krillion"
+    }
+  ]
+}

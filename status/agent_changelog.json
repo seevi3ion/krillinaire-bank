@@ -1,5 +1,583 @@
 [
   {
+    "timestamp": "2026-12-29T11:59:38Z",
+    "processed": 15,
+    "autoPushedDev": 0,
+    "stagedNew": 14,
+    "items": [
+      {
+        "prompt": "Name a novel from this round’s selection whose original English title names a real place. Choose the author or novel if titles are shared.",
+        "pack": "words",
+        "before": 0,
+        "after": 39,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-novel-whose-title-contains-a-place-name.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "1a2f7e2c23a8c4ea40c90797211a4e9497d4766fc3a423353788dc86dc8c389a",
+          "reviewedGitBytesSha256": "1a2f7e2c23a8c4ea40c90797211a4e9497d4766fc3a423353788dc86dc8c389a",
+          "payloadFingerprint": "854f47d62e2b44fe115b285a97f0a2fa66b1c64a9f6ba61e5e842163183bf99f",
+          "canonicalVerified": 39,
+          "aliasesVerified": 5,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 11,
+            "rare": 12,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent saved review reconciled 39 English-original novels, 35 literal places and five aliases. Actual release replay checks 44 exact and plural keys, 77 intended routes, 125 exclusions and 217 before-and-after probes. Bare singular and plural Shanghai titles choose their own authors after zero direct score. Crossed author and title inflections may correct to the explicitly named author's novel. The 1995/1996 bibliography discrepancy for The Calcutta Chromosome concerns the evidence-only publication year.",
+          "sources": [
+            "https://www.penguinrandomhouse.com/books/163636/shanghai-girls-by-lisa-see/",
+            "https://www.lang.osaka-u.ac.jp/~s_aono/zjcidian/zuojia3/y/yang/wei/vivianyang.htm",
+            "https://booklife.com/news/authors/01/02/2012/vivian-yang-self-publishing-veteran.html"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a novel whose title contains a place name.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a novel whose title contains a place name."
+      },
+      {
+        "prompt": "Name a game from this selection of Steam titles released by December 31, 2025 with a non-human playable lead in its main story. Use a standalone game title. Skip add-ons, bundles, optional skins and sidekicks.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 37,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-video-game-featuring-a-playable-non-human-protagonist.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "3185be011e63e72cb5ded33fb3f6a33a8e0da67e035d2de360f09d3a29d1ad70",
+          "reviewedGitBytesSha256": "3185be011e63e72cb5ded33fb3f6a33a8e0da67e035d2de360f09d3a29d1ad70",
+          "payloadFingerprint": "f07aa7847e80500defea9bb99b7d0f5325f82c5be861e2af626ed693d5e45b01",
+          "canonicalVerified": 37,
+          "aliasesVerified": 11,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 11,
+            "rare": 12,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent exact saved review confirmed the selection cue, 37 original game owners and dates, 11 edition aliases, and original 2019 Yooka-Laylee before the stated cutoff. Two released same-campaign Lost Ember editions share the game owner. Replayed all 48 exact and plural keys, 350 inherited checks and 24 focused edition controls with both rarity caps at two. An invented Lost Ember sequel string retains a documented fuzzy score. Real, separately named content rejects.",
+          "sources": [
+            "https://www.playtonicgames.com/about-us/",
+            "https://www.playtonicgames.com/news/yooka-laylee-and-the-impossible-lair-definitive-edition-out-now/",
+            "https://store.steampowered.com/app/1880890/",
+            "https://store.steampowered.com/app/3086580/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a video game featuring a playable non-human protagonist.",
+            "pack": "gaming",
+            "proposedAt": "2026-12-11T22:14:16+02:00"
+          }
+        },
+        "previousPrompt": "Name a video game featuring a playable non-human protagonist."
+      },
+      {
+        "prompt": "Name a traditional fermented food made from vegetables, grains, beans, or other starchy plants.",
+        "pack": "food",
+        "before": 0,
+        "after": 27,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-food-traditionally-made-by-fermentation.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "a4478d6d4cdf53b5c6ff97f9284dbbd61111d86e1802cb07e1aff682e5a3412f",
+          "reviewedGitBytesSha256": "a4478d6d4cdf53b5c6ff97f9284dbbd61111d86e1802cb07e1aff682e5a3412f",
+          "payloadFingerprint": "4507f79c80c1bb3edeae7554f00763d24be5ea1dc5f9067590eda41f0774b223",
+          "canonicalVerified": 27,
+          "aliasesVerified": 4,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 9,
+            "rare": 8,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved review verified all 27 representative finished plant foods and four aliases, 31 exact and plural keys, all 309 inherited controls and five independently sourced conflicts. Singi, Kimuchi and distinct Nagano Sunki-zuke are excluded by the matcher. Common Kimchi and the verified Gimchi and Kimchee spellings remain playable. Some optional joined or spaced variants miss, and deliberately crossed qualifiers can still fuzzy-score.",
+          "sources": [
+            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/4751/index.html",
+            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/5879/index.html",
+            "https://m.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=309006"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a food traditionally made by fermentation.",
+            "pack": "food-brands",
+            "proposedAt": "2026-12-11T19:10:44+02:00"
+          }
+        },
+        "previousPrompt": "Name a food traditionally made by fermentation."
+      },
+      {
+        "prompt": "Name a song that reached the Billboard Hot 100 top five with a question mark in its chart title by the end of 2025. Add the artist for shared titles.",
+        "pack": "music",
+        "before": 0,
+        "after": 27,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-song-whose-title-contains-a-question-mark.json",
+        "qa": {
+          "writer": "krillionaire-7",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "dd6c843e2e5ceb1d1c1d7e5ff41933ed12fae96266b1c4c65d42e9c182a671bd",
+          "reviewedGitBytesSha256": "dd6c843e2e5ceb1d1c1d7e5ff41933ed12fae96266b1c4c65d42e9c182a671bd",
+          "payloadFingerprint": "e25b98ea6a1d7c6de1680dd9385b3d164a8197006f44ad2c4bee21b6aeac4339",
+          "canonicalVerified": 27,
+          "aliasesVerified": 14,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 7,
+            "rare": 10,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent saved review checked the complete 27 Billboard Hot 100 top-five title and credit identities through 2025 and 14 aliases. Six shared bare titles earn zero and offer the correctly credited recording, authentic alternate recording probes miss. The released one-choice matcher passes 41 exact and plural keys, 579 inherited checks, 74 focused and 32,838 nonmember chart checks. Certain artist-only inputs can offer a labeled eligible song after zero direct credit, and some artist-first variants miss.",
+          "sources": [
+            "https://www.billboard.com/charts/hot-100/",
+            "https://github.com/utdata/rwd-billboard-data",
+            "https://www.chartvault.fm/charts/billboard-hot-100/1970-06-06"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a song whose title contains a question mark.",
+            "pack": "music",
+            "proposedAt": "2026-12-11T22:14:16+02:00"
+          }
+        },
+        "previousPrompt": "Name a song whose title contains a question mark."
+      },
+      {
+        "prompt": "Name a sports movie released in the 1980s or 1990s from AFI’s 2008 10 Top 10 Sports ballot. For shared titles, check the cast or director on the suggested film.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 22,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-sports-movie.json",
+        "qa": {
+          "writer": "krillionaire-8",
+          "reviewer": "krillionaire-12",
+          "reviewedBytesSha256": "8974a6251b666fa721c9d1bb4476452874c5b5a05fb0b8a4ecfcdc93c60ef047",
+          "reviewedGitBytesSha256": "8974a6251b666fa721c9d1bb4476452874c5b5a05fb0b8a4ecfcdc93c60ef047",
+          "payloadFingerprint": "f9a75035bf1d6985550b46206f54696af5fd881350e6498468fc26c368fb8faf",
+          "canonicalVerified": 22,
+          "aliasesVerified": 1,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved review verified 22 film identities and one same-film alias across the complete 1980–1999 subset of the 50-title AFI sports ballot. Matched two published ballot transcriptions and checked all release dates against catalog sources because the original PDF did not resolve. All 23 exact and plural keys, 22 ordinary, six supplementary, and 246 unique exclusions pass. Genuine British Ducks edition titles are documented unscored to protect the distinct 1949 film Champion. Bare shared Hurricane, Rudy and Best Shot give zero then the labeled movie option.",
+          "sources": [
+            "https://www.afi.com/afis-10-top-%2010/",
+            "https://www.paramountpressexpress.com/cbs-sports/releases/?view=17709",
+            "https://www.filmsite.org/afi10toptennoms6.html"
+          ],
+          "priorGitBytesSha256": "c873070d365cfd6d440e5bdbb52c6156c91d8b3e39bfdb151549ff110037bb9b"
+        },
+        "previousPrompt": "Name a sports movie."
+      },
+      {
+        "prompt": "Name a full marathon listed in UK Athletics’ 2025 World Championships selection policy.",
+        "pack": "sports",
+        "before": 0,
+        "after": 22,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-marathon-event.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "afc3b00d958574f927aa8d9943d659e2ae9c5309fdfb9ab1d86ce4d5e1fccbdc",
+          "reviewedGitBytesSha256": "afc3b00d958574f927aa8d9943d659e2ae9c5309fdfb9ab1d86ce4d5e1fccbdc",
+          "payloadFingerprint": "36d9acfb880355f28e5e3140cecf25da214523710f229cf8b1b1118f3079b340",
+          "canonicalVerified": 22,
+          "aliasesVerified": 27,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 3,
+            "schooler": 6,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved review verified all 22 distinct eligible full marathon events in the August 2025 UK Athletics road selection policy, 32 confirmed editions and 27 aliases. Guadalajara half marathon is excluded. 49 exact and plural keys and 512 released matcher cases pass. Bare Boston Marathon has zero direct and offers the clearly labeled Massachusetts race. All authentic UK forms tested miss, and BAA forms retain the eligible route. Some alternative shorter Massachusetts and sponsored labels remain unavailable.",
+          "sources": [
+            "https://www.uka.org.uk/wp-content/uploads/2025/08/2025-WORLD-CHAMPIONSHIPS-ROAD-EVENTS-SELECTION-POLICY-Updated-August-2025.pdf#page=10",
+            "https://apps.irs.gov/pub/epostcard/cor/046111707_202106_990_2022071920233571.pdf#page=13",
+            "https://www.bostonmarathon.co.uk/about-1"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a marathon event.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a marathon event."
+      },
+      {
+        "prompt": "Name a record label from this round’s selection of U.S. Record Store Day “RSD First” releases on April 12, 2025.",
+        "pack": "words",
+        "before": 0,
+        "after": 60,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-record-label.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "8f50a15db208c2d98892ebc0fb24b3f447ab74ccc51cf6398d13f747ceeef1a6",
+          "reviewedGitBytesSha256": "8f50a15db208c2d98892ebc0fb24b3f447ab74ccc51cf6398d13f747ceeef1a6",
+          "payloadFingerprint": "b85512c075ff6b119170f2ae1cda7a2b2d3d6e81671845a330e426e2996d60a1",
+          "canonicalVerified": 60,
+          "aliasesVerified": 7,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 7,
+            "schooler": 14,
+            "rare": 22,
+            "deepcut": 14,
+            "krillion": 1
+          },
+          "verification": "Independent saved review verified 60 named releasing imprints and seven same-owner aliases against 62 releases among 118 RSD First ballot rows. All 67 exact and plural keys, 111 playable routes and 194 inherited exclusions pass. Real near labels including Greenwave and the distinct Dirty Hits album are excluded. Bare West Records remains zero direct with an explicitly labeled New West option. A former US Real Gone qualifier was retired to distinguish the UK label. Some artificial crossed founder qualifiers still fuzzy-correct.",
+          "sources": [
+            "https://recordstoreday.com/PromotionalEvent/597?view=all",
+            "https://www.lostpadrerecords.com/wp-content/uploads/2025/02/2025_RSD_PUBLICX354A.pdf",
+            "https://greenwayrecords.com/about/",
+            "https://www.officialcharts.com/albums/primal-scream-dirty-hits/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a record label.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a record label."
+      },
+      {
+        "prompt": "Name a historic social dance featured in the Library of Congress’s American Ballroom Companion demonstration catalog. Select the historical dance if a name is shared.",
+        "pack": "words",
+        "before": 0,
+        "after": 37,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-traditional-dance-form.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "66479042e0cbcfe9250a96ab093a57be1f85034c15ed1aab5024906b070171be",
+          "reviewedGitBytesSha256": "66479042e0cbcfe9250a96ab093a57be1f85034c15ed1aab5024906b070171be",
+          "payloadFingerprint": "05e7b5420f7190223cf64481a13c2d167c18cbd14537690863690efbaf7b9b3b",
+          "canonicalVerified": 37,
+          "aliasesVerified": 30,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 10,
+            "rare": 11,
+            "deepcut": 8,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified 37 named social dance forms and 30 aliases in the complete 75-record Library of Congress directory. All 67 exact and plural keys and 82 inherited ordinary routes pass. Authentic Swedish Polska and qualified journals and other dances are excluded. Bare The Courant, Mazur, Mazurka and Promenade remain zero direct with visibly qualified dance choices. Exact eligible dance qualifiers with contradictory spellings can still fuzzy-score.",
+          "sources": [
+            "https://www.loc.gov/collections/dance-instruction-manuals-from-1490-to-1920/articles-and-essays/video-directory/",
+            "https://www.loc.gov/collections/dance-instruction-manuals-from-1490-to-1920/articles-and-essays/western-social-dance-an-overview-of-the-collection/baroque-dance/",
+            "https://www.1828.mshaffer.com/d/word/couranto",
+            "https://www.levandekulturarv.se/in-english/the-inventory/submissions/polska---music-and-dance"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a traditional dance form.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T21:04:33+02:00"
+          }
+        },
+        "previousPrompt": "Name a traditional dance form."
+      },
+      {
+        "prompt": "Name a ski resort that won its country’s Best Ski Resort title at the 2024 World Ski Awards.",
+        "pack": "sports",
+        "before": 0,
+        "after": 25,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-ski-resort.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-11",
+          "reviewedBytesSha256": "18c3efe56255a085f5a72ddb94b792e164e521f97ee969aeb0634888fb1026f0",
+          "reviewedGitBytesSha256": "18c3efe56255a085f5a72ddb94b792e164e521f97ee969aeb0634888fb1026f0",
+          "payloadFingerprint": "cd49bd8e511ae47a11c7022f6bf81a1b445e2a90d4e42ccad793c787d9c5bf02",
+          "canonicalVerified": 25,
+          "aliasesVerified": 13,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verified all 25 2024 national World Ski Awards Best Ski Resort winners and 13 sourced aliases. The actual matcher replay verifies 38 exact/plural keys, 25 printed routes, 57 ordinary routes and 502 exclusions, including all 187 nonwinning nominees. The single qualified Deer Valley display preserves ordinary routing and rejects the separate Bear Valley Resort. Artificial composites interchanging the resorts’ exact handles still fuzzy-score.",
+          "sources": [
+            "https://worldskiawards.com/winners/2024",
+            "https://worldskiawards.com/award/united-states-best-ski-resort/2024",
+            "https://www.deervalley.com/-/media/Deer-Valley/Media/DeerValleyMediaPressKit2024.pdf#page=13",
+            "https://www.bearvalley.com/post/what-s-new-on-the-mountain-june-highlights"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a ski resort.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a ski resort."
+      },
+      {
+        "prompt": "Name a physician from the main cast of the original TV series ER or House. Give the character’s name.",
+        "pack": "words",
+        "before": 0,
+        "after": 33,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-fictional-character-who-is-a-doctor.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "31914a12fc4679d9258fd63413e98ad0280dd7739153a4a10df6a03effcfd888",
+          "reviewedGitBytesSha256": "31914a12fc4679d9258fd63413e98ad0280dd7739153a4a10df6a03effcfd888",
+          "payloadFingerprint": "284f5185d70212ddda05625713e8ebbae093a60cff80bd72674c0d5362fc9b2c",
+          "canonicalVerified": 33,
+          "aliasesVerified": 61,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 9,
+            "rare": 10,
+            "deepcut": 6,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verifies 33 credited series-regular physicians from ER and House and 61 supported aliases. Fox's billed guest Martha Masters is excluded. All 94 exact and plural keys, 253 intended routes, and 213 exclusion checks passed. Six actual named physicians, full Rowan Chase and Dr. R. Chase (House) receive zero and no choice. The abbreviated R. Chase (House) gives zero direct with an explicit Robert Chase choice. Artificial crossed exact qualifiers can still fuzzy-score.",
+          "sources": [
+            "https://www.televisionacademy.com/features/news/online-originals/er-oral-history",
+            "https://www.tvmegasite.net/prime/news/older/oldnews7.shtml",
+            "https://www.cleveland.com/tv/2010/11/amber_tamblyn_gets_ready_for_a.html",
+            "https://medicine.tulane.edu/departments/otolaryngology/faculty/john-carter-md",
+            "https://www.tvmaze.com/characters/33013/house-dr-rowan-chase"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a fictional character who is a doctor.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a fictional character who is a doctor."
+      },
+      {
+        "prompt": "Name a member of Dumbledore’s Army in the novel Harry Potter and the Order of the Phoenix.",
+        "pack": "words",
+        "before": 0,
+        "after": 29,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-fictional-character-who-uses-magic.json",
+        "qa": {
+          "writer": "krillionaire-4",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "b4908084050b977ca8c648e329bd7f000d526d7f853d25e66c1da1d75fed1e01",
+          "reviewedGitBytesSha256": "b4908084050b977ca8c648e329bd7f000d526d7f853d25e66c1da1d75fed1e01",
+          "payloadFingerprint": "22174644fd642564841ae16d430d79a4188a4aff527ffe36fa806e5c0388909e",
+          "canonicalVerified": 29,
+          "aliasesVerified": 8,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 5,
+            "schooler": 8,
+            "rare": 9,
+            "deepcut": 5,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verifies the 29-member Dumbledore’s Army novel cohort and eight supported aliases. All 37 exact and plural keys, 77 playable tests, 216 earlier exclusions and 36 focused namesake exclusions passed. Eight qualified labels let normal bare character names select the correct role without direct credit. Actual other-person qualifiers give no score or choice. The deliberately copied Henry Potter (Hogwarts wizard) qualifier still fuzzy-scores the Harry Potter row.",
+          "sources": [
+            "https://www.harrypotter.com/fact-file/magical-miscellany/dumbledores-army",
+            "https://www.hp-lexicon.org/thing/dumbledores-army-d-a/#members-of-dumbledore-s-army"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a fictional character who uses magic.",
+            "pack": "words",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a fictional character who uses magic."
+      },
+      {
+        "prompt": "Name an apple cultivar listed in Table 1 of University of Maryland Extension’s Important Apple Cultivars in the Mid-Atlantic Region (December 2023). Use the cultivar name for shared trademarks.",
+        "pack": "food",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-an-apple-cultivar.json",
+        "qa": {
+          "writer": "krillionaire-5",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "c7b3753b0ec6bb89ae313461c1de9ac50f7e89f2eae4bf03382ab71aa0538071",
+          "reviewedGitBytesSha256": "c7b3753b0ec6bb89ae313461c1de9ac50f7e89f2eae4bf03382ab71aa0538071",
+          "payloadFingerprint": "7077ed7b31088f1e835c57debda256344e4604c1f47294969b2f904d63b64da8",
+          "canonicalVerified": 24,
+          "aliasesVerified": 4,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA reconciles the 24 University of Maryland Extension Table 1 cultivar identities and four supported aliases. All 28 exact and plural keys, 137 prior routes, 49 prior controls, 75 rival variants and 68 independently sourced official-license checks passed. Bare MAIA-1 selects the patent-qualified eligible cultivar, and authentic competing names, dates, patents and shared marks miss. Deliberately pairing another code with MAIA-1’s patent number can still fuzzy-score.",
+          "sources": [
+            "https://www.extension.umd.edu/resource/important-apple-cultivars-mid-atlantic-region-eb-2023-0684",
+            "https://maiaapples.com/apples/maia-1-evercrisp/",
+            "https://patentimages.storage.googleapis.com/e8/e7/bc/0d0a899bd44b05/USPP24579.pdf",
+            "https://maiaapples.com/wp-content/uploads/2026/02/2025.3-Continuous-License-agreement.pdf#page=8"
+          ],
+          "sourceIdea": {
+            "prompt": "Name an apple cultivar.",
+            "pack": "general",
+            "proposedAt": "2026-12-11T19:10:44+02:00"
+          }
+        },
+        "previousPrompt": "Name an apple cultivar."
+      },
+      {
+        "prompt": "Name a traditional local celebration featured in Turespaña’s Festivities in Spain guide. Give the place for shared names. Stand-alone plays, music festivals and sporting races are excluded.",
+        "pack": "geography",
+        "before": 0,
+        "after": 41,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-traditional-festival-celebrated-in-a-specific-city-or-region.json",
+        "qa": {
+          "writer": "krillionaire-6",
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "0fa02500263545cdbae5e42570f777a16ef0ebd49aad6abd0c08a57784da6e0f",
+          "reviewedGitBytesSha256": "0fa02500263545cdbae5e42570f777a16ef0ebd49aad6abd0c08a57784da6e0f",
+          "payloadFingerprint": "a96933dbea755d30c9894dc07a46b6ef810a7d7a7e0a8f06c38d39e52a8f8964",
+          "canonicalVerified": 41,
+          "aliasesVerified": 73,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 4,
+            "schooler": 10,
+            "rare": 14,
+            "deepcut": 10,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verifies all 41 Turespaña guide events and 73 supported aliases. All 114 exact and plural keys, 108 preserved prior saved routes, 52 earlier ordinary inputs, 100 controls and 19 qualified genuine rival exclusions passed. Bare Holy Week and Easter Week earn zero direct and offer the visibly named Seville edition. Official different Zafra, Ecuadorian Cuenca and Mexican Zamora routes miss. A crossed and inaccurate Castilla y León qualification on Zafra can still fuzzy-score.",
+          "sources": [
+            "https://www.spain.info/en/calendar/easter-week-sevilla/",
+            "https://www.spain.info/es/agenda/fiesta-marisco/",
+            "https://www.spain.info/es/agenda/fiesta-orujo-potes/",
+            "https://turismoextremadura.com/w/semana-santa-de-zafra",
+            "https://www.cuenca.gob.ec/page_patrimoniointangible",
+            "https://sectur.michoacan.gob.mx/vive-las-actividades-de-semana-santa-en-zamora/"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a traditional festival celebrated in a specific city or region.",
+            "pack": "geography",
+            "proposedAt": "2026-12-11T22:48:00+02:00"
+          }
+        },
+        "previousPrompt": "Name a traditional festival celebrated in a specific city or region."
+      },
+      {
+        "prompt": "Name a Kentucky Derby winner from 1901 through 2026 in the National Museum of Racing Hall of Fame.",
+        "pack": "sports",
+        "before": 0,
+        "after": 38,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-racehorse.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "acaac121bd7d8adf8a117602f71fad28a0e9bd455f1c00bc20f432e3f724e955",
+          "reviewedGitBytesSha256": "acaac121bd7d8adf8a117602f71fad28a0e9bd455f1c00bc20f432e3f724e955",
+          "payloadFingerprint": "551036d65b2f32497686118066c93cfe53adde564b1ae1d4e3c64a4f4ae7fb72",
+          "canonicalVerified": 38,
+          "aliasesVerified": 25,
+          "tierCounts": {
+            "plankton": 2,
+            "tooclever": 5,
+            "schooler": 11,
+            "rare": 12,
+            "deepcut": 7,
+            "krillion": 1
+          },
+          "verification": "Independent saved QA verifies the complete 38-horse join of Derby winners from 1901 through 2026 and National Museum of Racing Hall of Fame inductees, with 25 supported aliases. All 63 exact and plural keys, 88 ordinary routes, 1,111 exclusions and 30 partial inputs reproduced. The documented distinct Quarter Horse Winning Colours and actual qualifiers miss. Bare Winning Colors selects the Derby winner for 30. Three deliberately mismatched spelling/state combinations still fuzzy-score.",
+          "sources": [
+            "https://www.kentuckyderby.com/history/kentucky-derby-winners/",
+            "https://racingmuseum.org/hall-of-fame/horse/winning-colors-ky",
+            "https://www.racingmuseum.org/sites/default/files/hall-of-fame/horse/past-performances/Winning%20Colors.pdf#page=1",
+            "https://losalamitosequinesale.com/pdfs/results/2008results.pdf#page=24"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a famous racehorse.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a famous racehorse."
+      },
+      {
+        "prompt": "Name a golf course that hosted the men’s U.S. Open from 1975 through 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 24,
+        "status": "independently QA verified in Checking",
+        "file": "staging/hourly-vetting/auto-staged-name-a-golf-course.json",
+        "qa": {
+          "writer": "krillionaire-9",
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "f01ea8afd7cf8bbd98113d0b347343e5fe16f726d6ef453b370a4978f46d02f5",
+          "reviewedGitBytesSha256": "f01ea8afd7cf8bbd98113d0b347343e5fe16f726d6ef453b370a4978f46d02f5",
+          "payloadFingerprint": "d07be80c4fdc1e3fc58e879acb1193781186998c24f4db7b663cacbfd5658d07",
+          "canonicalVerified": 24,
+          "aliasesVerified": 22,
+          "tierCounts": {
+            "plankton": 1,
+            "tooclever": 4,
+            "schooler": 7,
+            "rare": 7,
+            "deepcut": 4,
+            "krillion": 1
+          },
+          "verification": "Independent actual saved QA verified the 52 U.S. Open editions from 1975 through 2026, 24 named host course layouts and 22 supported aliases. All 46 keys, 75 ordinary routes, 278 inherited exclusions, 22 partials and 75 focused cases replayed. Actual Medinah No. 1 and No. 2 and opening-year forms miss, No. 3 ordinary guesses select the correct 60-point course, and both official Brookline names directly score 30. Four deliberately contradictory Medinah course-number plus 1975 host qualifiers still fuzzy-score.",
+          "sources": [
+            "https://www.usga.org/content/usga/home-page/media/online-media-center/usga-records/u-s--open-results--1895-to-present.html",
+            "https://www.medinahcc.org/Staging/About/Club_History.aspx",
+            "https://pgatourmedia.pgatourhq.com/tours/2022/pgatour/usopen",
+            "https://filecache.mediaroom.com/mr5mr_usga2/185394/download/2022%20U.S.%20Open%20Fact%20Sheet.pdf#page=1"
+          ],
+          "sourceIdea": {
+            "prompt": "Name a golf course.",
+            "pack": "sports",
+            "proposedAt": "2026-12-07T00:32:19+02:00"
+          }
+        },
+        "previousPrompt": "Name a golf course."
+      }
+    ],
+    "wave": 11,
+    "batch": 15,
+    "independentlyVerified": 15,
+    "dedupeRemovals": [],
+    "rawPopulatedChecking": 194,
+    "rawPopulatedDev": 78,
+    "redundantUnapprovedIdeasRemoved": [],
+    "canonicalScopeSelections": []
+  },
+  {
     "timestamp": "2026-12-29T11:55:06Z",
     "type": "protected factual QA metadata",
     "processed": 0,
