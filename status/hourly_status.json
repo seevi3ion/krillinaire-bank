@@ -1,9 +1,9 @@
 {
   "status": "ACTIVE (Every 6h · Anti-Gibberish)",
-  "updatedAt": "2026-12-28T13:00:51Z",
-  "devCount": 71,
-  "prodDay": 10,
-  "prodDateKey": "2026-12-28",
+  "updatedAt": "2026-12-29T07:17:02Z",
+  "devCount": 78,
+  "prodDay": 11,
+  "prodDateKey": "2026-12-29",
   "archiveDays": [],
   "autoPushThreshold": 10000,
   "skinQuotaStatus": "Cooldown (~82h remaining); will auto-generate common skins & release when reset.",
@@ -276,8 +276,8 @@
       "newUnapprovedIdeasAdded": 7
     }
   ],
-  "unapprovedIdeasCount": 206,
-  "stagedForVettingCount": 185,
+  "unapprovedIdeasCount": 199,
+  "stagedForVettingCount": 178,
   "packCounts": {
     "brands": {
       "independentlyVerifiedChecking": 3,
@@ -290,8 +290,8 @@
       "independentlyVerifiedChecking": 19,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 19,
-      "rawPopulatedChecking": 20,
-      "rawPopulatedDev": 7
+      "rawPopulatedChecking": 19,
+      "rawPopulatedDev": 6
     },
     "daily": {
       "independentlyVerifiedChecking": 0,
@@ -315,25 +315,25 @@
       "rawPopulatedDev": 11
     },
     "gaming": {
-      "independentlyVerifiedChecking": 11,
-      "independentlyVerifiedDev": 0,
+      "independentlyVerifiedChecking": 9,
+      "independentlyVerifiedDev": 2,
       "independentlyVerifiedTotal": 11,
-      "rawPopulatedChecking": 11,
-      "rawPopulatedDev": 7
+      "rawPopulatedChecking": 9,
+      "rawPopulatedDev": 9
     },
     "general": {
       "independentlyVerifiedChecking": 0,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 0,
-      "rawPopulatedChecking": 10,
-      "rawPopulatedDev": 10
+      "rawPopulatedChecking": 7,
+      "rawPopulatedDev": 11
     },
     "geography": {
-      "independentlyVerifiedChecking": 23,
-      "independentlyVerifiedDev": 0,
-      "independentlyVerifiedTotal": 23,
-      "rawPopulatedChecking": 25,
-      "rawPopulatedDev": 9
+      "independentlyVerifiedChecking": 18,
+      "independentlyVerifiedDev": 3,
+      "independentlyVerifiedTotal": 21,
+      "rawPopulatedChecking": 19,
+      "rawPopulatedDev": 14
     },
     "history": {
       "independentlyVerifiedChecking": 4,
@@ -346,14 +346,14 @@
       "independentlyVerifiedChecking": 7,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 7,
-      "rawPopulatedChecking": 12,
-      "rawPopulatedDev": 5
+      "rawPopulatedChecking": 11,
+      "rawPopulatedDev": 6
     },
     "science": {
       "independentlyVerifiedChecking": 18,
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 18,
-      "rawPopulatedChecking": 21,
+      "rawPopulatedChecking": 20,
       "rawPopulatedDev": 9
     },
     "sports": {
@@ -361,7 +361,7 @@
       "independentlyVerifiedDev": 0,
       "independentlyVerifiedTotal": 11,
       "rawPopulatedChecking": 13,
-      "rawPopulatedDev": 3
+      "rawPopulatedDev": 2
     },
     "words": {
       "independentlyVerifiedChecking": 7,
@@ -378,14 +378,14 @@
     "latestWaveVerified": 15,
     "firstWaveTargetMin": 20,
     "firstWaveTargetMax": 40,
-    "independentlyVerifiedChecking": 115,
-    "independentlyVerifiedDev": 0,
-    "independentlyVerifiedTotal": 115,
+    "independentlyVerifiedChecking": 108,
+    "independentlyVerifiedDev": 5,
+    "independentlyVerifiedTotal": 113,
     "target": 1000,
-    "rawPopulatedChecking": 141,
-    "rawPopulatedDev": 71,
-    "rawPopulatedTotal": 212,
-    "zeroAnswerStaging": 44,
+    "rawPopulatedChecking": 127,
+    "rawPopulatedDev": 78,
+    "rawPopulatedTotal": 205,
+    "zeroAnswerStaging": 51,
     "regularWavesPublished": 7,
     "starterVerified": 8,
     "starterBatches": [
@@ -737,7 +737,79 @@
         "answers": 20,
         "technicalMinimum": 21
       }
-    ]
+    ],
+    "latestScheduledStageReconciliation": {
+      "automatedTip": "0582d0fd15e681146bbbc60af534f7a6a77a2d28",
+      "priorVerifiedTip": "93e62ef3c729f1eef0881761d1a5d200765b2048",
+      "priorChecking": 115,
+      "priorDev": 0,
+      "exactByteMatchesBeforeRevalidation": {
+        "checking": 108,
+        "dev": 0
+      },
+      "metadataOnlyHashComparisons": 6,
+      "independentChangedHashRevalidations": 5,
+      "verifiedAfterRevalidation": {
+        "checking": 108,
+        "dev": 5
+      },
+      "verificationHolds": [
+        {
+          "file": "source/dev/questions/approved-town-or-city-in-japan-5416.json",
+          "reviewedGitSha256": "cc7f7f9b417553e033526ebecb23e589e96a5bed052badad886103656b655267",
+          "reviewer": "krillionaire-2",
+          "reason": "Both distinct Esashi towns in Hokkaido collapse to the same released runtime key. The compiler emits 1,534 of 1,535 canonical rows. The stage move only added doubleChecked and the defect is inherited. 2,888 native-script-only input labels normalize to empty.",
+          "disposition": "protected Dev gameplay hold, excluded from verified count"
+        }
+      ],
+      "outsideCheckingAndDev": [
+        {
+          "file": "source/questions/remake-unesco-world-heritage-site.json",
+          "gitSha256": "689b457f8306dc4531e2c8ee12e2f19bcc92b6d981eb78b649add72d8a14b6c1",
+          "disposition": "scheduled Prod move, outside count"
+        }
+      ],
+      "automatedZeroIntake": [
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-booker-prize-winning-novel-2.json",
+          "canonicalFile": "staging/hourly-vetting/auto-staged-name-a-booker-prize-winning-novel.json",
+          "reviewedGitSha256": "89dce6b263dc907dc24ffd791c4fd1f30555012e45d09b47f41a24bcd195768b",
+          "disposition": "broader overlapping empty intake held"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-pulitzer-prize-winning-book-1.json",
+          "canonicalFile": "staging/hourly-vetting/auto-staged-name-a-pulitzer-prize-winning-book.json",
+          "reviewedGitSha256": "035afd3565fdeb319d768b30b4707e9bac9999cef2c4273c6767fdc54539ce93",
+          "disposition": "broader overlapping empty intake held"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-fantasy-novel.json",
+          "reviewedGitSha256": "bc21a30ffaa94ee5df64c7473988ea2c357e44d98af985ce389334b1f394c076",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-mystery-or-thriller-novel.json",
+          "reviewedGitSha256": "adebd9d5a1930c0726ba706d0ac3efc0ee3df6985ef130c78d2b0cab3b79cb8b",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-roguelike-video-game.json",
+          "reviewedGitSha256": "707d435bc3c56924ed7e537e47adee431ccce4b0b07fe3382ab9900d0180efd9",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-romance-novel.json",
+          "reviewedGitSha256": "eb8d58c5b875f2ec388d004a7b63ce7d9fb083eb10f5f838ab54ccdabea12a40",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-sci-fi-novel.json",
+          "reviewedGitSha256": "e64858cb8260e3d0921a17b2e88a2d5f3dfa6f7c25915aa9b7237decd50c043f",
+          "disposition": "empty intake, unverified"
+        }
+      ],
+      "countingRule": "Only exact previously verified bytes or independently revalidated successor hashes count in Checking or Dev."
+    }
   },
   "activeBlockers": [
     "Protected Dev egg-laying animal roster needs owner review before promotion. Independent QA confirmed 127 of 180 labels are outside scope, including three Plankton and the sole Krillion.",
@@ -749,6 +821,7 @@
     "The standard-deck and 1990s remake canonical selections are recorded. Their parallel overlap drafts remain empty. The Tour de France pair remains held.",
     "Keep scoped Staging repairs and protected factual reviews outside independently verified Checking and Dev totals.",
     "The SNOW-letter UN country draft is held because explicit conflicting country guesses can receive direct credit on the released matcher. The product-catalog qualifier excludes real Nicotrol NS inputs, with a documented residual for the contradictory NS name and TD formulation string.",
-    "Protected Prod time-travel movies has 497 confirmed off-scope labels including every Plankton and Krillion, with 510 unresolved. The Dev game-show roster includes 465 rejects and the Dev app/product roster has three factual rejects and 3,064 unresolved identities."
+    "Protected Prod time-travel movies has 497 confirmed off-scope labels including every Plankton and Krillion, with 510 unresolved. The Dev game-show roster includes 465 rejects and the Dev app/product roster has three factual rejects and 3,064 unresolved identities.",
+    "Japan municipalities in Dev is excluded from the verified count. Both Esashi towns share an app key and one drops at compilation. Repair requires separate protected scope authorization and independent exact verification."
   ]
 }

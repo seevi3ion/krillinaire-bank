@@ -1,5 +1,222 @@
 [
   {
+    "timestamp": "2026-12-29T07:17:02Z",
+    "type": "scheduled stage reconciliation",
+    "processed": 0,
+    "independentlyVerified": 0,
+    "scopedPayloadRepairs": 0,
+    "stageRevalidations": 5,
+    "scheduledStageReconciliation": {
+      "automatedTip": "0582d0fd15e681146bbbc60af534f7a6a77a2d28",
+      "priorVerifiedTip": "93e62ef3c729f1eef0881761d1a5d200765b2048",
+      "priorChecking": 115,
+      "priorDev": 0,
+      "exactByteMatchesBeforeRevalidation": {
+        "checking": 108,
+        "dev": 0
+      },
+      "metadataOnlyHashComparisons": 6,
+      "independentChangedHashRevalidations": 5,
+      "verifiedAfterRevalidation": {
+        "checking": 108,
+        "dev": 5
+      },
+      "verificationHolds": [
+        {
+          "file": "source/dev/questions/approved-town-or-city-in-japan-5416.json",
+          "reviewedGitSha256": "cc7f7f9b417553e033526ebecb23e589e96a5bed052badad886103656b655267",
+          "reviewer": "krillionaire-2",
+          "reason": "Both distinct Esashi towns in Hokkaido collapse to the same released runtime key. The compiler emits 1,534 of 1,535 canonical rows. The stage move only added doubleChecked and the defect is inherited. 2,888 native-script-only input labels normalize to empty.",
+          "disposition": "protected Dev gameplay hold, excluded from verified count"
+        }
+      ],
+      "outsideCheckingAndDev": [
+        {
+          "file": "source/questions/remake-unesco-world-heritage-site.json",
+          "gitSha256": "689b457f8306dc4531e2c8ee12e2f19bcc92b6d981eb78b649add72d8a14b6c1",
+          "disposition": "scheduled Prod move, outside count"
+        }
+      ],
+      "automatedZeroIntake": [
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-booker-prize-winning-novel-2.json",
+          "canonicalFile": "staging/hourly-vetting/auto-staged-name-a-booker-prize-winning-novel.json",
+          "reviewedGitSha256": "89dce6b263dc907dc24ffd791c4fd1f30555012e45d09b47f41a24bcd195768b",
+          "disposition": "broader overlapping empty intake held"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-pulitzer-prize-winning-book-1.json",
+          "canonicalFile": "staging/hourly-vetting/auto-staged-name-a-pulitzer-prize-winning-book.json",
+          "reviewedGitSha256": "035afd3565fdeb319d768b30b4707e9bac9999cef2c4273c6767fdc54539ce93",
+          "disposition": "broader overlapping empty intake held"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-fantasy-novel.json",
+          "reviewedGitSha256": "bc21a30ffaa94ee5df64c7473988ea2c357e44d98af985ce389334b1f394c076",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-mystery-or-thriller-novel.json",
+          "reviewedGitSha256": "adebd9d5a1930c0726ba706d0ac3efc0ee3df6985ef130c78d2b0cab3b79cb8b",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-roguelike-video-game.json",
+          "reviewedGitSha256": "707d435bc3c56924ed7e537e47adee431ccce4b0b07fe3382ab9900d0180efd9",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-romance-novel.json",
+          "reviewedGitSha256": "eb8d58c5b875f2ec388d004a7b63ce7d9fb083eb10f5f838ab54ccdabea12a40",
+          "disposition": "empty intake, unverified"
+        },
+        {
+          "file": "staging/hourly-vetting/auto-staged-name-a-sci-fi-novel.json",
+          "reviewedGitSha256": "e64858cb8260e3d0921a17b2e88a2d5f3dfa6f7c25915aa9b7237decd50c043f",
+          "disposition": "empty intake, unverified"
+        }
+      ],
+      "countingRule": "Only exact previously verified bytes or independently revalidated successor hashes count in Checking or Dev."
+    },
+    "items": [
+      {
+        "file": "source/dev/questions/auto-staged-name-a-super-nintendo-snes-game.json",
+        "previousFile": "staging/hourly-vetting/auto-staged-name-a-super-nintendo-snes-game.json",
+        "prompt": "Name a Super Nintendo (SNES) game.",
+        "pack": "gaming",
+        "before": 1729,
+        "after": 1729,
+        "status": "independently reverified in Dev after metadata-only stage move",
+        "qa": {
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "4c3b37a9f196a51ba16e0f0bc7b36a6724978db81bdfa3d44360e5e449481c8a",
+          "reviewedGitBytesSha256": "4c3b37a9f196a51ba16e0f0bc7b36a6724978db81bdfa3d44360e5e449481c8a",
+          "previouslyVerifiedGitSha256": "581d917e2757eb0f156ac9dcc1454ad87b140f415e91de57f6ac95d71e7f39f1",
+          "payloadFingerprint": "df5826c8ed84e39b3c4b8f40fb716593bb89912fa88361dccb5a482f95761dc0",
+          "canonicalVerified": 1729,
+          "aliasesVerified": 378,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 242,
+            "schooler": 518,
+            "rare": 584,
+            "deepcut": 377,
+            "krillion": 3
+          },
+          "verification": "Independent exact structure and scorer equality across the stage move. Sole doubleChecked addition. All stored score owners and tiers, exact/plural indexes, first/five suggestions, and additional variants reproduced. Rarity and caps match."
+        }
+      },
+      {
+        "file": "source/dev/questions/remake-airport.json",
+        "previousFile": "staging/hourly-vetting/remake-airport.json",
+        "prompt": "Name an airport.",
+        "pack": "geography",
+        "before": 961,
+        "after": 961,
+        "status": "independently reverified in Dev after metadata-only stage move",
+        "qa": {
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "94f41268a8786c26a16022cf9375eb9dbc5ab499150a76a15805db51298224be",
+          "reviewedGitBytesSha256": "94f41268a8786c26a16022cf9375eb9dbc5ab499150a76a15805db51298224be",
+          "previouslyVerifiedGitSha256": "2288246be4c12add3111219397243d2a924ef70edf4da9aabcb4df938cb3be53",
+          "payloadFingerprint": "8e2d85e1b6a332b94a598619512f11f74cd7417dc5678ae405696328de9b5bdd",
+          "canonicalVerified": 961,
+          "aliasesVerified": 1957,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 133,
+            "schooler": 285,
+            "rare": 324,
+            "deepcut": 209,
+            "krillion": 3
+          },
+          "verification": "Independent exact structure and scorer equality across the stage move. Sole doubleChecked addition. All stored score owners and tiers, exact/plural indexes, first/five suggestions, and additional variants reproduced. Rarity and caps match."
+        }
+      },
+      {
+        "file": "source/dev/questions/remake-volcano.json",
+        "previousFile": "staging/hourly-vetting/remake-volcano.json",
+        "prompt": "Name a volcano listed in the Smithsonian’s Holocene catalog.",
+        "pack": "geography",
+        "before": 1206,
+        "after": 1206,
+        "status": "independently reverified in Dev after metadata-only stage move",
+        "qa": {
+          "reviewer": "krillionaire-13",
+          "reviewedBytesSha256": "ab0c1fa3d63dd57ccb1ce5db4317e403d73a90df20b8d64fc2755e94779ff64b",
+          "reviewedGitBytesSha256": "ab0c1fa3d63dd57ccb1ce5db4317e403d73a90df20b8d64fc2755e94779ff64b",
+          "previouslyVerifiedGitSha256": "78f7b28f06aa9361a32b5b0d368d8f10afdece176713f2c257d1c3a70cf9367e",
+          "payloadFingerprint": "c8f20487308482fe088b2aa71efdfdf5fd0746e7c08ac2507f87321748802bfc",
+          "canonicalVerified": 1206,
+          "aliasesVerified": 102,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 167,
+            "schooler": 359,
+            "rare": 407,
+            "deepcut": 263,
+            "krillion": 3
+          },
+          "verification": "Independent exact structure and scorer equality across the stage move. Sole doubleChecked addition. All stored score owners and tiers, exact/plural indexes, first/five suggestions, and additional variants reproduced. Rarity and caps match."
+        }
+      },
+      {
+        "file": "source/dev/questions/auto-staged-name-a-seaport-or-harbor.json",
+        "previousFile": "staging/hourly-vetting/auto-staged-name-a-seaport-or-harbor.json",
+        "prompt": "Name a seaport or harbor.",
+        "pack": "geography",
+        "before": 764,
+        "after": 764,
+        "status": "independently reverified in Dev after metadata-only stage move",
+        "qa": {
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "17998929f6b754de9df13397757735fcaf466f05de19862eec7ab849dbcf11a3",
+          "reviewedGitBytesSha256": "17998929f6b754de9df13397757735fcaf466f05de19862eec7ab849dbcf11a3",
+          "previouslyVerifiedGitSha256": "884e83ab53936917476379292c8c00f5529a68755d163c0205c3899891ffe643",
+          "payloadFingerprint": "0a5d083f041127b1ac2cfeeac6ee63d5630bf65c9f663485c55dbc81cbc8fecd",
+          "canonicalVerified": 764,
+          "aliasesVerified": 265,
+          "tierCounts": {
+            "plankton": 7,
+            "tooclever": 106,
+            "schooler": 225,
+            "rare": 257,
+            "deepcut": 166,
+            "krillion": 3
+          },
+          "verification": "Independent exact promotion serialization reproduced the live Git LF digest. Only doubleChecked differs. Identical compiler output, tier shards and shipped matcher behavior. All saved exact forms score at intended tiers. The harbor’s two distinct St George labels share an inactive plural fallback key and still score separately."
+        }
+      },
+      {
+        "file": "source/dev/questions/auto-staged-name-a-sega-genesis-game.json",
+        "previousFile": "staging/hourly-vetting/auto-staged-name-a-sega-genesis-game.json",
+        "prompt": "Name a Sega Genesis game.",
+        "pack": "gaming",
+        "before": 894,
+        "after": 894,
+        "status": "independently reverified in Dev after metadata-only stage move",
+        "qa": {
+          "reviewer": "krillionaire-2",
+          "reviewedBytesSha256": "a8f9294b0a5eb3782dd7cd5ce62e090e57d606967a7c9be0247bf45ea7edd92d",
+          "reviewedGitBytesSha256": "a8f9294b0a5eb3782dd7cd5ce62e090e57d606967a7c9be0247bf45ea7edd92d",
+          "previouslyVerifiedGitSha256": "e67702c9d9ccb2adbbd024d7e4363bd140ce7a6546523e0f59eba1660f469c09",
+          "payloadFingerprint": "bf23a7ba235229a1fa3fde57938a7c97bd6582c2e81c731b30d45ffb2ada4d41",
+          "canonicalVerified": 894,
+          "aliasesVerified": 143,
+          "tierCounts": {
+            "plankton": 5,
+            "tooclever": 125,
+            "schooler": 265,
+            "rare": 302,
+            "deepcut": 194,
+            "krillion": 3
+          },
+          "verification": "Independent exact promotion serialization reproduced the live Git LF digest. Only doubleChecked differs. Identical compiler output, tier shards and shipped matcher behavior. All saved exact forms score at intended tiers. The harbor’s two distinct St George labels share an inactive plural fallback key and still score separately."
+        }
+      }
+    ]
+  },
+  {
     "ts": "2026-12-29T03:07:38Z",
     "agent": "Daily 7x4 Auto-Pipeline",
     "summary": "Moved 7 Ideas->Staging, 7 Krillion.io->Dev, 7 Checking->Dev, 7 Dev->Prod",
