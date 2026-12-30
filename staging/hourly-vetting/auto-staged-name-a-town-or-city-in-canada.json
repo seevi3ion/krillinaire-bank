@@ -1,7 +1,350 @@
 {
-  "prompt": "Name a town or city in Canada.",
+  "prompt": "Name a Canadian municipality with at least 100,000 residents in Statistics Canada’s 2021 Census. Use the matching location when offered.",
   "pack": "geography",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All census subdivisions in Statistics Canada table 98-10-0002-01 with 100,000 or more usual residents in the 2021 Census. Counts the municipality itself, including municipal districts and regional municipalities. Excludes similarly named foreign places, metropolitan totals, neighbourhoods, and later estimates.",
+  "totalDistinct": 56,
+  "answers": [
+    {
+      "text": "Toronto",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053520005"
+    },
+    {
+      "text": "Vancouver (British Columbia)",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915022"
+    },
+    {
+      "text": "Montréal",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052466023"
+    },
+    {
+      "text": "Ottawa",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053506008"
+    },
+    {
+      "text": "Québec City",
+      "aliases": [
+        "Ville de Québec"
+      ],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052423027"
+    },
+    {
+      "text": "Calgary",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054806016"
+    },
+    {
+      "text": "Edmonton",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054811061"
+    },
+    {
+      "text": "Winnipeg",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054611040"
+    },
+    {
+      "text": "Halifax (Nova Scotia)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00051209034"
+    },
+    {
+      "text": "St. John's",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00051001519"
+    },
+    {
+      "text": "Hamilton (Ontario)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053525005"
+    },
+    {
+      "text": "Mississauga",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053521005"
+    },
+    {
+      "text": "Saskatoon",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054711066"
+    },
+    {
+      "text": "Regina",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054706027"
+    },
+    {
+      "text": "London (Ontario)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053539036"
+    },
+    {
+      "text": "Waterloo (Ontario)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053530016"
+    },
+    {
+      "text": "Kelowna",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055935010"
+    },
+    {
+      "text": "Brampton",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053521010"
+    },
+    {
+      "text": "Surrey (British Columbia, Canada)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915004"
+    },
+    {
+      "text": "Windsor (Ontario)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053537039"
+    },
+    {
+      "text": "Kingston (Ontario)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053510010"
+    },
+    {
+      "text": "Kitchener",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053530013"
+    },
+    {
+      "text": "Greater Sudbury",
+      "aliases": [
+        "Grand Sudbury",
+        "Greater Sudbury / Grand Sudbury"
+      ],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053553005"
+    },
+    {
+      "text": "Gatineau",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052481017"
+    },
+    {
+      "text": "Thunder Bay",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053558004"
+    },
+    {
+      "text": "St. Catharines",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053526053"
+    },
+    {
+      "text": "Burnaby",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915025"
+    },
+    {
+      "text": "Richmond (BC, Canada)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915015"
+    },
+    {
+      "text": "Sherbrooke",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052443027"
+    },
+    {
+      "text": "Trois-Rivières",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052437067"
+    },
+    {
+      "text": "Laval (Quebec)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052465005"
+    },
+    {
+      "text": "Markham",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053519036"
+    },
+    {
+      "text": "Vaughan",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053519028"
+    },
+    {
+      "text": "Longueuil",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052458227"
+    },
+    {
+      "text": "Oakville",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053524001"
+    },
+    {
+      "text": "Richmond Hill (Ontario)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053519038"
+    },
+    {
+      "text": "Burlington (Ontario)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053524002"
+    },
+    {
+      "text": "Oshawa",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053518013"
+    },
+    {
+      "text": "Abbotsford",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055909052"
+    },
+    {
+      "text": "Lévis",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052425213"
+    },
+    {
+      "text": "Coquitlam",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915034"
+    },
+    {
+      "text": "Barrie",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053543042"
+    },
+    {
+      "text": "Saguenay",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052494068"
+    },
+    {
+      "text": "Guelph",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053523008"
+    },
+    {
+      "text": "Whitby",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053518009"
+    },
+    {
+      "text": "Cambridge (Ontario)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053530010"
+    },
+    {
+      "text": "Milton (Ontario)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053524009"
+    },
+    {
+      "text": "Township of Langley (British Columbia)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915001"
+    },
+    {
+      "text": "Ajax (Ontario)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053518005"
+    },
+    {
+      "text": "Terrebonne",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00052464008"
+    },
+    {
+      "text": "Saanich",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055917021"
+    },
+    {
+      "text": "Delta (British Columbia)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00055915011"
+    },
+    {
+      "text": "Brantford",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053529006"
+    },
+    {
+      "text": "Chatham-Kent",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053536020"
+    },
+    {
+      "text": "Clarington",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00053518017"
+    },
+    {
+      "text": "Red Deer",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021A00054808011"
+    }
+  ],
+  "limitedScopeAtLimit": true
 }
