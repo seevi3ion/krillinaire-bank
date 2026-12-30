@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T12:59:14Z",
+  "updatedAt": "2026-12-30T01:50:37Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "schedule:daily_00_il",
+      "timestamp": "2026-12-30T01:50:37Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 4.13,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (255) & dev _index.json (92).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a young adult novel.', \"Name a children's picture book.\", 'Name a play by a famous playwright.', 'Name a short story.', 'Name a figure from Egyptian mythology.', 'Name a figure from Roman mythology.', 'Name a figure from Japanese folklore.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name an international brand based in Europe (60016 ans)', 'Name a restaurant chain that serves burgers (11726 ans)', 'Name a pro sports team with yellow in its logo (8120 ans)', 'Name something that gives off light without electricity (7205 ans)', 'Name a mental health condition (1878 ans)', 'Name a type of place you pay to temporarily stay overnight (1595 ans)', 'Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd (1578 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name a town or city in India. (734 ans)', 'Name a PGA Tour golfer. (693 ans)', 'Name an NFL football player. (655 ans)', 'Name a shark. (579 ans)', 'Name a reptile. (526 ans)', 'Name a town or city in Mexico. (520 ans)', 'Name a living primate species. (510 ans)']\nPROMOTED 7 Dev questions to Prod (Day 12 / 2026-12-30): ['auto-staged-name-a-seaport-or-harbor', 'v11-vetted-178-type-of-sausage', 'v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa', 'remake-mammal', '911-expand-11', 'krillion-io-2026-12-24-03', 'krillion-io-2026-12-27-05']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "nightly_maintenance",
       "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",

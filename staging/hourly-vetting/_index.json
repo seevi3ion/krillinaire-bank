@@ -1,124 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-29-02.json",
-    "prompt": "Name an international brand based in Europe",
-    "pack": "food-brands",
-    "totalDistinct": 60016,
-    "tierCounts": {
-      "plankton": 50,
-      "tooclever": 8394,
-      "schooler": 17988,
-      "rare": 20389,
-      "deepcut": 13191,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-29",
-    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-29-05.json",
-    "prompt": "Name a restaurant chain that serves burgers",
-    "pack": "food-brands",
-    "totalDistinct": 11726,
-    "tierCounts": {
-      "plankton": 35,
-      "tooclever": 1636,
-      "schooler": 3506,
-      "rare": 3974,
-      "deepcut": 2571,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-29",
-    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-29-04.json",
-    "prompt": "Name a pro sports team with yellow in its logo",
-    "pack": "food-brands",
-    "totalDistinct": 8120,
-    "tierCounts": {
-      "plankton": 24,
-      "tooclever": 1132,
-      "schooler": 2427,
-      "rare": 2753,
-      "deepcut": 1780,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-29",
-    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-29-01.json",
-    "prompt": "Name something that gives off light without electricity",
-    "pack": "general",
-    "totalDistinct": 7205,
-    "tierCounts": {
-      "plankton": 22,
-      "tooclever": 1005,
-      "schooler": 2153,
-      "rare": 2442,
-      "deepcut": 1579,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-29",
-    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-29-03.json",
-    "prompt": "Name a mental health condition",
-    "pack": "general",
-    "totalDistinct": 1878,
-    "tierCounts": {
-      "plankton": 18,
-      "tooclever": 259,
-      "schooler": 556,
-      "rare": 633,
-      "deepcut": 408,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-29",
-    "updatedAt": "2026-12-29T12:59:06.399135+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-25-05.json",
-    "prompt": "Name a type of place you pay to temporarily stay overnight",
-    "pack": "general",
-    "totalDistinct": 1595,
-    "tierCounts": {
-      "plankton": 16,
-      "tooclever": 220,
-      "schooler": 472,
-      "rare": 537,
-      "deepcut": 347,
-      "krillion": 3
-    },
-    "scope": "krillion.io 2026-12-25",
-    "updatedAt": "2026-12-25T06:53:27.036409+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-14-02.json",
-    "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
-    "pack": "music",
-    "totalDistinct": 1578,
-    "tierCounts": {
-      "plankton": 16,
-      "tooclever": 218,
-      "schooler": 467,
-      "rare": 531,
-      "deepcut": 343,
-      "krillion": 3
-    },
-    "scope": "krillion.io 2026-12-14",
-    "updatedAt": "2026-12-15T03:00:07.858130+00:00",
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-23-06.json",
     "prompt": "Name a word for someone in a particular age group (like toddler)",
     "pack": "words",
@@ -272,22 +153,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "approved-town-or-city-in-india-9323.json",
-    "prompt": "Name a town or city in India.",
-    "pack": "geography",
-    "totalDistinct": 734,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 106,
-      "schooler": 216,
-      "rare": 244,
-      "deepcut": 158,
-      "krillion": 3
-    },
-    "scope": "Name a town or city in India.",
-    "flare": "approved idea"
-  },
-  {
     "file": "krillion-io-2026-12-27-02.json",
     "prompt": "Name a sign or symptom of pregnancy",
     "pack": "science",
@@ -303,38 +168,6 @@
     "scope": "krillion.io 2026-12-27",
     "updatedAt": "2026-12-27T06:24:42.186978+00:00",
     "flare": "from krillion.io"
-  },
-  {
-    "file": "approved-pga-tour-golfer-6925.json",
-    "prompt": "Name a PGA Tour golfer.",
-    "pack": "sports",
-    "totalDistinct": 693,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 99,
-      "schooler": 207,
-      "rare": 231,
-      "deepcut": 147,
-      "krillion": 3
-    },
-    "scope": "Current and former golfers who competed on the PGA Tour, including historically credited Tour winners. Curated coverage is incomplete.",
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-nfl-football-player-5315.json",
-    "prompt": "Name an NFL football player.",
-    "pack": "sports",
-    "totalDistinct": 655,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 109,
-      "schooler": 211,
-      "rare": 198,
-      "deepcut": 127,
-      "krillion": 3
-    },
-    "scope": "Current and former players who appeared in an NFL game. Curated historical and modern coverage across positions is incomplete.",
-    "flare": "approved idea"
   },
   {
     "file": "krillion-io-2026-12-15-01.json",
@@ -369,71 +202,6 @@
     "scope": "krillion.io 2026-12-20",
     "updatedAt": "2026-12-20T05:55:43.525385+00:00",
     "flare": "from krillion.io"
-  },
-  {
-    "file": "remake-shark.json",
-    "prompt": "Name a shark.",
-    "pack": "science",
-    "totalDistinct": 579,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 80,
-      "schooler": 171,
-      "rare": 194,
-      "deepcut": 125,
-      "krillion": 3
-    },
-    "scope": "Sharks worldwide, including the accepted living shark species in the January 2026 Shark-References snapshot, documented shark groups, and selected fossil sharks. Fossil coverage and species revisions after the checklist release are selective.",
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-reptile.json",
-    "prompt": "Name a reptile.",
-    "pack": "science",
-    "totalDistinct": 526,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 77,
-      "schooler": 154,
-      "rare": 174,
-      "deepcut": 113,
-      "krillion": 3
-    },
-    "scope": "Non-avian reptiles worldwide, including familiar reptile groups, living species sampled across the Reptile Database families, and selected fossil reptiles. Living names follow the October 2026 Reptile Database release. Most living species and fossil lineages extend beyond this candidate coverage.",
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "approved-town-or-city-in-mexico-7194.json",
-    "prompt": "Name a town or city in Mexico.",
-    "pack": "geography",
-    "totalDistinct": 520,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 72,
-      "schooler": 154,
-      "rare": 174,
-      "deepcut": 112,
-      "krillion": 3
-    },
-    "scope": "Named Mexican towns and cities, using INEGI census localities and the national capital as a single answer.",
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-primate-species-9956.json",
-    "prompt": "Name a living primate species.",
-    "pack": "science",
-    "totalDistinct": 510,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 70,
-      "schooler": 151,
-      "rare": 171,
-      "deepcut": 110,
-      "krillion": 3
-    },
-    "scope": "Name a living primate species.",
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
   },
   {
     "file": "auto-staged-name-a-pixar-character.json",
@@ -3594,6 +3362,62 @@
     }
   },
   {
+    "file": "auto-staged-name-a-children-s-picture-book-1.json",
+    "prompt": "Name a children's picture book.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-figure-from-egyptian-mythology-4.json",
+    "prompt": "Name a figure from Egyptian mythology.",
+    "pack": "history",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-figure-from-japanese-folklore.json",
+    "prompt": "Name a figure from Japanese folklore.",
+    "pack": "history",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-figure-from-roman-mythology-5.json",
+    "prompt": "Name a figure from Roman mythology.",
+    "pack": "history",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-game-boy-game.json",
     "prompt": "Name a Game Boy game.",
     "pack": "gaming",
@@ -3650,6 +3474,20 @@
     }
   },
   {
+    "file": "auto-staged-name-a-play-by-a-famous-playwright.json",
+    "prompt": "Name a play by a famous playwright.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-playstation-2-game.json",
     "prompt": "Name a PlayStation 2 game.",
     "pack": "gaming",
@@ -3666,6 +3504,20 @@
   {
     "file": "auto-staged-name-a-pulitzer-prize-winning-book-1.json",
     "prompt": "Name a Pulitzer Prize-winning book.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-short-story-3.json",
+    "prompt": "Name a short story.",
     "pack": "words",
     "totalDistinct": 0,
     "tierCounts": {
@@ -3751,6 +3603,20 @@
     "file": "auto-staged-name-a-town-or-city-in-italy.json",
     "prompt": "Name a town or city in Italy.",
     "pack": "geography",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-young-adult-novel-0.json",
+    "prompt": "Name a young adult novel.",
+    "pack": "words",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -4133,6 +3999,22 @@
       "krillion": 0
     },
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "user-girls-given-name.json",
+    "prompt": "Name a girl's given name.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    },
+    "scope": "A documented given name used for girls. Names used by other genders also qualify when their use for girls is documented. Surnames and full personal identities are outside the scope.",
+    "flare": "Submitted by Maria Clainos"
   },
   {
     "file": "v11-vetted-005-superhero.json",
