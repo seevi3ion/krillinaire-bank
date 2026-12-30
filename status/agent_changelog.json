@@ -1,5 +1,332 @@
 [
   {
+    "timestamp": "2026-12-30T07:32:29Z",
+    "type": "QA blitz local consolidation",
+    "processed": 31,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/307-idea-307.json",
+        "originalFlagFile": "source/dev/questions/307-idea-307.json",
+        "prompt": "Name a sci-fi TV series.",
+        "pack": "cinema",
+        "before": 197,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "CRITICAL"
+      },
+      {
+        "file": "source/dev/questions/approved-human-bone-4115.json",
+        "originalFlagFile": "source/dev/questions/approved-human-bone-4115.json",
+        "prompt": "Name an individual bone in a typical adult human skeleton. Left and right count once. Give the number or digit where it distinguishes the bone.",
+        "pack": "science",
+        "before": 68,
+        "after": 120,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-06.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-25-06.json",
+        "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+        "pack": "science",
+        "before": 3674,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-03.json",
+        "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+        "pack": "music",
+        "before": 12449,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+        "prompt": "Name a battlefield on Historic England’s Register of Historic Battlefields as of December 30, 2026. Give the date if more than one site shares the same battle name.",
+        "pack": "history",
+        "before": 344,
+        "after": 47,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+        "prompt": "Name a dish made with potatoes.",
+        "pack": "food-brands",
+        "before": 652,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+        "originalFlagFile": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+        "prompt": "Name a camera model or brand.",
+        "pack": "food-brands",
+        "before": 91,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/approved-canal-4522.json",
+        "originalFlagFile": "source/dev/questions/approved-canal-4522.json",
+        "prompt": "Name a main canal listed by the Canal & River Trust in its Waterway Dimensions directory as of December 30, 2026.",
+        "pack": "geography",
+        "before": 1778,
+        "after": 35,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-14-03.json",
+        "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+        "pack": "food-brands",
+        "before": 3582,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-06.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-06.json",
+        "prompt": "Name a video game franchise with at least three games",
+        "pack": "gaming",
+        "before": 6187,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-27-06.json",
+        "prompt": "Name an expense that comes with owning or driving a car",
+        "pack": "food-brands",
+        "before": 4123,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/118-v11-expansion-118.json",
+        "originalFlagFile": "source/dev/questions/118-v11-expansion-118.json",
+        "prompt": "Name an animal that lays eggs.",
+        "pack": "science",
+        "before": 180,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "CRITICAL"
+      },
+      {
+        "file": "source/dev/questions/306-idea-306.json",
+        "originalFlagFile": "source/dev/questions/306-idea-306.json",
+        "prompt": "Name a horror TV series.",
+        "pack": "cinema",
+        "before": 1812,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/913-expand-13.json",
+        "originalFlagFile": "source/dev/questions/913-expand-13.json",
+        "prompt": "Name a curry.",
+        "pack": "food-brands",
+        "before": 217,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/943-expand-43.json",
+        "originalFlagFile": "source/dev/questions/943-expand-43.json",
+        "prompt": "Name a music festival.",
+        "pack": "music",
+        "before": 260,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-20-05.json",
+        "prompt": "Name something designed to be used once and thrown away",
+        "pack": "general",
+        "before": 2913,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-23-04.json",
+        "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+        "pack": "general",
+        "before": 10484,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+        "prompt": "Name a Nobel Prize laureate through 2026. People and organizations count, including Economic Sciences.",
+        "pack": "history",
+        "before": 1213,
+        "after": 1028,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+        "originalFlagFile": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+        "prompt": "Name a cocktail or mocktail.",
+        "pack": "general",
+        "before": 99,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-14-07.json",
+        "prompt": "Name a man-made object with legs",
+        "pack": "general",
+        "before": 1887,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-01.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-22-01.json",
+        "prompt": "Name a dessert with a one-word name",
+        "pack": "food-brands",
+        "before": 4940,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-24-05.json",
+        "prompt": "Name something you apply with a brush",
+        "pack": "general",
+        "before": 4062,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-04.json",
+        "prompt": "Name a wild animal that lives in cities",
+        "pack": "science",
+        "before": 6519,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-27-03.json",
+        "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+        "pack": "words",
+        "before": 3163,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+        "prompt": "Name a TV channel for kids",
+        "pack": "cinema",
+        "before": 839,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+        "prompt": "Name a UN member country with a coastline on the Mediterranean Sea or Caribbean Sea. Overseas territories do not count.",
+        "pack": "geography",
+        "before": 46,
+        "after": 41,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+        "prompt": "Name an electronic device you wear",
+        "pack": "general",
+        "before": 875,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "prompt": "Name a UN member state whose listed English name starts and ends with a vowel.",
+        "pack": "geography",
+        "before": 20,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+        "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
+        "pack": "geography",
+        "before": 87,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+        "prompt": "Name a chemical element with 7 or more letters",
+        "pack": "science",
+        "before": 92,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+        "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+        "pack": "geography",
+        "before": 51,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "b978783036ece3044826128f08c25034a46ff373",
+      "fixed": 5,
+      "deleted": 26,
+      "blockedInReviewedShards": 3,
+      "activeFlagsRemaining": 125,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "timestamp": "2026-12-30T07:27:23Z",
     "type": "QA blitz local consolidation",
     "processed": 32,

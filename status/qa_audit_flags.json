@@ -977,122 +977,6 @@
       ]
     },
     {
-      "stage": "checking",
-      "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
-      "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'geography').",
-        "All 19 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Middle-tier mix is materially off target: schooler 47% vs ~30%."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Review the full middle-tier distribution after evidence-based ordering.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'geography').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 19 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "Middle-tier mix is materially off target: schooler 47% vs ~30%.",
-          "action": "Review the full middle-tier distribution after evidence-based ordering.",
-          "samples": []
-        }
-      ],
-      "repairs": [
-        {
-          "timestamp": "2026-12-28T05:21:33Z",
-          "severity": "MEDIUM",
-          "afterSha256": "51075bf174c2819276807a646919be612ab0de69ed8e202c28428bcadcf90b79",
-          "change": "Added USA, which meets the vowel predicate, as a documented abbreviation of United States of America. The complete roster and familiarity distribution remain under review.",
-          "independentlyQaCleared": false
-        }
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "ef6318c404876fab852d4a6f79601c06812ad06ec065744d501a7fa43527618f",
-          "canonicalOutcomes": {
-            "supported": 19
-          },
-          "aliasOutcomes": {},
-          "expectedUnique": 20,
-          "representedUnique": 19,
-          "factStatus": "allStoredRecordsSupportedButCohortIncomplete"
-        }
-      }
-    },
-    {
-      "stage": "checking",
-      "file": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
-      "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'geography').",
-        "The answer pool mixes sovereign states, constituent countries, disputed polities, and local-language names. Eligibility also depends on whether two distinct letters are required.",
-        "All 87 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Specify an accepted country universe, English-name policy, and distinct-letter rule. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'geography').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "The answer pool mixes sovereign states, constituent countries, disputed polities, and local-language names. Eligibility also depends on whether two distinct letters are required.",
-          "action": "Specify an accepted country universe, English-name policy, and distinct-letter rule.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 87 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "52d94abbd827eb9ee8414937658c1d591e6bd025a08504a4cf30caf3d01a2a6a",
-          "canonicalOutcomes": {
-            "supported": 78,
-            "rejected": 6,
-            "unresolved": 3
-          },
-          "aliasOutcomes": {},
-          "expectedUnique": 87,
-          "representedUnique": 78,
-          "factStatus": "partial"
-        }
-      }
-    },
-    {
       "stage": "staging",
       "file": "staging/hourly-vetting/remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
       "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
@@ -1820,143 +1704,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/306-idea-306.json",
-      "prompt": "Name a horror TV series.",
-      "severity": "HIGH",
-      "categories": [
-        "RANKING",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "krillion contains 4 of 1812; expected 2–3.",
-        "The named horror series roster contains individual episodes, media tie-ins and an unbroadcast project. Six of 18 Plankton and three of four Krillion are rejected. The fourth Krillion is unresolved and the numeric maximum is three."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Hold for series-level sources, removal of ineligible entries and reranking.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 4 of 1812; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The named horror series roster contains individual episodes, media tie-ins and an unbroadcast project. Six of 18 Plankton and three of four Krillion are rejected. The fourth Krillion is unresolved and the numeric maximum is three.",
-          "action": "Hold for series-level sources, removal of ineligible entries and reranking.",
-          "samples": [],
-          "sources": [
-            "https://www.netflix.com/browse/genre/83059",
-            "https://www.fxnetworks.com/shows/american-horror-story",
-            "https://abcnews.com/GMA/Culture/ryan-cooglers-files-reboot-picked-hulu/story?id=137233144"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.netflix.com/browse/genre/83059",
-        "https://www.fxnetworks.com/shows/american-horror-story",
-        "https://abcnews.com/GMA/Culture/ryan-cooglers-files-reboot-picked-hulu/story?id=137233144"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/307-idea-307.json",
-      "prompt": "Name a sci-fi TV series.",
-      "severity": "CRITICAL",
-      "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-        "Independent source review confirmed 189 of 197 entries are outside the TV-series scope. The catalog stores episodes, seasons, and character names. Six series are supported and two entries remain unresolved.",
-        "Three of five Plankton entries and the sole Krillion, Green Eyed Monster, are outside scope."
-      ],
-      "sampleBadAnswers": [
-        "Meleon Grayza / Mele on Grayza",
-        "Commandant Meleon / Commandant Mele on",
-        "Prayer",
-        "A Bug's Life",
-        "Sanctuary season 2",
-        "Green Eyed Monster"
-      ],
-      "recommendedAction": "Hold promotion pending a source-verified series roster and reassigned tiers.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "2 normalized canonical collision group(s), covering 4 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "Meleon Grayza / Mele on Grayza",
-            "Commandant Meleon / Commandant Mele on"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "CRITICAL",
-          "issue": "Independent source review confirmed 189 of 197 entries are outside the TV-series scope. The catalog stores episodes, seasons, and character names. Six series are supported and two entries remain unresolved.",
-          "action": "Hold promotion pending a source-verified series roster and reassigned tiers.",
-          "samples": [
-            "Prayer",
-            "A Bug's Life",
-            "Sanctuary season 2",
-            "Green Eyed Monster"
-          ],
-          "sources": [
-            "https://www.henson.com/farscape/",
-            "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
-            "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
-            "https://www.fujitv.com/drama/orphan-black-7-genes/",
-            "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "CRITICAL",
-          "issue": "Three of five Plankton entries and the sole Krillion, Green Eyed Monster, are outside scope.",
-          "action": "Hold promotion pending a source-verified series roster and reassigned tiers.",
-          "samples": [
-            "Prayer",
-            "A Bug's Life",
-            "Sanctuary season 2",
-            "Green Eyed Monster"
-          ],
-          "sources": [
-            "https://www.henson.com/farscape/",
-            "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
-            "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
-            "https://www.fujitv.com/drama/orphan-black-7-genes/",
-            "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.henson.com/farscape/",
-        "https://www.syfy.com/syfy-wire/where-to-stream-amanda-tapping-syfy-series-sanctuary",
-        "https://www.amcglobalmedia.com/2023/03/30/all-five-seasons-of-acclaimed-drama-orphan-black-now-streaming-exclusively-on-amc-in-celebration-of-the-landmark-series-10th-anniversary/",
-        "https://www.fujitv.com/drama/orphan-black-7-genes/",
-        "https://tv.apple.com/us/show/farscape-the-peacekeeper-wars/umc.cmc.6nsjfl0hejbeq9bsczdhayils"
-      ],
-      "factualReview": {
-        "canonical": {
-          "supported": 6,
-          "rejected": 189,
-          "unresolved": 2
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "reviewedBytesSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d",
-        "decisionLedgerSha256": "044d14e46f580525efb094e6497913a236797579e967af48c31de74182038b5a"
-      }
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/911-expand-11.json",
       "prompt": "Name a song that reached number one on the UK Singles Chart.",
       "severity": "HIGH",
@@ -2014,307 +1761,6 @@
           "factStatus": "partial"
         }
       }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/913-expand-13.json",
-      "prompt": "Name a curry.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All five Plankton are outside the named curry dish and style scope. There are 33 supported, 66 rejected and 118 unresolved canonicals. The imports include artist metadata, seasoning brands, clubs and condiments. Numeric tier counts fit; sources and a legacy pack decision remain open."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm owner-intended category before a future promotion or publication. Rebuild the eligible traditional curry identities and tier order before owner promotion review.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "All five Plankton are outside the named curry dish and style scope. There are 33 supported, 66 rejected and 118 unresolved canonicals. The imports include artist metadata, seasoning brands, clubs and condiments. Numeric tier counts fit; sources and a legacy pack decision remain open.",
-          "action": "Rebuild the eligible traditional curry identities and tier order before owner promotion review.",
-          "samples": [],
-          "sources": [
-            "https://concord.com/concord-albums/melt-my-eyez/",
-            "https://www.mccormick.com.au/keens/products/curry/keens-traditional-curry-powder",
-            "https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures",
-            "https://www.keralatourism.org/kerala-food/kerala-fish-moliee/152/"
-          ]
-        }
-      ],
-      "sources": [
-        "https://concord.com/concord-albums/melt-my-eyez/",
-        "https://www.mccormick.com.au/keens/products/curry/keens-traditional-curry-powder",
-        "https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures",
-        "https://www.keralatourism.org/kerala-food/kerala-fish-moliee/152/"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-camera-model-or-brand-2674.json",
-      "prompt": "Name a camera model or brand.",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "Camera model scope is contained within the camera model or brand prompt.",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Camera model scope is contained within the camera model or brand prompt.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "staging/hourly-vetting/remake-camera-model.json"
-          ]
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        }
-      ],
-      "relatedFiles": [
-        "staging/hourly-vetting/remake-camera-model.json"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-canal-4522.json",
-      "prompt": "Name a canal.",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "krillion contains 4 of 1778; expected 2–3."
-      ],
-      "sampleBadAnswers": [
-        "Narrowboat / Narrow Boat"
-      ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "Narrowboat / Narrow Boat"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 4 of 1778; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
-      "prompt": "Name a cocktail or mocktail.",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-human-bone-4115.json",
-      "prompt": "Name a human bone.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "The question does not define whether a bone type, an individual paired bone, or a group of fused bones is the scoring unit, but the file asserts limitedScopeAtLimit.",
-        "The top-tier pool treats Skull as a single bone and Cranium as its alias, mixing a composite structure with an individual-bone prompt."
-      ],
-      "sampleBadAnswers": [
-        "Skull → Cranium"
-      ],
-      "recommendedAction": "Define the anatomical granularity and reconcile the limited-scope claim. Define the scoring unit, then validate individual bone names and equivalent aliases against an anatomy reference.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "The question does not define whether a bone type, an individual paired bone, or a group of fused bones is the scoring unit, but the file asserts limitedScopeAtLimit.",
-          "action": "Define the anatomical granularity and reconcile the limited-scope claim.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The top-tier pool treats Skull as a single bone and Cranium as its alias, mixing a composite structure with an individual-bone prompt.",
-          "action": "Define the scoring unit, then validate individual bone names and equivalent aliases against an anatomy reference.",
-          "samples": [
-            "Skull → Cranium"
-          ],
-          "sources": [
-            "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
-          ]
-        }
-      ],
-      "sources": [
-        "https://my.clevelandclinic.org/health/articles/24675-hip-joint",
-        "https://my.clevelandclinic.org/health/body/22503-femur",
-        "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
-      ],
-      "coverage": {
-        "secondPinnedFactualFollowup": {
-          "contentSha256": "2ff8883398a7063f64d87912cf17f35ed2acf5f22a405058cadd3d9eacbba0a4",
-          "canonicalOutcomes": {
-            "supported": 47,
-            "rejected": 5,
-            "unresolved": 16
-          },
-          "aliasOutcomes": {
-            "supported": 40,
-            "rejected": 6,
-            "unresolved": 18
-          },
-          "catalogExpected": 120,
-          "catalogRepresented": 47,
-          "fullyQaCleared": false
-        }
-      }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
-      "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'food-brands').",
-        "Cheese scope is contained in the cheese or yogurt prompt.",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 3582 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Public yogurt classifications support seven stored entries. Another 3,575 entries remain unresolved, including 141 possible matches to the separate protected cheese cohort.",
-        "One of 11 Plankton has factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact yogurt classification without inferring eligibility from flavor, fermentation alone, or a similar cheese label.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Cheese scope is contained in the cheese or yogurt prompt.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "staging/hourly-vetting/v11-vetted-027-cheese.json"
-          ]
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 3582 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Public yogurt classifications support seven stored entries. Another 3,575 entries remain unresolved, including 141 possible matches to the separate protected cheese cohort.",
-          "action": "Verify the exact yogurt classification without inferring eligibility from flavor, fermentation alone, or a similar cheese label.",
-          "samples": [],
-          "sources": [
-            "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
-            "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "One of 11 Plankton has factual support and all four Krillion remain unresolved. Both numeric bands pass. Rank provenance remains held.",
-          "action": "Verify the exact yogurt classification without inferring eligibility from flavor, fermentation alone, or a similar cheese label.",
-          "samples": [],
-          "sources": [
-            "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
-            "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "staging/hourly-vetting/v11-vetted-027-cheese.json"
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07",
-        "decisionLedgerSha256": "bfca35dcd04e6448752b95606413ae09acd1803f85ef1c918dc707d9b3dd70b7",
-        "decisionVectorSha256": "7d7526822849cf4230821636422e972a93bb0ca73fcf9dac3a21f75dc61d527b",
-        "sourceIndexSha256": "07cfca8e481187e1c6235e21e90050f23f0fbfb476e8547bc7f719ee8369c228",
-        "canonical": {
-          "supported": 7,
-          "rejected": 0,
-          "unresolved": 3575
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%3A%2F%2Fworkspace.fao.org%2Fsites%2Fcodex%2FStandards%2FCXS+243-2003%2FCXS_243e.pdf#page=3",
-        "https://www.dairy.com.au/products-and-recipes/dairy-products/yoghurt"
-      ]
     },
     {
       "stage": "prod",
@@ -2395,202 +1841,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
-      "prompt": "Name a man-made object with legs",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'general').",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 1887 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "krillion contains 4 of 1887; expected 2–3.",
-        "Museum and maker records support 14 named manufactured objects with physical support legs. The remaining 1,873 entries are unresolved. The compiler finds no canonical collisions.",
-        "The 18 Plankton meet the numeric band and five have factual support. Four saved Krillion exceed the band of two to three, and all four are factually unresolved. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Verify the exact named object and its documented physical support legs before reassessing the Krillion assignments.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'general').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 1887 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 4 of 1887; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Museum and maker records support 14 named manufactured objects with physical support legs. The remaining 1,873 entries are unresolved. The compiler finds no canonical collisions.",
-          "action": "Verify the exact named object and its documented physical support legs before reassessing the Krillion assignments.",
-          "samples": [],
-          "sources": [
-            "https://collections.vam.ac.uk/",
-            "https://www.getty.edu/research/vocabularies/aat/300040773",
-            "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The 18 Plankton meet the numeric band and five have factual support. Four saved Krillion exceed the band of two to three, and all four are factually unresolved. Rank provenance remains held.",
-          "action": "Verify the exact named object and its documented physical support legs before reassessing the Krillion assignments.",
-          "samples": [],
-          "sources": [
-            "https://collections.vam.ac.uk/",
-            "https://www.getty.edu/research/vocabularies/aat/300040773",
-            "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e",
-        "decisionLedgerSha256": "b37a96574f5c58087f182e08583409bb2b33da89204b52be25e073962b322fea",
-        "decisionVectorSha256": "e2f0a034cc5e3fa1bf6c5b2f0f2436d1cf8303c87aeca731bf335e992e5938bc",
-        "sourceIndexSha256": "0c5f957281a842d2f8c7700fd1b00f54763c4c94753b1123e71bdb3be2a5d037",
-        "canonical": {
-          "supported": 14,
-          "rejected": 0,
-          "unresolved": 1873
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://collections.vam.ac.uk/",
-        "https://www.getty.edu/research/vocabularies/aat/300040773",
-        "https://www.ikea.com/us/en/cat/tables-desks-fu004/"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
-      "prompt": "Name something designed to be used once and thrown away",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'general').",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 2913 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "The review supports 49 items documented as designed for single use and leaves 2,864 unresolved. The sources distinguish intentional single-use design from disposing of a normally reusable article. The existing flagged context review remains open.",
-        "Nine of ten Plankton meet the membership test, and the remaining Plankton and all four Krillion remain unresolved. Both numeric size bands pass, with rank evidence still pending."
-      ],
-      "sampleBadAnswers": [
-        "Sexual assault kit"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify one-use design and check the separately flagged context on the exact stored material before any payload decision.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'general').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-          "action": "Review context against the prompt and audience policy before promotion or replay.",
-          "samples": [
-            "Sexual assault kit"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 2913 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The review supports 49 items documented as designed for single use and leaves 2,864 unresolved. The sources distinguish intentional single-use design from disposing of a normally reusable article. The existing flagged context review remains open.",
-          "action": "Verify one-use design and check the separately flagged context on the exact stored material before any payload decision.",
-          "samples": [],
-          "sources": [
-            "https://www.fda.gov/media/164194/download#page=39",
-            "https://eur-lex.europa.eu/eli/dir/2019/904",
-            "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "Nine of ten Plankton meet the membership test, and the remaining Plankton and all four Krillion remain unresolved. Both numeric size bands pass, with rank evidence still pending.",
-          "action": "Verify one-use design and check the separately flagged context on the exact stored material before any payload decision.",
-          "samples": [],
-          "sources": [
-            "https://www.fda.gov/media/164194/download#page=39",
-            "https://eur-lex.europa.eu/eli/dir/2019/904",
-            "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e",
-        "decisionLedgerSha256": "1db17ced0c540d869909a7e0c2a58c650563bb01ecec02af31ab03de56364be9",
-        "decisionVectorSha256": "e0f703735941e472df4cd4cf392dbc4f81af02fc5eb6bcd8f18ad63f70cbf59f",
-        "sourceIndexSha256": "868b46c187162a3c58ea6a760326d7e6db97db51dda6728e2e286a1e2d216849",
-        "canonical": {
-          "supported": 49,
-          "rejected": 0,
-          "unresolved": 2864
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.fda.gov/media/164194/download#page=39",
-        "https://eur-lex.europa.eu/eli/dir/2019/904",
-        "https://www.kodakprofessional.com/en-gb/photographers/film/single-use-cameras"
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/krillion-io-2026-12-20-07.json",
       "prompt": "Name an app or product by Google, Microsoft or Adobe",
       "severity": "MEDIUM",
@@ -2661,91 +1911,6 @@
         "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985",
         "https://cloud.google.com/products",
         "https://www.adobe.com/products/catalog.html"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-22-01.json",
-      "prompt": "Name a dessert with a one-word name",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'food-brands').",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 4940 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "This audit supports 155 names with both one-word spelling and an independently documented dessert sense. It leaves 4,785 unresolved, including compounds, regional spellings and ingredients or sweet foods lacking evidence of dessert use.",
-        "The numeric rarity bands pass. Nine Plankton meet the source test. Six Plankton and all four Krillion remain unresolved, with rank evidence still pending."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Check the exact spelling and culinary dessert identity independently before reviewing category and rank.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 4940 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "This audit supports 155 names with both one-word spelling and an independently documented dessert sense. It leaves 4,785 unresolved, including compounds, regional spellings and ingredients or sweet foods lacking evidence of dessert use.",
-          "action": "Check the exact spelling and culinary dessert identity independently before reviewing category and rank.",
-          "samples": [],
-          "sources": [
-            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
-            "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The numeric rarity bands pass. Nine Plankton meet the source test. Six Plankton and all four Krillion remain unresolved, with rank evidence still pending.",
-          "action": "Check the exact spelling and culinary dessert identity independently before reviewing category and rank.",
-          "samples": [],
-          "sources": [
-            "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
-            "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "cea6d5377f3e9c667cd00c69719c0242255592c00b189adaa297199ebe553a71",
-        "decisionLedgerSha256": "96e0b0a0033c1e16845a2a5ee6c89140817f1a1f2c9c8e68cac518dc05cc402f",
-        "decisionVectorSha256": "5baeb296bc9ee98dd566db6b2432a8aab8cb9e0360a0002ab21d2eb50deb8887",
-        "sourceIndexSha256": "34cf3f76155bbaaf0f5f7dea67f62397bd2f7c36af69ba4a5dd995eb746d64bf",
-        "canonical": {
-          "supported": 155,
-          "rejected": 0,
-          "unresolved": 4785
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/cat/sweets/index.html",
-        "https://webgate.ec.europa.eu/eambrosia-api/api/v2/geographical-indications"
       ]
     },
     {
@@ -2869,124 +2034,6 @@
           "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
           "samples": []
         }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-23-04.json",
-      "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'general').",
-        "The prompt joins unrelated meanings of bar across open-ended product, object, place and language domains.",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "21 normalized canonical collision group(s), covering 42 records. Distinct entities can share a label.",
-        "All 10484 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Lexical and food reference records support 55 named kinds of bar. Another 10,429 entries remain unresolved. The compiler suppresses one duplicate row, and the broader text comparison finds 21 groups. Four prior candy scoring overlaps supply no membership evidence for this question.",
-        "The numeric tier bands pass. Seven of 31 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [
-        "Rebar / Re:Bar",
-        "Honey bar / HoneyBar",
-        "Fitbar / Fit bar",
-        "Sway bar / Swaybar",
-        "Desk bar / Deskbar",
-        "Fly bar / Flybar"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose one meaning with a verifiable membership rule. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact noun sense or established kind of bar before reviewing ranks. A phrase containing the word alone is insufficient.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'general').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "The prompt joins unrelated meanings of bar across open-ended product, object, place and language domains.",
-          "action": "Choose one meaning with a verifiable membership rule.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "21 normalized canonical collision group(s), covering 42 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "Rebar / Re:Bar",
-            "Honey bar / HoneyBar",
-            "Fitbar / Fit bar",
-            "Sway bar / Swaybar",
-            "Desk bar / Deskbar",
-            "Fly bar / Flybar"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 10484 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "Lexical and food reference records support 55 named kinds of bar. Another 10,429 entries remain unresolved. The compiler suppresses one duplicate row, and the broader text comparison finds 21 groups. Four prior candy scoring overlaps supply no membership evidence for this question.",
-          "action": "Verify the exact noun sense or established kind of bar before reviewing ranks. A phrase containing the word alone is insufficient.",
-          "samples": [],
-          "sources": [
-            "https://en-word.net/",
-            "https://dictionary.cambridge.org/dictionary/english/bar",
-            "https://fdc.nal.usda.gov/"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "The numeric tier bands pass. Seven of 31 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held.",
-          "action": "Verify the exact noun sense or established kind of bar before reviewing ranks. A phrase containing the word alone is insufficient.",
-          "samples": [],
-          "sources": [
-            "https://en-word.net/",
-            "https://dictionary.cambridge.org/dictionary/english/bar",
-            "https://fdc.nal.usda.gov/"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "fa099e0f0ffc52bd45915679408e6161fa941e19a426cef87fc6d2c2a9899a07",
-        "decisionLedgerSha256": "87f9c93d6cce3a172a4954fabee7bc60da60898bf9b45227424e90641403feef",
-        "decisionVectorSha256": "7f7e7803da5c4c71e80cbd57386859e7f9a25657870d414be263d3ce0f8e6074",
-        "sourceIndexSha256": "9622f2acffc1c32cf4a0e273384a4905c2224e6476c21fa32bb56f0d0c13983c",
-        "canonical": {
-          "supported": 55,
-          "rejected": 0,
-          "unresolved": 10429
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://en-word.net/",
-        "https://dictionary.cambridge.org/dictionary/english/bar",
-        "https://fdc.nal.usda.gov/"
       ]
     },
     {
@@ -3119,91 +2166,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
-      "prompt": "Name something you apply with a brush",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'general').",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 4062 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Materials references and maker descriptions support nine named materials explicitly applied with a brush. The remaining 4,053 entries are unresolved. The compiler finds no canonical collisions.",
-        "The numeric tier bands pass. One of 12 Plankton has factual support, and all four Krillion remain unresolved. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify brush application for each named material or formulation before reviewing its rank.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'general').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 4062 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Materials references and maker descriptions support nine named materials explicitly applied with a brush. The remaining 4,053 entries are unresolved. The compiler finds no canonical collisions.",
-          "action": "Verify brush application for each named material or formulation before reviewing its rank.",
-          "samples": [],
-          "sources": [
-            "https://cameo.mfa.org/wiki/Main_Page",
-            "https://cameo.mfa.org/wiki/Coating"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The numeric tier bands pass. One of 12 Plankton has factual support, and all four Krillion remain unresolved. Rank provenance remains held.",
-          "action": "Verify brush application for each named material or formulation before reviewing its rank.",
-          "samples": [],
-          "sources": [
-            "https://cameo.mfa.org/wiki/Main_Page",
-            "https://cameo.mfa.org/wiki/Coating"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada",
-        "decisionLedgerSha256": "33efcb15e9f15e36ee3c953c42e5ee7f2d5ce49ab62bcc7f1e98e4d6b2dadff4",
-        "decisionVectorSha256": "b5eb5b95ce23dfb81518e2f08231e4794973356dc75d60c029de7df61c77325a",
-        "sourceIndexSha256": "e023d045fb844cfc3f08a46a803d4e54fd4f8acf4064365034fa796f240c56d2",
-        "canonical": {
-          "supported": 9,
-          "rejected": 0,
-          "unresolved": 4053
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://cameo.mfa.org/wiki/Main_Page",
-        "https://cameo.mfa.org/wiki/Coating"
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
       "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
       "severity": "MEDIUM",
@@ -3302,95 +2264,6 @@
       ]
     },
     {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-25-06.json",
-      "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'science').",
-        "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 3674 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "The CMS classification and MedlinePlus support 216 stored names as internal body parts or endogenous material. The remaining 3,458 entries are unresolved. The compiler suppresses two duplicate rows.",
-        "The numeric tier bands pass. Four of 11 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [
-        "Self-harm scar"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact named target against public terminology and keep procedure and device terms outside that comparison. Retain the existing scope hold.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'science').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-          "action": "Review context against the prompt and audience policy before promotion or replay.",
-          "samples": [
-            "Self-harm scar"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 3674 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The CMS classification and MedlinePlus support 216 stored names as internal body parts or endogenous material. The remaining 3,458 entries are unresolved. The compiler suppresses two duplicate rows.",
-          "action": "Verify the exact named target against public terminology and keep procedure and device terms outside that comparison. Retain the existing scope hold.",
-          "samples": [],
-          "sources": [
-            "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
-            "https://medlineplus.gov/surgery.html"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "The numeric tier bands pass. Four of 11 Plankton meet the factual test, and all four Krillion remain unresolved. Rank provenance remains held.",
-          "action": "Verify the exact named target against public terminology and keep procedure and device terms outside that comparison. Retain the existing scope hold.",
-          "samples": [],
-          "sources": [
-            "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
-            "https://medlineplus.gov/surgery.html"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "e1f76ec35795035115abb6bb2b08b6bd78d75cc8cbea1d73d969f2d535a0879f",
-        "decisionLedgerSha256": "fac6112438028d932fcc20e682822356747a2784c347e44b3337117c752e3cd4",
-        "decisionVectorSha256": "adccc41abc38fd91d762e25ad8426f1f207f72248db1837b4c259550f4f2f21b",
-        "sourceIndexSha256": "b4977a2b6f9ca46552208f0666d6c85ebcdce1c38c70da5031d94efe773ee4c7",
-        "canonical": {
-          "supported": 216,
-          "rejected": 0,
-          "unresolved": 3458
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.cms.gov/medicare/coding-billing/icd-10-codes",
-        "https://medlineplus.gov/surgery.html"
-      ]
-    },
-    {
       "stage": "prod",
       "file": "source/questions/krillion-io-2026-12-26-02.json",
       "prompt": "Name something that has an electric version and a non-electric version",
@@ -3476,252 +2349,6 @@
         "https://oralb.com/en-us/manual-toothbrushes/",
         "https://oralb.com/en-us/oral-health/why-oral-b/electric-toothbrushes/types-of-toothbrushes/",
         "https://electra.trekbikes.com/us/en_US/new-to-e-bikes/"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-26-03.json",
-      "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'music').",
-        "Spotify listener counts change and country of origin can be ambiguous for groups.",
-        "10 normalized canonical collision group(s), covering 20 records. Distinct entities can share a label.",
-        "All 12449 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [
-        "SHÉ / S.H.E",
-        "M.I.A. / Mia",
-        "AKA / a!ka",
-        "AURA / Au/Ra",
-        "Abracadabra / Abra Cadabra",
-        "vic / V.I.C"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a Spotify observation date and define origin for multi-national acts. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'music').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "Spotify listener counts change and country of origin can be ambiguous for groups.",
-          "action": "Pin a Spotify observation date and define origin for multi-national acts.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "10 normalized canonical collision group(s), covering 20 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "SHÉ / S.H.E",
-            "M.I.A. / Mia",
-            "AKA / a!ka",
-            "AURA / Au/Ra",
-            "Abracadabra / Abra Cadabra",
-            "vic / V.I.C"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 12449 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-26-04.json",
-      "prompt": "Name a wild animal that lives in cities",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'science').",
-        "All 6519 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Municipal wildlife profiles and repeated public observations within verified city limits support 295 animal labels. The documented evidence establishes recurring presence. Another 6,224 labels remain unresolved. The compiler finds no canonical scoring-key collisions.",
-        "The numeric tier bands pass. Six Plankton meet the factual test, and 14 Plankton and all four Krillion remain unresolved. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify documented free-living occurrence in the city for the exact animal identity, then review rank independently.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'science').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 6519 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Municipal wildlife profiles and repeated public observations within verified city limits support 295 animal labels. The documented evidence establishes recurring presence. Another 6,224 labels remain unresolved. The compiler finds no canonical scoring-key collisions.",
-          "action": "Verify documented free-living occurrence in the city for the exact animal identity, then review rank independently.",
-          "samples": [],
-          "sources": [
-            "https://www.nycgovparks.org/programs/wildlife-management",
-            "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The numeric tier bands pass. Six Plankton meet the factual test, and 14 Plankton and all four Krillion remain unresolved. Rank provenance remains held.",
-          "action": "Verify documented free-living occurrence in the city for the exact animal identity, then review rank independently.",
-          "samples": [],
-          "sources": [
-            "https://www.nycgovparks.org/programs/wildlife-management",
-            "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "bef0a25d570ac7a3b611c24678de48c098c003df3f3eb13b32d4f654276e7a2a",
-        "decisionLedgerSha256": "2fc59983acbd9b0f441f70d8369eccb7d91cb2f8965ef1bff0556a3f40de3dcb",
-        "decisionVectorSha256": "713798c396868309c305820428e19c4e4890fb6e757d522d7946131a0704bad5",
-        "sourceIndexSha256": "47ede0eb98587f90f8ec8aada7c0e5187dde750bfb3b1efd75576fe76d9e8359",
-        "canonical": {
-          "supported": 295,
-          "rejected": 0,
-          "unresolved": 6224
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.nycgovparks.org/programs/wildlife-management",
-        "https://www.toronto.ca/community-people/animals-pets/wildlife-in-the-city/"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-26-06.json",
-      "prompt": "Name a video game franchise with at least three games",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'gaming').",
-        "Franchises with at least three games are a subset of the unrestricted franchise prompt.",
-        "3 normalized canonical collision group(s), covering 6 records. Distinct entities can share a label.",
-        "All 6187 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Publisher catalogues support 12 named franchises with three distinct releases. Another 6,175 entries remain unresolved, including 44 possible matches to the separate Hall of Fame cohort. Three looser label groups cause no exact scoring-key suppression.",
-        "All 19 Plankton and four Krillion remain factually unresolved. The numeric bands pass. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [
-        "Dream World / Dreamworld",
-        "El Dorado Gate / Eldorado Gate",
-        "One Night / Onenight"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm three distinct original titles from the same named franchise. Preserve the separate Hall of Fame classification and leave ambiguous title or series matches unresolved.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'gaming').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Franchises with at least three games are a subset of the unrestricted franchise prompt.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "staging/hourly-vetting/remake-video-game-franchise.json"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "3 normalized canonical collision group(s), covering 6 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "Dream World / Dreamworld",
-            "El Dorado Gate / Eldorado Gate",
-            "One Night / Onenight"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 6187 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Publisher catalogues support 12 named franchises with three distinct releases. Another 6,175 entries remain unresolved, including 44 possible matches to the separate Hall of Fame cohort. Three looser label groups cause no exact scoring-key suppression.",
-          "action": "Confirm three distinct original titles from the same named franchise. Preserve the separate Hall of Fame classification and leave ambiguous title or series matches unresolved.",
-          "samples": [],
-          "sources": [
-            "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
-            "https://persona.atlus.com/series/portal/us/sp/"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "All 19 Plankton and four Krillion remain factually unresolved. The numeric bands pass. Rank provenance remains held.",
-          "action": "Confirm three distinct original titles from the same named franchise. Preserve the separate Hall of Fame classification and leave ambiguous title or series matches unresolved.",
-          "samples": [],
-          "sources": [
-            "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
-            "https://persona.atlus.com/series/portal/us/sp/"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "staging/hourly-vetting/remake-video-game-franchise.json"
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "2732a9673302b4979dc100844cd9b7c16ca2acb98d5da5c0ba55476d7f867796",
-        "decisionLedgerSha256": "b5bf5c8acd8aa965bc67c7fdd779f396d05496b9dbfe9c2ae034de8aa2ee3632",
-        "decisionVectorSha256": "8b0f0546c00bd8ff8c37b332516ae24e065cd26c3eaa67a9fe09ab4dd168026a",
-        "sourceIndexSha256": "4ff4f04f059885a449694f7f6159ed937be770cf8b03d16c4f2ee20ef6161efd",
-        "canonical": {
-          "supported": 12,
-          "rejected": 0,
-          "unresolved": 6175
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.nintendo.com/jp/character/splatoon/en/history/index.html",
-        "https://persona.atlus.com/series/portal/us/sp/"
       ]
     },
     {
@@ -3819,93 +2446,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
-      "prompt": "Name a word for a piece of something (like “slice”, single words only)",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'words').",
-        "All 3163 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "All 3,163 printed labels contain one token. A bounded WordNet and dictionary review supports only 135 exact part senses and leaves 3,026 unresolved. Slither and Yacht fail the sense test. Yacht also occupies a Krillion slot. All 10 Plankton fit the stated sense.",
-        "Yacht is outside the piece or component sense and occupies one of the four Krillion slots. The other three Krillion remain unresolved."
-      ],
-      "sampleBadAnswers": [
-        "Slither",
-        "Yacht"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify exact documented noun senses and replace out-of-scope labels in an authorized repair. Check tier evidence before promotion.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'words').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 3163 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 3,163 printed labels contain one token. A bounded WordNet and dictionary review supports only 135 exact part senses and leaves 3,026 unresolved. Slither and Yacht fail the sense test. Yacht also occupies a Krillion slot. All 10 Plankton fit the stated sense.",
-          "action": "Verify exact documented noun senses and replace out-of-scope labels in an authorized repair. Check tier evidence before promotion.",
-          "samples": [
-            "Slither",
-            "Yacht"
-          ],
-          "sources": [
-            "https://wordnet.princeton.edu/",
-            "https://dictionary.cambridge.org/dictionary/english/slither",
-            "https://dictionary.cambridge.org/dictionary/english/morsel",
-            "https://dictionary.cambridge.org/dictionary/english/sliver"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "Yacht is outside the piece or component sense and occupies one of the four Krillion slots. The other three Krillion remain unresolved.",
-          "action": "Verify exact documented noun senses and replace out-of-scope labels in an authorized repair. Check tier evidence before promotion.",
-          "samples": [],
-          "sources": [
-            "https://wordnet.princeton.edu/",
-            "https://dictionary.cambridge.org/dictionary/english/slither",
-            "https://dictionary.cambridge.org/dictionary/english/morsel",
-            "https://dictionary.cambridge.org/dictionary/english/sliver"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4",
-        "decisionLedgerSha256": "4cf1297761b9bfbdb2d42dd1cfbbdb79d9bffbd365af3d2e493de6db653de197",
-        "canonical": {
-          "supported": 135,
-          "rejected": 2,
-          "unresolved": 3026
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://wordnet.princeton.edu/",
-        "https://dictionary.cambridge.org/dictionary/english/slither",
-        "https://dictionary.cambridge.org/dictionary/english/morsel",
-        "https://dictionary.cambridge.org/dictionary/english/sliver"
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/krillion-io-2026-12-27-05.json",
       "prompt": "Name a non-human character from a Disney animation or Pixar movie",
       "severity": "MEDIUM",
@@ -3997,91 +2537,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
-      "prompt": "Name an expense that comes with owning or driving a car",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'food-brands').",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 4123 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Published expenditure classifications and documented service and fee categories support 62 expense identities. This bounded review leaves 4,061 unresolved, including optional, geographic or indirect costs lacking exact support.",
-        "The numeric tier bands pass. Nine Plankton meet the factual test, and three Plankton and all four Krillion remain unresolved. Rank provenance remains open."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the named expense and its documented ownership or driving context, then review ranking separately.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 4123 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Published expenditure classifications and documented service and fee categories support 62 expense identities. This bounded review leaves 4,061 unresolved, including optional, geographic or indirect costs lacking exact support.",
-          "action": "Verify the named expense and its documented ownership or driving context, then review ranking separately.",
-          "samples": [],
-          "sources": [
-            "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
-            "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The numeric tier bands pass. Nine Plankton meet the factual test, and three Plankton and all four Krillion remain unresolved. Rank provenance remains open.",
-          "action": "Verify the named expense and its documented ownership or driving context, then review ranking separately.",
-          "samples": [],
-          "sources": [
-            "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
-            "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef",
-        "decisionLedgerSha256": "092a2f619ac4bd4f722518bdf2a4b31f99ce3dbcaaa4c172e36c5c2754f590bd",
-        "decisionVectorSha256": "68455595fb24bb3abc2ebae62a196a70abb0810f57d615a87aa27eb5d962fef7",
-        "sourceIndexSha256": "ae4a990f8c4b9003bd6ea6a8c1c802266fc2a2b10aefa6abdecfd0671a65d5f1",
-        "canonical": {
-          "supported": 62,
-          "rejected": 0,
-          "unresolved": 4061
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf",
-        "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/"
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/remake-mammal.json",
       "prompt": "Name a mammal.",
       "severity": "HIGH",
@@ -4120,399 +2575,6 @@
           "fullyQaCleared": false
         }
       }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
-      "prompt": "Name a TV channel for kids",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 839 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "One actual normalized key collision between unqualified Teletoon and France’s Télétoon+ at indices 44 and 238. Canadian TELETOON+ is a separate streaming service. 152 supported, three out of scope, 684 held pending market, historical channel, and service-format rules. Counts fit; one of eight Plankton and two of three Krillion remain unresolved."
-      ],
-      "sampleBadAnswers": [
-        "Teletoon / Télétoon+"
-      ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Disambiguate the channels by market and service and confirm the rule for former channels before promotion.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "Teletoon / Télétoon+"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 839 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "One actual normalized key collision between unqualified Teletoon and France’s Télétoon+ at indices 44 and 238. Canadian TELETOON+ is a separate streaming service. 152 supported, three out of scope, 684 held pending market, historical channel, and service-format rules. Counts fit; one of eight Plankton and two of three Krillion remain unresolved.",
-          "action": "Disambiguate the channels by market and service and confirm the rule for former channels before promotion.",
-          "samples": [],
-          "sources": [
-            "https://mavise.obs.coe.int/advanced-search-api?service_type=0&genre=3",
-            "https://boutique.canalplus.com/experience-canal-plus/chaines/teletoon-plus/",
-            "https://www.teletoonplus.ca/",
-            "https://web.crtc.gc.ca/eng/archive/2025/2025-327.htm",
-            "https://www.abc.net.au/about/media-centre/press-releases/introducing-abc-family-and-abc-entertains/103901298"
-          ]
-        }
-      ],
-      "sources": [
-        "https://mavise.obs.coe.int/advanced-search-api?service_type=0&genre=3",
-        "https://boutique.canalplus.com/experience-canal-plus/chaines/teletoon-plus/",
-        "https://www.teletoonplus.ca/",
-        "https://web.crtc.gc.ca/eng/archive/2025/2025-327.htm",
-        "https://www.abc.net.au/about/media-centre/press-releases/introducing-abc-family-and-abc-entertains/103901298"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
-      "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "All 46 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 46 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "d916e78333ea6cf69c3e987048f8dcb8bf274605ac7813f6ea5a239c8ee6fb3a",
-          "canonicalOutcomes": {
-            "unresolved": 46
-          },
-          "aliasOutcomes": {},
-          "expectedUnique": null,
-          "representedUnique": null,
-          "factStatus": "scopeBlocked"
-        }
-      }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
-      "prompt": "Name a Nobel Prize laureate.",
-      "severity": "HIGH",
-      "categories": [
-        "RANKING",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "krillion contains 4 of 1213; expected 2–3.",
-        "The pool contains a film title linked to a film page as if it were a laureate. The laureate entry is Mother Teresa."
-      ],
-      "sampleBadAnswers": [
-        "Mother Teresa of Calcutta"
-      ],
-      "recommendedAction": "Recalibrate only after gathering defensible popularity and global familiarity evidence. Join to the Nobel Foundation laureate roster by identity and resolve unmatched record names.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 4 of 1213; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The pool contains a film title linked to a film page as if it were a laureate. The laureate entry is Mother Teresa.",
-          "action": "Join to the Nobel Foundation laureate roster by identity and resolve unmatched record names.",
-          "samples": [
-            "Mother Teresa of Calcutta"
-          ],
-          "sources": [
-            "https://www.nobelprize.org/prizes/peace/1979/teresa/facts/",
-            "https://api.nobelprize.org/2.1/laureates?limit=2000"
-          ]
-        }
-      ],
-      "sources": [
-        "https://api.nobelprize.org/2.1/laureates?limit=2000",
-        "https://www.nobelprize.org/prizes/peace/1979/teresa/facts/"
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "b0b05ec32a445c44b926c924d271bf4054a652c85cf9c94f1271d241a2085e1d",
-          "canonicalOutcomes": {
-            "supported": 1016,
-            "unresolved": 190,
-            "rejected": 7
-          },
-          "aliasOutcomes": {},
-          "expectedUnique": 1028,
-          "representedUnique": 1014,
-          "factStatus": "partial"
-        }
-      }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
-      "prompt": "Name a historic battlefield.",
-      "severity": "HIGH",
-      "categories": [
-        "RANKING",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "krillion contains 1 of 344; expected 2–3.",
-        "155 of 344 labels are confirmed outside the historic battlefield scope. The source-backed review supports 128 and leaves 61 unresolved. The rejected endpoints include tombs and memorials, the Amsterdam wreck and a broad heritage category.",
-        "All five Plankton and the sole Krillion are ineligible. The stored one Krillion is also below the two-to-three count band."
-      ],
-      "sampleBadAnswers": [
-        "Grant's Tomb",
-        "Amsterdam",
-        "Hamilton Grange National Memorial",
-        "Washington Monument",
-        "Federal Hall",
-        "Native American Heritage Sites"
-      ],
-      "recommendedAction": "Hold promotion for owner review. Build the roster from documented combat grounds, then reassess familiarity and the rare tail.",
-      "findings": [
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 1 of 344; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "155 of 344 labels are confirmed outside the historic battlefield scope. The source-backed review supports 128 and leaves 61 unresolved. The rejected endpoints include tombs and memorials, the Amsterdam wreck and a broad heritage category.",
-          "action": "Hold promotion for owner review. Build the roster from documented combat grounds, then reassess familiarity and the rare tail.",
-          "samples": [
-            "Grant's Tomb",
-            "Amsterdam",
-            "Hamilton Grange National Memorial",
-            "Washington Monument",
-            "Federal Hall",
-            "Native American Heritage Sites"
-          ],
-          "sources": [
-            "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
-            "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
-            "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "All five Plankton and the sole Krillion are ineligible. The stored one Krillion is also below the two-to-three count band.",
-          "action": "Hold promotion for owner review. Build the roster from documented combat grounds, then reassess familiarity and the rare tail.",
-          "samples": [
-            "Grant's Tomb",
-            "Amsterdam",
-            "Hamilton Grange National Memorial",
-            "Washington Monument",
-            "Federal Hall",
-            "Native American Heritage Sites"
-          ],
-          "sources": [
-            "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
-            "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
-            "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/",
-        "https://inspire.hes.scot/arcgis/rest/services/HES/Battlefields_Inventory_Boundary/MapServer",
-        "https://www.nps.gov/orgs/2287/battlefield-boundaries-map.htm"
-      ],
-      "factualReview": {
-        "canonical": {
-          "supported": 128,
-          "rejected": 155,
-          "unresolved": 61
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "reviewedBytesSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143",
-        "decisionLedgerSha256": "a406890b662317984a11d8d081b29a2b3d570460423a668bfe6e6bd3f01f71b7"
-      }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
-      "prompt": "Name an electronic device you wear",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT",
-        "RANKING",
-        "PROMPT"
-      ],
-      "issues": [
-        "All 875 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "krillion contains 4 of 875; expected 2–3.",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "Sixteen exact body-worn device classes have source support. The remaining 859 require device-by-device sources and owner scope for implanted devices, broad device or apparel terms, and brands. The four Krillion exceed the three-answer cap, with three unresolved."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence. Confirm owner-intended category before a future promotion or publication. Define the externally worn device boundary and replace generic sources before ranking review.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 875 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 4 of 875; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "Sixteen exact body-worn device classes have source support. The remaining 859 require device-by-device sources and owner scope for implanted devices, broad device or apparel terms, and brands. The four Krillion exceed the three-answer cap, with three unresolved.",
-          "action": "Define the externally worn device boundary and replace generic sources before ranking review.",
-          "samples": [],
-          "sources": [
-            "https://id.nlm.nih.gov/mesh/D000076251.html",
-            "https://www.fda.gov/medical-devices/hearing-aids/types-hearing-aids",
-            "https://www.cdc.gov/niosh/bulletin/2020/sensors.html"
-          ]
-        }
-      ],
-      "sources": [
-        "https://id.nlm.nih.gov/mesh/D000076251.html",
-        "https://www.fda.gov/medical-devices/hearing-aids/types-hearing-aids",
-        "https://www.cdc.gov/niosh/bulletin/2020/sensors.html"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
-      "prompt": "Name a dish made with potatoes.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "The review supports 129 prepared dishes with potato as an ingredient, rejects 103 labels and leaves 420 unresolved. The rejected labels include potatoes and sweet potatoes as crops or ingredients, cultivars, potato disease names, brands, a book, and a dish served with a separate mashed potato accompaniment.",
-        "Four of seven Plankton and two of three Krillion fail membership, even though both numeric bands pass. Supported examples include Valais Cholera, poutine, French fries and Irish 3-in-1."
-      ],
-      "sampleBadAnswers": [
-        "Land",
-        "Sweet potato",
-        "Potato",
-        "Phytophthora infestans",
-        "Colorado potato beetle",
-        "Sweet potato cultivation in Polynesia"
-      ],
-      "recommendedAction": "Confirm owner-intended category before a future promotion or publication. Recheck membership against named preparations and ingredient sources, then reassess the tiers using the verified dish roster.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The review supports 129 prepared dishes with potato as an ingredient, rejects 103 labels and leaves 420 unresolved. The rejected labels include potatoes and sweet potatoes as crops or ingredients, cultivars, potato disease names, brands, a book, and a dish served with a separate mashed potato accompaniment.",
-          "action": "Recheck membership against named preparations and ingredient sources, then reassess the tiers using the verified dish roster.",
-          "sources": [
-            "https://www.valais.ch/en/taste/valais-specialties/recipes/cholera",
-            "https://www.kew.org/plants/potato",
-            "https://inspection.canada.ca/en/plant-health/potatoes/potato-varieties",
-            "https://www.kpsnacks.com/brands/overview",
-            "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/litti-chokha",
-            "https://www.bbcgoodfood.com/recipes/leek-potato-soup"
-          ],
-          "samples": [
-            "Land",
-            "Sweet potato",
-            "Potato",
-            "Phytophthora infestans",
-            "Colorado potato beetle",
-            "Sweet potato cultivation in Polynesia"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "Four of seven Plankton and two of three Krillion fail membership, even though both numeric bands pass. Supported examples include Valais Cholera, poutine, French fries and Irish 3-in-1.",
-          "action": "Recheck membership against named preparations and ingredient sources, then reassess the tiers using the verified dish roster.",
-          "sources": [
-            "https://www.valais.ch/en/taste/valais-specialties/recipes/cholera",
-            "https://www.kew.org/plants/potato",
-            "https://inspection.canada.ca/en/plant-health/potatoes/potato-varieties",
-            "https://www.kpsnacks.com/brands/overview",
-            "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/litti-chokha",
-            "https://www.bbcgoodfood.com/recipes/leek-potato-soup"
-          ],
-          "samples": []
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "e43a8b1aab263ef32db5c67f69f8a526fea3e68204228659e7d13fe1f4ac9eac",
-        "decisionLedgerSha256": "b0f15300d40185f3e7f1dc10a0c25524a39c1d6f0b6cb3232febc1fd7d502033",
-        "aliasDecisionLedgerSha256": "748ab2eb7f31fdd3b5f6ea965c02102f93e3413547228c9b169cdea47f338eae",
-        "canonical": {
-          "supported": 129,
-          "rejected": 103,
-          "unresolved": 420
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.valais.ch/en/taste/valais-specialties/recipes/cholera",
-        "https://www.kew.org/plants/potato",
-        "https://inspection.canada.ca/en/plant-health/potatoes/potato-varieties",
-        "https://www.kpsnacks.com/brands/overview",
-        "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/litti-chokha",
-        "https://www.bbcgoodfood.com/recipes/leek-potato-soup"
-      ]
     },
     {
       "stage": "dev",
@@ -9645,88 +7707,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/118-v11-expansion-118.json",
-      "prompt": "Name an animal that lays eggs.",
-      "severity": "CRITICAL",
-      "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "An independent source check found 127 of 180 names outside the prompt, zero supported and 53 unresolved. Confirmed failures include comic characters, comic titles and a human voice actor.",
-        "Three of the four Plankton answers and the sole Krillion are confirmed out of scope. The fourth Plankton title remains unresolved. The stored tier counts fit the count bands."
-      ],
-      "sampleBadAnswers": [
-        "Krazy Kat",
-        "Peanuts",
-        "Howard the Duck",
-        "Danny Webb"
-      ],
-      "recommendedAction": "Hold for owner review before promotion. Replace the pool with sourced oviparous animal kinds, recheck aliases, and assign practical tiers from eligible answers.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "CRITICAL",
-          "issue": "An independent source check found 127 of 180 names outside the prompt, zero supported and 53 unresolved. Confirmed failures include comic characters, comic titles and a human voice actor.",
-          "action": "Hold for owner review before promotion. Replace the pool with sourced oviparous animal kinds, recheck aliases, and assign practical tiers from eligible answers.",
-          "samples": [
-            "Krazy Kat",
-            "Peanuts",
-            "Howard the Duck",
-            "Danny Webb"
-          ],
-          "sources": [
-            "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
-            "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
-            "https://www.smallpressexpo.com/about-the-ignatz-awards/",
-            "https://libwww.freelibrary.org/blog/post/3554",
-            "https://www.warnercompanion.com/eowbcc-w.html"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "Three of the four Plankton answers and the sole Krillion are confirmed out of scope. The fourth Plankton title remains unresolved. The stored tier counts fit the count bands.",
-          "action": "Reassess the household and ultra-rare answers after correcting eligibility.",
-          "samples": [
-            "Krazy Kat",
-            "Peanuts",
-            "Howard the Duck",
-            "Danny Webb"
-          ],
-          "sources": [
-            "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
-            "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
-            "https://www.smallpressexpo.com/about-the-ignatz-awards/",
-            "https://libwww.freelibrary.org/blog/post/3554",
-            "https://www.warnercompanion.com/eowbcc-w.html"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/george-herrimans-krazy-kat/",
-        "https://schulzmuseum.org/about-schulz/frequently-asked-questions/",
-        "https://www.smallpressexpo.com/about-the-ignatz-awards/",
-        "https://libwww.freelibrary.org/blog/post/3554",
-        "https://www.warnercompanion.com/eowbcc-w.html"
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789",
-        "decisionLedgerSha256": "2a3cce5fbfec450800ff9fc5beb4a5d153ae55c9e03058ad3d6bc6a6ae773f32",
-        "canonical": {
-          "supported": 0,
-          "rejected": 127,
-          "unresolved": 53
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      }
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
       "prompt": "Name a canyon or gorge.",
       "severity": "HIGH",
@@ -9884,94 +7864,6 @@
         },
         "reviewedBytesSha256": "d2679c2d41b03e8939b5d424fc6119f3686456145a31d750b9599f6741d3fed2",
         "decisionLedgerSha256": "1f8eb6804c4905d5babf79a0a75ae04cfb28e72e62a58e8e1957520af52e8968"
-      }
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/943-expand-43.json",
-      "prompt": "Name a music festival.",
-      "severity": "HIGH",
-      "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Independent text-metadata review confirmed 163 of 260 labels identify tracks, performers, venues, a separate television show, an organizer or a site outside the music-festival scope. It supports two festival names and 94 completed dated editions, with one entry unresolved.",
-        "Five of six Plankton and the sole Krillion are out of scope. The saved tier counts alone fit the numeric bands."
-      ],
-      "sampleBadAnswers": [
-        "Rose su rose",
-        "Sanremo Casino",
-        "Sanremo Young",
-        "Teatro Ariston",
-        "Tutta l'Italia",
-        "Senza pietà"
-      ],
-      "recommendedAction": "Hold promotion for a verified festival roster and an explicit rule on whether individual dated editions score separately.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "Independent text-metadata review confirmed 163 of 260 labels identify tracks, performers, venues, a separate television show, an organizer or a site outside the music-festival scope. It supports two festival names and 94 completed dated editions, with one entry unresolved.",
-          "action": "Hold promotion for a verified festival roster and an explicit rule on whether individual dated editions score separately.",
-          "samples": [
-            "Rose su rose",
-            "Sanremo Casino",
-            "Sanremo Young",
-            "Teatro Ariston",
-            "Tutta l'Italia",
-            "Senza pietà"
-          ],
-          "sources": [
-            "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
-            "https://www.bonnaroo.com/",
-            "https://app.getreso.app/series/bonnaroo",
-            "https://showcase.ebu.ch/program/sanremo-young",
-            "https://www.spaziosanremo.it/edizioni/1999"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "Five of six Plankton and the sole Krillion are out of scope. The saved tier counts alone fit the numeric bands.",
-          "action": "Hold promotion for a verified festival roster and an explicit rule on whether individual dated editions score separately.",
-          "samples": [
-            "Rose su rose",
-            "Sanremo Casino",
-            "Sanremo Young",
-            "Teatro Ariston",
-            "Tutta l'Italia",
-            "Senza pietà"
-          ],
-          "sources": [
-            "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
-            "https://www.bonnaroo.com/",
-            "https://app.getreso.app/series/bonnaroo",
-            "https://showcase.ebu.ch/program/sanremo-young",
-            "https://www.spaziosanremo.it/edizioni/1999"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.ansa.it/sito/notizie/cultura/musica/speciali/sanremo_2026/albodoro.html",
-        "https://www.bonnaroo.com/",
-        "https://app.getreso.app/series/bonnaroo",
-        "https://showcase.ebu.ch/program/sanremo-young",
-        "https://www.spaziosanremo.it/edizioni/1999"
-      ],
-      "factualReview": {
-        "canonical": {
-          "supported": 96,
-          "rejected": 163,
-          "unresolved": 1
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "reviewedBytesSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e",
-        "decisionLedgerSha256": "3ab9063b1c169c748268d5245a73302bcf1d19c2eeec717f0b7338a61040691a"
       }
     },
     {
@@ -10188,181 +8080,6 @@
         "https://www.nintendo.co.jp/corporate/release/en/2025/250912.html",
         "https://www.viz.com/anime/movie/pokemon-movie-video/video-unit/269"
       ]
-    },
-    {
-      "stage": "checking",
-      "file": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
-      "prompt": "Name a chemical element with 7 or more letters",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "The 92 stored identities are supported under a seven-letter modern English spelling convention. This includes Sulphur and all 91 identities with a seven-or-more-letter official IUPAC name. The prompt should make the English spelling rule clear.",
-        "The released matcher gives Erbium 100 points for Terbium and Cesium 60 points for Caesium. Tin has zero direct score but its sole Actinium choice awards 85 points.",
-        "The saved tier bands pass numerically. Review the relative ranking of Aluminum and Einsteinium using documented public recognition."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "The 92 stored identities are supported under a seven-letter modern English spelling convention. This includes Sulphur and all 91 identities with a seven-or-more-letter official IUPAC name. The prompt should make the English spelling rule clear.",
-          "action": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
-          "samples": [],
-          "sources": [
-            "https://iupac.org/what-we-do/periodic-table-of-elements/",
-            "https://ciaaw.org/atomic-weights.htm",
-            "https://dictionary.cambridge.org/dictionary/english/caesium",
-            "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The released matcher gives Erbium 100 points for Terbium and Cesium 60 points for Caesium. Tin has zero direct score but its sole Actinium choice awards 85 points.",
-          "action": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
-          "samples": [],
-          "sources": [
-            "https://iupac.org/what-we-do/periodic-table-of-elements/",
-            "https://ciaaw.org/atomic-weights.htm",
-            "https://dictionary.cambridge.org/dictionary/english/caesium",
-            "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The saved tier bands pass numerically. Review the relative ranking of Aluminum and Einsteinium using documented public recognition.",
-          "action": "Keep the exact Checking payload held. Obtain owner authorization for a spelling-boundary repair that also prevents scoring shorter element names through suggestions.",
-          "samples": [],
-          "sources": [
-            "https://iupac.org/what-we-do/periodic-table-of-elements/",
-            "https://ciaaw.org/atomic-weights.htm",
-            "https://dictionary.cambridge.org/dictionary/english/caesium",
-            "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
-          ]
-        }
-      ],
-      "sources": [
-        "https://iupac.org/what-we-do/periodic-table-of-elements/",
-        "https://ciaaw.org/atomic-weights.htm",
-        "https://dictionary.cambridge.org/dictionary/english/caesium",
-        "https://www.oxfordlearnersdictionaries.com/definition/english/sulphur"
-      ],
-      "factualReview": {
-        "reviewedGitBlob": "7f7d05cc298007ff8c829a382f97ffaf173c45c3",
-        "reviewedBytesSha256": "45ef23f8ad01d41b24462fecb699e5c7b40e5d5add954f9c5e6656b236b0a48d",
-        "canonical": {
-          "supported": 92,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "reviewer": "krillionaire-2",
-        "fullyQaCleared": false,
-        "sourceIndexSha256": "44bd2772ed2a1324831a505fa70b9d3c935a3d606797acd3da06f3faebe0defa"
-      }
-    },
-    {
-      "stage": "checking",
-      "file": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
-      "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "All 51 stored countries qualify under a terrestrial and inland-water international boundary convention that includes reciprocal eligibility. A dry-land-only rule would exclude Tanzania. The player-visible scope needs the intended rule.",
-        "The released matcher gives South Korea 30 points for North Korea, Gambia 60 points for Zambia, and Guyane 85 points for Guyana. Sudan has zero direct score but its sole South Sudan choice awards 60 points. Established names Czech Republic, Burma and DPRK have no route.",
-        "The saved tier bands pass numerically. Review the relative familiarity of Russia and China once reciprocal eligibility is explicit."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "All 51 stored countries qualify under a terrestrial and inland-water international boundary convention that includes reciprocal eligibility. A dry-land-only rule would exclude Tanzania. The player-visible scope needs the intended rule.",
-          "action": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
-          "samples": [],
-          "sources": [
-            "https://www.thefactbook.org/russia/land-boundaries?marks=1",
-            "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
-            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
-            "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
-            "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
-            "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
-            "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The released matcher gives South Korea 30 points for North Korea, Gambia 60 points for Zambia, and Guyane 85 points for Guyana. Sudan has zero direct score but its sole South Sudan choice awards 60 points. Established names Czech Republic, Burma and DPRK have no route.",
-          "action": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
-          "samples": [],
-          "sources": [
-            "https://www.thefactbook.org/russia/land-boundaries?marks=1",
-            "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
-            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
-            "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
-            "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
-            "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
-            "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The saved tier bands pass numerically. Review the relative familiarity of Russia and China once reciprocal eligibility is explicit.",
-          "action": "Keep the exact Checking payload held. Obtain owner authorization to clarify the boundary rule, fix distinct-country miscredits, verify same-country aliases and review rank.",
-          "samples": [],
-          "sources": [
-            "https://www.thefactbook.org/russia/land-boundaries?marks=1",
-            "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
-            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
-            "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
-            "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
-            "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
-            "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.thefactbook.org/russia/land-boundaries?marks=1",
-        "https://in.china-embassy.gov.cn/eng/zggk/201010/t20101023_2234758.htm",
-        "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf#page=17",
-        "https://www.tatsachen-ueber-deutschland.de/en/germany-glance/geography-climate",
-        "https://www.un.org/geospatial/sites/default/files/files/documents/2020/Apr/drc_4007r12_oct19_110.pdf#page=1",
-        "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs051.pdf#page=3",
-        "https://www.diplomatie.gouv.fr/en/node/4793/south-america"
-      ],
-      "factualReview": {
-        "reviewedGitBlob": "8b642c3997ad30d10b56c20501c561ecbaff9a1d",
-        "reviewedBytesSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6",
-        "canonical": {
-          "supported": 51,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "reviewer": "krillionaire-13",
-        "fullyQaCleared": false
-      }
     }
   ],
   "questions": [
@@ -33069,16 +30786,16 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 156,
+    "activeFlaggedQuestions": 125,
     "activeFlagsBySeverity": {
-      "MEDIUM": 82,
-      "HIGH": 66,
-      "CRITICAL": 8
+      "MEDIUM": 67,
+      "HIGH": 52,
+      "CRITICAL": 6
     },
     "activeFlagsByStage": {
       "staging": 39,
-      "checking": 5,
-      "dev": 42,
+      "checking": 1,
+      "dev": 15,
       "prod": 70
     },
     "retiredRankingDocumentationReasons": 84,
@@ -34133,6 +31850,498 @@
           "reportSha256": "65e9778e6e7403a6ffd3abe3627460219cb4c8856b8ef15a3d6e8fcb5379828a",
           "beforeSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6",
           "afterSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6"
+        }
+      ],
+      "historicalFlagLocationsRetained": [
+        {
+          "from": 7,
+          "old": "source/dev/questions/remake-mammal.json",
+          "newPath": "source/questions/remake-mammal.json",
+          "to": 4
+        },
+        {
+          "from": 6,
+          "old": "source/dev/questions/krillion-io-2026-12-23-05.json",
+          "newPath": "source/questions/krillion-io-2026-12-23-05.json",
+          "to": 2
+        },
+        {
+          "from": 7,
+          "old": "source/dev/questions/krillion-io-2026-12-24-03.json",
+          "newPath": "source/questions/krillion-io-2026-12-24-03.json",
+          "to": 3
+        },
+        {
+          "from": 5,
+          "old": "source/dev/questions/krillion-io-2026-12-22-05.json",
+          "newPath": "source/questions/krillion-io-2026-12-22-05.json",
+          "to": 1
+        },
+        {
+          "from": 5,
+          "old": "source/dev/questions/911-expand-11.json",
+          "newPath": "source/questions/911-expand-11.json",
+          "to": 4
+        },
+        {
+          "from": 7,
+          "old": "source/dev/questions/krillion-io-2026-12-27-05.json",
+          "newPath": "source/questions/krillion-io-2026-12-27-05.json",
+          "to": 2
+        },
+        {
+          "from": 9,
+          "old": "staging/hourly-vetting/krillion-io-2026-12-14-02.json",
+          "newPath": "source/dev/questions/krillion-io-2026-12-14-02.json",
+          "to": 7
+        },
+        {
+          "from": 5,
+          "old": "source/dev/questions/v11-vetted-178-type-of-sausage.json",
+          "newPath": "source/questions/v11-vetted-178-type-of-sausage.json",
+          "to": 3
+        },
+        {
+          "from": 7,
+          "old": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "newPath": "source/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "to": 1
+        },
+        {
+          "from": 10,
+          "old": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
+          "newPath": "source/questions/remake-unesco-world-heritage-site.json",
+          "to": 4
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T07:32:29Z",
+      "base": "c7a53f9ebe6b23f9289a65b4b5e3369efefbeff3",
+      "assignmentSha256": "c9cf3a5b063888c3d5838dd6672238c6f5dbfa635944f9e88c2178a7ba96f8de",
+      "sourceIntegrationCommit": "b978783036ece3044826128f08c25034a46ff373",
+      "releaseStatus": "Held locally. Archive day 7 has six valid IDs, and published v11.81.0 disregards stored answer tiers.",
+      "resolvedLocal": {
+        "fixed": 5,
+        "deleted": 26
+      },
+      "unresolvedActive": 125,
+      "unresolvedByActualStage": {
+        "prod": 79,
+        "dev": 8,
+        "staging": 15,
+        "checking": 23
+      },
+      "dispositions": [
+        {
+          "flagPath": "source/dev/questions/307-idea-307.json",
+          "currentPath": "source/dev/questions/307-idea-307.json",
+          "severity": "CRITICAL",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "8fec2045446ab505f99979fcf4b72e1a5d5a74b12dd9b7dd711b13cf3c2da77d",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/approved-human-bone-4115.json",
+          "currentPath": "source/dev/questions/approved-human-bone-4115.json",
+          "severity": "HIGH",
+          "disposition": "FIXED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "2ff8883398a7063f64d87912cf17f35ed2acf5f22a405058cadd3d9eacbba0a4",
+          "afterSha256": "3efe6cf190cf3e7f68115f76f289cfe47f298cc9699642ed1dd29cbe867c0952"
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-25-06.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-25-06.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "e1f76ec35795035115abb6bb2b08b6bd78d75cc8cbea1d73d969f2d535a0879f",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-26-03.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-26-03.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "58516498631f5772af1f93e3d03c28150bc9893d33e3779f1852a0582e771d67",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+          "currentPath": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+          "severity": "HIGH",
+          "disposition": "FIXED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "bc20cebf2ece5ee7a19b1ca9511545010ca76f469d81f4c9f454420ced416143",
+          "afterSha256": "4ed01cb9857c2e6060ee7f3a565730defa810a84dca3fc302350becc03eff318"
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+          "currentPath": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "e43a8b1aab263ef32db5c67f69f8a526fea3e68204228659e7d13fe1f4ac9eac",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+          "currentPath": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "bba4c6422a51b034c4182653ade4ff58cf005c95e72f518b88d972d29a646b62",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/approved-canal-4522.json",
+          "currentPath": "source/dev/questions/approved-canal-4522.json",
+          "severity": "MEDIUM",
+          "disposition": "FIXED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "06fcaaaeb8e1b506ccac1deb2ec869e499a835eff50eaf9a7e47fc95cfbb7be1",
+          "afterSha256": "a5a7f1b4b5df7f992bad9765b9b71c0983122d1fa07db23951d11cfb3ddb9026"
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-14-03.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-14-03.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "48c7b4b11f978a04e687605eb157bcf782cdbba4632f7c0934b135d757182d07",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-26-06.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-26-06.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "2732a9673302b4979dc100844cd9b7c16ca2acb98d5da5c0ba55476d7f867796",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-27-06.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-27-06.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "9c4839284e6092a2b51e63a0a639ce8b03372e91b294a5e345dd26ef9b4531ef",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/118-v11-expansion-118.json",
+          "currentPath": "source/dev/questions/118-v11-expansion-118.json",
+          "severity": "CRITICAL",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "b03cfe63af7e5ae305eb9da9bfb29ef87b2e56d4d4f3c25f208fa5ed9202b789",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/306-idea-306.json",
+          "currentPath": "source/dev/questions/306-idea-306.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "ccc1ec7e74f41ab0bc86ea040f8c8a42b345bd5b7a66458024bf178ed04a96fa",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/913-expand-13.json",
+          "currentPath": "source/dev/questions/913-expand-13.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "1407be9d6e4725e25812d3811f913952f60bcf454426dc2e8d58d92cceaa8e2f",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/943-expand-43.json",
+          "currentPath": "source/dev/questions/943-expand-43.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "790c6f33c2c590c546c36417588347dbca425c85319bc1df2ff7bb492a6a4e4e",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-20-05.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-20-05.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "34a5aefda17138f53892b4fd78837ecf4610b03fb858c69ea9bcf88ee8bde04e",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-23-04.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-23-04.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "fa099e0f0ffc52bd45915679408e6161fa941e19a426cef87fc6d2c2a9899a07",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+          "currentPath": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+          "severity": "HIGH",
+          "disposition": "FIXED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "b0b05ec32a445c44b926c924d271bf4054a652c85cf9c94f1271d241a2085e1d",
+          "afterSha256": "73249be35287df59701e245fda834e8d9b2c4540c8623ad41af8c914fe3ee25a"
+        },
+        {
+          "flagPath": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+          "currentPath": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "4c242c9d224fc5fd648e7aaab641c4d23ac1149a29adce5bd296814e51d49c64",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-14-07.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-14-07.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "36734ef4aae9e2f5d5cc2e2577230628b2fa24c7827b58092ec2e82ce4dd372e",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-22-01.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-22-01.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "cea6d5377f3e9c667cd00c69719c0242255592c00b189adaa297199ebe553a71",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-24-05.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-24-05.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "e30ab730daefb1aa3a1bf576c72b2519e031a99fef3fdd61610fca14a46d4ada",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-26-04.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-26-04.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "bef0a25d570ac7a3b611c24678de48c098c003df3f3eb13b32d4f654276e7a2a",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-27-03.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-27-03.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "1216964b4df03c2be60e8c981872b737eb41bb73cdac117dca2a89b7544f5ec4",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+          "currentPath": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "f2e1857e0e5e2bdc15c29011105d7c1a7e09a5a9b0cee09bd77084b37f01ded0",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+          "currentPath": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+          "severity": "MEDIUM",
+          "disposition": "FIXED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "d916e78333ea6cf69c3e987048f8dcb8bf274605ac7813f6ea5a239c8ee6fb3a",
+          "afterSha256": "792fb926793ddeaca771601d7bac9e1f88f921a17caca25cbb0f1a4e46c788a4"
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+          "currentPath": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 6,
+          "originalWorkerCommit": "200b12580691ccad7bf045151e7aa8e7db2f0eff",
+          "integrationCommit": "5fad4bf66c9bb566ed470f4297bc22c973589b5d",
+          "reportSha256": "d97b40b5566fda5ae207698fbadf2cd7ddb170c52a0541460e354978c2e893f2",
+          "beforeSha256": "83114d1fdd770384f7fe60fa8d782582485ba65af2765f23a31b0e667b8f0df9",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+          "currentPath": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 8,
+          "originalWorkerCommit": "3b1185f12c25a6eddca3637563daebab807a0b9d",
+          "integrationCommit": "e940c012a42f8ada3a41779d4b5dd03393e498b1",
+          "reportSha256": "43fd376cf9212f198b98163373f27c5dcb51dd33b8647716354d6ca02f01958f",
+          "beforeSha256": "949836325cb2f13fd553790b9fa6e9b532f17a60d0d7032ff4869a01b23def82",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+          "currentPath": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 9,
+          "originalWorkerCommit": "5c80574a4d9703dbe5f4e8505e075ce200491f22",
+          "integrationCommit": "b978783036ece3044826128f08c25034a46ff373",
+          "reportSha256": "86bcd67e190867fd62bbaf8bddaa208f2a750b8381ace7c5b06e64c6b57e7662",
+          "beforeSha256": "52d94abbd827eb9ee8414937658c1d591e6bd025a08504a4cf30caf3d01a2a6a",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+          "currentPath": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 9,
+          "originalWorkerCommit": "5c80574a4d9703dbe5f4e8505e075ce200491f22",
+          "integrationCommit": "b978783036ece3044826128f08c25034a46ff373",
+          "reportSha256": "86bcd67e190867fd62bbaf8bddaa208f2a750b8381ace7c5b06e64c6b57e7662",
+          "beforeSha256": "45ef23f8ad01d41b24462fecb699e5c7b40e5d5add954f9c5e6656b236b0a48d",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+          "currentPath": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 9,
+          "originalWorkerCommit": "5c80574a4d9703dbe5f4e8505e075ce200491f22",
+          "integrationCommit": "b978783036ece3044826128f08c25034a46ff373",
+          "reportSha256": "86bcd67e190867fd62bbaf8bddaa208f2a750b8381ace7c5b06e64c6b57e7662",
+          "beforeSha256": "39d1cb20e3880c3fd1194c904de28c29606dea936adf8279b3122c52f2fabaf6",
+          "afterSha256": null
+        }
+      ],
+      "blockedReceipts": [
+        {
+          "flagPath": "source/dev/questions/153-v11-expansion-153.json",
+          "currentPath": "source/dev/questions/153-v11-expansion-153.json",
+          "severity": "HIGH",
+          "disposition": "BLOCKED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "72906e3467b274211871181c8f8780cbc91013f7af714384c49bae54337d4542",
+          "afterSha256": "72906e3467b274211871181c8f8780cbc91013f7af714384c49bae54337d4542"
+        },
+        {
+          "flagPath": "source/dev/questions/185-v11-expansion-185.json",
+          "currentPath": "source/dev/questions/185-v11-expansion-185.json",
+          "severity": "MEDIUM",
+          "disposition": "BLOCKED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "65a2da98e60fd98ce258a8b5c02bf48bb895d1b0a9ef41e092a537db6fa86cfc",
+          "afterSha256": "65a2da98e60fd98ce258a8b5c02bf48bb895d1b0a9ef41e092a537db6fa86cfc"
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-20-07.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-20-07.json",
+          "severity": "MEDIUM",
+          "disposition": "BLOCKED",
+          "worker": 5,
+          "originalWorkerCommit": "5798a0651db4f7ddfb007259063e779acba82a3c",
+          "integrationCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "reportSha256": "b64d670a5373b7d465d54b5d7390b60bd6974c24fcf8eaa562c451898cb6d2b6",
+          "beforeSha256": "ab2a092609086ac27e82e81707396e48b09a76a38ba7357c9607377ad816969e",
+          "afterSha256": "ab2a092609086ac27e82e81707396e48b09a76a38ba7357c9607377ad816969e"
         }
       ],
       "historicalFlagLocationsRetained": [
