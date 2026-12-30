@@ -3,296 +3,282 @@
   "creationNumber": 150,
   "pack": "geography",
   "themeId": "geography",
-  "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
-  "scope": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+  "prompt": "Name a UN member country with a coastline on the Mediterranean Sea or Caribbean Sea. Overseas territories do not count.",
+  "scope": "UN member countries with a coastline on the Mediterranean Sea or on the Caribbean Sea itself. Includes the Mediterranean’s component seas, and excludes overseas territories and the wider Caribbean region. Complete roster checked on 30 December 2026.",
   "source": "https://en.wikipedia.org/",
   "sourceAuthoringId": "krillion-io-2026-12-08-p7",
   "coverageClass": "limited",
   "devAdmittedAt": "2026-12-09T04:51:47.015Z",
   "answers": [
     {
-      "text": "Saint Lucia",
+      "text": "Italy",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "plankton"
     },
     {
       "text": "Greece",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "plankton"
     },
     {
-      "text": "Cyprus",
+      "text": "France",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "tooclever"
     },
     {
-      "text": "Malta",
+      "text": "Spain",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "tooclever"
     },
     {
-      "text": "Jamaica",
+      "text": "Mexico",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "tooclever"
     },
     {
-      "text": "Netherlands",
+      "text": "Egypt",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "tooclever"
     },
     {
-      "text": "Italy",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "tooclever"
+      "text": "Türkiye",
+      "aliases": [
+        "Turkey"
+      ],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "tooclever",
+      "aliasSources": {
+        "Turkey": "https://www.un.org/en/about-us/member-states/turkiye"
+      }
     },
     {
-      "text": "Saint Kitts and Nevis",
+      "text": "Israel",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Bosnia and Herzegovina",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "schooler"
-    },
-    {
-      "text": "Croatia",
-      "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "schooler"
     },
     {
       "text": "Cuba",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "schooler"
     },
     {
-      "text": "Turkey",
+      "text": "Jamaica",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "schooler"
-    },
-    {
-      "text": "Egypt",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "schooler"
-    },
-    {
-      "text": "Trinidad and Tobago",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "schooler"
-    },
-    {
-      "text": "Antigua and Barbuda",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "schooler"
-    },
-    {
-      "text": "Haiti",
-      "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "schooler"
     },
     {
       "text": "Morocco",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "schooler"
     },
     {
-      "text": "Monaco",
+      "text": "Croatia",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "schooler"
     },
     {
-      "text": "Albania",
+      "text": "Colombia",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "schooler"
-    },
-    {
-      "text": "Barbados",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "schooler"
-    },
-    {
-      "text": "Saint Vincent and the Grenadines",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
-    },
-    {
-      "text": "Spain",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
-    },
-    {
-      "text": "Montenegro",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
-    },
-    {
-      "text": "Israel",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
-    },
-    {
-      "text": "Mexico",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
-    },
-    {
-      "text": "United States",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
     },
     {
       "text": "Dominican Republic",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Venezuela",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "schooler"
+    },
+    {
+      "text": "Panama",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "schooler"
     },
     {
       "text": "Tunisia",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "schooler"
     },
     {
       "text": "Costa Rica",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "schooler"
     },
     {
-      "text": "France",
+      "text": "Algeria",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "schooler"
     },
     {
-      "text": "Palestine",
+      "text": "Haiti",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "rare"
-    },
-    {
-      "text": "Belize",
-      "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "rare"
     },
     {
       "text": "Lebanon",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "rare"
     },
     {
-      "text": "Algeria",
+      "text": "Cyprus",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "rare"
     },
     {
-      "text": "Panama",
+      "text": "Syria",
+      "aliases": [
+        "Syrian Arab Republic"
+      ],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "rare",
+      "aliasSources": {
+        "Syrian Arab Republic": "https://www.un.org/en/about-us/member-states"
+      }
+    },
+    {
+      "text": "Malta",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
       "tier": "rare"
     },
     {
-      "text": "United Kingdom",
+      "text": "Guatemala",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Honduras",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "rare"
     },
     {
       "text": "Libya",
       "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "rare"
+    },
+    {
+      "text": "Albania",
+      "aliases": [],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "rare"
+    },
+    {
+      "text": "Monaco",
+      "aliases": [],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nicaragua",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Slovenia",
+      "aliases": [],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "rare"
+    },
+    {
+      "text": "Montenegro",
+      "aliases": [],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "rare"
+    },
+    {
+      "text": "Trinidad and Tobago",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "rare"
+    },
+    {
+      "text": "Bosnia and Herzegovina",
+      "aliases": [],
+      "source": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Belize",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saint Lucia",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Grenada (Caribbean country)",
+      "aliases": [],
+      "source": "https://gndembassyprc.mofa.gov.gd/frequently-asked-questions/",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Antigua and Barbuda",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "deepcut"
+    },
+    {
+      "text": "Saint Kitts and Nevis",
+      "aliases": [
+        "St. Kitts and Nevis"
+      ],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
+      "tier": "deepcut",
+      "aliasSources": {
+        "St. Kitts and Nevis": "https://www.gov.kn/about-st-kitts-and-nevis/"
+      }
+    },
+    {
+      "text": "Saint Vincent and the Grenadines",
+      "aliases": [],
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "deepcut"
     },
     {
       "text": "Dominica",
       "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Grenada",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Slovenia",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Honduras",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Guatemala",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Syria",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Colombia",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Venezuela",
-      "aliases": [],
-      "source": "https://krillion.io",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Nicaragua",
-      "aliases": [],
-      "source": "https://krillion.io",
+      "source": "https://www.cilmb.org/wp-content/uploads/2018/09/Maritime-Boundary-Delimitations-in-the-Caribbean.pdf#page=2",
       "tier": "krillion"
     }
   ],
   "coverageEvidence": {
-    "expectedCount": 46,
-    "source": "https://en.wikipedia.org/",
-    "reason": "Owner-approved via Admin Board (46 answers)",
-    "fixedList": false
+    "mediterraneanReference": "https://www.unep.org/unepmap/who-we-are/contracting-parties/",
+    "caribbeanSeaBoundary": "https://marineregions.org/gazetteer.php?id=4287&p=details",
+    "unRoster": "https://www.un.org/en/about-us/member-states",
+    "distinct": 41
   },
   "doubleChecked": true,
-  "totalDistinct": 46
+  "totalDistinct": 41,
+  "limitedScopeAtLimit": true
 }

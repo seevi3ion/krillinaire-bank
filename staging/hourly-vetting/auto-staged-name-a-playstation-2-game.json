@@ -1,7 +1,215 @@
 {
-  "prompt": "Name a PlayStation 2 game.",
+  "prompt": "Name a PlayStation 2 game on Sony’s October retail list in its corrected North American launch announcement from 2000. Choose the matching PS2 title if offered.",
   "pack": "gaming",
-  "scope": "",
-  "totalDistinct": 0,
-  "answers": []
+  "scope": "All 33 game entries in the October retail list printed in Sony Computer Entertainment America’s October 4, 2000 corrected announcement. Eligibility follows the list, including titles that shipped later, and does not claim that all 33 were in shops on launch day. Later forecast sections, other sequels, other releases sharing an exact title and original PlayStation backward-compatible games do not qualify.",
+  "totalDistinct": 33,
+  "answers": [
+    {
+      "text": "Tekken Tag Tournament (original Namco game)",
+      "aliases": [],
+      "tier": "plankton",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "SSX (2000 snowboarding game)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Unreal Tournament (PS2 edition)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Madden NFL 2001 (PS2 edition)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Ridge Racer V (Namco, 2000)",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Dead or Alive 2: Hardcore",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "EX3 (Street Fighter, Capcom)",
+      "aliases": [
+        "StreetFighterEX3"
+      ],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Dynasty Warriors 2 (Omega Force, 2000)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Armored Core 2 (FromSoftware, 2000)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "TimeSplitters (Free Radical Design)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "NHL 2001 (PS2 edition)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Midnight Club: Street Racing",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Smuggler's Run",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Moto GP (Namco’s PS2 game)",
+      "aliases": [
+        "MotoGP (Namco’s PS2 game)"
+      ],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Silent Scope (Konami arcade adaptation)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "FantaVision",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Eternal Ring",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Kessen",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Summoner",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Evergrace",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "ESPN Winter X Games Snowboarding (original Konami game)",
+      "aliases": [
+        "ESPN X Games Snowboarding"
+      ],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "ESPN International Track & Field",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Ready 2 Rumble Boxing: Round 2",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Orphen: Scion of Sorcery",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Gungriffon Blaze",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Silpheed: The Lost Planet",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Swing Away Golf",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Top Gear: Dare Devil",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Wild Wild Racing",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "X-Squad",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Q-Ball Billiards Master",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Real Pool",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    },
+    {
+      "text": "Surfing H3O",
+      "aliases": [
+        "Surfing H³O"
+      ],
+      "tier": "krillion",
+      "source": "https://sony.mediaroom.com/2000-10-04-C-O-R-R-E-C-T-I-O-N-Sony-Computer-Entertainment-America-Inc."
+    }
+  ],
+  "limitedScopeAtLimit": true
 }

@@ -1,955 +1,150 @@
 {
   "id": "user-sub-metal-band",
-  "prompt": "Name a metal band",
+  "prompt": "Name a band or duo credited as a winner of the Grammy for Best Metal Performance from 1990 through 2026. Select the matching band if a name is shared.",
   "pack": "music",
-  "scope": "Heavy metal, thrash, death, black, power, progressive, and nu metal bands",
+  "scope": "Use the Recording Academy’s Best Metal Performance category, beginning with the 1990 ceremony and ending at the 2026 ceremony. A directly credited named band or duo counts once, including band credits shared with individual performers. Individual artist credits, nominations, and other award categories are excluded.",
   "submittedBy": "elirobmce14",
   "flare": "submitted by elirobmce14",
-  "totalDistinct": 227,
+  "totalDistinct": 22,
   "answers": [
     {
       "text": "Metallica",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2024/",
       "tier": "plankton"
     },
     {
       "text": "Black Sabbath",
-      "tier": "plankton"
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2014/",
+      "tier": "tooclever"
     },
     {
       "text": "Iron Maiden",
-      "tier": "plankton"
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2011/",
+      "tier": "tooclever"
     },
     {
       "text": "Slipknot",
-      "tier": "plankton"
-    },
-    {
-      "text": "System of a Down",
-      "tier": "plankton",
-      "aliases": [
-        "SOAD"
-      ]
-    },
-    {
-      "text": "Slayer",
-      "tier": "plankton"
-    },
-    {
-      "text": "Megadeth",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2006/",
       "tier": "tooclever"
-    },
-    {
-      "text": "Judas Priest",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Pantera",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Rammstein",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Avenged Sevenfold",
-      "tier": "tooclever",
-      "aliases": [
-        "A7X"
-      ]
     },
     {
       "text": "Korn",
-      "tier": "tooclever"
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2003/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Rage Against The Machine",
+      "aliases": [
+        "RATM"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/1997/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Tool (Los Angeles band)",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2020/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Judas Priest",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2010/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Megadeth",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2017/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Soundgarden",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/1995/",
+      "tier": "schooler"
+    },
+    {
+      "text": "Slayer",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2008/",
+      "tier": "rare"
+    },
+    {
+      "text": "Motörhead",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2005/",
+      "tier": "rare"
+    },
+    {
+      "text": "Nine Inch Nails",
+      "aliases": [
+        "NIN"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/1996/",
+      "tier": "rare"
     },
     {
       "text": "Deftones",
-      "tier": "tooclever"
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2001/",
+      "tier": "rare"
     },
     {
-      "text": "Tool",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Disturbed",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Motorhead",
-      "tier": "tooclever",
+      "text": "Ghost (Tobias Forge band)",
       "aliases": [
-        "Motörhead"
-      ]
-    },
-    {
-      "text": "Anthrax",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Dio",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Lamb of God",
-      "tier": "tooclever"
+        "Ghost B.C. (Tobias Forge band)"
+      ],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2016/",
+      "tier": "rare"
     },
     {
       "text": "Gojira",
-      "tier": "tooclever"
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2025/",
+      "tier": "rare"
     },
     {
-      "text": "Mastodon",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Opeth",
-      "tier": "tooclever"
+      "text": "Tenacious D",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2015/",
+      "tier": "rare"
     },
     {
       "text": "Dream Theater",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Nightwish",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Sabaton",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Ghost",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Bring Me the Horizon",
-      "tier": "tooclever",
-      "aliases": [
-        "BMTH"
-      ]
-    },
-    {
-      "text": "Bullet for My Valentine",
-      "tier": "tooclever",
-      "aliases": [
-        "BFMV"
-      ]
-    },
-    {
-      "text": "Trivium",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Killswitch Engage",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Five Finger Death Punch",
-      "tier": "tooclever",
-      "aliases": [
-        "FFDP"
-      ]
-    },
-    {
-      "text": "Marilyn Manson",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Sepultura",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Death",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Cannibal Corpse",
-      "tier": "tooclever"
-    },
-    {
-      "text": "Mayhem",
-      "tier": "schooler"
-    },
-    {
-      "text": "Burzum",
-      "tier": "schooler"
-    },
-    {
-      "text": "Darkthrone",
-      "tier": "schooler"
-    },
-    {
-      "text": "Emperor",
-      "tier": "schooler"
-    },
-    {
-      "text": "Behemoth",
-      "tier": "schooler"
-    },
-    {
-      "text": "Dimmu Borgir",
-      "tier": "schooler"
-    },
-    {
-      "text": "Cradle of Filth",
-      "tier": "schooler"
-    },
-    {
-      "text": "Amon Amarth",
-      "tier": "schooler"
-    },
-    {
-      "text": "Arch Enemy",
-      "tier": "schooler"
-    },
-    {
-      "text": "In Flames",
-      "tier": "schooler"
-    },
-    {
-      "text": "Children of Bodom",
-      "tier": "schooler"
-    },
-    {
-      "text": "Meshuggah",
-      "tier": "schooler"
-    },
-    {
-      "text": "Periphery",
-      "tier": "schooler"
-    },
-    {
-      "text": "Animals as Leaders",
-      "tier": "schooler"
-    },
-    {
-      "text": "Between the Buried and Me",
-      "tier": "schooler",
-      "aliases": [
-        "BTBAM"
-      ]
-    },
-    {
-      "text": "DragonForce",
-      "tier": "schooler"
-    },
-    {
-      "text": "Helloween",
-      "tier": "schooler"
-    },
-    {
-      "text": "Blind Guardian",
-      "tier": "schooler"
-    },
-    {
-      "text": "Powerwolf",
-      "tier": "schooler"
-    },
-    {
-      "text": "Alestorm",
-      "tier": "schooler"
-    },
-    {
-      "text": "Babymetal",
-      "tier": "schooler"
-    },
-    {
-      "text": "Jinjer",
-      "tier": "schooler"
-    },
-    {
-      "text": "Spiritbox",
-      "tier": "schooler"
-    },
-    {
-      "text": "Sleep Token",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lorna Shore",
-      "tier": "schooler"
-    },
-    {
-      "text": "Parkway Drive",
-      "tier": "schooler"
-    },
-    {
-      "text": "Architects",
-      "tier": "schooler"
-    },
-    {
-      "text": "As I Lay Dying",
-      "tier": "schooler"
-    },
-    {
-      "text": "August Burns Red",
-      "tier": "schooler"
-    },
-    {
-      "text": "Testament",
-      "tier": "schooler"
-    },
-    {
-      "text": "Exodus",
-      "tier": "schooler"
-    },
-    {
-      "text": "Kreator",
-      "tier": "schooler"
-    },
-    {
-      "text": "Sodom",
-      "tier": "schooler"
-    },
-    {
-      "text": "Overkill",
-      "tier": "schooler"
-    },
-    {
-      "text": "Venom",
-      "tier": "schooler"
-    },
-    {
-      "text": "Mercyful Fate",
-      "tier": "schooler"
-    },
-    {
-      "text": "King Diamond",
-      "tier": "schooler"
-    },
-    {
-      "text": "Type O Negative",
-      "tier": "schooler"
-    },
-    {
-      "text": "Danzig",
-      "tier": "schooler"
-    },
-    {
-      "text": "Accept",
-      "tier": "schooler"
-    },
-    {
-      "text": "Saxon",
-      "tier": "schooler"
-    },
-    {
-      "text": "Manowar",
-      "tier": "schooler"
-    },
-    {
-      "text": "Queensryche",
-      "tier": "schooler",
-      "aliases": [
-        "Queensrÿche"
-      ]
-    },
-    {
-      "text": "Symphony X",
-      "tier": "schooler"
-    },
-    {
-      "text": "Stratovarius",
-      "tier": "schooler"
-    },
-    {
-      "text": "Epica",
-      "tier": "schooler"
-    },
-    {
-      "text": "Within Temptation",
-      "tier": "schooler"
-    },
-    {
-      "text": "Lacuna Coil",
-      "tier": "schooler"
-    },
-    {
-      "text": "Evanescence",
-      "tier": "schooler"
-    },
-    {
-      "text": "Mudvayne",
-      "tier": "schooler"
-    },
-    {
-      "text": "Static-X",
-      "tier": "schooler"
-    },
-    {
-      "text": "Machine Head",
-      "tier": "schooler"
-    },
-    {
-      "text": "Fear Factory",
-      "tier": "schooler"
-    },
-    {
-      "text": "Ministry",
-      "tier": "schooler"
-    },
-    {
-      "text": "Carcass",
-      "tier": "schooler"
-    },
-    {
-      "text": "Morbid Angel",
-      "tier": "schooler"
-    },
-    {
-      "text": "Entombed",
-      "tier": "schooler"
-    },
-    {
-      "text": "At the Gates",
-      "tier": "schooler"
-    },
-    {
-      "text": "Dark Tranquillity",
-      "tier": "schooler"
-    },
-    {
-      "text": "Nile",
-      "tier": "schooler"
-    },
-    {
-      "text": "Dying Fetus",
-      "tier": "schooler"
-    },
-    {
-      "text": "Suffocation",
-      "tier": "schooler"
-    },
-    {
-      "text": "Bolt Thrower",
-      "tier": "schooler"
-    },
-    {
-      "text": "Electric Wizard",
-      "tier": "schooler"
-    },
-    {
-      "text": "Sleep",
-      "tier": "schooler"
-    },
-    {
-      "text": "Candlemass",
-      "tier": "rare"
-    },
-    {
-      "text": "My Dying Bride",
-      "tier": "rare"
-    },
-    {
-      "text": "Paradise Lost",
-      "tier": "rare"
-    },
-    {
-      "text": "Katatonia",
-      "tier": "rare"
-    },
-    {
-      "text": "Alcest",
-      "tier": "rare"
-    },
-    {
-      "text": "Deafheaven",
-      "tier": "rare"
-    },
-    {
-      "text": "Agalloch",
-      "tier": "rare"
-    },
-    {
-      "text": "Bathory",
-      "tier": "rare"
-    },
-    {
-      "text": "Immortal",
-      "tier": "rare"
-    },
-    {
-      "text": "Satyricon",
-      "tier": "rare"
-    },
-    {
-      "text": "Enslaved",
-      "tier": "rare"
-    },
-    {
-      "text": "Watain",
-      "tier": "rare"
-    },
-    {
-      "text": "Batushka",
-      "tier": "rare"
-    },
-    {
-      "text": "Mgla",
-      "tier": "rare",
-      "aliases": [
-        "Mgła"
-      ]
-    },
-    {
-      "text": "Ulver",
-      "tier": "rare"
-    },
-    {
-      "text": "Zeal & Ardor",
-      "tier": "rare"
-    },
-    {
-      "text": "Blood Incantation",
-      "tier": "rare"
-    },
-    {
-      "text": "Tomb Mold",
-      "tier": "rare"
-    },
-    {
-      "text": "Gatecreeper",
-      "tier": "rare"
-    },
-    {
-      "text": "Power Trip",
-      "tier": "rare"
-    },
-    {
-      "text": "Municipal Waste",
-      "tier": "rare"
-    },
-    {
-      "text": "Havok",
-      "tier": "rare"
-    },
-    {
-      "text": "Vektor",
-      "tier": "rare"
-    },
-    {
-      "text": "Gorguts",
-      "tier": "rare"
-    },
-    {
-      "text": "Atheist",
-      "tier": "rare"
-    },
-    {
-      "text": "Cynic",
-      "tier": "rare"
-    },
-    {
-      "text": "Necrophagist",
-      "tier": "rare"
-    },
-    {
-      "text": "Obscura",
-      "tier": "rare"
-    },
-    {
-      "text": "Rings of Saturn",
-      "tier": "rare"
-    },
-    {
-      "text": "Cattle Decapitation",
-      "tier": "rare"
-    },
-    {
-      "text": "Pig Destroyer",
-      "tier": "rare"
-    },
-    {
-      "text": "Napalm Death",
-      "tier": "rare"
-    },
-    {
-      "text": "Converge",
-      "tier": "rare"
-    },
-    {
-      "text": "The Dillinger Escape Plan",
-      "tier": "rare"
-    },
-    {
-      "text": "Isis",
-      "tier": "rare"
-    },
-    {
-      "text": "Neurosis",
-      "tier": "rare"
-    },
-    {
-      "text": "Cult of Luna",
-      "tier": "rare"
-    },
-    {
-      "text": "Amenra",
-      "tier": "rare"
-    },
-    {
-      "text": "High on Fire",
-      "tier": "rare"
-    },
-    {
-      "text": "Baroness",
-      "tier": "rare"
-    },
-    {
-      "text": "Kylesa",
-      "tier": "rare"
-    },
-    {
-      "text": "Pallbearer",
-      "tier": "rare"
-    },
-    {
-      "text": "Bell Witch",
-      "tier": "rare"
-    },
-    {
-      "text": "Sunn O)))",
-      "tier": "rare",
-      "aliases": [
-        "Sunn O"
-      ]
-    },
-    {
-      "text": "Oranssi Pazuzu",
-      "tier": "rare"
-    },
-    {
-      "text": "Imperial Triumphant",
-      "tier": "rare"
-    },
-    {
-      "text": "Blut Aus Nord",
-      "tier": "rare"
-    },
-    {
-      "text": "Deathspell Omega",
-      "tier": "rare"
-    },
-    {
-      "text": "Krallice",
-      "tier": "rare"
-    },
-    {
-      "text": "Panopticon",
-      "tier": "rare"
-    },
-    {
-      "text": "Summoning",
-      "tier": "rare"
-    },
-    {
-      "text": "Caladan Brood",
-      "tier": "rare"
-    },
-    {
-      "text": "Moonsorrow",
-      "tier": "rare"
-    },
-    {
-      "text": "Finntroll",
-      "tier": "rare"
-    },
-    {
-      "text": "Eluveitie",
-      "tier": "rare"
-    },
-    {
-      "text": "Korpiklaani",
-      "tier": "rare"
-    },
-    {
-      "text": "Ensiferum",
-      "tier": "rare"
-    },
-    {
-      "text": "Wintersun",
-      "tier": "rare"
-    },
-    {
-      "text": "Insomnium",
-      "tier": "rare"
-    },
-    {
-      "text": "Omnium Gatherum",
-      "tier": "rare"
-    },
-    {
-      "text": "Swallow the Sun",
-      "tier": "rare"
-    },
-    {
-      "text": "Draconian",
-      "tier": "rare"
-    },
-    {
-      "text": "Trees of Eternity",
-      "tier": "rare"
-    },
-    {
-      "text": "SubRosa",
-      "tier": "rare"
-    },
-    {
-      "text": "YOB",
-      "tier": "rare"
-    },
-    {
-      "text": "Windhand",
-      "tier": "rare"
-    },
-    {
-      "text": "Monolord",
-      "tier": "rare"
-    },
-    {
-      "text": "Uncle Acid & the Deadbeats",
-      "tier": "rare"
-    },
-    {
-      "text": "Pentagram",
-      "tier": "rare"
-    },
-    {
-      "text": "Saint Vitus",
-      "tier": "rare"
-    },
-    {
-      "text": "Trouble",
-      "tier": "rare"
-    },
-    {
-      "text": "Witchfinder General",
-      "tier": "rare"
-    },
-    {
-      "text": "Pagan Altar",
-      "tier": "rare"
-    },
-    {
-      "text": "Cirith Ungol",
-      "tier": "rare"
-    },
-    {
-      "text": "Manilla Road",
-      "tier": "rare"
-    },
-    {
-      "text": "Omen",
-      "tier": "rare"
-    },
-    {
-      "text": "Crimson Glory",
-      "tier": "rare"
-    },
-    {
-      "text": "Fates Warning",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2022/",
       "tier": "deepcut"
     },
     {
-      "text": "Savatage",
+      "text": "Mastodon",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2018/",
       "tier": "deepcut"
     },
     {
-      "text": "Riot",
-      "tier": "deepcut",
-      "aliases": [
-        "Riot V"
-      ]
-    },
-    {
-      "text": "Anvil",
+      "text": "Turnstile (Baltimore band)",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2026/",
       "tier": "deepcut"
     },
     {
-      "text": "Voivod",
+      "text": "Body Count (Los Angeles metal band)",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2021/",
       "tier": "deepcut"
     },
     {
-      "text": "Coroner",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Destruction",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Tankard",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Artillery",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Forbidden",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Vio-lence",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Dark Angel",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sacred Reich",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Flotsam and Jetsam",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Metal Church",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sanctuary",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Nevermore",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Strapping Young Lad",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Devin Townsend Project",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Haken",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Leprous",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Caligula's Horse",
-      "tier": "deepcut"
-    },
-    {
-      "text": "TesseracT",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Vola",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ne Obliviscaris",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Wilderun",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Xanthochroid",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Slugdge",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Ulcerate",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Portal",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Teitanblood",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Revenge",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Blasphemy",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Sarcofago",
-      "tier": "deepcut",
-      "aliases": [
-        "Sarcófago"
-      ]
-    },
-    {
-      "text": "Beherit",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Archgoat",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Demilich",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Timeghoul",
-      "tier": "deepcut"
-    },
-    {
-      "text": "The Chasm",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Cenotaph",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Incantation",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Immolation",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Autopsy",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Asphyx",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Pestilence",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Nocturnus",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Demigod",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Adramelech",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Convulse",
-      "tier": "deepcut"
-    },
-    {
-      "text": "Rippikoulu",
+      "text": "High On Fire",
+      "aliases": [],
+      "source": "https://www.grammy.com/awards/categories/best-metal-performance/2019/",
       "tier": "krillion"
     }
-  ]
+  ],
+  "limitedScopeAtLimit": true
 }

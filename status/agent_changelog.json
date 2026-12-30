@@ -1,5 +1,1224 @@
 [
   {
+    "timestamp": "2026-12-30T08:10:02Z",
+    "type": "QA blitz local consolidation",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+        "severity": "HIGH",
+        "before": 0,
+        "after": 0,
+        "prompt": "Name a Nintendo Switch game.",
+        "pack": "gaming",
+        "status": "locally verified safe removal"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "e16b66bf31f9ad894fedf41c3711686e98ac03dc",
+      "fixed": 0,
+      "deleted": 1,
+      "activeFlagsRemaining": 78,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
+    "timestamp": "2026-12-30T08:04:17Z",
+    "type": "QA blitz local consolidation",
+    "processed": 2,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+        "severity": "HIGH",
+        "before": 0,
+        "after": 33,
+        "prompt": "Name a PlayStation 2 game on Sony’s October retail list in its corrected North American launch announcement from 2000. Choose the matching PS2 title if offered.",
+        "pack": "gaming",
+        "status": "locally verified source fix"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-camera-model.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-camera-model.json",
+        "severity": "MEDIUM",
+        "before": 0,
+        "after": 30,
+        "prompt": "Name a camera model in the Canon Camera Museum’s pre-1987 R, F, A or T series of film SLRs. Use the museum model names. Include Canon for short codes such as A-1.",
+        "pack": "brands",
+        "status": "locally verified source fix"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+      "fixed": 2,
+      "deleted": 0,
+      "activeFlagsRemaining": 79,
+      "releaseStatus": "Held locally; no publication or active schedule changes.",
+      "supersededDraftDisposition": {
+        "file": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+        "supersededBy": "e16b66bf31f9ad894fedf41c3711686e98ac03dc"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-30T07:44:51Z",
+    "type": "QA blitz local consolidation",
+    "processed": 38,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/153-v11-expansion-153.json",
+        "originalFlagFile": "source/dev/questions/153-v11-expansion-153.json",
+        "prompt": "Name a strategy video game.",
+        "pack": "daily",
+        "before": 3188,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/185-v11-expansion-185.json",
+        "originalFlagFile": "source/dev/questions/185-v11-expansion-185.json",
+        "prompt": "Name a title on the American Library Association’s 2025 Best Graphic Novels for Adults reading list. Give the listed volume or graphic adaptation if a title is shared.",
+        "pack": "words",
+        "before": 1304,
+        "after": 43,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-07.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-20-07.json",
+        "prompt": "Name an app in the Dec. 30, 2026 Google Workspace, Microsoft 365, or Adobe Creative Cloud Pro selections.",
+        "pack": "brands",
+        "before": 3338,
+        "after": 39,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-tour-de-france-cyclist-8194.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-tour-de-france-cyclist-8194.json",
+        "prompt": "Name a cyclist who officially won the men’s Tour de France overall from 1903 through 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 64,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-1990s-movie.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-1990s-movie.json",
+        "prompt": "Name a 1990s movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json",
+        "prompt": "Name an igneous or sedimentary rock in the 2026 Science Olympiad Division B list. Listed varieties of coal, limestone and sandstone count with their parent rock.",
+        "pack": "science",
+        "before": 0,
+        "after": 28,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+        "prompt": "Name an app from Apple’s 2026 U.S. Top Free Apps charts for iPhone or iPad that had at least 100,000 U.S. App Store ratings on December 30, 2026.",
+        "pack": "brands",
+        "before": 0,
+        "after": 33,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-car-model.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-car-model.json",
+        "prompt": "Name a car model.",
+        "pack": "brands",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-cyclist-who-competed-in-the-tour-de-france.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-cyclist-who-competed-in-the-tour-de-france.json",
+        "prompt": "Name a cyclist who competed in the Tour de France.",
+        "pack": "geography",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+        "prompt": "Name a film first released from 1990 through 1999 that was selected for the U.S. National Film Registry by the December 2026 announcement. Select the right film if a title is shared.",
+        "pack": "cinema",
+        "before": 67,
+        "after": 67,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-musical-duo.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-musical-duo.json",
+        "prompt": "Name a musical duo.",
+        "pack": "music",
+        "before": 224,
+        "after": 224,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-medical-drug-or-medication-5492.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-medical-drug-or-medication-5492.json",
+        "prompt": "Name a drug on the FDA’s 2017 list of novel drug approvals. Use its original brand or ingredient name. For similar names, select the full suggestion.",
+        "pack": "science",
+        "before": 46,
+        "after": 46,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-town-or-city-in-china-1170.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-town-or-city-in-china-1170.json",
+        "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
+        "pack": "geography",
+        "before": 31,
+        "after": 31,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-webcomic-5864.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-webcomic-5864.json",
+        "prompt": "Name a webcomic series or recurring strip originally published online.",
+        "pack": "words",
+        "before": 174,
+        "after": 174,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+        "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
+        "pack": "geography",
+        "before": 12,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-moon-in-the-solar-system.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-moon-in-the-solar-system.json",
+        "prompt": "Name a named natural moon of a Solar System planet that was known before 1950. Choose the matching moon if offered.",
+        "pack": "science",
+        "before": 0,
+        "after": 30,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-pc-indie-game.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-pc-indie-game.json",
+        "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
+        "pack": "gaming",
+        "before": 29,
+        "after": 29,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-pixar-character.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-pixar-character.json",
+        "prompt": "Name a Pixar character.",
+        "pack": "cinema",
+        "before": 496,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-pokemon-ability.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-pokemon-ability.json",
+        "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
+        "pack": "gaming",
+        "before": 306,
+        "after": 306,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-seaweed-or-algae.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-seaweed-or-algae.json",
+        "prompt": "Name a recognized species of seaweed or microalga in FAO’s 2026.1 fisheries catalog.",
+        "pack": "science",
+        "before": 304,
+        "after": 304,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-canada.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-canada.json",
+        "prompt": "Name a Canadian municipality with at least 100,000 residents in Statistics Canada’s 2021 Census. Use the matching location when offered.",
+        "pack": "geography",
+        "before": 0,
+        "after": 56,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+        "prompt": "Name a departmental administrative seat (chef-lieu) listed by France’s government geographic register on December 30, 2026. Overseas departments count.",
+        "pack": "geography",
+        "before": 18,
+        "after": 101,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-germany.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-germany.json",
+        "prompt": "Name a German city listed as its own district (kreisfreie Stadt or Stadtkreis) in the federal register on December 31, 2025. Choose the full city if prompted.",
+        "pack": "geography",
+        "before": 106,
+        "after": 106,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-spain.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-spain.json",
+        "prompt": "Name one of Spain’s 50 provincial capitals as listed by INE on January 1, 2026. Ceuta and Melilla do not count. Choose the full city if prompted.",
+        "pack": "geography",
+        "before": 50,
+        "after": 50,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "prompt": "Name a partnership card game from Pagat’s main four-player index (December 2026) for two teams of two using one full French-suited 52-card deck and no jokers. Choose the right suggestion if needed.",
+        "pack": "gaming",
+        "before": 66,
+        "after": 66,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-mobile-phone-model.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-mobile-phone-model.json",
+        "prompt": "Name an iPhone model listed in Apple's iPhone model identification guide as of December 28, 2026.",
+        "pack": "brands",
+        "before": 55,
+        "after": 55,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-name-something-that-comes-in-pairs.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-name-something-that-comes-in-pairs.json",
+        "prompt": "Name sports gear designed to be used as a matched pair by one athlete.",
+        "pack": "sports",
+        "before": 57,
+        "after": 57,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-painting-held-in-a-museum-collection.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-painting-held-in-a-museum-collection.json",
+        "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
+        "pack": "history",
+        "before": 36,
+        "after": 36,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-planet-or-moon-in-our-solar-system.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-planet-or-moon-in-our-solar-system.json",
+        "prompt": "Name a planet or moon in our solar system.",
+        "pack": "science",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-pro-sports-team-that-has-won-its-league-champion.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-pro-sports-team-that-has-won-its-league-champion.json",
+        "prompt": "Name an NHL franchise that won the Stanley Cup from 1927 through 2026.",
+        "pack": "sports",
+        "before": 24,
+        "after": 24,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-programming-language-or-a-fictional-language.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-programming-language-or-a-fictional-language.json",
+        "prompt": "Name a programming language or a fictional language",
+        "pack": "words",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-programming-language.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-programming-language.json",
+        "prompt": "Name a programming language.",
+        "pack": "words",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-rock-band.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-rock-band.json",
+        "prompt": "Name a rock band inducted as a Performer into the Rock & Roll Hall of Fame through 2026. For similar names, select the right band from the suggestions.",
+        "pack": "music",
+        "before": 111,
+        "after": 111,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-tv-show-that-has-a-movie-based-on-it.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-tv-show-that-has-a-movie-based-on-it.json",
+        "prompt": "Name a show created for TV that was directly adapted or continued in a standalone film of at least 60 minutes. Any release format counts. For shared titles, select the TV version.",
+        "pack": "cinema",
+        "before": 117,
+        "after": 117,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-type-of-candy.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-type-of-candy.json",
+        "prompt": "Name a type of hard candy.",
+        "pack": "food",
+        "before": 69,
+        "after": 69,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-video-game-franchise.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-video-game-franchise.json",
+        "prompt": "Name a video game series with a title in the World Video Game Hall of Fame through 2026.",
+        "pack": "gaming",
+        "before": 48,
+        "after": 48,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-027-cheese.json",
+        "originalFlagFile": "staging/hourly-vetting/v11-vetted-027-cheese.json",
+        "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
+        "pack": "food",
+        "before": 209,
+        "after": 209,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-030-card-game.json",
+        "originalFlagFile": "staging/hourly-vetting/v11-vetted-030-card-game.json",
+        "prompt": "Name a card game.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "a8368c69081a30621d2c1c2e00e9dcbf1098c002",
+      "fixed": 28,
+      "deleted": 10,
+      "blockedInReviewedShards": 3,
+      "activeFlagsRemaining": 81,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
+    "timestamp": "2026-12-30T07:38:25Z",
+    "type": "QA blitz local consolidation",
+    "processed": 5,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+        "originalFlagFile": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+        "prompt": "Name a canyon or gorge.",
+        "pack": "geography",
+        "before": 229,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-22-04.json",
+        "prompt": "Name a top-25 bird in Greater London’s 2026 RSPB Big Garden Birdwatch with an AVONET mean body mass under 300 grams.",
+        "pack": "science",
+        "before": 3608,
+        "after": 21,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-25-04.json",
+        "prompt": "Name a preparation in the November 2026 book Traditional Christmas Eve Dishes in Lithuania, Poland, and Ukraine. Its drinks and seasonings count.",
+        "pack": "food",
+        "before": 6169,
+        "after": 24,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+        "prompt": "Name a brown or black sauce, dip, or condiment",
+        "pack": "food-brands",
+        "before": 807,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-02.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-14-02.json",
+        "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
+        "pack": "music",
+        "before": 1578,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+      "fixed": 2,
+      "deleted": 3,
+      "blockedInReviewedShards": 0,
+      "activeFlagsRemaining": 119,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
+    "timestamp": "2026-12-30T07:33:22Z",
+    "type": "QA blitz local consolidation",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/questions/krillion-io-2026-12-24-04.json",
+        "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+        "pack": "cinema",
+        "before": 23820,
+        "after": 0,
+        "status": "locally verified removal of unserved Prod source",
+        "severity": "HIGH"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "cf0df3c4f11adc7c2d779e2dc010130189e22d21",
+      "fixed": 0,
+      "deleted": 1,
+      "activeFlagsRemaining": 124,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
+    "timestamp": "2026-12-30T07:32:29Z",
+    "type": "QA blitz local consolidation",
+    "processed": 31,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/307-idea-307.json",
+        "originalFlagFile": "source/dev/questions/307-idea-307.json",
+        "prompt": "Name a sci-fi TV series.",
+        "pack": "cinema",
+        "before": 197,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "CRITICAL"
+      },
+      {
+        "file": "source/dev/questions/approved-human-bone-4115.json",
+        "originalFlagFile": "source/dev/questions/approved-human-bone-4115.json",
+        "prompt": "Name an individual bone in a typical adult human skeleton. Left and right count once. Give the number or digit where it distinguishes the bone.",
+        "pack": "science",
+        "before": 68,
+        "after": 120,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-06.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-25-06.json",
+        "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+        "pack": "science",
+        "before": 3674,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-03.json",
+        "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+        "pack": "music",
+        "before": 12449,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-168-historic-battlefield.json",
+        "prompt": "Name a battlefield on Historic England’s Register of Historic Battlefields as of December 30, 2026. Give the date if more than one site shares the same battle name.",
+        "pack": "history",
+        "before": 344,
+        "after": 47,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-175-dish-made-with-potatoes.json",
+        "prompt": "Name a dish made with potatoes.",
+        "pack": "food-brands",
+        "before": 652,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+        "originalFlagFile": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+        "prompt": "Name a camera model or brand.",
+        "pack": "food-brands",
+        "before": 91,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/approved-canal-4522.json",
+        "originalFlagFile": "source/dev/questions/approved-canal-4522.json",
+        "prompt": "Name a main canal listed by the Canal & River Trust in its Waterway Dimensions directory as of December 30, 2026.",
+        "pack": "geography",
+        "before": 1778,
+        "after": 35,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-14-03.json",
+        "prompt": "Name a type of cheese or a type of yogurt (flavors don’t count)",
+        "pack": "food-brands",
+        "before": 3582,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-06.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-06.json",
+        "prompt": "Name a video game franchise with at least three games",
+        "pack": "gaming",
+        "before": 6187,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-06.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-27-06.json",
+        "prompt": "Name an expense that comes with owning or driving a car",
+        "pack": "food-brands",
+        "before": 4123,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/118-v11-expansion-118.json",
+        "originalFlagFile": "source/dev/questions/118-v11-expansion-118.json",
+        "prompt": "Name an animal that lays eggs.",
+        "pack": "science",
+        "before": 180,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "CRITICAL"
+      },
+      {
+        "file": "source/dev/questions/306-idea-306.json",
+        "originalFlagFile": "source/dev/questions/306-idea-306.json",
+        "prompt": "Name a horror TV series.",
+        "pack": "cinema",
+        "before": 1812,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/913-expand-13.json",
+        "originalFlagFile": "source/dev/questions/913-expand-13.json",
+        "prompt": "Name a curry.",
+        "pack": "food-brands",
+        "before": 217,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/943-expand-43.json",
+        "originalFlagFile": "source/dev/questions/943-expand-43.json",
+        "prompt": "Name a music festival.",
+        "pack": "music",
+        "before": 260,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-20-05.json",
+        "prompt": "Name something designed to be used once and thrown away",
+        "pack": "general",
+        "before": 2913,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-23-04.json",
+        "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+        "pack": "general",
+        "before": 10484,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-162-nobel-prize-laureate.json",
+        "prompt": "Name a Nobel Prize laureate through 2026. People and organizations count, including Economic Sciences.",
+        "pack": "history",
+        "before": 1213,
+        "after": 1028,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+        "originalFlagFile": "source/dev/questions/approved-cocktail-or-mocktail-1084.json",
+        "prompt": "Name a cocktail or mocktail.",
+        "pack": "general",
+        "before": 99,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-07.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-14-07.json",
+        "prompt": "Name a man-made object with legs",
+        "pack": "general",
+        "before": 1887,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-01.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-22-01.json",
+        "prompt": "Name a dessert with a one-word name",
+        "pack": "food-brands",
+        "before": 4940,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-24-05.json",
+        "prompt": "Name something you apply with a brush",
+        "pack": "general",
+        "before": 4062,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-04.json",
+        "prompt": "Name a wild animal that lives in cities",
+        "pack": "science",
+        "before": 6519,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-27-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-27-03.json",
+        "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+        "pack": "words",
+        "before": 3163,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-148-tv-channel-for-kids.json",
+        "prompt": "Name a TV channel for kids",
+        "pack": "cinema",
+        "before": 839,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
+        "prompt": "Name a UN member country with a coastline on the Mediterranean Sea or Caribbean Sea. Overseas territories do not count.",
+        "pack": "geography",
+        "before": 46,
+        "after": 41,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-174-electronic-device-you-wear.json",
+        "prompt": "Name an electronic device you wear",
+        "pack": "general",
+        "before": 875,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-02.json",
+        "prompt": "Name a UN member state whose listed English name starts and ends with a vowel.",
+        "pack": "geography",
+        "before": 20,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-25-07.json",
+        "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
+        "pack": "geography",
+        "before": 87,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-29-06.json",
+        "prompt": "Name a chemical element with 7 or more letters",
+        "pack": "science",
+        "before": 92,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-29-07.json",
+        "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+        "pack": "geography",
+        "before": 51,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "b978783036ece3044826128f08c25034a46ff373",
+      "fixed": 5,
+      "deleted": 26,
+      "blockedInReviewedShards": 3,
+      "activeFlagsRemaining": 125,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
+    "timestamp": "2026-12-30T07:27:23Z",
+    "type": "QA blitz local consolidation",
+    "processed": 32,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/156-v11-expansion-156.json",
+        "originalFlagFile": "source/dev/questions/156-v11-expansion-156.json",
+        "prompt": "Name a game released for the Nintendo Switch.",
+        "pack": "daily",
+        "before": 110,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-01.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-23-01.json",
+        "prompt": "Name a Christmas song or carol",
+        "pack": "music",
+        "before": 15230,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-05.json",
+        "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+        "pack": "geography",
+        "before": 6040,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+        "prompt": "Name a game released for the PlayStation 2.",
+        "pack": "gaming",
+        "before": 522,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-177-television-game-show.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-177-television-game-show.json",
+        "prompt": "Name a television game show.",
+        "pack": "cinema",
+        "before": 1426,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/301-idea-301.json",
+        "originalFlagFile": "source/dev/questions/301-idea-301.json",
+        "prompt": "Name a bay or gulf.",
+        "pack": "geography",
+        "before": 243,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-02.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-24-02.json",
+        "prompt": "Name a sport with a one-word name ending in “ing” in the Sport column of Sport Wales’s recognised sports list, as of 30 December 2026.",
+        "pack": "sports",
+        "before": 3197,
+        "after": 23,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-07.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-07.json",
+        "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+        "pack": "food-brands",
+        "before": 7577,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-23-07.json",
+        "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+        "pack": "science",
+        "before": 1878,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-05.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-25-05.json",
+        "prompt": "Name a type of place you pay to temporarily stay overnight",
+        "pack": "general",
+        "before": 1595,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "prompt": "Name a drug on the FDA’s U.S. prescription-to-OTC switch list (2001–2026). Give the active ingredient or full combination. Select the full suggestion for similar names.",
+        "pack": "science",
+        "before": 28,
+        "after": 28,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-05.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-14-05.json",
+        "prompt": "Name a job where you wear gloves",
+        "pack": "general",
+        "before": 1421,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+        "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
+        "pack": "geography",
+        "before": 100,
+        "after": 100,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-02.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-27-02.json",
+        "prompt": "Name a sign or symptom of pregnancy",
+        "pack": "science",
+        "before": 715,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-27-07.json",
+        "prompt": "Name a UN member state whose English name on the UN’s member list has no repeated letters. Ignore case, spaces, punctuation and accents.",
+        "pack": "geography",
+        "before": 49,
+        "after": 49,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-festival-food.json",
+        "originalFlagFile": "staging/hourly-vetting/user-sub-festival-food.json",
+        "prompt": "Name a dish traditionally prepared for a festival or holiday other than Christmas.",
+        "pack": "food",
+        "before": 100,
+        "after": 100,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-01.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-14-01.json",
+        "prompt": "Name a vehicle you steer without a steering wheel",
+        "pack": "general",
+        "before": 1306,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-03.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-15-03.json",
+        "prompt": "Name a way to move on foot",
+        "pack": "general",
+        "before": 915,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-04.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-04.json",
+        "prompt": "Name an illness you can catch from another person",
+        "pack": "science",
+        "before": 206,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-06.json",
+        "prompt": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
+        "pack": "general",
+        "before": 800,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-20-03.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-20-03.json",
+        "prompt": "Name a sport played with a ball smaller than a soccer ball",
+        "pack": "sports",
+        "before": 593,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-23-06.json",
+        "prompt": "Name a word for someone in a particular age group (like toddler)",
+        "pack": "words",
+        "before": 1532,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-music-genre.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-music-genre.json",
+        "prompt": "Name a music genre",
+        "pack": "music",
+        "before": 236,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+        "prompt": "Name a real-world spoken language that starts with a vowel",
+        "pack": "words",
+        "before": 982,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-04.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-27-04.json",
+        "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+        "pack": "food-brands",
+        "before": 947,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+        "originalFlagFile": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+        "prompt": "Name a woman who won a James Beard Outstanding Chef, Emerging Chef, or regional Best Chef award from 2022 through 2026.",
+        "pack": "food",
+        "before": 22,
+        "after": 22,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-metal-band.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-metal-band.json",
+        "prompt": "Name a band or duo credited as a winner of the Grammy for Best Metal Performance from 1990 through 2026. Select the matching band if a name is shared.",
+        "pack": "music",
+        "before": 227,
+        "after": 22,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-01.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-15-01.json",
+        "prompt": "Name something designed to spray water",
+        "pack": "general",
+        "before": 640,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-15-07.json",
+        "prompt": "Name something that physically retracts",
+        "pack": "general",
+        "before": 1330,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-07.json",
+        "prompt": "Name a sport whose main competitive format is one-on-one",
+        "pack": "sports",
+        "before": 1254,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+        "prompt": "Name a UN member country with a continental mainland coast on an ocean or a naturally connected sea. Choose the full name if prompted.",
+        "pack": "geography",
+        "before": 104,
+        "after": 104,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-band-formed-before-2000.json",
+        "originalFlagFile": "staging/hourly-vetting/user-sub-band-formed-before-2000.json",
+        "prompt": "Name a band that formed before 2000",
+        "pack": "music",
+        "before": 326,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "fc7727fae3001cef08513f6f5d6ec0b91501f23f",
+      "fixed": 8,
+      "deleted": 24,
+      "blockedInReviewedShards": 9,
+      "activeFlagsRemaining": 156,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "ts": "2026-12-30T01:50:37Z",
     "agent": "Daily 7x4 Auto-Pipeline",
     "summary": "Moved 7 Ideas->Staging, 7 Krillion.io->Dev, 7 Checking->Dev, 7 Dev->Prod",

@@ -1,120 +1,618 @@
 {
-  "prompt": "Name a city listed by INSEE as the prefectural seat of a French region on January 1, 2026. Overseas regions count.",
+  "prompt": "Name a departmental administrative seat (chef-lieu) listed by France’s government geographic register on December 30, 2026. Overseas departments count.",
   "pack": "geography",
-  "scope": "All 18 commune-level regional prefectural seats (chefs-lieux) in INSEE’s Code officiel géographique for January 1, 2026. The roster includes 13 metropolitan regions and five overseas regions. Other overseas collectivities, former regional seats, municipal arrondissements and separate seats of regional councils do not qualify. Choose the full location if a city name opens a suggestion.",
-  "totalDistinct": 18,
+  "scope": "All 101 listed departmental chefs-lieux, one per département code, identified by the linked official commune code. Includes metropolitan and overseas departments; regional seats without the departmental role, subprefectures, other overseas jurisdictions and lookalike foreign cities are outside this rule.",
+  "totalDistinct": 101,
   "answers": [
     {
-      "text": "Paris (Île-de-France prefecture)",
+      "text": "Paris",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/75056-paris",
-      "tier": "plankton"
+      "tier": "plankton",
+      "source": "https://geo.api.gouv.fr/departements/75?fields=nom,code,chefLieu"
     },
     {
       "text": "Marseille",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/13055-marseille",
-      "tier": "tooclever"
+      "tier": "plankton",
+      "source": "https://geo.api.gouv.fr/departements/13?fields=nom,code,chefLieu"
     },
     {
       "text": "Lyon",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/69123-lyon",
-      "tier": "tooclever"
+      "tier": "plankton",
+      "source": "https://geo.api.gouv.fr/departements/69?fields=nom,code,chefLieu"
     },
     {
-      "text": "Bordeaux (Gironde)",
+      "text": "Nice",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/33063-bordeaux",
-      "tier": "schooler"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/06?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Bordeaux",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/33?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Toulouse",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/31?fields=nom,code,chefLieu"
     },
     {
       "text": "Strasbourg",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/67482-strasbourg",
-      "tier": "schooler"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/67?fields=nom,code,chefLieu"
     },
     {
-      "text": "Toulouse (Haute-Garonne)",
+      "text": "Lille",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/31555-toulouse",
-      "tier": "schooler"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/59?fields=nom,code,chefLieu"
     },
     {
-      "text": "Lille (Hauts-de-France prefecture)",
+      "text": "Versailles",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/59350-lille",
-      "tier": "schooler"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/78?fields=nom,code,chefLieu"
     },
     {
-      "text": "Nantes (Loire-Atlantique)",
+      "text": "Nantes",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/44109-nantes",
-      "tier": "schooler"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/44?fields=nom,code,chefLieu"
     },
     {
-      "text": "Dijon (Côte-d’Or)",
+      "text": "Rouen",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/21231-dijon",
-      "tier": "rare"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/76?fields=nom,code,chefLieu"
     },
     {
-      "text": "Orléans (Loiret)",
+      "text": "Dijon",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/45234-orleans",
-      "tier": "rare"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/21?fields=nom,code,chefLieu"
     },
     {
-      "text": "Rennes (Brittany prefecture)",
+      "text": "Avignon",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/35238-rennes",
-      "tier": "rare"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/84?fields=nom,code,chefLieu"
     },
     {
-      "text": "Rouen (Normandy prefecture)",
+      "text": "Grenoble",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/76540-rouen",
-      "tier": "rare"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/38?fields=nom,code,chefLieu"
     },
     {
-      "text": "Ajaccio",
+      "text": "Montpellier",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/2A004-ajaccio",
-      "tier": "rare"
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/34?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Rennes",
+      "aliases": [],
+      "tier": "tooclever",
+      "source": "https://geo.api.gouv.fr/departements/35?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Orléans",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/45?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Metz",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/57?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Nancy",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/54?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Toulon",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/83?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Le Mans",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/72?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Carcassonne",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/11?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Nîmes",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/30?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Perpignan",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/66?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Amiens",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/80?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Annecy",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/74?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "La Rochelle",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/17?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Tours (Indre-et-Loire)",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/37?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Chartres",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/28?fields=nom,code,chefLieu"
     },
     {
       "text": "Cayenne (French Guiana)",
       "aliases": [
         "Cayenne (Guyane)"
       ],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97302-cayenne",
-      "tier": "deepcut"
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/973?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Clermont-Ferrand",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/63?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Bastia",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/2B?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Ajaccio",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/2A?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Limoges",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/87?fields=nom,code,chefLieu"
     },
     {
       "text": "Fort-de-France",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97209-fort-de-france",
-      "tier": "deepcut"
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/972?fields=nom,code,chefLieu"
     },
     {
       "text": "Saint-Denis (La Réunion)",
       "aliases": [
         "Saint-Denis (Réunion)"
       ],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97411-saint-denis",
-      "tier": "deepcut"
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/974?fields=nom,code,chefLieu"
     },
     {
-      "text": "Basse-Terre (Guadeloupe)",
+      "text": "Poitiers",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97105-basse-terre",
-      "tier": "deepcut"
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/86?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Caen",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/14?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Besançon",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/25?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Saint-Étienne",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/42?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Colmar",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/68?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Pau",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/64?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Angers",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/49?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Nanterre",
+      "aliases": [],
+      "tier": "schooler",
+      "source": "https://geo.api.gouv.fr/departements/92?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Créteil",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/94?fields=nom,code,chefLieu"
     },
     {
       "text": "Mamoudzou",
       "aliases": [],
-      "source": "https://www.insee.fr/fr/metadonnees/geographie/commune/97611-mamoudzou",
-      "tier": "krillion"
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/976?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Évry-Courcouronnes (Essonne)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/91?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Valence (Drôme)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/26?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Quimper",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/29?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Bourges",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/18?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Montauban",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/82?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Troyes (Aube)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/10?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Chambéry",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/73?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Niort",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/79?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Bobigny",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/93?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Vannes (Morbihan)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/56?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Beauvais",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/60?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "La Roche-sur-Yon",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/85?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Albi",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/81?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Laval (Mayenne)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/53?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Évreux",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/27?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Blois",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/41?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Melun",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/77?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Belfort",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/90?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Charleville-Mézières",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/08?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Tarbes",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/65?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Saint-Brieuc",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/22?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Châlons-en-Champagne",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/51?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Châteauroux",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/36?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Arras",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/62?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Bourg-en-Bresse",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/01?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Angoulême",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/16?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Gap (Hautes-Alpes)",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/05?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Mâcon",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/71?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Auxerre",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/89?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Nevers",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/58?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Agen",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/47?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Épinal",
+      "aliases": [],
+      "tier": "rare",
+      "source": "https://geo.api.gouv.fr/departements/88?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Pontoise",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/95?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Mont-de-Marsan",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/40?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Périgueux",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/24?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Aurillac",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/15?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Alençon",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/61?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Laon",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/02?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Rodez",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/12?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Auch",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/32?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Chaumont",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/52?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Cahors",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/46?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Saint-Lô (Manche)",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/50?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Moulins",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/03?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Le Puy-en-Velay",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/43?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Digne-les-Bains",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/04?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Lons-le-Saunier",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/39?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Vesoul",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/70?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Bar-le-Duc",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/55?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Tulle",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/19?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Guéret",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/23?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Mende",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/48?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Foix",
+      "aliases": [],
+      "tier": "deepcut",
+      "source": "https://geo.api.gouv.fr/departements/09?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Basse-Terre (Guadeloupe)",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://geo.api.gouv.fr/departements/971?fields=nom,code,chefLieu"
+    },
+    {
+      "text": "Privas",
+      "aliases": [],
+      "tier": "krillion",
+      "source": "https://geo.api.gouv.fr/departements/07?fields=nom,code,chefLieu"
     }
   ],
   "limitedScopeAtLimit": true
