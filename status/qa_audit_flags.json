@@ -936,47 +936,6 @@
       ]
     },
     {
-      "stage": "checking",
-      "file": "staging/hourly-vetting/krillion-io-2026-12-14-02.json",
-      "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'music').",
-        "All 1578 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "krillion contains 4 of 1578; expected 2–3."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'music').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 1578 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "krillion contains 4 of 1578; expected 2–3.",
-          "action": "Recalibrate only after gathering defensible popularity and global familiarity evidence.",
-          "samples": []
-        }
-      ]
-    },
-    {
       "stage": "staging",
       "file": "staging/hourly-vetting/remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
       "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
@@ -1915,89 +1874,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
-      "prompt": "Name a living bird smaller than a chicken",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'science').",
-        "All 3608 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "The review supports 1,861 extant bird species with exact taxonomy and documented mean adult mass below 300 g, a conservative cutoff below the cited adult Serama hen reference. A further 1,747 entries remain unresolved, including missing exact taxon or trait joins, ambiguous size evidence and uncertain conservation status.",
-        "One of eleven Plankton and all four Krillion meet the factual test. Ten Plankton remain unresolved. Both numeric size bands pass, with rank evidence still pending."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify living species identity and adult body mass separately under a stated chicken reference, and review the category and rank evidence.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'science').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 3608 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "The review supports 1,861 extant bird species with exact taxonomy and documented mean adult mass below 300 g, a conservative cutoff below the cited adult Serama hen reference. A further 1,747 entries remain unresolved, including missing exact taxon or trait joins, ambiguous size evidence and uncertain conservation status.",
-          "action": "Verify living species identity and adult body mass separately under a stated chicken reference, and review the category and rank evidence.",
-          "samples": [],
-          "sources": [
-            "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
-            "https://doi.org/10.1111/ele.13898",
-            "https://scnaonline.org/traditional-serama-standard/",
-            "https://searchforlostbirds.org/birds"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "One of eleven Plankton and all four Krillion meet the factual test. Ten Plankton remain unresolved. Both numeric size bands pass, with rank evidence still pending.",
-          "action": "Verify living species identity and adult body mass separately under a stated chicken reference, and review the category and rank evidence.",
-          "samples": [],
-          "sources": [
-            "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
-            "https://doi.org/10.1111/ele.13898",
-            "https://scnaonline.org/traditional-serama-standard/",
-            "https://searchforlostbirds.org/birds"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc",
-        "decisionLedgerSha256": "965a4deee07afbf1544e2f4f315f20a9a83bcb62f423c32d36b582d620f1d10a",
-        "decisionVectorSha256": "e32caf15f43bae100de11c69a81874de485a158db1a0b94b54844d571efad36e",
-        "sourceIndexSha256": "4530410a1fbcaa75ee504f47f77327d6378bc23bb9f4fb8d0f24f12d60eb60f6",
-        "canonical": {
-          "supported": 1861,
-          "rejected": 0,
-          "unresolved": 1747
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
-        "https://doi.org/10.1111/ele.13898",
-        "https://scnaonline.org/traditional-serama-standard/",
-        "https://searchforlostbirds.org/birds"
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/krillion-io-2026-12-22-05.json",
       "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
       "severity": "HIGH",
@@ -2162,105 +2038,6 @@
         "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
         "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
         "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
-      "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'food-brands').",
-        "Christmas food is a substantial subset of the broadly defined festival-food question.",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 6169 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Public cultural references support 38 named foods or drinks with an established Christmas tradition. Another 6,131 entries remain unresolved. The current festival-food question explicitly excludes Christmas, and its earlier overlap supplied no row evidence.",
-        "The numeric tier bands pass. Two of 19 Plankton have factual support, and all four Krillion remain unresolved. Rank provenance remains held."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Choose the canonical question with the owner or document distinct eligible answer sets. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify the exact food or drink and its documented Christmas role before adjudicating the remaining entries and ranks.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Christmas food is a substantial subset of the broadly defined festival-food question.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "staging/hourly-vetting/user-sub-festival-food.json"
-          ]
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 6169 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Public cultural references support 38 named foods or drinks with an established Christmas tradition. Another 6,131 entries remain unresolved. The current festival-food question explicitly excludes Christmas, and its earlier overlap supplied no row evidence.",
-          "action": "Verify the exact food or drink and its documented Christmas role before adjudicating the remaining entries and ranks.",
-          "samples": [],
-          "sources": [
-            "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
-            "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "The numeric tier bands pass. Two of 19 Plankton have factual support, and all four Krillion remain unresolved. Rank provenance remains held.",
-          "action": "Verify the exact food or drink and its documented Christmas role before adjudicating the remaining entries and ranks.",
-          "samples": [],
-          "sources": [
-            "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
-            "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "staging/hourly-vetting/user-sub-festival-food.json"
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833",
-        "decisionLedgerSha256": "9e3fd1d16ddc1ae88c3b9782969cd926f7d15a3d57ada1e187256c395cd41d35",
-        "decisionVectorSha256": "e52e3eeaee37f9b99096748250967fff9dd241fcba9e905224b9400a6f492d1a",
-        "sourceIndexSha256": "c7132c6524fc2cf587b4f597edd768b9d30b66eaaa885f18a049573484b6ec69",
-        "canonical": {
-          "supported": 38,
-          "rejected": 0,
-          "unresolved": 6131
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas",
-        "https://folklife.si.edu/magazine/foodways-holidays-las-posadas"
       ]
     },
     {
@@ -2657,94 +2434,6 @@
         "https://support.apple.com/en-gb/105069",
         "https://core.telegram.org/bots/inline",
         "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
-      "prompt": "Name a brown or black sauce, dip, or condiment",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'food-brands').",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "All 807 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "The bounded source comparison supports 34 named brown or black sauces, dips and condiments. It leaves 773 unresolved. Generic sauce types can vary in color or use, so a sauce name or broad product family alone cannot establish both criteria.",
-        "Six of eight Plankton meet the factual test. Two Plankton and all three Krillion remain unresolved. The size bands pass."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm both characteristic color and condiment use per named identity, then review the legacy food-brands category and tier evidence.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 807 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "The bounded source comparison supports 34 named brown or black sauces, dips and condiments. It leaves 773 unresolved. Generic sauce types can vary in color or use, so a sauce name or broad product family alone cannot establish both criteria.",
-          "action": "Confirm both characteristic color and condiment use per named identity, then review the legacy food-brands category and tier evidence.",
-          "samples": [],
-          "sources": [
-            "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
-            "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
-            "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "MEDIUM",
-          "issue": "Six of eight Plankton meet the factual test. Two Plankton and all three Krillion remain unresolved. The size bands pass.",
-          "action": "Confirm both characteristic color and condiment use per named identity, then review the legacy food-brands category and tier evidence.",
-          "samples": [],
-          "sources": [
-            "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
-            "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
-            "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "72ea572ab92ed5463e7aec2e6805a49d2cda248cc2db3b70a089aac1cc47dce5",
-        "decisionLedgerSha256": "bf16ec1513419af56d434a593930515116fb981ee4c1afbaea196f2dd0675330",
-        "decisionVectorSha256": "e139d2299ace6b79a95ed661f61f6977d236b6d5617cc4ecc2b5ecdf261f595a",
-        "sourceIndexSha256": "04b2f9d964bf7607769a9cbd7f757a304c2bd35f4a9550561b59359fe7f7f020",
-        "canonical": {
-          "supported": 34,
-          "rejected": 0,
-          "unresolved": 773
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://quicksearch.dla.mil/Transient/3440D8C2D3504E73A5F4409FE9C1B6ED.pdf#page=2",
-        "https://csa.lkk.com/en/foodservices/cooking-stories/the-world-of-seasoning---seasoning",
-        "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_09.pdf#page=11"
       ]
     },
     {
@@ -7642,85 +7331,6 @@
         "https://f-droid.org/en/categories/navigation/",
         "https://support.google.com/maps/answer/2839911"
       ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
-      "prompt": "Name a canyon or gorge.",
-      "severity": "HIGH",
-      "categories": [
-        "ANSWER_TEXT",
-        "RANKING"
-      ],
-      "issues": [
-        "63 of 229 labels are confirmed outside the canyon or gorge scope. The review supports 108 named landforms and leaves 58 unresolved. Parks and archaeological sites need the name of an actual qualifying landform.",
-        "Four of six Plankton name parks or a cultural site. The stored six Plankton and one Krillion meet the count bands."
-      ],
-      "sampleBadAnswers": [
-        "Chetro Ketl",
-        "Chaco Culture National Historical Park",
-        "Zion National Park",
-        "Canyonlands National Park"
-      ],
-      "recommendedAction": "Hold promotion for owner review. Verify the actual canyon or gorge identities before rebuilding the priority tiers.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "63 of 229 labels are confirmed outside the canyon or gorge scope. The review supports 108 named landforms and leaves 58 unresolved. Parks and archaeological sites need the name of an actual qualifying landform.",
-          "action": "Hold promotion for owner review. Verify the actual canyon or gorge identities before rebuilding the priority tiers.",
-          "samples": [
-            "Chetro Ketl",
-            "Chaco Culture National Historical Park",
-            "Zion National Park",
-            "Canyonlands National Park"
-          ],
-          "sources": [
-            "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
-            "https://www.nps.gov/places/chetro-ketl.htm",
-            "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
-            "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
-          ]
-        },
-        {
-          "category": "RANKING",
-          "severity": "HIGH",
-          "issue": "Four of six Plankton name parks or a cultural site. The stored six Plankton and one Krillion meet the count bands.",
-          "action": "Hold promotion for owner review. Verify the actual canyon or gorge identities before rebuilding the priority tiers.",
-          "samples": [
-            "Chetro Ketl",
-            "Chaco Culture National Historical Park",
-            "Zion National Park",
-            "Canyonlands National Park"
-          ],
-          "sources": [
-            "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
-            "https://www.nps.gov/places/chetro-ketl.htm",
-            "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
-            "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
-          ]
-        }
-      ],
-      "sources": [
-        "https://carto.nationalmap.gov/arcgis/rest/services/geonames/MapServer/5",
-        "https://www.nps.gov/places/chetro-ketl.htm",
-        "https://www.nps.gov/chcu/planyourvisit/placestogo.htm",
-        "https://www.nps.gov/zion/planyourvisit/thenarrows.htm"
-      ],
-      "factualReview": {
-        "canonical": {
-          "supported": 108,
-          "rejected": 63,
-          "unresolved": 58
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        },
-        "reviewedBytesSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b",
-        "decisionLedgerSha256": "88092587ab879806161528f80d0d2c5f8a70538d3cbc9d95644767cf1e25e7e0"
-      }
     },
     {
       "stage": "prod",
@@ -30724,16 +30334,15 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 124,
+    "activeFlaggedQuestions": 119,
     "activeFlagsBySeverity": {
-      "MEDIUM": 67,
-      "HIGH": 51,
+      "MEDIUM": 63,
+      "HIGH": 50,
       "CRITICAL": 6
     },
     "activeFlagsByStage": {
       "staging": 39,
-      "checking": 1,
-      "dev": 15,
+      "dev": 11,
       "prod": 69
     },
     "retiredRankingDocumentationReasons": 84,
@@ -32375,6 +31984,143 @@
           "beforeSha256": "f49e08b453f54708929360245728bde02fb528c0bf13cdfb3f32de3bf13e783f",
           "afterSha256": null,
           "evidence": "No active or historical manifest ID, source-authoring ID, or schedule reference; two previous admin requests have completed status."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T07:38:25Z",
+      "base": "c7a53f9ebe6b23f9289a65b4b5e3369efefbeff3",
+      "assignmentSha256": "c9cf3a5b063888c3d5838dd6672238c6f5dbfa635944f9e88c2178a7ba96f8de",
+      "sourceIntegrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+      "releaseStatus": "Held locally. Archive day 7 has six valid IDs, and published v11.81.0 disregards stored answer tiers.",
+      "resolvedLocal": {
+        "fixed": 2,
+        "deleted": 3
+      },
+      "unresolvedActive": 119,
+      "unresolvedByActualStage": {
+        "prod": 78,
+        "dev": 3,
+        "staging": 15,
+        "checking": 23
+      },
+      "dispositions": [
+        {
+          "flagPath": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+          "currentPath": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 7,
+          "originalWorkerCommit": "28c2d2fa69e7d14d009ab2cfb3fb1986b8cfb5d4",
+          "integrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+          "reportSha256": "06ca298b7bff3f3312709cf01c31fddfcb3cd40d336d163a85e335b01951ba80",
+          "beforeSha256": "502d4e10c55564a264d7f6dc82909bbb45a7c01268731cd5c3e355e055e6814b",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-22-04.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-22-04.json",
+          "severity": "MEDIUM",
+          "disposition": "FIXED",
+          "worker": 7,
+          "originalWorkerCommit": "28c2d2fa69e7d14d009ab2cfb3fb1986b8cfb5d4",
+          "integrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+          "reportSha256": "06ca298b7bff3f3312709cf01c31fddfcb3cd40d336d163a85e335b01951ba80",
+          "beforeSha256": "f375267c0583d3521c00be1e161afbd0efcdd2c50f6d4e5531b33e90338b77dc",
+          "afterSha256": "2deb936784b8d08ee1115c809afa1bf54017f4c62f2510fa115920c02a77efb1"
+        },
+        {
+          "flagPath": "source/dev/questions/krillion-io-2026-12-25-04.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-25-04.json",
+          "severity": "MEDIUM",
+          "disposition": "FIXED",
+          "worker": 7,
+          "originalWorkerCommit": "28c2d2fa69e7d14d009ab2cfb3fb1986b8cfb5d4",
+          "integrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+          "reportSha256": "06ca298b7bff3f3312709cf01c31fddfcb3cd40d336d163a85e335b01951ba80",
+          "beforeSha256": "d3083d7ad41b453e4d68f0f23c1ba6d6bc1e6987be00b9cc056f3c86af33f833",
+          "afterSha256": "63ed8feae90de7b5df5eb935646d93a7703938d66520f1d5d6a430cc9c38f153"
+        },
+        {
+          "flagPath": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+          "currentPath": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 7,
+          "originalWorkerCommit": "28c2d2fa69e7d14d009ab2cfb3fb1986b8cfb5d4",
+          "integrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+          "reportSha256": "06ca298b7bff3f3312709cf01c31fddfcb3cd40d336d163a85e335b01951ba80",
+          "beforeSha256": "72ea572ab92ed5463e7aec2e6805a49d2cda248cc2db3b70a089aac1cc47dce5",
+          "afterSha256": null
+        },
+        {
+          "flagPath": "staging/hourly-vetting/krillion-io-2026-12-14-02.json",
+          "currentPath": "source/dev/questions/krillion-io-2026-12-14-02.json",
+          "severity": "MEDIUM",
+          "disposition": "DELETED",
+          "worker": 7,
+          "originalWorkerCommit": "28c2d2fa69e7d14d009ab2cfb3fb1986b8cfb5d4",
+          "integrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+          "reportSha256": "06ca298b7bff3f3312709cf01c31fddfcb3cd40d336d163a85e335b01951ba80",
+          "beforeSha256": "0064a3ce162945063f7a192ad45d133ee78d334676305253a273e216a53e3505",
+          "afterSha256": null
+        }
+      ],
+      "blockedReceipts": [],
+      "historicalFlagLocationsRetained": [
+        {
+          "from": 7,
+          "old": "source/dev/questions/remake-mammal.json",
+          "newPath": "source/questions/remake-mammal.json",
+          "to": 4
+        },
+        {
+          "from": 6,
+          "old": "source/dev/questions/krillion-io-2026-12-23-05.json",
+          "newPath": "source/questions/krillion-io-2026-12-23-05.json",
+          "to": 2
+        },
+        {
+          "from": 7,
+          "old": "source/dev/questions/krillion-io-2026-12-24-03.json",
+          "newPath": "source/questions/krillion-io-2026-12-24-03.json",
+          "to": 3
+        },
+        {
+          "from": 5,
+          "old": "source/dev/questions/krillion-io-2026-12-22-05.json",
+          "newPath": "source/questions/krillion-io-2026-12-22-05.json",
+          "to": 1
+        },
+        {
+          "from": 5,
+          "old": "source/dev/questions/911-expand-11.json",
+          "newPath": "source/questions/911-expand-11.json",
+          "to": 4
+        },
+        {
+          "from": 7,
+          "old": "source/dev/questions/krillion-io-2026-12-27-05.json",
+          "newPath": "source/questions/krillion-io-2026-12-27-05.json",
+          "to": 2
+        },
+        {
+          "from": 5,
+          "old": "source/dev/questions/v11-vetted-178-type-of-sausage.json",
+          "newPath": "source/questions/v11-vetted-178-type-of-sausage.json",
+          "to": 3
+        },
+        {
+          "from": 7,
+          "old": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "newPath": "source/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "to": 1
+        },
+        {
+          "from": 10,
+          "old": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
+          "newPath": "source/questions/remake-unesco-world-heritage-site.json",
+          "to": 4
         }
       ]
     }

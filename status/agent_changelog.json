@@ -1,5 +1,72 @@
 [
   {
+    "timestamp": "2026-12-30T07:38:25Z",
+    "type": "QA blitz local consolidation",
+    "processed": 5,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+        "originalFlagFile": "source/dev/questions/approved-canyon-or-gorge-2916.json",
+        "prompt": "Name a canyon or gorge.",
+        "pack": "geography",
+        "before": 229,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-22-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-22-04.json",
+        "prompt": "Name a top-25 bird in Greater London’s 2026 RSPB Big Garden Birdwatch with an AVONET mean body mass under 300 grams.",
+        "pack": "science",
+        "before": 3608,
+        "after": 21,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-04.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-25-04.json",
+        "prompt": "Name a preparation in the November 2026 book Traditional Christmas Eve Dishes in Lithuania, Poland, and Ukraine. Its drinks and seasonings count.",
+        "pack": "food",
+        "before": 6169,
+        "after": 24,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-193-brown-or-black-sauce-dip-or-condiment.json",
+        "prompt": "Name a brown or black sauce, dip, or condiment",
+        "pack": "food-brands",
+        "before": 807,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-14-02.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-14-02.json",
+        "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyoncé, Ed Sheeran or The Weeknd",
+        "pack": "music",
+        "before": 1578,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "744e91e6a3a7c19d40ed310bc8425c4823bfdeff",
+      "fixed": 2,
+      "deleted": 3,
+      "blockedInReviewedShards": 0,
+      "activeFlagsRemaining": 119,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "timestamp": "2026-12-30T07:33:22Z",
     "type": "QA blitz local consolidation",
     "processed": 1,
