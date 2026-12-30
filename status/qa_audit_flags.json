@@ -470,134 +470,6 @@
       ]
     },
     {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-22-05.json",
-      "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'cinema').",
-        "The IMDb vote threshold changes, and the eligibility of an ensemble depends on how main character and teenager are defined.",
-        "All 2107 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a dated IMDb source and specify whether a teenage lead in an ensemble qualifies. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'cinema').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "The IMDb vote threshold changes, and the eligibility of an ensemble depends on how main character and teenager are defined.",
-          "action": "Pin a dated IMDb source and specify whether a teenage lead in an ensemble qualifies.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 2107 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-24-03.json",
-      "prompt": "Name a room or area in a hospital",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'general').",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "2 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-        "All 2511 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Public hospital facility guidance and services support 49 distinct room or area labels. The other 2,462 need answer-specific evidence or an owner decision on adjacent areas. Three Plankton and two Krillion entries remain unresolved. All stored sources are generic, and the legacy general pack and audience-review rows still need owner review."
-      ],
-      "sampleBadAnswers": [
-        "Sexual assault examination room",
-        "Sexual assault referral centre"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Review context against the prompt and audience policy before promotion or replay. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm the intended hospital-area and pack boundaries, review the two audience flags, and verify source and tier evidence before promoting.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'general').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "2 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-          "action": "Review context against the prompt and audience policy before promotion or replay.",
-          "samples": [
-            "Sexual assault examination room",
-            "Sexual assault referral centre"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 2511 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "Public hospital facility guidance and services support 49 distinct room or area labels. The other 2,462 need answer-specific evidence or an owner decision on adjacent areas. Three Plankton and two Krillion entries remain unresolved. All stored sources are generic, and the legacy general pack and audience-review rows still need owner review.",
-          "action": "Confirm the intended hospital-area and pack boundaries, review the two audience flags, and verify source and tier evidence before promoting.",
-          "samples": [],
-          "sources": [
-            "https://healthfacilityguidelines.com.au/standard-components",
-            "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
-            "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
-            "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9",
-        "decisionLedgerSha256": "a99d4d9c45dab59156d0839a2ec4351f148a1b106f96c5f658cfaf596bba7a51",
-        "canonical": {
-          "supported": 49,
-          "rejected": 0,
-          "unresolved": 2462
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://healthfacilityguidelines.com.au/standard-components",
-        "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
-        "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
-        "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
-      ]
-    },
-    {
       "stage": "prod",
       "file": "source/questions/krillion-io-2026-12-26-02.json",
       "prompt": "Name something that has an electric version and a non-electric version",
@@ -890,66 +762,6 @@
           "action": "Confirm owner-intended category before a future promotion or publication.",
           "samples": []
         }
-      ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
-      "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'general').",
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-        "All 394 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "129 actions on a draft or sent message confirmed in public product documentation. Five unrelated system or conversation actions rejected, including one of two Krillion. Edit and delete modes require scope decisions before consolidating variants. No normalized-key collision and no persisted answer-specific URLs."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Confirm owner-intended category before a future promotion or publication. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Verify each action against first-party documentation and define how edit, delete and unsend variants score.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'general').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 394 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "129 actions on a draft or sent message confirmed in public product documentation. Five unrelated system or conversation actions rejected, including one of two Krillion. Edit and delete modes require scope decisions before consolidating variants. No normalized-key collision and no persisted answer-specific URLs.",
-          "action": "Verify each action against first-party documentation and define how edit, delete and unsend variants score.",
-          "samples": [],
-          "sources": [
-            "https://support.apple.com/en-us/104970",
-            "https://support.apple.com/en-gb/105069",
-            "https://core.telegram.org/bots/inline",
-            "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
-          ]
-        }
-      ],
-      "sources": [
-        "https://support.apple.com/en-us/104970",
-        "https://support.apple.com/en-gb/105069",
-        "https://core.telegram.org/bots/inline",
-        "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
       ]
     },
     {
@@ -5550,67 +5362,6 @@
         "https://www.umesc.usgs.gov/reports_publications/ltrmp/fish/2003/table01species_list.html",
         "https://www.fws.gov/species/guppy-poecilia-reticulata",
         "https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=3294"
-      ]
-    },
-    {
-      "file": "source/questions/v11-vetted-160-country-singer.json",
-      "stage": "prod",
-      "prompt": "Name a country singer.",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Published vocalist credits support 2,398 people. Fourteen labels identify separate releases, songs or a band, with 72 labels unresolved. The four Krillion entries all still need an exact country-vocalist identity and rank evidence."
-      ],
-      "sampleBadAnswers": [
-        "Hummingbird",
-        "Tiberius",
-        "Heartaches by the Number",
-        "Play"
-      ],
-      "recommendedAction": "Remove confirmed media and act substitutions in an owner-authorized repair, verify unresolved vocalist credits, and then reassess the ranks.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "Published vocalist credits support 2,398 people. Fourteen labels identify separate releases, songs or a band, with 72 labels unresolved. The four Krillion entries all still need an exact country-vocalist identity and rank evidence.",
-          "action": "Remove confirmed media and act substitutions in an owner-authorized repair, verify unresolved vocalist credits, and then reassess the ranks.",
-          "samples": [
-            "Hummingbird",
-            "Tiberius",
-            "Heartaches by the Number",
-            "Play"
-          ],
-          "sources": [
-            "https://www.opry.com/artists/membership",
-            "https://www.countrymusichalloffame.org/hall-of-fame/elvis-presley",
-            "https://www.tiberiusiskindofaband.com/about",
-            "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
-            "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
-          ]
-        }
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846",
-        "decisionLedgerSha256": "164c2322941cab0e6a6d475505a9cd47b628741002f948f272284a107f7a4690",
-        "canonical": {
-          "supported": 2398,
-          "rejected": 14,
-          "unresolved": 72
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      },
-      "sources": [
-        "https://www.opry.com/artists/membership",
-        "https://www.countrymusichalloffame.org/hall-of-fame/elvis-presley",
-        "https://www.tiberiusiskindofaband.com/about",
-        "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
-        "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
       ]
     },
     {
@@ -28398,15 +28149,15 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 66,
+    "activeFlaggedQuestions": 62,
     "activeFlagsBySeverity": {
-      "MEDIUM": 28,
-      "HIGH": 33,
+      "MEDIUM": 26,
+      "HIGH": 31,
       "CRITICAL": 5
     },
     "activeFlagsByStage": {
-      "dev": 5,
-      "prod": 61
+      "dev": 2,
+      "prod": 60
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -31869,6 +31620,405 @@
             },
             {
               "input": "Beat XP",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        }
+      ],
+      "retainedFindings": []
+    },
+    {
+      "timestamp": "2026-12-30T14:54:16Z",
+      "base": "3d768858af1065d50fe84adf657c8dbc630901bb",
+      "manifestSha256": "de2e806ec798d1e4dafb337cbe7b60f078767f2882935cb97edc903c51f401ff",
+      "activeFlagsBefore": 66,
+      "activeFlagsAfter": 62,
+      "activeFlagsByActualStage": {
+        "prod": 62
+      },
+      "activeFlagsBySeverity": {
+        "MEDIUM": 26,
+        "HIGH": 31,
+        "CRITICAL": 5
+      },
+      "resolved": [
+        {
+          "flagFile": "source/questions/v11-vetted-160-country-singer.json",
+          "prodFile": "source/questions/v11-vetted-160-country-singer.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "Published vocalist credits support 2,398 people. Fourteen labels identify separate releases, songs or a band, with 72 labels unresolved. The four Krillion entries all still need an exact country-vocalist identity and rank evidence.",
+              "action": "Remove confirmed media and act substitutions in an owner-authorized repair, verify unresolved vocalist credits, and then reassess the ranks.",
+              "samples": [
+                "Hummingbird",
+                "Tiberius",
+                "Heartaches by the Number",
+                "Play"
+              ],
+              "sources": [
+                "https://www.opry.com/artists/membership",
+                "https://www.countrymusichalloffame.org/hall-of-fame/elvis-presley",
+                "https://www.tiberiusiskindofaband.com/about",
+                "https://www.allmusic.com/album/nice-n-easy-mw0000962864",
+                "https://en.wikipedia.org/wiki/Category:David_Ball_(country_singer)_albums"
+              ]
+            }
+          ],
+          "resolution": "A review of all 41 Country Music Hall of Fame records in the selected period distinguishes 26 individual vocalist credits from other inductees and excludes the recorded nonperformer labels.",
+          "sourceReferences": [
+            "https://www.countrymusichalloffame.org/hall-of-fame"
+          ],
+          "workerCommit": "2b71fa7065f7338b812b0b38038ba1da03eeea99",
+          "prodSourceBeforeSha256": "d652187d60da1a6420caeadb572a4e05e6cbb171c3e00e2d1e8c2d5fe21fd846",
+          "prodSourceSha256": "7249fed003688ea04030b2d9e0c0110178b3da8cfd96e04c53210f324891f61b",
+          "manifestRevision": 41,
+          "datasetSha256": "541efb2a9dd83523e23ee29f07a601f93bc2e7ca5409475dc35b3f285651a6da",
+          "shardSha256": "f0f43780a6fc618051e8bc880a038c12d9d0e4bc7dca990c68bf3f6376fe7712",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 31,
+          "releasedTierCountsBefore": [
+            1240,
+            620,
+            373,
+            187,
+            61,
+            3
+          ],
+          "releasedTierCountsAfter": [
+            10,
+            6,
+            4,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Hummingbird",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Tiberius",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Heartaches by the Number",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Play",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/dev/questions/krillion-io-2026-12-24-03.json",
+          "prodFile": "source/questions/krillion-io-2026-12-24-03.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'general').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+              "action": "Confirm owner-intended category before a future promotion or publication.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "2 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
+              "action": "Review context against the prompt and audience policy before promotion or replay.",
+              "samples": [
+                "Sexual assault examination room",
+                "Sexual assault referral centre"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 2511 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "Public hospital facility guidance and services support 49 distinct room or area labels. The other 2,462 need answer-specific evidence or an owner decision on adjacent areas. Three Plankton and two Krillion entries remain unresolved. All stored sources are generic, and the legacy general pack and audience-review rows still need owner review.",
+              "action": "Confirm the intended hospital-area and pack boundaries, review the two audience flags, and verify source and tier evidence before promoting.",
+              "samples": [],
+              "sources": [
+                "https://healthfacilityguidelines.com.au/standard-components",
+                "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_09-03_Final.pdf",
+                "https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_26.pdf",
+                "https://www.cfm.va.gov/til/dguide/dginpatientnu.pdf"
+              ]
+            }
+          ],
+          "resolution": "The explicit Words prompt covers the 114 distinct hospital route-table names and uses the published route identifiers. Both screen hits are outside the selected table.",
+          "sourceReferences": [
+            "https://royalwolverhampton.nhs.uk/department-route-numbers/",
+            "https://www.royalwolverhampton.nhs.uk/repo/candidate-onboarding/documents/New_Cross_Hospital_site_map.pdf#page=1"
+          ],
+          "workerCommit": "d681f7b8c71a030abd86feae71974b8a37bef9cd",
+          "prodSourceBeforeSha256": "74f9d403b68a5a6a473ce273e2aa55380bf5b6b89412715df62a2658cf8a3fc9",
+          "prodSourceSha256": "f738cf5ba6f4eee31ed27d3476ebbab409185868283de0fded17f5d0b122eb0e",
+          "manifestRevision": 41,
+          "datasetSha256": "ee0d335d6d929d0e11c31d26be990ec717fef8067e426ecc69bb33d9e9cddaea",
+          "shardSha256": "5c65b48a8aa4278b5a046807e42b0265e86585fed99bfe2a868384e895ff2ff5",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 137,
+          "releasedTierCountsBefore": [
+            1254,
+            627,
+            377,
+            189,
+            61,
+            3
+          ],
+          "releasedTierCountsAfter": [
+            55,
+            28,
+            17,
+            9,
+            4,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Sexual assault examination room",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Sexual assault referral centre",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "prodFile": "source/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'general').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+              "action": "Confirm owner-intended category before a future promotion or publication.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 394 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "129 actions on a draft or sent message confirmed in public product documentation. Five unrelated system or conversation actions rejected, including one of two Krillion. Edit and delete modes require scope decisions before consolidating variants. No normalized-key collision and no persisted answer-specific URLs.",
+              "action": "Verify each action against first-party documentation and define how edit, delete and unsend variants score.",
+              "samples": [],
+              "sources": [
+                "https://support.apple.com/en-us/104970",
+                "https://support.apple.com/en-gb/105069",
+                "https://core.telegram.org/bots/inline",
+                "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages"
+              ]
+            }
+          ],
+          "resolution": "The explicit Words prompt and first-party Slack documentation distinguish 32 message operations from system actions, with edit and delete modes consolidated.",
+          "sourceReferences": [
+            "https://slack.com/help/articles/201457107-Send-schedule-and-draft-messages",
+            "https://slack.com/help/articles/202395258-Edit-or-delete-messages",
+            "https://slack.com/help/articles/201374536-Slack-keyboard-shortcuts"
+          ],
+          "workerCommit": "672f8f9e7885ddbc1730731ddf4ae915d6062212",
+          "prodSourceBeforeSha256": "d8df0ef6ede635dd76f539965a4343b9eba44181289d558369907795c326e59f",
+          "prodSourceSha256": "256c8c0de307836ce8e6f2c46170e70d2b5d0f3f47831658f88778db10f7fdb5",
+          "manifestRevision": 41,
+          "datasetSha256": "173a2ebd907e1e5d0d5b3845b207a46967a5b8357ad16b41db071d7ef00a4cb8",
+          "shardSha256": "19034bc547fcd6d74056fd407ddcc79a12ce79139ead5d557563a8229909682d",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 93,
+          "releasedTierCountsBefore": [
+            196,
+            98,
+            59,
+            30,
+            10,
+            1
+          ],
+          "releasedTierCountsAfter": [
+            14,
+            7,
+            5,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Share location",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Adjust brightness",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/dev/questions/krillion-io-2026-12-22-05.json",
+          "prodFile": "source/questions/krillion-io-2026-12-22-05.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'cinema').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "The IMDb vote threshold changes, and the eligibility of an ensemble depends on how main character and teenager are defined.",
+              "action": "Pin a dated IMDb source and specify whether a teenage lead in an ensemble qualifies.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 2107 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            }
+          ],
+          "resolution": "The explicit Cinema prompt pins two Netflix lists and a 13–19 lead-character rule. All 21 eligible series have direct distributor evidence.",
+          "sourceReferences": [
+            "https://www.netflix.com/tudum/articles/teen-shows-on-netflix",
+            "https://www.netflix.com/tudum/articles/drama-series",
+            "https://www.netflix.com/tudum/articles/a-guide-to-cobra-kai"
+          ],
+          "workerCommit": "cdf2d54b9d215fcc58d6c46205936652af6dc032",
+          "prodSourceBeforeSha256": "37f352294858569108421bbc6fd48962b8ee14bee771051361f1e056dbeb1aa2",
+          "prodSourceSha256": "fb75c831e082bd81461f2e6b8f355c8605ee1f1ffd5e1f8a60c0554729e82b61",
+          "manifestRevision": 41,
+          "datasetSha256": "b970b6986248a25d1b0de0945c65f68d0b210411081b99332bbda746bb4b5443",
+          "shardSha256": "d23fcb9e7ce763fb85dd198b695f5a69ee64b41de1a49ed5c7df49dedccecc82",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 22,
+          "releasedTierCountsBefore": [
+            1049,
+            526,
+            316,
+            159,
+            52,
+            3
+          ],
+          "releasedTierCountsAfter": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Breaking Bad",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Game of Thrones",
               "hit": {
                 "accepted": false,
                 "answer": "",

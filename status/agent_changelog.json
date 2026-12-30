@@ -1,5 +1,47 @@
 [
   {
+    "timestamp": "2026-12-30T14:54:16Z",
+    "type": "Prod QA flags",
+    "processed": 4,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/questions/v11-vetted-160-country-singer.json",
+        "originalFlagFile": "source/questions/v11-vetted-160-country-singer.json",
+        "severity": "MEDIUM",
+        "prompt": "Name a country singer inducted individually into the Country Music Hall of Fame from 1980 through 1999.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-24-03.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-24-03.json",
+        "severity": "HIGH",
+        "prompt": "Name a place listed in Zones A–D of New Cross Hospital in Wolverhampton.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-192-name-something-a-chat-app-lets-you-do-to-a-messa.json",
+        "severity": "MEDIUM",
+        "prompt": "Name an action for composing or managing a message in Slack’s sending or keyboard-shortcut guides.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-22-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-22-05.json",
+        "severity": "HIGH",
+        "prompt": "Name a show with a teen lead from Netflix Tudum’s August 2026 teen-show list or November 2026 teen-drama picks.",
+        "status": "cleared verified finding"
+      }
+    ],
+    "qaBlitz": {
+      "activeFlagsRemaining": 62,
+      "activeFlagsResolved": 4,
+      "bankRevision": 41
+    }
+  },
+  {
     "timestamp": "2026-12-30T14:46:45Z",
     "type": "Prod QA flags",
     "processed": 5,
