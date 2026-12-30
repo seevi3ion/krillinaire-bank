@@ -1,5 +1,61 @@
 [
   {
+    "timestamp": "2026-12-30T14:41:25Z",
+    "type": "Prod QA flags",
+    "processed": 6,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/questions/remake-lego-set.json",
+        "originalFlagFile": "source/questions/remake-lego-set.json",
+        "severity": "MEDIUM",
+        "prompt": "Name a LEGO set.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/remake-mammal.json",
+        "originalFlagFile": "source/dev/questions/remake-mammal.json",
+        "severity": "HIGH",
+        "prompt": "Name a mammal.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y.json",
+        "originalFlagFile": "source/questions/v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y.json",
+        "severity": "HIGH",
+        "prompt": "Name a UN member state whose name starts and ends with a consonant (Y counts).",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/911-expand-11.json",
+        "originalFlagFile": "source/dev/questions/911-expand-11.json",
+        "severity": "HIGH",
+        "prompt": "Name a UK Christmas Number 1 single from 2001 through 2026.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-15-04.json",
+        "originalFlagFile": "source/questions/krillion-io-2026-12-15-04.json",
+        "severity": "MEDIUM",
+        "prompt": "Name one of India’s 22 scheduled languages that doesn’t end in -an, -ish, or -ese.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+        "originalFlagFile": "source/questions/v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+        "severity": "MEDIUM",
+        "prompt": "Name a player who appeared in the 2022 men’s or 2023 women’s FIFA World Cup final.",
+        "status": "cleared verified finding"
+      }
+    ],
+    "qaBlitz": {
+      "activeFlagsRemaining": 71,
+      "activeFlagsResolved": 6,
+      "bankRevision": 37
+    }
+  },
+  {
     "timestamp": "2026-12-30T14:34:06Z",
     "type": "Prod QA flags",
     "processed": 1,

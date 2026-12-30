@@ -393,66 +393,6 @@
   ],
   "flags": [
     {
-      "stage": "dev",
-      "file": "source/dev/questions/911-expand-11.json",
-      "prompt": "Name a song that reached number one on the UK Singles Chart.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Invalid question pack 'daily' under the bank authoring rules.",
-        "The recorded tracks Papua New Guinea and Swamp Thing reached #22 and #3 respectively on the Official Singles Chart."
-      ],
-      "sampleBadAnswers": [
-        "Papua New Guinea",
-        "Swamp Thing"
-      ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Rebuild membership using Official Singles Chart number-one records and explicit track/artist identity.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "Invalid question pack 'daily' under the bank authoring rules.",
-          "action": "Have the owner assign the applicable named pack before the next push.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "The recorded tracks Papua New Guinea and Swamp Thing reached #22 and #3 respectively on the Official Singles Chart.",
-          "action": "Rebuild membership using Official Singles Chart number-one records and explicit track/artist identity.",
-          "samples": [
-            "Papua New Guinea",
-            "Swamp Thing"
-          ],
-          "sources": [
-            "https://www.officialcharts.com/songs/future-sound-of-london-papua-new-guinea/",
-            "https://www.officialcharts.com/songs/grid-swamp-thing/"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.officialcharts.com/songs/future-sound-of-london-papua-new-guinea/",
-        "https://www.officialcharts.com/songs/grid-swamp-thing/"
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "c1541e534c73e8473ac18210ea5efa5b869f6f559a8fa1abf776ae1926880546",
-          "canonicalOutcomes": {
-            "rejected": 11,
-            "supported": 11,
-            "unresolved": 64
-          },
-          "aliasOutcomes": {},
-          "expectedUnique": 1460,
-          "representedUnique": 11,
-          "factStatus": "partial"
-        }
-      }
-    },
-    {
       "stage": "prod",
       "file": "source/questions/krillion-io-2026-12-14-06.json",
       "prompt": "Name a one-word animal with the same letter twice in a row (like rabbit)",
@@ -968,47 +908,6 @@
         "https://disneyanimation.com/films/",
         "https://movies.disney.com/big-hero-6/"
       ]
-    },
-    {
-      "stage": "dev",
-      "file": "source/dev/questions/remake-mammal.json",
-      "prompt": "Name a mammal.",
-      "severity": "HIGH",
-      "categories": [
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "1 answer or alias strings hit a narrow sensitive-content screen; context review is required."
-      ],
-      "sampleBadAnswers": [
-        "Anti-rape device"
-      ],
-      "recommendedAction": "Review context against the prompt and audience policy before promotion or replay.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
-          "action": "Review context against the prompt and audience policy before promotion or replay.",
-          "samples": [
-            "Anti-rape device"
-          ]
-        }
-      ],
-      "coverage": {
-        "secondPinnedFactualFollowup": {
-          "contentSha256": "9dadd8523589609febdc04758131b33210aa926a1053a3f48172fd9892932085",
-          "canonicalOutcomes": {
-            "rejected": 22,
-            "unresolved": 4263,
-            "supported": 793
-          },
-          "aliasOutcomes": {},
-          "catalogExpected": 6904,
-          "catalogRepresented": 712,
-          "fullyQaCleared": false
-        }
-      }
     },
     {
       "stage": "dev",
@@ -1574,51 +1473,6 @@
         "https://www.bfi.org.uk/bfi-national-archive/search-bfi-archive/bfi-filmography/bfi-filmography-project-overview",
         "https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX"
       ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/krillion-io-2026-12-15-04.json",
-      "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'words').",
-        "All 5640 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'words').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 5640 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ],
-      "coverage": {
-        "secondPinnedFactualFollowup": {
-          "contentSha256": "4201a42757912dc48e3285ccee6ef33e5bdf03bd91fb23b4b75f7fce66a76496",
-          "canonicalOutcomes": {
-            "supported": 3707,
-            "unresolved": 1933
-          },
-          "aliasOutcomes": {},
-          "catalogExpected": 7164,
-          "catalogRepresented": 3576,
-          "fullyQaCleared": false
-        }
-      }
     },
     {
       "stage": "prod",
@@ -3509,29 +3363,6 @@
     },
     {
       "stage": "prod",
-      "file": "source/questions/remake-lego-set.json",
-      "prompt": "Name a LEGO set.",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "Legacy pack 'general' relies on the publishing compiler’s fallback mapping."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm owner-intended category before a future promotion or publication.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
       "file": "source/questions/v11-vetted-114-type-of-cookie.json",
       "prompt": "Name a type of cookie.",
       "severity": "HIGH",
@@ -3914,29 +3745,6 @@
       "sources": [
         "https://saabcarmuseum.se/en/saabs-historia/",
         "https://www.bmwgroup-classic.com/en/models/bmw-classics.html"
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
-      "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "All 7743 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 7743 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
       ]
     },
     {
@@ -5331,72 +5139,6 @@
         },
         "reviewedBytesSha256": "09c1a3436f0f401e29ddd12ab664378e9a246564cc74d3c9961aa51527979045",
         "decisionLedgerSha256": "001895762a091490cb6c658e0c2aa061d25dc313da9a2d0ae1d5d5974b1dcf4b"
-      }
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y.json",
-      "prompt": "Name a country that starts and ends with a consonant (Y counts)",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'geography').",
-        "The pool includes a constituent country and the predicate changes with short or formal names.",
-        "All 68 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [
-        "Northern Ireland"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Define sovereign versus constituent countries and one naming convention for the consonant test. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'geography').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "The pool includes a constituent country and the predicate changes with short or formal names.",
-          "action": "Define sovereign versus constituent countries and one naming convention for the consonant test.",
-          "samples": [
-            "Northern Ireland"
-          ],
-          "sources": [
-            "https://www.un.org/en/about-us/member-states",
-            "https://www.britannica.com/place/Northern-Ireland"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 68 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ],
-      "sources": [
-        "https://www.britannica.com/place/Northern-Ireland",
-        "https://www.un.org/en/about-us/member-states"
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "3f098ed5663f499bb7c7408e8436ed21c31ac5dc6cf6b3ce4e0ef8cb871a2365",
-          "canonicalOutcomes": {
-            "supported": 59,
-            "unresolved": 4,
-            "rejected": 5
-          },
-          "aliasOutcomes": {},
-          "expectedUnique": 66,
-          "representedUnique": 59,
-          "factStatus": "partial"
-        }
       }
     },
     {
@@ -28991,15 +28733,15 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 77,
+    "activeFlaggedQuestions": 71,
     "activeFlagsBySeverity": {
-      "MEDIUM": 32,
-      "HIGH": 39,
+      "MEDIUM": 29,
+      "HIGH": 36,
       "CRITICAL": 6
     },
     "activeFlagsByStage": {
-      "dev": 8,
-      "prod": 69
+      "dev": 6,
+      "prod": 65
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -31569,6 +31311,412 @@
           "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
           "exactReplayCount": 3624,
           "manifestSha256": "a89f58b82df126f02ea231dc2ef58a68d196dda0470b285355d8f4d4e7d1c292"
+        }
+      ],
+      "retainedFindings": []
+    },
+    {
+      "timestamp": "2026-12-30T14:41:25Z",
+      "base": "88a6a56c74887b9c1286390961f89f6efbf47081",
+      "manifestSha256": "f7e540837c14764ea1c35af216306a3817f93e9557e9914854ff5386845ed913",
+      "activeFlagsBefore": 77,
+      "activeFlagsAfter": 71,
+      "activeFlagsByActualStage": {
+        "prod": 71
+      },
+      "activeFlagsBySeverity": {
+        "MEDIUM": 29,
+        "HIGH": 36,
+        "CRITICAL": 6
+      },
+      "resolved": [
+        {
+          "flagFile": "source/questions/remake-lego-set.json",
+          "prodFile": "source/questions/remake-lego-set.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Legacy pack 'general' relies on the publishing compiler’s fallback mapping.",
+              "action": "Confirm owner-intended category before a future promotion or publication.",
+              "samples": []
+            }
+          ],
+          "resolution": "The explicit Words classification matches the live manifest; the existing deduplicated answer payload is unchanged.",
+          "sourceReferences": [
+            "https://www.lego.com/en-us/service/building-instructions/75333"
+          ],
+          "workerCommit": "146635d7224e350435776d533579e6834d1faaed",
+          "prodSourceBeforeSha256": "d18c1515026c27d9eed26827f20bddcc6a53d69152b1848eacdb1deea6629d19",
+          "prodSourceSha256": "b9fed50f5537075a7e6c656a9524239f75376f6bf42ecfef60fb050a0170fbf3",
+          "manifestRevision": 37,
+          "datasetSha256": "d462d4adb98b6d6e8510cc3838b7b8a7c72a9aa08e5b8b68b2b551b18b482cdf",
+          "shardSha256": "c7b85c2a2b0b2c7f44eb83a1203afd4647cc0b8fc442f69d4cf03700e656319b",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 37015,
+          "releasedTierCountsBefore": [
+            5696,
+            2849,
+            1710,
+            856,
+            275,
+            12
+          ],
+          "releasedTierCountsAfter": [
+            5696,
+            2849,
+            1710,
+            856,
+            275,
+            12
+          ],
+          "controls": []
+        },
+        {
+          "flagFile": "source/dev/questions/remake-mammal.json",
+          "prodFile": "source/questions/remake-mammal.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "1 answer or alias strings hit a narrow sensitive-content screen; context review is required.",
+              "action": "Review context against the prompt and audience policy before promotion or replay.",
+              "samples": [
+                "Anti-rape device"
+              ]
+            }
+          ],
+          "resolution": "The sole flagged term was a device, and its deletion preserves the existing matcher outcomes of retained labels.",
+          "sourceReferences": [
+            "https://dictionary.cambridge.org/dictionary/english/device",
+            "https://www.mammaldiversity.org/releases/"
+          ],
+          "workerCommit": "146635d7224e350435776d533579e6834d1faaed",
+          "prodSourceBeforeSha256": "9dadd8523589609febdc04758131b33210aa926a1053a3f48172fd9892932085",
+          "prodSourceSha256": "f676ff99d7e6ed7ce142c15d2ae718e46d35092d415566896b5165a62787dd38",
+          "manifestRevision": 37,
+          "datasetSha256": "58bda3175bd308eacb0d932ef5a6fbf37388bd2bfc7016d982ab63f085c17e47",
+          "shardSha256": "a2aa8c9cdae5053d6ffb1979bfa86b8850d315b88d7cbf7fbdc7a1af9b3e479c",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 5077,
+          "releasedTierCountsBefore": [
+            2536,
+            1269,
+            762,
+            382,
+            123,
+            6
+          ],
+          "releasedTierCountsAfter": [
+            2535,
+            1269,
+            762,
+            382,
+            123,
+            6
+          ],
+          "controls": [
+            {
+              "input": "Anti-rape device",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Anti-rape devices",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/questions/v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y.json",
+          "prodFile": "source/questions/v11-vetted-190-country-that-starts-and-ends-with-a-consonant-y.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'geography').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "The pool includes a constituent country and the predicate changes with short or formal names.",
+              "action": "Define sovereign versus constituent countries and one naming convention for the consonant test.",
+              "samples": [
+                "Northern Ireland"
+              ],
+              "sources": [
+                "https://www.un.org/en/about-us/member-states",
+                "https://www.britannica.com/place/Northern-Ireland"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 68 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            }
+          ],
+          "resolution": "A defined UN member-name convention identifies 64 eligible members. The Geography classification is explicit, Northern Ireland is outside the cohort, and Viet Nam and Vietnam identify one answer.",
+          "sourceReferences": [
+            "https://www.un.org/en/about-us/member-states",
+            "https://www.gov.uk/government/publications/country-names/country-names-the-permanent-committee-on-geographical-names-for-british-official-use"
+          ],
+          "workerCommit": "d7871d674fd6950f47dbdea05a5e45a5dc531bae",
+          "prodSourceBeforeSha256": "3f098ed5663f499bb7c7408e8436ed21c31ac5dc6cf6b3ce4e0ef8cb871a2365",
+          "prodSourceSha256": "60b72dbb5df88e0b2d2e582985cfc6fa35ad2ac79f0f9db26c81f0fae438ea01",
+          "manifestRevision": 37,
+          "datasetSha256": "051001b820c79c200dc68e4a5357412795d7bcd78efde053c05688705ee73fb2",
+          "shardSha256": "b5f4c266f645a321eb6dfe0bf465116598d7c5f7e29f97fd9a97eabd114105c5",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 65,
+          "releasedTierCountsBefore": [
+            31,
+            16,
+            11,
+            6,
+            3,
+            1
+          ],
+          "releasedTierCountsAfter": [
+            29,
+            15,
+            10,
+            6,
+            3,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Northern Ireland",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/dev/questions/911-expand-11.json",
+          "prodFile": "source/questions/911-expand-11.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "Invalid question pack 'daily' under the bank authoring rules.",
+              "action": "Have the owner assign the applicable named pack before the next push.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "The recorded tracks Papua New Guinea and Swamp Thing reached #22 and #3 respectively on the Official Singles Chart.",
+              "action": "Rebuild membership using Official Singles Chart number-one records and explicit track/artist identity.",
+              "samples": [
+                "Papua New Guinea",
+                "Swamp Thing"
+              ],
+              "sources": [
+                "https://www.officialcharts.com/songs/future-sound-of-london-papua-new-guinea/",
+                "https://www.officialcharts.com/songs/grid-swamp-thing/"
+              ]
+            }
+          ],
+          "resolution": "The Music prompt uses the complete 2001–2026 UK Christmas number-one cohort. Neither recorded false number one is accepted.",
+          "sourceReferences": [
+            "https://www.officialcharts.com/chart-news/every-christmas-number-1-ever/",
+            "https://www.officialcharts.com/songs/future-sound-of-london-papua-new-guinea/",
+            "https://www.officialcharts.com/songs/grid-swamp-thing/"
+          ],
+          "workerCommit": "d9e132333ce5953ffeb73ceace3ce2e3c60a09d3",
+          "prodSourceBeforeSha256": "c1541e534c73e8473ac18210ea5efa5b869f6f559a8fa1abf776ae1926880546",
+          "prodSourceSha256": "1ec405ddeae29d85fc0c44c8bcc23934915fee75597c80c5949202df7e64728c",
+          "manifestRevision": 37,
+          "datasetSha256": "e485337819bec254bc7ec7927a9ce1a3eed29ca7597453207594430e8ce83763",
+          "shardSha256": "83096bd87e976f355f95fd755112e2a103bb1768f6d6b7cd1a38893ebb252241",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 27,
+          "releasedTierCountsBefore": [
+            41,
+            21,
+            13,
+            7,
+            3,
+            1
+          ],
+          "releasedTierCountsAfter": [
+            9,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Papua New Guinea",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Swamp Thing",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/questions/krillion-io-2026-12-15-04.json",
+          "prodFile": "source/questions/krillion-io-2026-12-15-04.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'words').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 5640 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            }
+          ],
+          "resolution": "The Words classification is confirmed. All 21 eligible Eighth Schedule language entries have a row-specific source anchor.",
+          "sourceReferences": [
+            "https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=705"
+          ],
+          "workerCommit": "b223d8d307ce2d2adffce0f0d9a6f4e1b14c67c8",
+          "prodSourceBeforeSha256": "4201a42757912dc48e3285ccee6ef33e5bdf03bd91fb23b4b75f7fce66a76496",
+          "prodSourceSha256": "b8aa2fda27d603cfafd0e41cafdfce46bf8f5f115888459f0356a17fc96831af",
+          "manifestRevision": 37,
+          "datasetSha256": "5fe5a2076719a3127ef9c2dbbb0c3f30ad9dcce2b31cdaf35c079341cab7b51a",
+          "shardSha256": "06db4165ff89566c283bad518de63352f282ac583b0b60595bb7cc37bf53d301",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 27,
+          "releasedTierCountsBefore": [
+            2819,
+            1409,
+            846,
+            424,
+            136,
+            6
+          ],
+          "releasedTierCountsAfter": [
+            6,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Pali",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": "Nepali"
+            }
+          ]
+        },
+        {
+          "flagFile": "source/questions/v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+          "prodFile": "source/questions/v11-vetted-156-player-who-s-played-in-a-men-s-or-women-s-fifa-w.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 7743 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            }
+          ],
+          "resolution": "Official lineups and appearance reports identify the 63 starters and used substitutes in the two named finals. Every answer cites match evidence.",
+          "sourceReferences": [
+            "https://fdp.fifa.org/assetspublic/ce44/r2864/pdf/FullTimeMatchReport-English.pdf#page=1",
+            "https://www.fifatrainingcentre.com/media/native/tournaments/womens-world-cup/2023/report_134412.pdf#page=2"
+          ],
+          "workerCommit": "566f75e4f365a9b58ad1eb52ccfa7709bacb3033",
+          "prodSourceBeforeSha256": "6491182fd535d49e4253023049622d42197d6d8670280eafd32b0035884e0782",
+          "prodSourceSha256": "c485c182c2e522fd9fefc42f37e4134197a9805100cae6d520058265377f38a1",
+          "manifestRevision": 37,
+          "datasetSha256": "221cbe206738ed2bfb72e86caa694c92d1d8ac9434e8a4c8858d5db8023dd9f1",
+          "shardSha256": "8ca6b232bf1d7c1d9a001bba42487b569023015ff781790b8b65c95e26318454",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 71,
+          "releasedTierCountsBefore": [
+            3869,
+            1935,
+            1162,
+            582,
+            187,
+            8
+          ],
+          "releasedTierCountsAfter": [
+            28,
+            15,
+            10,
+            6,
+            3,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Cris",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": "Cristian Romero"
+            }
+          ]
         }
       ],
       "retainedFindings": []
