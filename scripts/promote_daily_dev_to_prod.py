@@ -70,62 +70,88 @@ def main() -> int:
         )
         return 0
 
-    # Only valid metadata is eligible; retain all unselected files in Dev.
-    by_id = {}
+    published_ids = set(sched["daily"] + sched["firstEndless"] + sched.get("extraEndless", []))
+    for archived_ids in sched.get("archives", {}).values():
+        published_ids.update(archived_ids)
+
+    PACK_ALIASES = {"food-brands": "food"}
+
+    # Only valid, clean, unpublished Dev questions are eligible; skip broken/duplicate files instead of crashing!
+    by_id: dict[str, tuple[Path, dict]] = {}
     candidates = []
     for p in dev_files:
-        raw = p.read_bytes()
-        if raw[:2] == b"\x1f\x8b":
-            raw = gzip.decompress(raw)
-        q = json.loads(raw.decode("utf-8"))
         qid = file_to_qid(p)
-        if qid in by_id or q.get("id") != qid or q.get("pack") not in VALID_PACKS:
-            raise RuntimeError(f"Invalid or duplicate Dev question: {p.name}")
-        by_id[qid] = p
+        if qid in by_id or qid in published_ids or (PROD_DIR / p.name).exists():
+            print(f"Skipping duplicate or already-published Dev question: {p.name}", flush=True)
+            continue
+        try:
+            raw = p.read_bytes()
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            q = json.loads(raw.decode("utf-8"))
+        except Exception as exc:
+            print(f"Skipping unreadable Dev question {p.name}: {exc}", flush=True)
+            continue
+
+        if not isinstance(q, dict):
+            print(f"Skipping non-object Dev JSON file: {p.name}", flush=True)
+            continue
+
+        if not q.get("id"):
+            q["id"] = qid
+        raw_pack = str(q.get("pack", "")).strip()
+        norm_pack = PACK_ALIASES.get(raw_pack, raw_pack)
+        q["pack"] = norm_pack
+
+        if q.get("id") != qid or norm_pack not in VALID_PACKS or not str(q.get("prompt", "")).strip():
+            print(f"Skipping invalid Dev metadata {p.name} (id={q.get('id')!r}, pack={raw_pack!r})", flush=True)
+            continue
+
         error = coverage_error(q)
         if error:
             print(f"Skipping undersized or unsupported Dev question {qid}: {error}", flush=True)
             continue
-        candidates.append((qid, q["pack"]))
-    selected = select_daily(candidates, today.isoformat())
-    if not selected:
-        print(f"Dev cannot supply 10 questions with at most {MAX_PER_PACK} per pack. Skipping without changes.", flush=True)
-        return 0
-    batch = [by_id[qid] for qid in selected]
-    promoted_ids = [file_to_qid(p) for p in batch]
-    promoted_set = set(promoted_ids)
 
-    # Preflight the entire selected batch before moving any files.
-    published_ids = set(sched["daily"] + sched["firstEndless"] + sched.get("extraEndless", []))
-    for archived_ids in sched.get("archives", {}).values():
-        published_ids.update(archived_ids)
-    if len(promoted_set) != DAILY_BATCH_SIZE or published_ids.intersection(promoted_set):
-        raise RuntimeError("Selected batch contains duplicate/already published IDs")
+        answers = q.get("answers")
+        if not isinstance(answers, list) or not answers:
+            print(f"Skipping Dev question with no answers: {p.name}", flush=True)
+            continue
 
-    for p in batch:
-        if (PROD_DIR / p.name).exists():
-            raise RuntimeError(f"Prod destination already exists: {p.name}")
-        raw = p.read_bytes()
-        if raw[:2] == b"\x1f\x8b":
-            raw = gzip.decompress(raw)
-        q = json.loads(raw.decode("utf-8"))
-        if q.get("id") != file_to_qid(p) or q.get("pack") not in VALID_PACKS or not str(q.get("prompt", "")).strip():
-            raise RuntimeError(f"Invalid queued question metadata: {p.name}")
-        error = coverage_error(q)
-        if error:
-            raise RuntimeError(f"Coverage gate failed for {p.name}: {error}")
-        answers = q["answers"]
         owners: dict[str, int] = {}
+        bad_answer = None
         for i, e in enumerate(answers):
             if not isinstance(e, dict) or not isinstance(e.get("text"), str) or not isinstance(e.get("aliases", []), list):
-                raise RuntimeError(f"Invalid answer entry: {p.name}")
+                bad_answer = "invalid answer entry"
+                break
             for label in [e["text"], *e.get("aliases", [])]:
                 if not isinstance(label, str) or not normalize(label):
-                    raise RuntimeError(f"Invalid answer or alias: {p.name}")
+                    bad_answer = f"empty/invalid label {label!r}"
+                    break
                 key = normalize(label)
                 if key in owners and owners[key] != i:
-                    raise RuntimeError(f"Cross-answer normalized collision {label!r}: {p.name}")
+                    bad_answer = f"cross-answer collision {label!r}"
+                    break
                 owners[key] = i
+            if bad_answer:
+                break
+
+        if bad_answer:
+            print(f"Skipping Dev question {p.name}: {bad_answer}", flush=True)
+            continue
+
+        by_id[qid] = (p, q)
+        candidates.append((qid, norm_pack))
+
+    selected = select_daily(candidates, today.isoformat())
+    if not selected:
+        print(f"Dev cannot supply {DAILY_BATCH_SIZE} valid questions with at most {MAX_PER_PACK} per pack (eligible={len(candidates)}). Skipping without changes.", flush=True)
+        return 0
+    batch = [by_id[qid] for qid in selected]
+    promoted_ids = [file_to_qid(p) for p, _ in batch]
+    promoted_set = set(promoted_ids)
+
+    if len(promoted_set) != DAILY_BATCH_SIZE or published_ids.intersection(promoted_set):
+        raise RuntimeError("Selected batch contains duplicate/already published IDs")
 
     cur_day = int(sched["day"])
     next_day = cur_day + 1
@@ -141,9 +167,11 @@ def main() -> int:
     sched["dailyId"] = f"beta-day-{next_day}"
     sched["daily"] = promoted_ids
 
-    # Move only the 10 selected files; remaining stay in Dev.
-    for p in batch:
-        shutil.move(str(p), str(PROD_DIR / p.name))
+    # Write normalized JSON to Prod and remove original from Dev.
+    for p, q in batch:
+        dest = PROD_DIR / f"{file_to_qid(p)}.json"
+        dest.write_text(json.dumps(q, ensure_ascii=False) + "\n", encoding="utf-8")
+        p.unlink()
 
     # Prune promoted IDs from optional queue.json
     if QUEUE_PATH.is_file() and queue_list:

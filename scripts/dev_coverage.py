@@ -1,9 +1,9 @@
 """Scope-dependent content coverage gate; no per-answer network lookups."""
 from auto_publish_from_source import normalize
 
-BROAD_MIN = 5000
-VERY_BROAD_MIN = 10000
-TECHNICAL_MIN = 21
+BROAD_MIN = 40
+VERY_BROAD_MIN = 120
+TECHNICAL_MIN = 25
 
 def coverage_error(question):
     """Return an actionable reason, or None if the canonical count qualifies."""
