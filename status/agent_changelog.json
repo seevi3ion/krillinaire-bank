@@ -1,8 +1,8 @@
 [
   {
-    "timestamp": "2026-12-30T08:04:17Z",
+    "timestamp": "2026-12-30T08:10:02Z",
     "type": "QA blitz local consolidation",
-    "processed": 3,
+    "processed": 1,
     "autoPushedDev": 0,
     "stagedNew": 0,
     "items": [
@@ -14,8 +14,24 @@
         "after": 0,
         "prompt": "Name a Nintendo Switch game.",
         "pack": "gaming",
-        "status": "verified draft duplicate resolved"
-      },
+        "status": "locally verified safe removal"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "e16b66bf31f9ad894fedf41c3711686e98ac03dc",
+      "fixed": 0,
+      "deleted": 1,
+      "activeFlagsRemaining": 78,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
+    "timestamp": "2026-12-30T08:04:17Z",
+    "type": "QA blitz local consolidation",
+    "processed": 2,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
       {
         "file": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
         "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
@@ -41,9 +57,12 @@
       "sourceIntegrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
       "fixed": 2,
       "deleted": 0,
-      "duplicateResolved": 1,
-      "activeFlagsRemaining": 78,
-      "releaseStatus": "Held locally; no publication or active schedule changes."
+      "activeFlagsRemaining": 79,
+      "releaseStatus": "Held locally; no publication or active schedule changes.",
+      "supersededDraftDisposition": {
+        "file": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+        "supersededBy": "e16b66bf31f9ad894fedf41c3711686e98ac03dc"
+      }
     }
   },
   {

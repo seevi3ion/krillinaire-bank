@@ -31393,14 +31393,61 @@
       "releaseStatus": "Held locally. Day 7 has six valid IDs. v11.81.0 replaces stored answer tiers.",
       "resolvedLocal": {
         "fixed": 2,
-        "deleted": 0,
-        "duplicateResolved": 1
+        "deleted": 0
       },
-      "unresolvedActive": 78,
+      "unresolvedActive": 79,
       "unresolvedByActualStage": {
-        "prod": 78
+        "prod": 78,
+        "staging": 1
       },
       "dispositions": [
+        {
+          "flagPath": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+          "currentPath": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+          "severity": "HIGH",
+          "worker": 10,
+          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
+          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
+          "beforeSha256": "fcefaece1bdfb92671b2573e20df501bd79edff495c353b6b1ea14e71dfda704",
+          "afterSha256": "d971c9a9f54deadf72efc1c5c8c3a42dfd59582820d60d85b8b4b69b4bdfe75a",
+          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
+          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
+          "counterpartPath": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+          "counterpartRemovalCommit": "597881da80937e9d9a14c0c3f2c9067e9fe8b915",
+          "disposition": "FIXED",
+          "summary": "All 33 named Sony October retail list rows independently matched to released PS2 identities (32 from captured PS2 release tables plus the 2000 Konami ESPN Winter title). Sony forecasts an October list; later actual releases remain eligible and the cohort is distinct from the 26 launch-day headline.",
+          "releaseIdentityCrosswalkSha256": "fea1709d771c645eb778fbf170fbbb88987c5188c87129556dc66e9e2b765fd8",
+          "correctedReleaseIdentityCrosswalkSha256": "e962bdf48d840e51b14a0966242b06f06352782f346234ea4563a98816f9bd62"
+        },
+        {
+          "flagPath": "staging/hourly-vetting/remake-camera-model.json",
+          "currentPath": "staging/hourly-vetting/remake-camera-model.json",
+          "severity": "MEDIUM",
+          "worker": 10,
+          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
+          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
+          "beforeSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
+          "afterSha256": "4ac22c75069ed8c5d9d6ee802a9c035911927ac4b7cd91abcc7c8d7ee86cfdb8",
+          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
+          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
+          "counterpartPath": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+          "counterpartRemovalCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "disposition": "FIXED",
+          "summary": "30 of 30 distinct canonically cataloged pre-1987 bodies from the four specified Canon film SLR catalog series, with per-body manufacturer record. Official market-later revisions remain separate camera entries; rangefinders, lenses, EOS and 1990 T60 lie outside the boundary.",
+          "explicitChoiceCaveats": [
+            {
+              "input": "Canon",
+              "direct": null,
+              "points": 0,
+              "first": "Canon FTb",
+              "chosen": 30
+            }
+          ]
+        }
+      ],
+      "supersededDispositions": [
         {
           "flagPath": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
           "currentPath": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
@@ -31444,51 +31491,77 @@
                 "chosen": 85
               }
             ]
-          }
-        },
+          },
+          "supersededBy": "e16b66bf31f9ad894fedf41c3711686e98ac03dc",
+          "reason": "Final fix-or-delete instruction requires retirement of the unpopulated original."
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T08:10:02Z",
+      "base": "c7a53f9ebe6b23f9289a65b4b5e3369efefbeff3",
+      "sourceIntegrationCommit": "e16b66bf31f9ad894fedf41c3711686e98ac03dc",
+      "assignmentSha256": "c9cf3a5b063888c3d5838dd6672238c6f5dbfa635944f9e88c2178a7ba96f8de",
+      "releaseStatus": "Held locally. Day 7 has six valid IDs. v11.81.0 replaces stored answer tiers.",
+      "resolvedLocal": {
+        "fixed": 0,
+        "deleted": 1
+      },
+      "unresolvedActive": 78,
+      "unresolvedByActualStage": {
+        "prod": 78
+      },
+      "dispositions": [
         {
-          "flagPath": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
-          "currentPath": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+          "flagPath": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+          "currentPath": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
           "severity": "HIGH",
+          "disposition": "DELETED",
           "worker": 10,
-          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
-          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
-          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
-          "beforeSha256": "fcefaece1bdfb92671b2573e20df501bd79edff495c353b6b1ea14e71dfda704",
-          "afterSha256": "d971c9a9f54deadf72efc1c5c8c3a42dfd59582820d60d85b8b4b69b4bdfe75a",
-          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
-          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
-          "counterpartPath": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+          "originalWorkerCommit": "e16b66bf31f9ad894fedf41c3711686e98ac03dc",
+          "integrationCommit": "e16b66bf31f9ad894fedf41c3711686e98ac03dc",
+          "reportSha256": "f33869d96d48d5476348dcd11df0ea08c4941beea19d15e072744465cc431b0d",
+          "beforeSha256": "4e52fca007b65c8b9104a828de0be6cbaa4d79a1cfe84326ceebe0d201a87490",
+          "afterSha256": null,
+          "counterpartPath": "source/dev/questions/156-v11-expansion-156.json",
           "counterpartRemovalCommit": "597881da80937e9d9a14c0c3f2c9067e9fe8b915",
-          "disposition": "FIXED",
-          "summary": "All 33 named Sony October retail list rows independently matched to released PS2 identities (32 from captured PS2 release tables plus the 2000 Konami ESPN Winter title). Sony forecasts an October list; later actual releases remain eligible and the cohort is distinct from the 26 launch-day headline.",
-          "releaseIdentityCrosswalkSha256": "fea1709d771c645eb778fbf170fbbb88987c5188c87129556dc66e9e2b765fd8"
-        },
-        {
-          "flagPath": "staging/hourly-vetting/remake-camera-model.json",
-          "currentPath": "staging/hourly-vetting/remake-camera-model.json",
-          "severity": "MEDIUM",
-          "worker": 10,
-          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
-          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
-          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
-          "beforeSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
-          "afterSha256": "4ac22c75069ed8c5d9d6ee802a9c035911927ac4b7cd91abcc7c8d7ee86cfdb8",
-          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
-          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
-          "counterpartPath": "source/dev/questions/approved-camera-model-or-brand-2674.json",
-          "counterpartRemovalCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
-          "disposition": "FIXED",
-          "summary": "30 of 30 distinct canonically cataloged pre-1987 bodies from the four specified Canon film SLR catalog series, with per-body manufacturer record. Official market-later revisions remain separate camera entries; rangefinders, lenses, EOS and 1990 T60 lie outside the boundary.",
-          "explicitChoiceCaveats": [
-            {
-              "input": "Canon",
-              "direct": null,
-              "points": 0,
-              "first": "Canon FTb",
-              "chosen": 30
-            }
-          ]
+          "heldSourceProjection": {
+            "commit": "23766b745f9e6ae935c01399945e9926abfb5956",
+            "sha256": "82259018afb2af05ad1967dba7bb3893362148f7ea660796fb5280a88d4f31bf",
+            "observedChoices": [
+              {
+                "input": "New Super Mario Bros. U",
+                "direct": null,
+                "points": 0,
+                "first": "New Super Mario Bros. U Deluxe",
+                "chosen": 30
+              },
+              {
+                "input": "Bowser’s Fury",
+                "direct": null,
+                "points": 0,
+                "first": "Super Mario 3D World + Bowser’s Fury",
+                "chosen": 60
+              },
+              {
+                "input": "Hyrule Warriors",
+                "direct": null,
+                "points": 0,
+                "first": "Hyrule Warriors: Age of Calamity",
+                "chosen": 85
+              }
+            ]
+          },
+          "servingReferenceGate": {
+            "base": "e0232bc21816ae79e97a5b9f9f1f3c3e58e52690",
+            "ignoredDerivedIndex": "staging/hourly-vetting/_index.json",
+            "nonServingAuditReferences": [
+              "status/agent_changelog.json",
+              "status/qa_audit_flags.json"
+            ],
+            "operationalReferences": []
+          },
+          "summary": "Removed the original zero-answer draft after publisher gameplay review held the complete official-cohort trial. Real distinct original games led to scored first selections."
         }
       ]
     }
