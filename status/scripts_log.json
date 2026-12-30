@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-30T01:50:37Z",
+  "updatedAt": "2026-12-30T12:11:31Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2026-12-30T12:11:31Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.77,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (262) & dev _index.json (85).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (262) & dev _index.json (85).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2026-12-30T12:11:29Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 4.2,
+      "output": "krillion-io-2026-12-30-01.json: 4,265 answers | [music] scope=krillion.io 2026-12-30 | Name a movie genre\n  krillion-io-2026-12-30-02.json: 13,586 answers | [food-brands] scope=krillion.io 2026-12-30 | Name a fruit or vegetable that’s red or purple on the outside\n  krillion-io-2026-12-30-03.json: 8,509 answers | [geography] scope=krillion.io 2026-12-30 | Name a city or town that starts with S (10,000+ residents)\n  krillion-io-2026-12-30-04.json: 2,854 answers | [general] scope=krillion.io 2026-12-30 | Name a job where you check people’s IDs\n  krillion-io-2026-12-30-05.json: 253 answers | [cinema] scope=krillion.io 2026-12-30 | Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston\n  krillion-io-2026-12-30-06.json: 1,608 answers | [general] scope=krillion.io 2026-12-30 | Name something designed for people to lie down on\n  krillion-io-2026-12-30-07.json: 2,006 answers | [geography] scope=krillion.io 2026-12-30 | Name a landlocked country, state, province, or territory (any first-level subdivision counts)\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-01.json\", \"answers\": 4265, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 13, \"tooclever\": 594, \"schooler\": 1274, \"rare\": 1446, \"deepcut\": 934, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-02.json\", \"answers\": 13586, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 41, \"tooclever\": 1895, \"schooler\": 4062, \"rare\": 4605, \"deepcut\": 2979, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-03.json\", \"answers\": 8509, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 26, \"tooclever\": 1187, \"schooler\": 2543, \"rare\": 2884, \"deepcut\": 1865, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-04.json\", \"answers\": 2854, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 397, \"schooler\": 852, \"rare\": 967, \"deepcut\": 624, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-05.json\", \"answers\": 253, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 6, \"tooclever\": 34, \"schooler\": 73, \"rare\": 85, \"deepcut\": 54, \"krillion\": 1}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-06.json\", \"answers\": 1608, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 16, \"tooclever\": 222, \"schooler\": 476, \"rare\": 541, \"deepcut\": 349, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2026-12-30-07.json\", \"answers\": 2006, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 10, \"tooclever\": 278, \"schooler\": 597, \"rare\": 679, \"deepcut\": 438, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (262) & dev _index.json (85).\nSUCCESS: Synced 7 krillion.io questions for 2026-12-30!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
