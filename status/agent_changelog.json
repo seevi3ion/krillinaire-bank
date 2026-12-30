@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-30T14:34:06Z",
+    "type": "Prod QA flags",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "prompt": "Name a UNESCO World Heritage Site listed as of December 28, 2026.",
+        "pack": "geography",
+        "before": 1273,
+        "after": 1273,
+        "file": "source/questions/remake-unesco-world-heritage-site.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
+        "severity": "MEDIUM",
+        "status": "cleared verified prompt finding"
+      }
+    ],
+    "qaBlitz": {
+      "activeFlagsRemaining": 77,
+      "activeFlagsResolved": 1,
+      "bankRevision": 36
+    }
+  },
+  {
     "timestamp": "2026-12-30T08:10:02Z",
     "type": "QA blitz local consolidation",
     "processed": 1,

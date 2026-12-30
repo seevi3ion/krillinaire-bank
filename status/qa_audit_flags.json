@@ -393,39 +393,6 @@
   ],
   "flags": [
     {
-      "stage": "staging",
-      "file": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
-      "prompt": "Name a UNESCO World Heritage Site.",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "UNESCO listings can merge locations and change over time, including transboundary sites with several valid common names."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Pin an official list date and use recognized aliases tied to a site ID.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "UNESCO listings can merge locations and change over time, including transboundary sites with several valid common names.",
-          "action": "Pin an official list date and use recognized aliases tied to a site ID.",
-          "samples": []
-        }
-      ],
-      "coverage": {
-        "pinnedFactualFollowup": {
-          "contentSha256": "0146c3ee058d26e30bd35ecd12d56a21e00954c44f77ed6cf089548b7cd97f75",
-          "canonicalOutcomes": {},
-          "aliasOutcomes": {},
-          "expectedUnique": 1273,
-          "representedUnique": 0,
-          "factStatus": "unansweredDraft"
-        }
-      }
-    },
-    {
       "stage": "dev",
       "file": "source/dev/questions/911-expand-11.json",
       "prompt": "Name a song that reached number one on the UK Singles Chart.",
@@ -29024,14 +28991,13 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 78,
+    "activeFlaggedQuestions": 77,
     "activeFlagsBySeverity": {
-      "MEDIUM": 33,
+      "MEDIUM": 32,
       "HIGH": 39,
       "CRITICAL": 6
     },
     "activeFlagsByStage": {
-      "staging": 1,
       "dev": 8,
       "prod": 69
     },
@@ -31564,6 +31530,48 @@
           "summary": "Removed the original zero-answer draft after publisher gameplay review held the complete official-cohort trial. Real distinct original games led to scored first selections."
         }
       ]
+    }
+  ],
+  "prodFlagPublicationWaves": [
+    {
+      "timestamp": "2026-12-30T14:34:06Z",
+      "base": "f99bd9a7db195ee7f6d54b068f322eea243d18d8",
+      "activeFlagsBefore": 78,
+      "activeFlagsAfter": 77,
+      "activeFlagsByActualStage": {
+        "prod": 77
+      },
+      "activeFlagsBySeverity": {
+        "MEDIUM": 32,
+        "HIGH": 39,
+        "CRITICAL": 6
+      },
+      "resolved": [
+        {
+          "flagFile": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
+          "prodFile": "source/questions/remake-unesco-world-heritage-site.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "UNESCO listings can merge locations and change over time, including transboundary sites with several valid common names.",
+              "action": "Pin an official list date and use recognized aliases tied to a site ID.",
+              "samples": []
+            }
+          ],
+          "resolution": "The serving prompt pins the December 28, 2026 official list. The catalog covers 1,273 unique UNESCO property IDs and the released client replayed all 2,351 aliases against the same property owners. Both delisted controls rejected.",
+          "sourceReference": "https://whc.unesco.org/en/list/",
+          "prodSourceSha256": "689b457f8306dc4531e2c8ee12e2f19bcc92b6d981eb78b649add72d8a14b6c1",
+          "manifestRevision": 36,
+          "datasetSha256": "b9d5f6fdce5df7df49327d43bfce0386edb0a144a144cb813e013c972daed6eb",
+          "shardSha256": "ce864dbc025e86ec0317180dc080f5528b8808bdd4df831f0a587fda7f9f2b2e",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 3624,
+          "manifestSha256": "a89f58b82df126f02ea231dc2ef58a68d196dda0470b285355d8f4d4e7d1c292"
+        }
+      ],
+      "retainedFindings": []
     }
   ]
 }
