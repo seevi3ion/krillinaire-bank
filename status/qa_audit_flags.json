@@ -394,102 +394,6 @@
   "flags": [
     {
       "stage": "staging",
-      "file": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
-      "prompt": "Name a Nintendo Switch game.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "Equivalent prompts."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "Equivalent prompts.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "source/dev/questions/156-v11-expansion-156.json"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "source/dev/questions/156-v11-expansion-156.json"
-      ]
-    },
-    {
-      "stage": "staging",
-      "file": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
-      "prompt": "Name a PlayStation 2 game.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "Equivalent prompts."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "Equivalent prompts.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json"
-      ]
-    },
-    {
-      "stage": "staging",
-      "file": "staging/hourly-vetting/remake-camera-model.json",
-      "prompt": "Name a camera model.",
-      "severity": "MEDIUM",
-      "categories": [
-        "PROMPT"
-      ],
-      "issues": [
-        "Camera model scope is contained within the camera model or brand prompt."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Camera model scope is contained within the camera model or brand prompt.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "source/dev/questions/approved-camera-model-or-brand-2674.json"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "source/dev/questions/approved-camera-model-or-brand-2674.json"
-      ],
-      "repairs": [
-        {
-          "timestamp": "2026-12-28T05:21:33Z",
-          "severity": "MEDIUM",
-          "afterSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
-          "change": "Corrected the camera model draft to brands. Its overlap with a Dev question remains flagged.",
-          "independentlyQaCleared": false
-        }
-      ]
-    },
-    {
-      "stage": "staging",
       "file": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
       "prompt": "Name a UNESCO World Heritage Site.",
       "severity": "MEDIUM",
@@ -29120,14 +29024,14 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 81,
+    "activeFlaggedQuestions": 78,
     "activeFlagsBySeverity": {
-      "HIGH": 41,
-      "MEDIUM": 34,
+      "MEDIUM": 33,
+      "HIGH": 39,
       "CRITICAL": 6
     },
     "activeFlagsByStage": {
-      "staging": 4,
+      "staging": 1,
       "dev": 8,
       "prod": 69
     },
@@ -31478,6 +31382,113 @@
           "old": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
           "newPath": "source/questions/remake-unesco-world-heritage-site.json",
           "to": 4
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T08:04:17Z",
+      "base": "c7a53f9ebe6b23f9289a65b4b5e3369efefbeff3",
+      "sourceIntegrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+      "assignmentSha256": "c9cf3a5b063888c3d5838dd6672238c6f5dbfa635944f9e88c2178a7ba96f8de",
+      "releaseStatus": "Held locally. Day 7 has six valid IDs. v11.81.0 replaces stored answer tiers.",
+      "resolvedLocal": {
+        "fixed": 2,
+        "deleted": 0,
+        "duplicateResolved": 1
+      },
+      "unresolvedActive": 78,
+      "unresolvedByActualStage": {
+        "prod": 78
+      },
+      "dispositions": [
+        {
+          "flagPath": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+          "currentPath": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+          "severity": "HIGH",
+          "worker": 10,
+          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
+          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
+          "beforeSha256": "4e52fca007b65c8b9104a828de0be6cbaa4d79a1cfe84326ceebe0d201a87490",
+          "afterSha256": "4e52fca007b65c8b9104a828de0be6cbaa4d79a1cfe84326ceebe0d201a87490",
+          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
+          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
+          "counterpartPath": "source/dev/questions/156-v11-expansion-156.json",
+          "counterpartRemovalCommit": "597881da80937e9d9a14c0c3f2c9067e9fe8b915",
+          "disposition": "DUPLICATE_RESOLVED",
+          "gameplayClearance": false,
+          "summary": "Sole equivalent-prompt finding resolved by verified removal of the referenced Dev counterpart and absence of any surviving equivalent. Retained the exact empty Staging draft. The proposed authored projection remains held because genuine out-of-scope originals select distinct eligible games.",
+          "heldSourceProjection": {
+            "commit": "23766b745f9e6ae935c01399945e9926abfb5956",
+            "sha256": "82259018afb2af05ad1967dba7bb3893362148f7ea660796fb5280a88d4f31bf",
+            "observedChoices": [
+              {
+                "input": "New Super Mario Bros. U",
+                "direct": null,
+                "points": 0,
+                "first": "New Super Mario Bros. U Deluxe",
+                "chosen": 30
+              },
+              {
+                "input": "Bowser’s Fury",
+                "direct": null,
+                "points": 0,
+                "first": "Super Mario 3D World + Bowser’s Fury",
+                "chosen": 60
+              },
+              {
+                "input": "Hyrule Warriors",
+                "direct": null,
+                "points": 0,
+                "first": "Hyrule Warriors: Age of Calamity",
+                "chosen": 85
+              }
+            ]
+          }
+        },
+        {
+          "flagPath": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+          "currentPath": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+          "severity": "HIGH",
+          "worker": 10,
+          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
+          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
+          "beforeSha256": "fcefaece1bdfb92671b2573e20df501bd79edff495c353b6b1ea14e71dfda704",
+          "afterSha256": "d971c9a9f54deadf72efc1c5c8c3a42dfd59582820d60d85b8b4b69b4bdfe75a",
+          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
+          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
+          "counterpartPath": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+          "counterpartRemovalCommit": "597881da80937e9d9a14c0c3f2c9067e9fe8b915",
+          "disposition": "FIXED",
+          "summary": "All 33 named Sony October retail list rows independently matched to released PS2 identities (32 from captured PS2 release tables plus the 2000 Konami ESPN Winter title). Sony forecasts an October list; later actual releases remain eligible and the cohort is distinct from the 26 launch-day headline.",
+          "releaseIdentityCrosswalkSha256": "fea1709d771c645eb778fbf170fbbb88987c5188c87129556dc66e9e2b765fd8"
+        },
+        {
+          "flagPath": "staging/hourly-vetting/remake-camera-model.json",
+          "currentPath": "staging/hourly-vetting/remake-camera-model.json",
+          "severity": "MEDIUM",
+          "worker": 10,
+          "originalWorkerCommit": "23766b745f9e6ae935c01399945e9926abfb5956",
+          "integrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+          "reportSha256": "a7f27f6644baa189ede3c20b7546a0fdfda257e8e51de2545213d0191a2d1d16",
+          "beforeSha256": "5e571551a5b48de325951d5593445c94db6ab0de39247ccd22adc9858fcdc3d3",
+          "afterSha256": "4ac22c75069ed8c5d9d6ee802a9c035911927ac4b7cd91abcc7c8d7ee86cfdb8",
+          "crossShardReferenceProofSha256": "7c31d60d78c6a33dd72dd5bd04fc35604425e2eb06acc0e87c9c01b3adbb6885",
+          "matcherReplayProofSha256": "e1f87f67d972360af09477304b8aa566e6529e48586c57b00f85d9839a7fe3b7",
+          "counterpartPath": "source/dev/questions/approved-camera-model-or-brand-2674.json",
+          "counterpartRemovalCommit": "237ed84d4644371193ff14cfa39d758b3436b834",
+          "disposition": "FIXED",
+          "summary": "30 of 30 distinct canonically cataloged pre-1987 bodies from the four specified Canon film SLR catalog series, with per-body manufacturer record. Official market-later revisions remain separate camera entries; rangefinders, lenses, EOS and 1990 T60 lie outside the boundary.",
+          "explicitChoiceCaveats": [
+            {
+              "input": "Canon",
+              "direct": null,
+              "points": 0,
+              "first": "Canon FTb",
+              "chosen": 30
+            }
+          ]
         }
       ]
     }

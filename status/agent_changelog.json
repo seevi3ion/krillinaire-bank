@@ -1,5 +1,52 @@
 [
   {
+    "timestamp": "2026-12-30T08:04:17Z",
+    "type": "QA blitz local consolidation",
+    "processed": 3,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-nintendo-switch-game.json",
+        "severity": "HIGH",
+        "before": 0,
+        "after": 0,
+        "prompt": "Name a Nintendo Switch game.",
+        "pack": "gaming",
+        "status": "verified draft duplicate resolved"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-playstation-2-game.json",
+        "severity": "HIGH",
+        "before": 0,
+        "after": 33,
+        "prompt": "Name a PlayStation 2 game on Sony’s October retail list in its corrected North American launch announcement from 2000. Choose the matching PS2 title if offered.",
+        "pack": "gaming",
+        "status": "locally verified source fix"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-camera-model.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-camera-model.json",
+        "severity": "MEDIUM",
+        "before": 0,
+        "after": 30,
+        "prompt": "Name a camera model in the Canon Camera Museum’s pre-1987 R, F, A or T series of film SLRs. Use the museum model names. Include Canon for short codes such as A-1.",
+        "pack": "brands",
+        "status": "locally verified source fix"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "cf9a0b98047ca7da9df5efa661056621aa403729",
+      "fixed": 2,
+      "deleted": 0,
+      "duplicateResolved": 1,
+      "activeFlagsRemaining": 78,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "timestamp": "2026-12-30T07:44:51Z",
     "type": "QA blitz local consolidation",
     "processed": 38,
