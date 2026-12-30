@@ -4527,68 +4527,6 @@
     },
     {
       "stage": "prod",
-      "file": "source/questions/krillion-io-2026-12-24-04.json",
-      "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'cinema').",
-        "The character-death predicate mixes ambiguous revivals and adaptations with a mutable IMDb threshold.",
-        "38 normalized canonical collision group(s), covering 76 records. Distinct entities can share a label.",
-        "All 23820 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [
-        "G.One / Gone",
-        "Iceman / Ice Man",
-        "Catwoman / Cat Woman",
-        "Bigfoot / Big Foot",
-        "Tintin / Tin Tin",
-        "Shera / She-Ra"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin the vote date and define the character, film, and on-screen death or revival boundary. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'cinema').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "The character-death predicate mixes ambiguous revivals and adaptations with a mutable IMDb threshold.",
-          "action": "Pin the vote date and define the character, film, and on-screen death or revival boundary.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "38 normalized canonical collision group(s), covering 76 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "G.One / Gone",
-            "Iceman / Ice Man",
-            "Catwoman / Cat Woman",
-            "Bigfoot / Big Foot",
-            "Tintin / Tin Tin",
-            "Shera / She-Ra"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 23820 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "prod",
       "file": "source/questions/krillion-io-2026-12-24-06.json",
       "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
       "severity": "MEDIUM",
@@ -30786,17 +30724,17 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 125,
+    "activeFlaggedQuestions": 124,
     "activeFlagsBySeverity": {
       "MEDIUM": 67,
-      "HIGH": 52,
+      "HIGH": 51,
       "CRITICAL": 6
     },
     "activeFlagsByStage": {
       "staging": 39,
       "checking": 1,
       "dev": 15,
-      "prod": 70
+      "prod": 69
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -32404,6 +32342,39 @@
           "old": "staging/hourly-vetting/remake-unesco-world-heritage-site.json",
           "newPath": "source/questions/remake-unesco-world-heritage-site.json",
           "to": 4
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T07:33:22Z",
+      "base": "c7a53f9ebe6b23f9289a65b4b5e3369efefbeff3",
+      "assignmentSha256": "c9cf3a5b063888c3d5838dd6672238c6f5dbfa635944f9e88c2178a7ba96f8de",
+      "sourceIntegrationCommit": "cf0df3c4f11adc7c2d779e2dc010130189e22d21",
+      "releaseStatus": "Held locally; no Daily Dive slot or compiled bank content changed.",
+      "resolvedLocal": {
+        "fixed": 0,
+        "deleted": 1
+      },
+      "unresolvedActive": 124,
+      "unresolvedByActualStage": {
+        "prod": 78,
+        "dev": 8,
+        "staging": 15,
+        "checking": 23
+      },
+      "dispositions": [
+        {
+          "flagPath": "source/questions/krillion-io-2026-12-24-04.json",
+          "currentPath": "source/questions/krillion-io-2026-12-24-04.json",
+          "severity": "HIGH",
+          "disposition": "DELETED",
+          "worker": 3,
+          "originalWorkerCommit": "8b725175c2b68497a42cc36bd5a28eecadb5dca6",
+          "integrationCommit": "cf0df3c4f11adc7c2d779e2dc010130189e22d21",
+          "reportSha256": "69202733028b3a64fc797be9e8880f4a42fbd829190425de27237ddf101d52d8",
+          "beforeSha256": "f49e08b453f54708929360245728bde02fb528c0bf13cdfb3f32de3bf13e783f",
+          "afterSha256": null,
+          "evidence": "No active or historical manifest ID, source-authoring ID, or schedule reference; two previous admin requests have completed status."
         }
       ]
     }

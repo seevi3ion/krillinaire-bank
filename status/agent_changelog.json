@@ -1,5 +1,30 @@
 [
   {
+    "timestamp": "2026-12-30T07:33:22Z",
+    "type": "QA blitz local consolidation",
+    "processed": 1,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/questions/krillion-io-2026-12-24-04.json",
+        "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+        "pack": "cinema",
+        "before": 23820,
+        "after": 0,
+        "status": "locally verified removal of unserved Prod source",
+        "severity": "HIGH"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "cf0df3c4f11adc7c2d779e2dc010130189e22d21",
+      "fixed": 0,
+      "deleted": 1,
+      "activeFlagsRemaining": 124,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "timestamp": "2026-12-30T07:32:29Z",
     "type": "QA blitz local consolidation",
     "processed": 31,
