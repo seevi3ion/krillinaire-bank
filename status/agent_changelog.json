@@ -1,5 +1,54 @@
 [
   {
+    "timestamp": "2026-12-30T14:46:45Z",
+    "type": "Prod QA flags",
+    "processed": 5,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/questions/908-expand-8.json",
+        "originalFlagFile": "source/questions/908-expand-8.json",
+        "severity": "CRITICAL",
+        "prompt": "Name a one-word title from Apple Music’s 100 Best Albums. Acronyms count.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-22-03.json",
+        "originalFlagFile": "source/questions/krillion-io-2026-12-22-03.json",
+        "severity": "HIGH",
+        "prompt": "Name a company in the Dow Jones Industrial Average on October 31, 2026.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/krillion-io-2026-12-23-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-23-05.json",
+        "severity": "HIGH",
+        "prompt": "Name a TV series nominated for a lead actress Emmy in comedy or drama from 2022 through 2025.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/176-v11-expansion-176.json",
+        "originalFlagFile": "source/questions/176-v11-expansion-176.json",
+        "severity": "HIGH",
+        "prompt": "Name a rock type listed in the British Geological Survey’s metamorphic rock appendix.",
+        "status": "cleared verified finding"
+      },
+      {
+        "file": "source/questions/v11-vetted-158-watch-brand.json",
+        "originalFlagFile": "source/questions/v11-vetted-158-watch-brand.json",
+        "severity": "MEDIUM",
+        "prompt": "Name a timepiece brand that exhibited at Watches and Wonders Geneva in 2026.",
+        "status": "cleared verified finding"
+      }
+    ],
+    "qaBlitz": {
+      "activeFlagsRemaining": 66,
+      "activeFlagsResolved": 5,
+      "bankRevision": 39
+    }
+  },
+  {
     "timestamp": "2026-12-30T14:41:25Z",
     "type": "Prod QA flags",
     "processed": 6,

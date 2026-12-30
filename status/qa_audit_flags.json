@@ -511,46 +511,6 @@
     },
     {
       "stage": "dev",
-      "file": "source/dev/questions/krillion-io-2026-12-23-05.json",
-      "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'cinema').",
-        "The IMDb threshold changes and the prompt gives no eligibility rule for ensemble protagonists.",
-        "All 4176 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a dated vote snapshot and require evidence of protagonist status. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'cinema').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "The IMDb threshold changes and the prompt gives no eligibility rule for ensemble protagonists.",
-          "action": "Pin a dated vote snapshot and require evidence of protagonist status.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 4176 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
-      ]
-    },
-    {
-      "stage": "dev",
       "file": "source/dev/questions/krillion-io-2026-12-24-03.json",
       "prompt": "Name a room or area in a hospital",
       "severity": "HIGH",
@@ -1050,187 +1010,6 @@
         "https://www.doctorwho.tv/stories/an-unearthly-child",
         "https://www.doctorwho.tv/stories/the-pilot",
         "https://www.bigfinish.com/hubs/v/doctor-who"
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/176-v11-expansion-176.json",
-      "prompt": "Name a type of rock.",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Invalid question pack 'daily' under the bank authoring rules.",
-        "“Rock” could mean geology or music. The pool includes musical entities without an explicit music meaning in the prompt.",
-        "The geology draft overlaps the geological reading of the published rock prompt.",
-        "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres.",
-        "Under the geological reading, the audit found zero supported, 1,600 confirmed out of scope and 6,664 unresolved of 8,264 answers. All 25 Plankton and four Krillion are performers, a music heading or release titles, outside either the geology or music-genre reading. Both tier counts fit their bands."
-      ],
-      "sampleBadAnswers": [
-        "Michael Jackson",
-        "Good Apollo, I'm Burning Star IV, Volume One: From Fear Through the Eyes of Madness",
-        "Chris Jericho",
-        "Jeff Hardy",
-        "Bob Dylan"
-      ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Choose a geology or music-genre prompt with a reference-backed pool. Choose the canonical question with the owner or document distinct eligible answer sets. Request owner review of the whole published pool before any authorized repair. Have the owner choose a single player-visible meaning and commission a source-verified, reranked answer pool before any authorized repair.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "Invalid question pack 'daily' under the bank authoring rules.",
-          "action": "Have the owner assign the applicable named pack before the next push.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "“Rock” could mean geology or music. The pool includes musical entities without an explicit music meaning in the prompt.",
-          "action": "Choose a geology or music-genre prompt with a reference-backed pool.",
-          "samples": [],
-          "sources": [
-            "https://pubs.usgs.gov/gip/collect1/collectgip.html"
-          ]
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "The geology draft overlaps the geological reading of the published rock prompt.",
-          "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
-          "samples": [],
-          "relatedFiles": [
-            "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres.",
-          "action": "Request owner review of the whole published pool before any authorized repair.",
-          "samples": [
-            "Michael Jackson",
-            "Good Apollo, I'm Burning Star IV, Volume One: From Fear Through the Eyes of Madness"
-          ],
-          "sources": [
-            "https://rockhall.com/inductees/michael-jackson/",
-            "https://pubs.usgs.gov/gip/collect1/collectgip.html"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "Under the geological reading, the audit found zero supported, 1,600 confirmed out of scope and 6,664 unresolved of 8,264 answers. All 25 Plankton and four Krillion are performers, a music heading or release titles, outside either the geology or music-genre reading. Both tier counts fit their bands.",
-          "action": "Have the owner choose a single player-visible meaning and commission a source-verified, reranked answer pool before any authorized repair.",
-          "samples": [
-            "Michael Jackson",
-            "Chris Jericho",
-            "Jeff Hardy",
-            "Bob Dylan"
-          ],
-          "sources": [
-            "https://webapps.bgs.ac.uk/data/vocabularies/dictionary.cfm?name=DIC_ROCK_ALL",
-            "https://rockhall.com/inductees/",
-            "https://www.wwe.com/superstars/jeff-hardy",
-            "https://musicbrainz.org/genres"
-          ]
-        }
-      ],
-      "relatedFiles": [
-        "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json"
-      ],
-      "sources": [
-        "https://pubs.usgs.gov/gip/collect1/collectgip.html",
-        "https://rockhall.com/inductees/michael-jackson/",
-        "https://webapps.bgs.ac.uk/data/vocabularies/dictionary.cfm?name=DIC_ROCK_ALL",
-        "https://rockhall.com/inductees/",
-        "https://www.wwe.com/superstars/jeff-hardy",
-        "https://musicbrainz.org/genres"
-      ],
-      "factualReview": {
-        "reviewedBytesSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6",
-        "decisionLedgerSha256": "045ed58b52b4a7d90e086fef99c45cd0ab398a287ca9e5c088a7d51c19a1bfc8",
-        "canonical": {
-          "supported": 0,
-          "rejected": 1600,
-          "unresolved": 6664
-        },
-        "aliases": {
-          "supported": 0,
-          "rejected": 0,
-          "unresolved": 0
-        }
-      }
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/908-expand-8.json",
-      "prompt": "Name an album with a one-word title.",
-      "severity": "CRITICAL",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Invalid question pack 'daily' under the bank authoring rules.",
-        "Day 10 accepts a band and a poet as album titles. Runrig's site identifies the band and the Poetry Foundation identifies Patrick Kavanagh as a poet.",
-        "51 canonical labels fail the displayed-text test that the answer has a single-word title."
-      ],
-      "sampleBadAnswers": [
-        "Runrig",
-        "Patrick Kavanagh",
-        "George Mackay Brown",
-        "Christy Moore",
-        "The Chieftains",
-        "Francis Stuart",
-        "Hamish Henderson",
-        "Thomas Kinsella",
-        "Seán Ó Riada"
-      ],
-      "recommendedAction": "Have the owner assign the applicable named pack before the next push. Escalate to the single publisher for a sourced album-title rebuild and authorized remediation. Confirm display names and any valid alternate naming rules before keeping these records.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "HIGH",
-          "issue": "Invalid question pack 'daily' under the bank authoring rules.",
-          "action": "Have the owner assign the applicable named pack before the next push.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "CRITICAL",
-          "issue": "Day 10 accepts a band and a poet as album titles. Runrig's site identifies the band and the Poetry Foundation identifies Patrick Kavanagh as a poet.",
-          "action": "Escalate to the single publisher for a sourced album-title rebuild and authorized remediation.",
-          "samples": [
-            "Runrig",
-            "Patrick Kavanagh"
-          ],
-          "sources": [
-            "https://www.runrig.co.uk/",
-            "https://www.poetryfoundation.org/poets/patrick-kavanagh"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "51 canonical labels fail the displayed-text test that the answer has a single-word title.",
-          "action": "Confirm display names and any valid alternate naming rules before keeping these records.",
-          "samples": [
-            "Patrick Kavanagh",
-            "George Mackay Brown",
-            "Christy Moore",
-            "The Chieftains",
-            "Francis Stuart",
-            "Hamish Henderson",
-            "Thomas Kinsella",
-            "Seán Ó Riada"
-          ]
-        }
-      ],
-      "sources": [
-        "https://www.poetryfoundation.org/poets/patrick-kavanagh",
-        "https://www.runrig.co.uk/"
       ]
     },
     {
@@ -2347,76 +2126,6 @@
         "https://www.folger.edu/blogs/folger-spotlight/dramaturgs-notes-as-you-like-it/",
         "https://janeaustens.house/jane-austen/novels/pride-and-prejudice/",
         "https://www.penguinrandomhouse.com/books/292674/wuthering-heights-by-emily-bronte/"
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/krillion-io-2026-12-22-03.json",
-      "prompt": "Name a publicly traded company",
-      "severity": "HIGH",
-      "categories": [
-        "PROMPT",
-        "ANSWER_TEXT"
-      ],
-      "issues": [
-        "Import still records needsCategoryReview=true (pack 'food-brands').",
-        "Exchange listing status is time-sensitive, and names can differ across listed instruments.",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-        "7 normalized canonical collision group(s), covering 14 records. Distinct entities can share a label.",
-        "All 13495 answer records lack an answer-specific URL (generic, missing, or malformed)."
-      ],
-      "sampleBadAnswers": [
-        "Air Asia / AirAsia",
-        "DB / D. B",
-        "VPBank / VP Bank",
-        "SJ / S&J",
-        "BP / B&P",
-        "Elsewedy Electric / El Sewedy Electric"
-      ],
-      "recommendedAction": "Confirm the pack and theme in the owner review. Pin a cutoff date and exchange universe. Verify company identity independent of tickers. Confirm owner-intended category before a future promotion or publication. Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-      "findings": [
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
-          "action": "Confirm the pack and theme in the owner review.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Exchange listing status is time-sensitive, and names can differ across listed instruments.",
-          "action": "Pin a cutoff date and exchange universe. Verify company identity independent of tickers.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "HIGH",
-          "issue": "7 normalized canonical collision group(s), covering 14 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "Air Asia / AirAsia",
-            "DB / D. B",
-            "VPBank / VP Bank",
-            "SJ / S&J",
-            "BP / B&P",
-            "Elsewedy Electric / El Sewedy Electric"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 13495 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        }
       ]
     },
     {
@@ -3822,50 +3531,6 @@
         "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers/members-details?memberId=108",
         "https://adb.anu.edu.au/biography/colebatch-sir-harry-pateshall-hal-5725",
         "https://www.nsw.gov.au/about-nsw/premiers-of-nsw"
-      ]
-    },
-    {
-      "stage": "prod",
-      "file": "source/questions/v11-vetted-158-watch-brand.json",
-      "prompt": "Name a watch brand",
-      "severity": "MEDIUM",
-      "categories": [
-        "ANSWER_TEXT",
-        "PROMPT"
-      ],
-      "issues": [
-        "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-        "All 4047 answer records lack an answer-specific URL (generic, missing, or malformed).",
-        "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping."
-      ],
-      "sampleBadAnswers": [
-        "beatXP / Beat XP"
-      ],
-      "recommendedAction": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities. Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset. Confirm owner-intended category before a future promotion or publication.",
-      "findings": [
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
-          "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
-          "samples": [
-            "beatXP / Beat XP"
-          ]
-        },
-        {
-          "category": "ANSWER_TEXT",
-          "severity": "MEDIUM",
-          "issue": "All 4047 answer records lack an answer-specific URL (generic, missing, or malformed).",
-          "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
-          "samples": []
-        },
-        {
-          "category": "PROMPT",
-          "severity": "MEDIUM",
-          "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
-          "action": "Confirm owner-intended category before a future promotion or publication.",
-          "samples": []
-        }
       ]
     },
     {
@@ -28733,15 +28398,15 @@
     "historicalFlagsCommit": "201abc56f6a8f098fe07a50e620cbb91d0ec16ef",
     "historicalFlagsFileSha256": "7e6262b6f58d013dd8a03ddf0f532b131e6bb0cf2de8e5f85d96645c068f8391",
     "historicalFlaggedQuestions": 205,
-    "activeFlaggedQuestions": 71,
+    "activeFlaggedQuestions": 66,
     "activeFlagsBySeverity": {
-      "MEDIUM": 29,
-      "HIGH": 36,
-      "CRITICAL": 6
+      "MEDIUM": 28,
+      "HIGH": 33,
+      "CRITICAL": 5
     },
     "activeFlagsByStage": {
-      "dev": 6,
-      "prod": 65
+      "dev": 5,
+      "prod": 61
     },
     "retiredRankingDocumentationReasons": 84,
     "removedRowsWithoutOtherFindings": 27,
@@ -31715,6 +31380,503 @@
                 "corrected": false
               },
               "suggestion": "Cristian Romero"
+            }
+          ]
+        }
+      ],
+      "retainedFindings": []
+    },
+    {
+      "timestamp": "2026-12-30T14:46:45Z",
+      "base": "1449fcbdaed6f3cef91f3004cc12761dbe1a4b8d",
+      "manifestSha256": "60b5c2ea1a6e1e1ae24e35af5575e24c7f2b55c7cb0973532fad713d24357d6f",
+      "activeFlagsBefore": 71,
+      "activeFlagsAfter": 66,
+      "activeFlagsByActualStage": {
+        "prod": 66
+      },
+      "activeFlagsBySeverity": {
+        "MEDIUM": 28,
+        "HIGH": 33,
+        "CRITICAL": 5
+      },
+      "resolved": [
+        {
+          "flagFile": "source/questions/908-expand-8.json",
+          "prodFile": "source/questions/908-expand-8.json",
+          "severity": "CRITICAL",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "Invalid question pack 'daily' under the bank authoring rules.",
+              "action": "Have the owner assign the applicable named pack before the next push.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "CRITICAL",
+              "issue": "Day 10 accepts a band and a poet as album titles. Runrig's site identifies the band and the Poetry Foundation identifies Patrick Kavanagh as a poet.",
+              "action": "Escalate to the single publisher for a sourced album-title rebuild and authorized remediation.",
+              "samples": [
+                "Runrig",
+                "Patrick Kavanagh"
+              ],
+              "sources": [
+                "https://www.runrig.co.uk/",
+                "https://www.poetryfoundation.org/poets/patrick-kavanagh"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "51 canonical labels fail the displayed-text test that the answer has a single-word title.",
+              "action": "Confirm display names and any valid alternate naming rules before keeping these records.",
+              "samples": [
+                "Patrick Kavanagh",
+                "George Mackay Brown",
+                "Christy Moore",
+                "The Chieftains",
+                "Francis Stuart",
+                "Hamish Henderson",
+                "Thomas Kinsella",
+                "Seán Ó Riada"
+              ]
+            }
+          ],
+          "resolution": "The Music prompt covers the complete single-word album title cohort from the named Apple Music list. The tested band and poet are rejected.",
+          "sourceReferences": [
+            "https://100best.music.apple.com/us"
+          ],
+          "workerCommit": "974b69586c80499adb7bb31186f4d58a45ccfe2d",
+          "prodSourceBeforeSha256": "2ad7433e6b4640ec28122e3393a6310e807b63375831623ff8eb1714d66a28c2",
+          "prodSourceSha256": "41aa0e72b5faeb7119fdb0e349f00ea312170724c02c3f035fad868f6fb38676",
+          "manifestRevision": 39,
+          "datasetSha256": "30eb5b5264227126f39ca74b55b2f9078f7c63f004a19e5a918dd558b1c3a99f",
+          "shardSha256": "cfeeba015df996530e9c3b70fbe97e3a9965f7d86444e1a2152dd197ac7b5b9a",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 29,
+          "releasedTierCountsBefore": [
+            24,
+            12,
+            8,
+            5,
+            2,
+            1
+          ],
+          "releasedTierCountsAfter": [
+            11,
+            7,
+            5,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Runrig",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Patrick Kavanagh",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/questions/krillion-io-2026-12-22-03.json",
+          "prodFile": "source/questions/krillion-io-2026-12-22-03.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'food-brands').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Exchange listing status is time-sensitive, and names can differ across listed instruments.",
+              "action": "Pin a cutoff date and exchange universe. Verify company identity independent of tickers.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
+              "action": "Confirm owner-intended category before a future promotion or publication.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "7 normalized canonical collision group(s), covering 14 records. Distinct entities can share a label.",
+              "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
+              "samples": [
+                "Air Asia / AirAsia",
+                "DB / D. B",
+                "VPBank / VP Bank",
+                "SJ / S&J",
+                "BP / B&P",
+                "Elsewedy Electric / El Sewedy Electric"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 13495 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            }
+          ],
+          "resolution": "The explicitly classified Brands question pins a 30-issuer DJIA disclosure and distinguishes SEC issuer identities. Duplicate canonical groups and generic citations are removed.",
+          "sourceReferences": [
+            "https://www.sec.gov/Archives/edgar/data/1041130/000119312526505820/d81546dn30d.htm",
+            "https://www.spglobal.com/spdji/en/indices/equity/dow-jones-industrial-average/"
+          ],
+          "workerCommit": "1936ed08cb9d373be8652889d060475a84e08311",
+          "prodSourceBeforeSha256": "d1f5bee94d4a2e38383c7f95714b6d5f86855dce6a2fe3e0350f8db4343ac8d0",
+          "prodSourceSha256": "22b35dbb971540177919db2e702d0bbad9cb7f0879599464c569343ec0eb392d",
+          "manifestRevision": 39,
+          "datasetSha256": "9a0938f7d67e5767df962902365f5c19fa3d789b55755bc375c81d6da0ecb19f",
+          "shardSha256": "0e40ad5ca40ab67155e0ae259b0dad9fcc979547a752a5b1ded4418bad713ff6",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 48,
+          "releasedTierCountsBefore": [
+            6745,
+            3373,
+            2025,
+            1013,
+            325,
+            14
+          ],
+          "releasedTierCountsAfter": [
+            12,
+            7,
+            5,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Intel",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Walgreens",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/dev/questions/krillion-io-2026-12-23-05.json",
+          "prodFile": "source/questions/krillion-io-2026-12-23-05.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Import still records needsCategoryReview=true (pack 'cinema').",
+              "action": "Confirm the pack and theme in the owner review.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "The IMDb threshold changes and the prompt gives no eligibility rule for ensemble protagonists.",
+              "action": "Pin a dated vote snapshot and require evidence of protagonist status.",
+              "samples": []
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 4176 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            }
+          ],
+          "resolution": "The explicit Cinema prompt uses 2022–2025 Comedy and Drama Lead Actress nominations. Academy nomination records identify each series and lead.",
+          "sourceReferences": [
+            "https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-lead-actress-in-a-comedy-series"
+          ],
+          "workerCommit": "7f0a16e05968f6d29041c76e6366ee5b4b8b4787",
+          "prodSourceBeforeSha256": "53f5d7bfea7fec7c7899a796d71d25296886ce4bdfad222b1174b1c375fd61cd",
+          "prodSourceSha256": "eb4a4e38b96ce501da48fc149b19cd3043d9f503865033718d85d144af1cb558",
+          "manifestRevision": 39,
+          "datasetSha256": "ef30fe45017acc16d03537ba255c7b9ebbda95d541530151559470e715308b77",
+          "shardSha256": "81e7d8032bf32c54c509759a5f84666b7c243dd4a4a2b9ea1f5cca171eb56dc8",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 34,
+          "releasedTierCountsBefore": [
+            2086,
+            1043,
+            627,
+            314,
+            101,
+            5
+          ],
+          "releasedTierCountsAfter": [
+            13,
+            7,
+            5,
+            3,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Breaking Bad",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Friends",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/questions/176-v11-expansion-176.json",
+          "prodFile": "source/questions/176-v11-expansion-176.json",
+          "severity": "HIGH",
+          "findings": [
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "Invalid question pack 'daily' under the bank authoring rules.",
+              "action": "Have the owner assign the applicable named pack before the next push.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "HIGH",
+              "issue": "“Rock” could mean geology or music. The pool includes musical entities without an explicit music meaning in the prompt.",
+              "action": "Choose a geology or music-genre prompt with a reference-backed pool.",
+              "samples": [],
+              "sources": [
+                "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+              ]
+            },
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "The geology draft overlaps the geological reading of the published rock prompt.",
+              "action": "Choose the canonical question with the owner or document distinct eligible answer sets.",
+              "samples": [],
+              "relatedFiles": [
+                "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "Michael Jackson's source identifies him as a performer. A performer and an album title do not instantiate geological rock types or music genres.",
+              "action": "Request owner review of the whole published pool before any authorized repair.",
+              "samples": [
+                "Michael Jackson",
+                "Good Apollo, I'm Burning Star IV, Volume One: From Fear Through the Eyes of Madness"
+              ],
+              "sources": [
+                "https://rockhall.com/inductees/michael-jackson/",
+                "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "HIGH",
+              "issue": "Under the geological reading, the audit found zero supported, 1,600 confirmed out of scope and 6,664 unresolved of 8,264 answers. All 25 Plankton and four Krillion are performers, a music heading or release titles, outside either the geology or music-genre reading. Both tier counts fit their bands.",
+              "action": "Have the owner choose a single player-visible meaning and commission a source-verified, reranked answer pool before any authorized repair.",
+              "samples": [
+                "Michael Jackson",
+                "Chris Jericho",
+                "Jeff Hardy",
+                "Bob Dylan"
+              ],
+              "sources": [
+                "https://webapps.bgs.ac.uk/data/vocabularies/dictionary.cfm?name=DIC_ROCK_ALL",
+                "https://rockhall.com/inductees/",
+                "https://www.wwe.com/superstars/jeff-hardy",
+                "https://musicbrainz.org/genres"
+              ]
+            }
+          ],
+          "resolution": "Science is explicit. The complete bounded BGS metamorphic root list excludes musical entries and does not duplicate the staged igneous and sedimentary scope.",
+          "sourceReferences": [
+            "https://nora.nerc.ac.uk/id/eprint/3226/1/RR99002.pdf#page=18",
+            "https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=RODT"
+          ],
+          "workerCommit": "5728f6ca4c9a2890df8594b5267cb96f086b5952",
+          "prodSourceBeforeSha256": "57db17ae02e4dd82de24a00727dcb37c3ba70b7c927826cf67e935458a4b78b6",
+          "prodSourceSha256": "f44c1fff82517fcda86346c5a76ba11fb697df06e2f3dd79a7bec31f8a63e415",
+          "manifestRevision": 39,
+          "datasetSha256": "7e89c868c0b46a98326d617321a5cfb6137f649fcb9321f552b79dafc08c895d",
+          "shardSha256": "b0578dce2fbad940faa69aabb49996bcd6a93ccabc69fc36a40c5c53678c0fc3",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 54,
+          "releasedTierCountsBefore": [
+            4130,
+            2065,
+            1240,
+            621,
+            199,
+            9
+          ],
+          "releasedTierCountsAfter": [
+            25,
+            13,
+            8,
+            5,
+            2,
+            1
+          ],
+          "controls": [
+            {
+              "input": "Michael Jackson",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "The Beatles",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            }
+          ]
+        },
+        {
+          "flagFile": "source/questions/v11-vetted-158-watch-brand.json",
+          "prodFile": "source/questions/v11-vetted-158-watch-brand.json",
+          "severity": "MEDIUM",
+          "findings": [
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "1 normalized canonical collision group(s), covering 2 records. Distinct entities can share a label.",
+              "action": "Resolve each collision with source evidence. Merge true duplicates and disambiguate separate entities.",
+              "samples": [
+                "beatXP / Beat XP"
+              ]
+            },
+            {
+              "category": "ANSWER_TEXT",
+              "severity": "MEDIUM",
+              "issue": "All 4047 answer records lack an answer-specific URL (generic, missing, or malformed).",
+              "action": "Verify prompt membership and aliases against authoritative answer-specific records or a bounded dataset.",
+              "samples": []
+            },
+            {
+              "category": "PROMPT",
+              "severity": "MEDIUM",
+              "issue": "Legacy pack 'food-brands' relies on the publishing compiler’s fallback mapping.",
+              "action": "Confirm owner-intended category before a future promotion or publication.",
+              "samples": []
+            }
+          ],
+          "resolution": "The explicit Brands classification preserves the serving theme. The 65 official exhibitors have individual organizer references, and the ineligible beatXP variants are rejected.",
+          "sourceReferences": [
+            "https://www.watchesandwonders.com/en/geneva-2026/event"
+          ],
+          "workerCommit": "8ffe0b43daae2f5235be130d48a95017ca7be6ba",
+          "prodSourceBeforeSha256": "2cc9ab0661c021e863e2642deb0331d8c6a8c0720cf5956555799b27d56ffede",
+          "prodSourceSha256": "705441dabbd1cdfba424f78655174450986adead541aeab40db5bda6b8c681ee",
+          "manifestRevision": 39,
+          "datasetSha256": "19bf4b45c976f42fa557fe26b7a4cdf4ec02585e2f4cfc9d0d5ddcec6c3daffc",
+          "shardSha256": "3542f491b5e1ab198daf9094f7233eb8b8d349ba249b327cfb8dd14624136e89",
+          "releasedMatcherSha256": "4b8613821f3cbda42d18f25350b1734a2bc50fef5730d866b4244f7279fd9243",
+          "exactReplayCount": 65,
+          "releasedTierCountsBefore": [
+            2022,
+            1011,
+            607,
+            304,
+            98,
+            5
+          ],
+          "releasedTierCountsAfter": [
+            29,
+            16,
+            10,
+            6,
+            3,
+            1
+          ],
+          "controls": [
+            {
+              "input": "beatXP",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
+            },
+            {
+              "input": "Beat XP",
+              "hit": {
+                "accepted": false,
+                "answer": "",
+                "tier": "miss",
+                "score": 0,
+                "corrected": false
+              },
+              "suggestion": null
             }
           ]
         }
