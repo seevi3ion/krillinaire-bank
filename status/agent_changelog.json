@@ -1,5 +1,342 @@
 [
   {
+    "timestamp": "2026-12-30T07:27:23Z",
+    "type": "QA blitz local consolidation",
+    "processed": 32,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/156-v11-expansion-156.json",
+        "originalFlagFile": "source/dev/questions/156-v11-expansion-156.json",
+        "prompt": "Name a game released for the Nintendo Switch.",
+        "pack": "daily",
+        "before": 110,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-01.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-23-01.json",
+        "prompt": "Name a Christmas song or carol",
+        "pack": "music",
+        "before": 15230,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-05.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-05.json",
+        "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+        "pack": "geography",
+        "before": 6040,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-152-game-released-for-the-playstation-2.json",
+        "prompt": "Name a game released for the PlayStation 2.",
+        "pack": "gaming",
+        "before": 522,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/v11-vetted-177-television-game-show.json",
+        "originalFlagFile": "source/dev/questions/v11-vetted-177-television-game-show.json",
+        "prompt": "Name a television game show.",
+        "pack": "cinema",
+        "before": 1426,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/301-idea-301.json",
+        "originalFlagFile": "source/dev/questions/301-idea-301.json",
+        "prompt": "Name a bay or gulf.",
+        "pack": "geography",
+        "before": 243,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-24-02.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-24-02.json",
+        "prompt": "Name a sport with a one-word name ending in “ing” in the Sport column of Sport Wales’s recognised sports list, as of 30 December 2026.",
+        "pack": "sports",
+        "before": 3197,
+        "after": 23,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-26-07.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-26-07.json",
+        "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+        "pack": "food-brands",
+        "before": 7577,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-23-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-23-07.json",
+        "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+        "pack": "science",
+        "before": 1878,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-25-05.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-25-05.json",
+        "prompt": "Name a type of place you pay to temporarily stay overnight",
+        "pack": "general",
+        "before": 1595,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-type-of-non-prescription-drug.json",
+        "prompt": "Name a drug on the FDA’s U.S. prescription-to-OTC switch list (2001–2026). Give the active ingredient or full combination. Select the full suggestion for similar names.",
+        "pack": "science",
+        "before": 28,
+        "after": 28,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-05.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-14-05.json",
+        "prompt": "Name a job where you wear gloves",
+        "pack": "general",
+        "before": 1421,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-22-07.json",
+        "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
+        "pack": "geography",
+        "before": 100,
+        "after": 100,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-02.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-27-02.json",
+        "prompt": "Name a sign or symptom of pregnancy",
+        "pack": "science",
+        "before": 715,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-27-07.json",
+        "prompt": "Name a UN member state whose English name on the UN’s member list has no repeated letters. Ignore case, spaces, punctuation and accents.",
+        "pack": "geography",
+        "before": 49,
+        "after": 49,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-festival-food.json",
+        "originalFlagFile": "staging/hourly-vetting/user-sub-festival-food.json",
+        "prompt": "Name a dish traditionally prepared for a festival or holiday other than Christmas.",
+        "pack": "food",
+        "before": 100,
+        "after": 100,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-14-01.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-14-01.json",
+        "prompt": "Name a vehicle you steer without a steering wheel",
+        "pack": "general",
+        "before": 1306,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-03.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-15-03.json",
+        "prompt": "Name a way to move on foot",
+        "pack": "general",
+        "before": 915,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-04.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-04.json",
+        "prompt": "Name an illness you can catch from another person",
+        "pack": "science",
+        "before": 206,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-06.json",
+        "prompt": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
+        "pack": "general",
+        "before": 800,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-20-03.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-20-03.json",
+        "prompt": "Name a sport played with a ball smaller than a soccer ball",
+        "pack": "sports",
+        "before": 593,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-23-06.json",
+        "prompt": "Name a word for someone in a particular age group (like toddler)",
+        "pack": "words",
+        "before": 1532,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-music-genre.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-music-genre.json",
+        "prompt": "Name a music genre",
+        "pack": "music",
+        "before": 236,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-20-06.json",
+        "prompt": "Name a real-world spoken language that starts with a vowel",
+        "pack": "words",
+        "before": 982,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-27-04.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-27-04.json",
+        "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+        "pack": "food-brands",
+        "before": 947,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+        "originalFlagFile": "staging/hourly-vetting/user-sub-famous-female-chef.json",
+        "prompt": "Name a woman who won a James Beard Outstanding Chef, Emerging Chef, or regional Best Chef award from 2022 through 2026.",
+        "pack": "food",
+        "before": 22,
+        "after": 22,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-metal-band.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-metal-band.json",
+        "prompt": "Name a band or duo credited as a winner of the Grammy for Best Metal Performance from 1990 through 2026. Select the matching band if a name is shared.",
+        "pack": "music",
+        "before": 227,
+        "after": 22,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-01.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-15-01.json",
+        "prompt": "Name something designed to spray water",
+        "pack": "general",
+        "before": 640,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-15-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-15-07.json",
+        "prompt": "Name something that physically retracts",
+        "pack": "general",
+        "before": 1330,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-16-07.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-16-07.json",
+        "prompt": "Name a sport whose main competitive format is one-on-one",
+        "pack": "sports",
+        "before": 1254,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+        "originalFlagFile": "staging/hourly-vetting/krillion-io-2026-12-23-03.json",
+        "prompt": "Name a UN member country with a continental mainland coast on an ocean or a naturally connected sea. Choose the full name if prompted.",
+        "pack": "geography",
+        "before": 104,
+        "after": 104,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/user-sub-band-formed-before-2000.json",
+        "originalFlagFile": "staging/hourly-vetting/user-sub-band-formed-before-2000.json",
+        "prompt": "Name a band that formed before 2000",
+        "pack": "music",
+        "before": 326,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "fc7727fae3001cef08513f6f5d6ec0b91501f23f",
+      "fixed": 8,
+      "deleted": 24,
+      "blockedInReviewedShards": 9,
+      "activeFlagsRemaining": 156,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "ts": "2026-12-30T01:50:37Z",
     "agent": "Daily 7x4 Auto-Pipeline",
     "summary": "Moved 7 Ideas->Staging, 7 Krillion.io->Dev, 7 Checking->Dev, 7 Dev->Prod",
