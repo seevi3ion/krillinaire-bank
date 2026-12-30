@@ -144,40 +144,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "krillion-io-2026-12-20-07.json",
-    "prompt": "Name an app or product by Google, Microsoft or Adobe",
-    "pack": "food-brands",
-    "totalDistinct": 3338,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 465,
-      "schooler": 997,
-      "rare": 1131,
-      "deepcut": 731,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-20",
-    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
-    "doubleChecked": true,
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "153-v11-expansion-153.json",
-    "prompt": "Name a strategy video game.",
-    "pack": "daily",
-    "totalDistinct": 3188,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 444,
-      "schooler": 952,
-      "rare": 1080,
-      "deepcut": 698,
-      "krillion": 4
-    },
-    "doubleChecked": true,
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "krillion-io-2026-12-28-02.json",
     "prompt": "Name something with physical numbered buttons",
     "pack": "general",
@@ -328,22 +294,6 @@
     "doubleChecked": true,
     "flare": "approved idea",
     "limitedScopeAtLimit": true
-  },
-  {
-    "file": "185-v11-expansion-185.json",
-    "prompt": "Name a graphic novel.",
-    "pack": "words",
-    "totalDistinct": 1304,
-    "tierCounts": {
-      "plankton": 13,
-      "tooclever": 180,
-      "schooler": 386,
-      "rare": 438,
-      "deepcut": 283,
-      "krillion": 4
-    },
-    "doubleChecked": true,
-    "flare": "remake (0 ans)"
   },
   {
     "file": "remake-volcano.json",
@@ -787,6 +737,24 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "185-v11-expansion-185.json",
+    "prompt": "Name a title on the American Library Association’s 2025 Best Graphic Novels for Adults reading list. Give the listed volume or graphic adaptation if a title is shared.",
+    "pack": "words",
+    "totalDistinct": 43,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 5,
+      "schooler": 13,
+      "rare": 14,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
+    "scope": "One answer per entry on the ALA Graphic Novels & Comics Round Table’s complete 2025 Best Graphic Novels for Adults Official List. The separately printed top ten repeat titles from the same list. Use the listed edition, including graphic memoirs, collections and adaptations selected by ALA.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-150-country-with-a-coastline-on-the-mediterranean-se.json",
     "prompt": "Name a UN member country with a coastline on the Mediterranean Sea or Caribbean Sea. Overseas territories do not count.",
     "pack": "geography",
@@ -802,6 +770,25 @@
     "scope": "UN member countries with a coastline on the Mediterranean Sea or on the Caribbean Sea itself. Includes the Mediterranean’s component seas, and excludes overseas territories and the wider Caribbean region. Complete roster checked on 30 December 2026.",
     "updatedAt": "2026-12-09T04:51:47.015Z",
     "doubleChecked": true,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-20-07.json",
+    "prompt": "Name an app in the Dec. 30, 2026 Google Workspace, Microsoft 365, or Adobe Creative Cloud Pro selections.",
+    "pack": "brands",
+    "totalDistinct": 39,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 5,
+      "schooler": 10,
+      "rare": 12,
+      "deepcut": 9,
+      "krillion": 1
+    },
+    "scope": "Google’s Included applications section, Microsoft’s eight app cards above its A–Z directory, and Adobe’s first 13-app panel. Pick the exact app shown, with related editions excluded unless separately listed.",
+    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {

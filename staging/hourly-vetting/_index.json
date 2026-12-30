@@ -1,20 +1,5 @@
 [
   {
-    "file": "auto-staged-name-a-pixar-character.json",
-    "prompt": "Name a Pixar character.",
-    "pack": "cinema",
-    "totalDistinct": 496,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 69,
-      "schooler": 146,
-      "rare": 166,
-      "deepcut": 107,
-      "krillion": 3
-    },
-    "scope": "Individually named fictional characters credited or identified in released Pixar films, shorts and scripted series. Includes human and non-human characters and distinct individuals across a franchise."
-  },
-  {
     "file": "approved-nhl-ice-hockey-player-3885.json",
     "prompt": "Name an NHL ice hockey player.",
     "pack": "sports",
@@ -405,7 +390,7 @@
   },
   {
     "file": "approved-webcomic-5864.json",
-    "prompt": "Name a webcomic.",
+    "prompt": "Name a webcomic series or recurring strip originally published online.",
     "pack": "words",
     "totalDistinct": 174,
     "tierCounts": {
@@ -684,6 +669,22 @@
       "krillion": 1
     },
     "scope": "Name a brand that operates at least two permanent, staffed coffee-shop locations under the same name as of December 28, 2026. Dedicated cafés and staffed drive-through coffee shops count. Coffee must be a core part of the format. Packaged brands without coffee shops, ordinary restaurant counters, kiosk-only networks, unattended machines, parent companies, and single-site cafés are excluded. This is a representative worldwide selection. Use a qualified name for brands that share a name."
+  },
+  {
+    "file": "auto-staged-name-a-town-or-city-in-france.json",
+    "prompt": "Name a departmental administrative seat (chef-lieu) listed by France’s government geographic register on December 30, 2026. Overseas departments count.",
+    "pack": "geography",
+    "totalDistinct": 101,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 13,
+      "schooler": 28,
+      "rare": 34,
+      "deepcut": 21,
+      "krillion": 2
+    },
+    "scope": "All 101 listed departmental chefs-lieux, one per département code, identified by the linked official commune code. Includes metropolitan and overseas departments; regional seats without the departmental role, subprefectures, other overseas jurisdictions and lookalike foreign cities are outside this rule.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "auto-staged-name-a-famous-guitarist.json",
@@ -1008,7 +1009,7 @@
   },
   {
     "file": "remake-game-you-can-play-with-a-standard-deck-of-cards.json",
-    "prompt": "Name a partnership card game from Pagat’s main four-player index (December 2026) playable by two teams of two with one full French-suited 52-card deck and no jokers. Choose the matching suggestion if needed.",
+    "prompt": "Name a partnership card game from Pagat’s main four-player index (December 2026) for two teams of two using one full French-suited 52-card deck and no jokers. Choose the right suggestion if needed.",
     "pack": "gaming",
     "totalDistinct": 66,
     "tierCounts": {
@@ -1021,6 +1022,23 @@
     },
     "scope": "Pagat’s main Games for Four Players list dated 23 December 2026. The list must show a 52-card option. A documented mode must start with one full 52-card pack of clubs, diamonds, hearts and spades with ranks ace, 2–10, jack, queen and king, no jokers, and four participants in two fixed partnerships. Ordinary scoring supplies are allowed. Separately indexed variants with distinct playing rules can count separately. Alternative names, local forms of All Fours and the Rubber and Chicago scoring formats of Contract Bridge count together.",
     "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-tour-de-france-cyclist-8194.json",
+    "prompt": "Name a cyclist who officially won the men’s Tour de France overall from 1903 through 2026.",
+    "pack": "sports",
+    "totalDistinct": 64,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 9,
+      "schooler": 18,
+      "rare": 21,
+      "deepcut": 13,
+      "krillion": 1
+    },
+    "flare": "approved idea",
+    "scope": "Final individual general classification winners in the organizer’s historical record through the completed 2026 race. Each rider counts once. Canceled editions and the seven unawarded 1999–2005 titles are excluded. The revised official results apply to 1904, 2006 and 2010. Stage, jersey-classification and Tour de France Femmes wins do not qualify on their own.",
     "limitedScopeAtLimit": true
   },
   {
@@ -1121,6 +1139,22 @@
     },
     "scope": "Name a sport-specific equipment design whose two counterpart pieces are normally worn, handled or attached together by one participant. Recognized paired footwear, protective gear and implements count. Give the sport or design if the gear name is shared. A single piece used alone, two unrelated objects, a retail multipack, an item merely called a pair, everyday clothing, bodies, people, and events or actions are outside this scope. Representative selection.",
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "auto-staged-name-a-town-or-city-in-canada.json",
+    "prompt": "Name a Canadian municipality with at least 100,000 residents in Statistics Canada’s 2021 Census. Use the matching location when offered.",
+    "pack": "geography",
+    "totalDistinct": 56,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 16,
+      "rare": 18,
+      "deepcut": 12,
+      "krillion": 1
+    },
+    "scope": "All census subdivisions in Statistics Canada table 98-10-0002-01 with 100,000 or more usual residents in the 2021 Census. Counts the municipality itself, including municipal districts and regional municipalities. Excludes similarly named foreign places, metropolitan totals, neighbourhoods, and later estimates.",
+    "limitedScopeAtLimit": true
   },
   {
     "file": "auto-staged-name-a-famous-architect.json",
@@ -1828,7 +1862,7 @@
   {
     "file": "remake-painting-held-in-a-museum-collection.json",
     "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
-    "pack": "words",
+    "pack": "history",
     "totalDistinct": 36,
     "tierCounts": {
       "plankton": 2,
@@ -1955,6 +1989,23 @@
     },
     "scope": "Use the original 1994–2009 run of ER and the 2004–2012 run of House. A character qualifies if played by a series regular and shown practicing as a physician at some point in that original series. Doctors who start as medical students, nurses, or paramedics count once they become physicians. Medical students who never reach physician practice, nurses, physician assistants, characters with academic titles only, and guest or recurring roles outside the main cast are excluded. Use the fictional character’s name and select the correct series if prompted.",
     "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+    "prompt": "Name an app from Apple’s 2026 U.S. Top Free Apps charts for iPhone or iPad that had at least 100,000 U.S. App Store ratings on December 30, 2026.",
+    "pack": "brands",
+    "totalDistinct": 33,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 11,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "flare": "remake (0 ans)",
+    "scope": "Apple’s year-end U.S. Top Free Apps charts for iPhone and iPad, joined by App Store product ID to Apple’s U.S. lookup rating count on December 30, 2026. All 33 distinct products meet the threshold. Each app counts once across devices. Paid-chart entries and apps outside these two charts are excluded. Use the app name, or select the named app if a choice appears.",
     "limitedScopeAtLimit": true
   },
   {
@@ -2222,6 +2273,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-moon-in-the-solar-system.json",
+    "prompt": "Name a named natural moon of a Solar System planet that was known before 1950. Choose the matching moon if offered.",
+    "pack": "science",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Earth’s Moon plus the 29 IAU-named natural satellites of the eight planets with a discovery year through 1949 in the NASA/JPL discovery table. Excludes dwarf-planet and asteroid moons, artificial satellites and later discoveries.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-fictional-character-who-uses-magic.json",
     "prompt": "Name a member of Dumbledore’s Army in the novel Harry Potter and the Order of the Phoenix.",
     "pack": "words",
@@ -2286,6 +2353,22 @@
     },
     "scope": "The FDA’s U.S. Prescription to Nonprescription Switch List as checked December 28, 2026. Each distinct active ingredient or full fixed combination from a listed true switch scores once. Distinct named esters remain separate. Repeated brands and switch records for the same ingredient share one answer. Supported exact U.S. product names also score. This is a historical FDA roster, which includes discontinued products. The FDA’s explicitly footnoted non-switch approvals, unlisted products and monograph-only drugs are outside this roster.",
     "flare": "submitted by seevi3ion",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-an-igneous-or-sedimentary-rock.json",
+    "prompt": "Name an igneous or sedimentary rock in the 2026 Science Olympiad Division B list. Listed varieties of coal, limestone and sandstone count with their parent rock.",
+    "pack": "science",
+    "totalDistinct": 28,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 8,
+      "rare": 9,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "The igneous and sedimentary columns of the official 2026 Division B national list, including starred entries. Group identified coal, limestone and sandstone variants with their family, and chert/flint together as in the list. Use the rock names rock salt and rock gypsum. Minerals, metamorphic entries, informal material names and unlisted rock types are outside this cohort.",
     "limitedScopeAtLimit": true
   },
   {
@@ -2918,38 +3001,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-town-or-city-in-france.json",
-    "prompt": "Name a city listed by INSEE as the prefectural seat of a French region on January 1, 2026. Overseas regions count.",
-    "pack": "geography",
-    "totalDistinct": 18,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 2,
-      "schooler": 5,
-      "rare": 5,
-      "deepcut": 4,
-      "krillion": 1
-    },
-    "scope": "All 18 commune-level regional prefectural seats (chefs-lieux) in INSEE’s Code officiel géographique for January 1, 2026. The roster includes 13 metropolitan regions and five overseas regions. Other overseas collectivities, former regional seats, municipal arrondissements and separate seats of regional councils do not qualify. Choose the full location if a city name opens a suggestion.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-famous-street-or-avenue.json",
-    "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
-    "pack": "geography",
-    "totalDistinct": 12,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 1,
-      "schooler": 3,
-      "rare": 4,
-      "deepcut": 2,
-      "krillion": 1
-    },
-    "scope": "The twelve named avenues that join Place Charles de Gaulle (Place de l’Étoile) at street level. Use the official avenue name or its unambiguous short form.",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-cloud-type-or-weather-phenomenon.json",
     "prompt": "Name one of the ten main types of cloud (WMO cloud genera)",
     "pack": "science",
@@ -2996,35 +3047,6 @@
       "krillion": 0
     },
     "flare": "approved idea"
-  },
-  {
-    "file": "approved-tour-de-france-cyclist-8194.json",
-    "prompt": "Name a Tour de France cyclist.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "approved idea"
-  },
-  {
-    "file": "auto-staged-name-a-1990s-movie.json",
-    "prompt": "Name a 1990s movie.",
-    "pack": "cinema",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
   },
   {
     "file": "auto-staged-name-a-booker-prize-winning-novel-2.json",
@@ -3100,20 +3122,6 @@
     "file": "auto-staged-name-a-game-boy-game.json",
     "prompt": "Name a Game Boy game.",
     "pack": "gaming",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "auto-staged-name-a-moon-in-the-solar-system.json",
-    "prompt": "Name a moon in the Solar System.",
-    "pack": "science",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3265,20 +3273,6 @@
     }
   },
   {
-    "file": "auto-staged-name-a-town-or-city-in-canada.json",
-    "prompt": "Name a town or city in Canada.",
-    "pack": "geography",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "auto-staged-name-a-town-or-city-in-italy.json",
     "prompt": "Name a town or city in Italy.",
     "pack": "geography",
@@ -3321,20 +3315,6 @@
     }
   },
   {
-    "file": "auto-staged-name-an-igneous-or-sedimentary-rock.json",
-    "prompt": "Name an igneous or sedimentary rock.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
     "file": "krillion-io-2026-12-12-04.json",
     "prompt": "Name a country entirely south of the equator",
     "pack": "geography",
@@ -3353,21 +3333,6 @@
     "file": "krillion-io-2026-12-12-05.json",
     "prompt": "Name a kind of suit you can wear",
     "pack": "general",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
-    "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
-    "pack": "food-brands",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3413,36 +3378,6 @@
     "file": "remake-camera-model.json",
     "prompt": "Name a camera model.",
     "pack": "brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-car-model.json",
-    "prompt": "Name a car model.",
-    "pack": "brands",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-cyclist-who-competed-in-the-tour-de-france.json",
-    "prompt": "Name a cyclist who competed in the Tour de France.",
-    "pack": "geography",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3560,54 +3495,9 @@
     "flare": "remake (0 ans)"
   },
   {
-    "file": "remake-planet-or-moon-in-our-solar-system.json",
-    "prompt": "Name a planet or moon in our solar system.",
-    "pack": "science",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
     "file": "remake-player-who-scored-in-a-men-s-fifa-world-cup-matc.json",
     "prompt": "Name a player who scored in a men's FIFA World Cup match.",
     "pack": "sports",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-programming-language-or-a-fictional-language.json",
-    "prompt": "Name a programming language or a fictional language",
-    "pack": "words",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    },
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-programming-language.json",
-    "prompt": "Name a programming language.",
-    "pack": "words",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3713,20 +3603,6 @@
     "file": "v11-vetted-028-percussion-instrument.json",
     "prompt": "Name a percussion instrument.",
     "pack": "music",
-    "totalDistinct": 0,
-    "tierCounts": {
-      "plankton": 0,
-      "tooclever": 0,
-      "schooler": 0,
-      "rare": 0,
-      "deepcut": 0,
-      "krillion": 0
-    }
-  },
-  {
-    "file": "v11-vetted-030-card-game.json",
-    "prompt": "Name a card game.",
-    "pack": "gaming",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,

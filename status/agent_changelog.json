@@ -1,5 +1,402 @@
 [
   {
+    "timestamp": "2026-12-30T07:44:51Z",
+    "type": "QA blitz local consolidation",
+    "processed": 38,
+    "autoPushedDev": 0,
+    "stagedNew": 0,
+    "items": [
+      {
+        "file": "source/dev/questions/153-v11-expansion-153.json",
+        "originalFlagFile": "source/dev/questions/153-v11-expansion-153.json",
+        "prompt": "Name a strategy video game.",
+        "pack": "daily",
+        "before": 3188,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "source/dev/questions/185-v11-expansion-185.json",
+        "originalFlagFile": "source/dev/questions/185-v11-expansion-185.json",
+        "prompt": "Name a title on the American Library Association’s 2025 Best Graphic Novels for Adults reading list. Give the listed volume or graphic adaptation if a title is shared.",
+        "pack": "words",
+        "before": 1304,
+        "after": 43,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "source/dev/questions/krillion-io-2026-12-20-07.json",
+        "originalFlagFile": "source/dev/questions/krillion-io-2026-12-20-07.json",
+        "prompt": "Name an app in the Dec. 30, 2026 Google Workspace, Microsoft 365, or Adobe Creative Cloud Pro selections.",
+        "pack": "brands",
+        "before": 3338,
+        "after": 39,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-tour-de-france-cyclist-8194.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-tour-de-france-cyclist-8194.json",
+        "prompt": "Name a cyclist who officially won the men’s Tour de France overall from 1903 through 2026.",
+        "pack": "sports",
+        "before": 0,
+        "after": 64,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-1990s-movie.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-1990s-movie.json",
+        "prompt": "Name a 1990s movie.",
+        "pack": "cinema",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-an-igneous-or-sedimentary-rock.json",
+        "prompt": "Name an igneous or sedimentary rock in the 2026 Science Olympiad Division B list. Listed varieties of coal, limestone and sandstone count with their parent rock.",
+        "pack": "science",
+        "before": 0,
+        "after": 28,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+        "prompt": "Name an app from Apple’s 2026 U.S. Top Free Apps charts for iPhone or iPad that had at least 100,000 U.S. App Store ratings on December 30, 2026.",
+        "pack": "brands",
+        "before": 0,
+        "after": 33,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-car-model.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-car-model.json",
+        "prompt": "Name a car model.",
+        "pack": "brands",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-cyclist-who-competed-in-the-tour-de-france.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-cyclist-who-competed-in-the-tour-de-france.json",
+        "prompt": "Name a cyclist who competed in the Tour de France.",
+        "pack": "geography",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-movie-released-in-the-1990s.json",
+        "prompt": "Name a film first released from 1990 through 1999 that was selected for the U.S. National Film Registry by the December 2026 announcement. Select the right film if a title is shared.",
+        "pack": "cinema",
+        "before": 67,
+        "after": 67,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-musical-duo.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-musical-duo.json",
+        "prompt": "Name a musical duo.",
+        "pack": "music",
+        "before": 224,
+        "after": 224,
+        "status": "locally verified source fix",
+        "severity": "HIGH"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-medical-drug-or-medication-5492.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-medical-drug-or-medication-5492.json",
+        "prompt": "Name a drug on the FDA’s 2017 list of novel drug approvals. Use its original brand or ingredient name. For similar names, select the full suggestion.",
+        "pack": "science",
+        "before": 46,
+        "after": 46,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-town-or-city-in-china-1170.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-town-or-city-in-china-1170.json",
+        "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
+        "pack": "geography",
+        "before": 31,
+        "after": 31,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/approved-webcomic-5864.json",
+        "originalFlagFile": "staging/hourly-vetting/approved-webcomic-5864.json",
+        "prompt": "Name a webcomic series or recurring strip originally published online.",
+        "pack": "words",
+        "before": 174,
+        "after": 174,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-famous-street-or-avenue.json",
+        "prompt": "Name one of the 12 avenues that meet at the Arc de Triomphe in Paris.",
+        "pack": "geography",
+        "before": 12,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-moon-in-the-solar-system.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-moon-in-the-solar-system.json",
+        "prompt": "Name a named natural moon of a Solar System planet that was known before 1950. Choose the matching moon if offered.",
+        "pack": "science",
+        "before": 0,
+        "after": 30,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-pc-indie-game.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-pc-indie-game.json",
+        "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
+        "pack": "gaming",
+        "before": 29,
+        "after": 29,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-pixar-character.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-pixar-character.json",
+        "prompt": "Name a Pixar character.",
+        "pack": "cinema",
+        "before": 496,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-pokemon-ability.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-pokemon-ability.json",
+        "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
+        "pack": "gaming",
+        "before": 306,
+        "after": 306,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-seaweed-or-algae.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-seaweed-or-algae.json",
+        "prompt": "Name a recognized species of seaweed or microalga in FAO’s 2026.1 fisheries catalog.",
+        "pack": "science",
+        "before": 304,
+        "after": 304,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-canada.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-canada.json",
+        "prompt": "Name a Canadian municipality with at least 100,000 residents in Statistics Canada’s 2021 Census. Use the matching location when offered.",
+        "pack": "geography",
+        "before": 0,
+        "after": 56,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-france.json",
+        "prompt": "Name a departmental administrative seat (chef-lieu) listed by France’s government geographic register on December 30, 2026. Overseas departments count.",
+        "pack": "geography",
+        "before": 18,
+        "after": 101,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-germany.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-germany.json",
+        "prompt": "Name a German city listed as its own district (kreisfreie Stadt or Stadtkreis) in the federal register on December 31, 2025. Choose the full city if prompted.",
+        "pack": "geography",
+        "before": 106,
+        "after": 106,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-spain.json",
+        "originalFlagFile": "staging/hourly-vetting/auto-staged-name-a-town-or-city-in-spain.json",
+        "prompt": "Name one of Spain’s 50 provincial capitals as listed by INE on January 1, 2026. Ceuta and Melilla do not count. Choose the full city if prompted.",
+        "pack": "geography",
+        "before": 50,
+        "after": 50,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-game-you-can-play-with-a-standard-deck-of-cards.json",
+        "prompt": "Name a partnership card game from Pagat’s main four-player index (December 2026) for two teams of two using one full French-suited 52-card deck and no jokers. Choose the right suggestion if needed.",
+        "pack": "gaming",
+        "before": 66,
+        "after": 66,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-mobile-phone-model.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-mobile-phone-model.json",
+        "prompt": "Name an iPhone model listed in Apple's iPhone model identification guide as of December 28, 2026.",
+        "pack": "brands",
+        "before": 55,
+        "after": 55,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-name-something-that-comes-in-pairs.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-name-something-that-comes-in-pairs.json",
+        "prompt": "Name sports gear designed to be used as a matched pair by one athlete.",
+        "pack": "sports",
+        "before": 57,
+        "after": 57,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-painting-held-in-a-museum-collection.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-painting-held-in-a-museum-collection.json",
+        "prompt": "Name a painting on London’s National Gallery “Highlights from the collection” list as of December 28, 2026.",
+        "pack": "history",
+        "before": 36,
+        "after": 36,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-planet-or-moon-in-our-solar-system.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-planet-or-moon-in-our-solar-system.json",
+        "prompt": "Name a planet or moon in our solar system.",
+        "pack": "science",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-pro-sports-team-that-has-won-its-league-champion.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-pro-sports-team-that-has-won-its-league-champion.json",
+        "prompt": "Name an NHL franchise that won the Stanley Cup from 1927 through 2026.",
+        "pack": "sports",
+        "before": 24,
+        "after": 24,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-programming-language-or-a-fictional-language.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-programming-language-or-a-fictional-language.json",
+        "prompt": "Name a programming language or a fictional language",
+        "pack": "words",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-programming-language.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-programming-language.json",
+        "prompt": "Name a programming language.",
+        "pack": "words",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-rock-band.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-rock-band.json",
+        "prompt": "Name a rock band inducted as a Performer into the Rock & Roll Hall of Fame through 2026. For similar names, select the right band from the suggestions.",
+        "pack": "music",
+        "before": 111,
+        "after": 111,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-tv-show-that-has-a-movie-based-on-it.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-tv-show-that-has-a-movie-based-on-it.json",
+        "prompt": "Name a show created for TV that was directly adapted or continued in a standalone film of at least 60 minutes. Any release format counts. For shared titles, select the TV version.",
+        "pack": "cinema",
+        "before": 117,
+        "after": 117,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-type-of-candy.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-type-of-candy.json",
+        "prompt": "Name a type of hard candy.",
+        "pack": "food",
+        "before": 69,
+        "after": 69,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/remake-video-game-franchise.json",
+        "originalFlagFile": "staging/hourly-vetting/remake-video-game-franchise.json",
+        "prompt": "Name a video game series with a title in the World Video Game Hall of Fame through 2026.",
+        "pack": "gaming",
+        "before": 48,
+        "after": 48,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-027-cheese.json",
+        "originalFlagFile": "staging/hourly-vetting/v11-vetted-027-cheese.json",
+        "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
+        "pack": "food",
+        "before": 209,
+        "after": 209,
+        "status": "locally verified source fix",
+        "severity": "MEDIUM"
+      },
+      {
+        "file": "staging/hourly-vetting/v11-vetted-030-card-game.json",
+        "originalFlagFile": "staging/hourly-vetting/v11-vetted-030-card-game.json",
+        "prompt": "Name a card game.",
+        "pack": "gaming",
+        "before": 0,
+        "after": 0,
+        "status": "locally verified safe removal",
+        "severity": "MEDIUM"
+      }
+    ],
+    "qaBlitz": {
+      "sourceIntegrationCommit": "a8368c69081a30621d2c1c2e00e9dcbf1098c002",
+      "fixed": 28,
+      "deleted": 10,
+      "blockedInReviewedShards": 3,
+      "activeFlagsRemaining": 81,
+      "releaseStatus": "Held locally; no publication or active schedule changes."
+    }
+  },
+  {
     "timestamp": "2026-12-30T07:38:25Z",
     "type": "QA blitz local consolidation",
     "processed": 5,
