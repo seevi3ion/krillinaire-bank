@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T12:11:31Z",
+  "updatedAt": "2026-12-31T01:16:42Z",
   "runs": [
+    {
+      "taskKey": "daily_7_dev_to_prod",
+      "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
+      "script": "scripts/daily_pipeline_7x4.py",
+      "reason": "schedule:daily_00_il",
+      "timestamp": "2026-12-31T01:16:42Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 3.27,
+      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (226) & dev _index.json (54).\n[1/4] Promoted 7 unique idea(s) -> Staging: ['Name a punk rock band.', 'Name an indie rock band.', 'Name a K-pop group.', 'Name a boy band or girl group.', 'Name a folk singer.', 'Name a reggae artist.', 'Name a soul or R&B singer.']\n[2/4] Promoted 7 krillion.io question(s) -> Dev (doubleChecked=true): ['Name a fruit or vegetable that’s red or purple on the outside (13586 ans)', 'Name a city or town that starts with S (10,000+ residents) (8509 ans)', 'Name a movie genre (4265 ans)', 'Name a job where you check people’s IDs (2854 ans)', 'Name a landlocked country, state, province, or territory (any first-level subdivision counts) (2006 ans)', 'Name something designed for people to lie down on (1608 ans)', 'Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston (253 ans)']\n[3/4] Promoted 7 general Checking question(s) -> Dev (doubleChecked=true): ['Name an NHL ice hockey player. (492 ans)', 'Name a 1980s movie. (420 ans)', 'Name a 2000s movie. (420 ans)', 'Name a 2010s movie. (420 ans)', 'Name a 2020s movie. (420 ans)', 'Name a dog breed. (382 ans)', 'Name a musical instrument. (378 ans)']\nPROMOTED 7 Dev questions to Prod (Day 14 / 2026-12-31): ['approved-nfl-football-player-5315', 'krillion-io-2026-12-28-07', 'v11-vetted-165-blues-musician', 'approved-town-or-city-in-mexico-7194', 'approved-canal-4522', 'krillion-io-2026-12-28-03', 'krillion-io-2026-12-30-01']\n[4/4] Daily 7x4 pipeline completed successfully!"
+    },
     {
       "taskKey": "nightly_maintenance",
       "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",

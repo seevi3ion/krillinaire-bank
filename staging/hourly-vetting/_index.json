@@ -1,213 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-30-02.json",
-    "prompt": "Name a fruit or vegetable that’s red or purple on the outside",
-    "pack": "food-brands",
-    "totalDistinct": 13586,
-    "tierCounts": {
-      "plankton": 41,
-      "tooclever": 1895,
-      "schooler": 4062,
-      "rare": 4605,
-      "deepcut": 2979,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-30-03.json",
-    "prompt": "Name a city or town that starts with S (10,000+ residents)",
-    "pack": "geography",
-    "totalDistinct": 8509,
-    "tierCounts": {
-      "plankton": 26,
-      "tooclever": 1187,
-      "schooler": 2543,
-      "rare": 2884,
-      "deepcut": 1865,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-30-01.json",
-    "prompt": "Name a movie genre",
-    "pack": "music",
-    "totalDistinct": 4265,
-    "tierCounts": {
-      "plankton": 13,
-      "tooclever": 594,
-      "schooler": 1274,
-      "rare": 1446,
-      "deepcut": 934,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-30-04.json",
-    "prompt": "Name a job where you check people’s IDs",
-    "pack": "general",
-    "totalDistinct": 2854,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 397,
-      "schooler": 852,
-      "rare": 967,
-      "deepcut": 624,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-30-07.json",
-    "prompt": "Name a landlocked country, state, province, or territory (any first-level subdivision counts)",
-    "pack": "geography",
-    "totalDistinct": 2006,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 278,
-      "schooler": 597,
-      "rare": 679,
-      "deepcut": 438,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-30-06.json",
-    "prompt": "Name something designed for people to lie down on",
-    "pack": "general",
-    "totalDistinct": 1608,
-    "tierCounts": {
-      "plankton": 16,
-      "tooclever": 222,
-      "schooler": 476,
-      "rare": 541,
-      "deepcut": 349,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "approved-nhl-ice-hockey-player-3885.json",
-    "prompt": "Name an NHL ice hockey player.",
-    "pack": "sports",
-    "totalDistinct": 492,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 69,
-      "schooler": 160,
-      "rare": 168,
-      "deepcut": 87,
-      "krillion": 3
-    },
-    "scope": "Current and former skaters or goaltenders who appeared in an NHL game. Curated historical and modern coverage is incomplete.",
-    "flare": "approved idea"
-  },
-  {
-    "file": "auto-staged-name-a-1980s-movie.json",
-    "prompt": "Name a 1980s movie.",
-    "pack": "cinema",
-    "totalDistinct": 420,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 58,
-      "schooler": 124,
-      "rare": 140,
-      "deepcut": 91,
-      "krillion": 2
-    },
-    "scope": "Films from any country with a documented release year from 1980 through 1989, inclusive. Coverage is representative."
-  },
-  {
-    "file": "auto-staged-name-a-2000s-movie.json",
-    "prompt": "Name a 2000s movie.",
-    "pack": "cinema",
-    "totalDistinct": 420,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 58,
-      "schooler": 124,
-      "rare": 140,
-      "deepcut": 91,
-      "krillion": 2
-    },
-    "scope": "Films from any country with a documented release year from 2000 through 2009, inclusive. Coverage is representative."
-  },
-  {
-    "file": "auto-staged-name-a-2010s-movie.json",
-    "prompt": "Name a 2010s movie.",
-    "pack": "cinema",
-    "totalDistinct": 420,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 58,
-      "schooler": 124,
-      "rare": 140,
-      "deepcut": 91,
-      "krillion": 2
-    },
-    "scope": "Films from any country with a documented release year from 2010 through 2019, inclusive. Coverage is representative."
-  },
-  {
-    "file": "auto-staged-name-a-2020s-movie.json",
-    "prompt": "Name a 2020s movie.",
-    "pack": "cinema",
-    "totalDistinct": 420,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 58,
-      "schooler": 124,
-      "rare": 140,
-      "deepcut": 91,
-      "krillion": 2
-    },
-    "scope": "Films from any country with a documented first public release from January 1, 2020 through December 28, 2026, inclusive. Festival screenings, theatrical releases and streaming premieres count. Coverage is representative."
-  },
-  {
-    "file": "v11-vetted-007-dog-breed.json",
-    "prompt": "Name a dog breed.",
-    "pack": "science",
-    "totalDistinct": 382,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 58,
-      "schooler": 111,
-      "rare": 122,
-      "deepcut": 84,
-      "krillion": 2
-    },
-    "scope": "Domestic dog breeds documented by established pedigree registries worldwide. Covers all entries in the FCI definitive and provisional rosters checked, plus independently registered AKC, Royal Kennel Club and UKC breeds where applicable. Other local, developing and historical breeds are selectively represented. For overlapping registries, a single FCI breed number is one answer even when another registry splits its named varieties. When the FCI lists separate breed numbers, use the specific breed or coat name."
-  },
-  {
-    "file": "v11-vetted-004-musical-instrument.json",
-    "prompt": "Name a musical instrument.",
-    "pack": "music",
-    "totalDistinct": 378,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 51,
-      "schooler": 111,
-      "rare": 128,
-      "deepcut": 81,
-      "krillion": 2
-    },
-    "scope": "Name a documented playable instrument used to make music, from any region or period. Common family names and named pitch or period variants can share an answer. Distinct named instruments with different designs or traditions can count separately. Includes acoustic and electronic instruments. Instrument parts, equipment used only for playback, and ensembles are outside this scope. If several instruments share a name, use the qualified name shown in the suggestions."
-  },
-  {
     "file": "auto-staged-name-a-pokemon-ability.json",
     "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
     "pack": "gaming",
@@ -270,23 +62,6 @@
     },
     "scope": "Named public zoological parks and public aquariums worldwide, including named combined zoo-and-aquarium facilities. Eligible facilities have an ongoing public visitor programme, including regular seasonal operations. Poznań Zoo scores once as the institution operating the Stare Zoo and Nowe Zoo sites. Its accepted names refer to the institution.",
     "flare": "approved idea"
-  },
-  {
-    "file": "krillion-io-2026-12-30-05.json",
-    "prompt": "Name a movie starring Ryan Reynolds, Ryan Gosling, Tom Cruise, Tom Holland, Jennifer Lawrence, or Jennifer Aniston",
-    "pack": "cinema",
-    "totalDistinct": 253,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 34,
-      "schooler": 73,
-      "rare": 85,
-      "deepcut": 54,
-      "krillion": 1
-    },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
-    "flare": "from krillion.io"
   },
   {
     "file": "auto-staged-name-a-studio-ghibli-character.json",
@@ -1156,8 +931,8 @@
       "deepcut": 13,
       "krillion": 1
     },
-    "flare": "approved idea",
     "scope": "Final individual general classification winners in the organizer’s historical record through the completed 2026 race. Each rider counts once. Canceled editions and the seven unawarded 1999–2005 titles are excluded. The revised official results apply to 1904, 2006 and 2010. Stage, jersey-classification and Tour de France Femmes wins do not qualify on their own.",
+    "flare": "approved idea",
     "limitedScopeAtLimit": true
   },
   {
@@ -2111,23 +1886,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
-    "prompt": "Name an app from Apple’s 2026 U.S. Top Free Apps charts for iPhone or iPad that had at least 100,000 U.S. App Store ratings on December 30, 2026.",
-    "pack": "brands",
-    "totalDistinct": 33,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 11,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "flare": "remake (0 ans)",
-    "scope": "Apple’s year-end U.S. Top Free Apps charts for iPhone and iPad, joined by App Store product ID to Apple’s U.S. lookup rating count on December 30, 2026. All 33 distinct products meet the threshold. Each app counts once across devices. Paid-chart entries and apps outside these two charts are excluded. Use the app name, or select the named app if a choice appears.",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-playstation-2-game.json",
     "prompt": "Name a PlayStation 2 game on Sony’s October retail list in its corrected North American launch announcement from 2000. Choose the matching PS2 title if offered.",
     "pack": "gaming",
@@ -2141,6 +1899,23 @@
       "krillion": 1
     },
     "scope": "All 33 game entries in the October retail list printed in Sony Computer Entertainment America’s October 4, 2000 corrected announcement. Eligibility follows the list, including titles that shipped later, and does not claim that all 33 were in shops on launch day. Later forecast sections, other sequels, other releases sharing an exact title and original PlayStation backward-compatible games do not qualify.",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
+    "prompt": "Name an app from Apple’s 2026 U.S. Top Free Apps charts for iPhone or iPad that had at least 100,000 U.S. App Store ratings on December 30, 2026.",
+    "pack": "brands",
+    "totalDistinct": 33,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 11,
+      "deepcut": 6,
+      "krillion": 1
+    },
+    "scope": "Apple’s year-end U.S. Top Free Apps charts for iPhone and iPad, joined by App Store product ID to Apple’s U.S. lookup rating count on December 30, 2026. All 33 distinct products meet the threshold. Each app counts once across devices. Paid-chart entries and apps outside these two charts are excluded. Use the app name, or select the named app if a choice appears.",
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -2342,6 +2117,22 @@
     "limitedScopeAtLimit": true
   },
   {
+    "file": "auto-staged-name-a-moon-in-the-solar-system.json",
+    "prompt": "Name a named natural moon of a Solar System planet that was known before 1950. Choose the matching moon if offered.",
+    "pack": "science",
+    "totalDistinct": 30,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 4,
+      "schooler": 9,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Earth’s Moon plus the 29 IAU-named natural satellites of the eight planets with a discovery year through 1949 in the NASA/JPL discovery table. Excludes dwarf-planet and asteroid moons, artificial satellites and later discoveries.",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "auto-staged-name-a-movie-filmed-in-black-and-white-after-1960.json",
     "prompt": "Name a film first released after 1960 that was nominated for the Oscar for black-and-white cinematography (1962–1967 ceremonies). Select the film version if prompted.",
     "pack": "cinema",
@@ -2408,22 +2199,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-moon-in-the-solar-system.json",
-    "prompt": "Name a named natural moon of a Solar System planet that was known before 1950. Choose the matching moon if offered.",
-    "pack": "science",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Earth’s Moon plus the 29 IAU-named natural satellites of the eight planets with a discovery year through 1949 in the NASA/JPL discovery table. Excludes dwarf-planet and asteroid moons, artificial satellites and later discoveries.",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "remake-camera-model.json",
     "prompt": "Name a camera model in the Canon Camera Museum’s pre-1987 R, F, A or T series of film SLRs. Use the museum model names. Include Canon for short codes such as A-1.",
     "pack": "brands",
@@ -2436,8 +2211,8 @@
       "deepcut": 5,
       "krillion": 1
     },
-    "flare": "remake (0 ans)",
     "scope": "All 30 individually cataloged pre-1987 Canon 35 mm film SLR bodies in the Camera Museum’s R, F, A and T series. Distinct official Museum entries such as the later F-1 and the New F-1 count separately. EOS cameras, rangefinders, lenses, accessories, brand-only answers and post-1986 bodies are excluded.",
+    "flare": "remake (0 ans)",
     "limitedScopeAtLimit": true
   },
   {
@@ -2939,23 +2714,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-metal-band.json",
-    "prompt": "Name a band or duo credited as a winner of the Grammy for Best Metal Performance from 1990 through 2026. Select the matching band if a name is shared.",
-    "pack": "music",
-    "totalDistinct": 22,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 3,
-      "schooler": 6,
-      "rare": 7,
-      "deepcut": 4,
-      "krillion": 1
-    },
-    "scope": "Use the Recording Academy’s Best Metal Performance category, beginning with the 1990 ceremony and ending at the 2026 ceremony. A directly credited named band or duo counts once, including band credits shared with individual performers. Individual artist credits, nominations, and other award categories are excluded.",
-    "flare": "submitted by elirobmce14",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-figure-from-roman-mythology.json",
     "prompt": "Name a deity honored in a January or February Roman rite in Ovid’s Fasti. Use the Roman name and choose the full figure if prompted.",
     "pack": "history",
@@ -2986,6 +2744,23 @@
     },
     "scope": "Use the 42.195 km events named in the Platinum and Gold marathon appendices (3 and 4) of UK Athletics’ August 2025 road selection policy for the Tokyo World Championships. The tables include editions from November 2023 through April 2025. Repeated editions and sponsor names of the same marathon count once. When a name is shared, choose the listed race and location. The listed Guadalajara half marathon, other half marathons, relays and the World Championships marathon itself are excluded.",
     "flare": "auto-staged",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-metal-band.json",
+    "prompt": "Name a band or duo credited as a winner of the Grammy for Best Metal Performance from 1990 through 2026. Select the matching band if a name is shared.",
+    "pack": "music",
+    "totalDistinct": 22,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 6,
+      "rare": 7,
+      "deepcut": 4,
+      "krillion": 1
+    },
+    "scope": "Use the Recording Academy’s Best Metal Performance category, beginning with the 1990 ceremony and ending at the 2026 ceremony. A directly credited named band or duo counts once, including band credits shared with individual performers. Individual artist credits, nominations, and other award categories are excluded.",
+    "flare": "submitted by elirobmce14",
     "limitedScopeAtLimit": true
   },
   {
@@ -3215,6 +2990,20 @@
     }
   },
   {
+    "file": "auto-staged-name-a-boy-band-or-girl-group.json",
+    "prompt": "Name a boy band or girl group.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-children-s-picture-book-1.json",
     "prompt": "Name a children's picture book.",
     "pack": "words",
@@ -3271,9 +3060,37 @@
     }
   },
   {
+    "file": "auto-staged-name-a-folk-singer.json",
+    "prompt": "Name a folk singer.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-game-boy-game.json",
     "prompt": "Name a Game Boy game.",
     "pack": "gaming",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-k-pop-group.json",
+    "prompt": "Name a K-pop group.",
+    "pack": "music",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3327,6 +3144,34 @@
     }
   },
   {
+    "file": "auto-staged-name-a-punk-rock-band.json",
+    "prompt": "Name a punk rock band.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-reggae-artist-5.json",
+    "prompt": "Name a reggae artist.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-short-story-3.json",
     "prompt": "Name a short story.",
     "pack": "words",
@@ -3358,6 +3203,20 @@
     "file": "auto-staged-name-a-simpsons-character.json",
     "prompt": "Name a Simpsons character.",
     "pack": "cinema",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-soul-or-r-b-singer.json",
+    "prompt": "Name a soul or R&B singer.",
+    "pack": "music",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3428,6 +3287,20 @@
     "file": "auto-staged-name-an-exoplanet.json",
     "prompt": "Name an exoplanet.",
     "pack": "science",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-an-indie-rock-band.json",
+    "prompt": "Name an indie rock band.",
+    "pack": "music",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
