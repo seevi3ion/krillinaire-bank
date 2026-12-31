@@ -1,5 +1,107 @@
 [
   {
+    "file": "krillion-io-2026-12-31-01.json",
+    "prompt": "Name something invented in the last 100 years",
+    "pack": "general",
+    "totalDistinct": 31763,
+    "tierCounts": {
+      "plankton": 50,
+      "tooclever": 4439,
+      "schooler": 9512,
+      "rare": 10783,
+      "deepcut": 6975,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-03.json",
+    "prompt": "Name a sauce or condiment brand",
+    "pack": "food-brands",
+    "totalDistinct": 23167,
+    "tierCounts": {
+      "plankton": 50,
+      "tooclever": 3235,
+      "schooler": 6933,
+      "rare": 7861,
+      "deepcut": 5084,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-06.json",
+    "prompt": "Name something transparent (no liquids or gases)",
+    "pack": "general",
+    "totalDistinct": 6303,
+    "tierCounts": {
+      "plankton": 19,
+      "tooclever": 879,
+      "schooler": 1884,
+      "rare": 2136,
+      "deepcut": 1381,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-05.json",
+    "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+    "pack": "general",
+    "totalDistinct": 3835,
+    "tierCounts": {
+      "plankton": 12,
+      "tooclever": 534,
+      "schooler": 1145,
+      "rare": 1300,
+      "deepcut": 840,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-04.json",
+    "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+    "pack": "cinema",
+    "totalDistinct": 3209,
+    "tierCounts": {
+      "plankton": 10,
+      "tooclever": 447,
+      "schooler": 958,
+      "rare": 1088,
+      "deepcut": 702,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-02.json",
+    "prompt": "Name an animal with a one-word name ending in -er or -or",
+    "pack": "science",
+    "totalDistinct": 2130,
+    "tierCounts": {
+      "plankton": 10,
+      "tooclever": 296,
+      "schooler": 634,
+      "rare": 721,
+      "deepcut": 465,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
+  },
+  {
     "file": "auto-staged-name-a-pokemon-ability.json",
     "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
     "pack": "gaming",
@@ -1017,6 +1119,23 @@
     },
     "scope": "Use the 52 completed World Fantasy Award ceremonies from 1975 through 2026. Include both winners in the six tied years. Score each winning work once, including the linked-story volume Nifft the Lean. Use the winning book title or a documented edition title for the same work. Finalists, other award categories, sequels, rewritten retellings and adaptations are outside this roster.",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-31-07.json",
+    "prompt": "Name a country still in 2026 when Germany enters 2027",
+    "pack": "geography",
+    "totalDistinct": 58,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 7,
+      "schooler": 16,
+      "rare": 20,
+      "deepcut": 12,
+      "krillion": 1
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "flare": "from krillion.io"
   },
   {
     "file": "remake-name-something-that-comes-in-pairs.json",
