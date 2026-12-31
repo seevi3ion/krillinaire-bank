@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:47:56Z",
+  "updatedAt": "2026-12-31T23:51:15Z",
   "tasks": {
     "dedupe_bank": {
       "name": "Bank Dedupe & Realtime Index Rebuild",
@@ -45,9 +45,9 @@
       "frequency": "daily_00_il",
       "enabled": true,
       "runNow": false,
-      "lastRun": "2026-12-31T01:16:42Z",
+      "lastRun": "2026-12-31T23:51:15Z",
       "lastStatus": "ok",
-      "lastDurationSec": 3.27
+      "lastDurationSec": 2.42
     },
     "promote_daily_dev_to_prod": {
       "name": "Promote Daily Dev → Prod (Full Validator)",

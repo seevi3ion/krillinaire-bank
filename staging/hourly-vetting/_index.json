@@ -1,216 +1,5 @@
 [
   {
-    "file": "krillion-io-2026-12-31-01.json",
-    "prompt": "Name something invented in the last 100 years",
-    "pack": "general",
-    "totalDistinct": 31763,
-    "tierCounts": {
-      "plankton": 50,
-      "tooclever": 4439,
-      "schooler": 9512,
-      "rare": 10783,
-      "deepcut": 6975,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-31-03.json",
-    "prompt": "Name a sauce or condiment brand",
-    "pack": "food-brands",
-    "totalDistinct": 23167,
-    "tierCounts": {
-      "plankton": 50,
-      "tooclever": 3235,
-      "schooler": 6933,
-      "rare": 7861,
-      "deepcut": 5084,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-31-06.json",
-    "prompt": "Name something transparent (no liquids or gases)",
-    "pack": "general",
-    "totalDistinct": 6303,
-    "tierCounts": {
-      "plankton": 19,
-      "tooclever": 879,
-      "schooler": 1884,
-      "rare": 2136,
-      "deepcut": 1381,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-31-05.json",
-    "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
-    "pack": "general",
-    "totalDistinct": 3835,
-    "tierCounts": {
-      "plankton": 12,
-      "tooclever": 534,
-      "schooler": 1145,
-      "rare": 1300,
-      "deepcut": 840,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-31-04.json",
-    "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
-    "pack": "cinema",
-    "totalDistinct": 3209,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 447,
-      "schooler": 958,
-      "rare": 1088,
-      "deepcut": 702,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2026-12-31-02.json",
-    "prompt": "Name an animal with a one-word name ending in -er or -or",
-    "pack": "science",
-    "totalDistinct": 2130,
-    "tierCounts": {
-      "plankton": 10,
-      "tooclever": 296,
-      "schooler": 634,
-      "rare": 721,
-      "deepcut": 465,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "auto-staged-name-a-pokemon-ability.json",
-    "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
-    "pack": "gaming",
-    "totalDistinct": 306,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 42,
-      "schooler": 89,
-      "rare": 101,
-      "deepcut": 66,
-      "krillion": 3
-    },
-    "scope": "All distinct English names of officially used Abilities across the main-series games through Pokémon Scarlet and Violet v3.0.0, including The Indigo Disk and the Mochi Mayhem epilogue. Identity follows the displayed Ability name. As One and Embody Aspect each accept their official form variants under one answer.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-seaweed-or-algae.json",
-    "prompt": "Name a recognized species of seaweed or microalga in FAO’s 2026.1 fisheries catalog.",
-    "pack": "science",
-    "totalDistinct": 304,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 42,
-      "schooler": 90,
-      "rare": 101,
-      "deepcut": 64,
-      "krillion": 2
-    },
-    "scope": "All accepted species corresponding to species-rank algal records in the FAO ASFIS 2026.1 release. Brown, red and green algae count, as do listed euglenids, haptophytes, dinoflagellates, diatoms and eustigmatophytes. Cyanobacteria, seagrasses, other flowering plants, unnamed statistical groups and varieties do not count. Use a species name rather than a general term such as kelp, kombu or nori.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-town-or-village-in-england-3955.json",
-    "prompt": "Name a town or village in England.",
-    "pack": "geography",
-    "totalDistinct": 295,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 41,
-      "schooler": 89,
-      "rare": 100,
-      "deepcut": 61,
-      "krillion": 2
-    },
-    "scope": "Named towns and villages in England. English places with current city status are outside the town-or-village scope.",
-    "flare": "approved idea"
-  },
-  {
-    "file": "approved-zoo-or-aquarium-7077.json",
-    "prompt": "Name a zoo or aquarium.",
-    "pack": "geography",
-    "totalDistinct": 280,
-    "tierCounts": {
-      "plankton": 3,
-      "tooclever": 39,
-      "schooler": 84,
-      "rare": 93,
-      "deepcut": 59,
-      "krillion": 2
-    },
-    "scope": "Named public zoological parks and public aquariums worldwide, including named combined zoo-and-aquarium facilities. Eligible facilities have an ongoing public visitor programme, including regular seasonal operations. Poznań Zoo scores once as the institution operating the Stare Zoo and Nowe Zoo sites. Its accepted names refer to the institution.",
-    "flare": "approved idea"
-  },
-  {
-    "file": "auto-staged-name-a-studio-ghibli-character.json",
-    "prompt": "Name a Studio Ghibli character.",
-    "pack": "cinema",
-    "totalDistinct": 244,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 33,
-      "schooler": 71,
-      "rare": 80,
-      "deepcut": 52,
-      "krillion": 2
-    },
-    "scope": "Named on-screen characters in released Studio Ghibli films and shorts and in credited Studio Ghibli television collaborations, including Ronja, the Robber’s Daughter. Fictionalized screen portrayals of real people qualify. Includes Nausicaä of the Valley of the Wind as listed in Studio Ghibli’s official film catalog."
-  },
-  {
-    "file": "auto-staged-name-a-kaiju-or-giant-monster-movie.json",
-    "prompt": "Name a kaiju or giant monster movie.",
-    "pack": "cinema",
-    "totalDistinct": 238,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 36,
-      "schooler": 69,
-      "rare": 76,
-      "deepcut": 49,
-      "krillion": 2
-    },
-    "scope": "Released narrative films in which a kaiju or a giant creature is central to the story or a major threat. Includes giant-monster animation and distinct remakes. Alternate release cuts of the same film share an answer."
-  },
-  {
-    "file": "auto-staged-name-a-spongebob-character.json",
-    "prompt": "Name a SpongeBob character.",
-    "pack": "cinema",
-    "totalDistinct": 233,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 32,
-      "schooler": 69,
-      "rare": 75,
-      "deepcut": 49,
-      "krillion": 2
-    },
-    "scope": "Individually named fictional characters of the SpongeBob SquarePants franchise, covering the original series, animated films, spin-offs and documented originals from licensed franchise stories and games."
-  },
-  {
     "file": "v11-vetted-002-fruit.json",
     "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
     "pack": "food",
@@ -631,24 +420,6 @@
       "krillion": 1
     },
     "scope": "All 104 Xbox 360 titles on Microsoft’s published first Xbox One backward-compatibility list for November 12, 2015. Listed Xbox 360 disc and digital releases count, including Xbox Live Arcade ports and collections. Each listed release or collection scores once. Later additions, standalone components without their own listing, and separate original Xbox, Xbox One, and Xbox Series editions are excluded. XBLA means Xbox Live Arcade. Use the exact subtitle or select the intended Xbox 360 edition when suggestions appear.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "krillion-io-2026-12-23-03.json",
-    "prompt": "Name a UN member country with a continental mainland coast on an ocean or a naturally connected sea. Choose the full name if prompted.",
-    "pack": "geography",
-    "totalDistinct": 104,
-    "tierCounts": {
-      "plankton": 3,
-      "tooclever": 14,
-      "schooler": 30,
-      "rare": 34,
-      "deepcut": 22,
-      "krillion": 1
-    },
-    "scope": "Use the 193 UN members on December 28, 2026, and Natural Earth v5.1.1. A qualifying country has an ocean or naturally ocean-connected sea coast in its home territory on the continental mainland of Africa, Asia, Europe, North America, South America or Australia. Count peninsulas and mainland exclaves belonging to the home territory. Islands and archipelagos remain separate even when bridged or divided between countries. The Caspian Sea, inland lakes, river-only access and separately coded overseas territories do not qualify. The Australian continent counts as mainland. Use the mapped home-country boundary without making any determination about disputed sovereignty. The United Kingdom’s overseas territory of Gibraltar does not count toward UK eligibility. Original import: krillion.io 2026-12-23.",
-    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
-    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -1890,23 +1661,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-buddhist-or-hindu-temple.json",
-    "prompt": "Name a Buddhist or Hindu temple in the APSARA directory for Cambodia’s Angkor region. Choose the full temple name if prompted.",
-    "pack": "history",
-    "totalDistinct": 35,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 5,
-      "schooler": 10,
-      "rare": 11,
-      "deepcut": 7,
-      "krillion": 1
-    },
-    "scope": "Use the 35 individually named temple buildings and their surviving ruins in APSARA National Authority’s six-page Angkor visitor directory as checked on December 29, 2026. The directory reaches outlying sites in the Siem Reap region, including Roluos and Beng Mealea. A single named temple can include multiple towers or an enclosure. Ancient temples with documented Hindu or Buddhist worship count, including temples that changed traditions. Use the building itself. City, palace, reservoir, terrace, multiple-temple group, hospital chapel and separate pagoda or monastery buildings fall outside the scope. Use the full temple choice when a hill, town, water feature or another temple shares the name.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-motorcycle-manufacturer.json",
     "prompt": "Name a manufacturer listed by the U.S. EPA for model-year 2026 Class III highway motorcycles.",
     "pack": "brands",
@@ -1955,386 +1709,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-country-band.json",
-    "prompt": "Name a country group nominated for CMA Vocal Group of the Year from 1990 through 2025. Choose the matching act if names are shared.",
-    "pack": "music",
-    "totalDistinct": 34,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 12,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use the final Vocal Group of the Year ballot at the Country Music Association Awards from the 1990 through 2025 ceremonies, inclusive. Winners count. Use the full group credit as it appeared in the award category. A documented rename of the same act counts once. A lineup change or featured player does not create another eligible group. Individual performers, separately credited supporting musicians, other award categories and ceremonies outside the dates do not qualify.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-hardware-or-pc-brand.json",
-    "prompt": "Name a laptop brand listed in ENERGY STAR’s certified computer directory on December 29, 2026.",
-    "pack": "brands",
-    "totalDistinct": 34,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 5,
-      "schooler": 10,
-      "rare": 10,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use the ENERGY STAR Certified Computers v9.0 snapshot dated December 29, 2026, across all listed markets. Eligible brands have a certified Notebook, Two-In-One Notebook, or Ruggedized Notebook. Give the brand on the laptop. Model names, parent companies listed only as certification partners, and public-program distribution labels are excluded. Desktop, tablet, workstation, parts, and accessory records do not qualify a brand.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-fictional-character-who-is-a-doctor.json",
-    "prompt": "Name a physician from the main cast of the original TV series ER or House. Give the character’s name.",
-    "pack": "words",
-    "totalDistinct": 33,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 5,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use the original 1994–2009 run of ER and the 2004–2012 run of House. A character qualifies if played by a series regular and shown practicing as a physician at some point in that original series. Doctors who start as medical students, nurses, or paramedics count once they become physicians. Medical students who never reach physician practice, nurses, physician assistants, characters with academic titles only, and guest or recurring roles outside the main cast are excluded. Use the fictional character’s name and select the correct series if prompted.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-playstation-2-game.json",
-    "prompt": "Name a PlayStation 2 game on Sony’s October retail list in its corrected North American launch announcement from 2000. Choose the matching PS2 title if offered.",
-    "pack": "gaming",
-    "totalDistinct": 33,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 5,
-      "schooler": 9,
-      "rare": 11,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "All 33 game entries in the October retail list printed in Sony Computer Entertainment America’s October 4, 2000 corrected announcement. Eligibility follows the list, including titles that shipped later, and does not claim that all 33 were in shops on launch day. Later forecast sections, other sequels, other releases sharing an exact title and original PlayStation backward-compatible games do not qualify.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-app-with-at-least-100-000-ratings-on-the-app-sto.json",
-    "prompt": "Name an app from Apple’s 2026 U.S. Top Free Apps charts for iPhone or iPad that had at least 100,000 U.S. App Store ratings on December 30, 2026.",
-    "pack": "brands",
-    "totalDistinct": 33,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 11,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Apple’s year-end U.S. Top Free Apps charts for iPhone and iPad, joined by App Store product ID to Apple’s U.S. lookup rating count on December 30, 2026. All 33 distinct products meet the threshold. Each app counts once across devices. Paid-chart entries and apps outside these two charts are excluded. Use the app name, or select the named app if a choice appears.",
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-fortress-or-citadel.json",
-    "prompt": "Name a fort, fortress or citadel listed under its own name in Parks Canada’s National Historic Sites directory on December 28, 2026. Choose the full site if prompted.",
-    "pack": "history",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 5,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "The individually designated forts, fortresses and citadels named as such in the dated 171-entry Parks Canada directory. Historic names of the same designated site share an answer. Fort Lawrence has a separate designation despite its combined directory entry with Beaubassin. Collective fortification listings, battlefields, towns and components fall outside the roster.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-motogp-rider.json",
-    "prompt": "Name a rider who started a 2026 MotoGP Grand Prix race. Sprints do not count.",
-    "pack": "sports",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 9,
-      "krillion": 1
-    },
-    "scope": "Use the premier-class Grand Prix starts listed in the official MotoGP results for the completed 2026 season, checked December 29, 2026. A full-length Grand Prix start counts even if the rider retired on lap one or did not take a restart. Each rider counts once across the 21 races held. The cancelled Australian Grand Prix, sprints, practice, qualifying, Moto2 and Moto3 are outside scope. A reserve, wildcard or substitute qualifies by starting a Grand Prix. Use the rider’s full name or select their listed name when prompted.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-snack-food-or-chip-brand.json",
-    "prompt": "Name a distinct marketed snack label in the PepsiCo UK or KP Snacks catalogues as of December 29, 2026. Skip nuts, biscuits, and recipe or format variants such as Walkers Baked and Walkers MAX.",
-    "pack": "brands",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Count packaged crisps, chips, crunchy potato, grain or pulse snacks, pretzels, popcorn and rice cakes. Use the base brand or a separately marketed snack line with its own name, such as Sensations, even if it carries a parent logo. Leave out parent-brand flavour, recipe, or format ranges, pack sizes, nuts, biscuits, spreads, prepared meals, drinks, breakfast cereals, retailers and parent companies. If a name is shared, choose the listed UK snack.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-type-of-dumpling.json",
-    "prompt": "Name a traditional filled dumpling from Asia or Europe.",
-    "pack": "food",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 5,
-      "schooler": 8,
-      "rare": 10,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use traditional named dumplings from Asian or European cuisines whose filling is held by an unyeasted starch dough and cooked by boiling, steaming or pan-frying. Open-topped dumplings qualify. Choose the regional dish when a name is shared. Give the dumpling itself. Pasta, bread buns, pies, pastries normally baked or deep-fried, unfilled dough, complete soups, restaurants and brands are outside this selection. Common variants within one dumpling family count together. This is a representative roster documented through December 29, 2026.",
-    "flare": "auto-staged"
-  },
-  {
-    "file": "auto-staged-name-a-video-game-first-released-in-arcades.json",
-    "prompt": "Name a game first released in arcades that appears in the original 2021 Capcom Arcade Stadium lineup. Select the matching arcade edition if prompted.",
-    "pack": "gaming",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 11,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "The complete Capcom Arcade Stadium launch lineup announced on February 17, 2021: the free 1943 game, the Ghosts ’n Goblins bonus and all three original ten-game packs. Each original commercial arcade release counts once across its regional names. Separate console and handheld releases, remakes, and games exclusive to Capcom Arcade 2nd Stadium are outside the roster. Use the arcade title or select the matching arcade edition. Give the version subtitle for Street Fighter II entries.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-an-nfl-team.json",
-    "prompt": "Name a team on the NFL’s December 29, 2026 roster. Use its current name.",
-    "pack": "sports",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 8,
-      "krillion": 1
-    },
-    "scope": "Use the 32 active National Football League clubs listed during Week 16 of the 2026–27 season. Each current franchise counts once under its current NFL name, regardless of stadium city. Select the full NFL team when a name is shared. Earlier city names, retired or relocated identities under old names, all-star teams, college teams and other leagues are outside scope.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-an-nhl-team.json",
-    "prompt": "Name a team on the NHL’s December 29, 2026 roster. Use its current name.",
-    "pack": "sports",
-    "totalDistinct": 32,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 8,
-      "krillion": 1
-    },
-    "scope": "Use the 32 active 2026–27 National Hockey League clubs in the December 29, 2026 standings. Each current club counts once. Utah Mammoth is the current name. The present Winnipeg Jets count once under the active listing, which is distinct from the team’s combined historical statistics. Select the full NHL club when a name is shared. Former team names, retired teams, relocated predecessors under earlier names, affiliates, junior clubs, and teams from other leagues are outside scope.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-town-or-city-in-china-1170.json",
-    "prompt": "As of December 31, 2024, name a provincial capital, autonomous-region capital, or directly administered municipality in mainland China. Choose the full city name if prompted.",
-    "pack": "geography",
-    "totalDistinct": 31,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 5,
-      "schooler": 8,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "The 31 province-level units covered by the National Bureau of Statistics 2024 mainland reporting boundary. Count the city seat of each of 22 provinces and five autonomous regions, plus Beijing, Shanghai, Chongqing and Tianjin as directly administered municipalities. Hong Kong, Macao and Taiwan are outside the statistical boundary used for this question.",
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-book-adapted-into-a-television-series.json",
-    "prompt": "Name a book adapted into a Primetime Emmy–winning limited series (1973–2026).",
-    "pack": "cinema",
-    "totalDistinct": 31,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 5,
-      "schooler": 9,
-      "rare": 9,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Use the Television Academy’s annual Limited or Anthology Series winner, including the award’s earlier names, from the 1973 through 2026 ceremonies. In combined movie and series years, only a series qualifies. Give an individual published book credited as a source whose story or presented account is adapted at least in part. A named book also qualifies if credited as additional source material and its story or account is incorporated. A new story drawing only on a book’s setting, characters or backstory does not qualify. Plays, articles, tie-in books and screen-only titles are outside the roster. For a shared title, select the book identified by its author or subtitle.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-named-style-of-architecture.json",
-    "prompt": "Name an architectural style in the Pennsylvania Architectural Field Guide, from Colonial Period through Modern Movements. Use the specific style name for grouped revivals.",
-    "pack": "words",
-    "totalDistinct": 31,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use the seven period sections of the Pennsylvania Historical and Museum Commission guide archived August 26, 2015. Count each style profiled there, including styles given their own headings on a shared page. Use a specific style rather than the Early Classical Revival or Exotic Revival umbrella headings. The separate Traditional/Vernacular section, the Suburbs Field Guide, styles mentioned only in passing, period names, building types, landmark buildings and architects are outside this list. If a short label is shared, select the specific style.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-electronic-music-artist-or-dj-0836.json",
-    "prompt": "Name a lead artist on a 1998–2026 Grammy winner for Best Dance Recording, now called Best Dance/Electronic Recording. Co-leads count. Artists billed after Featuring or With are guests.",
-    "pack": "music",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use the Recording Academy’s lead artist credits for the winning tracks from 1998 through the completed 2026 awards, including when the category was called Best Dance Recording. Each co-headliner counts. A credit after “Featuring” or “With” is a guest credit for this question. Bands count under their billed name.",
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-chess-grandmaster.json",
-    "prompt": "Name a chess grandmaster ranked in the top 30 of FIDE’s December 2026 standard open list.",
-    "pack": "sports",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 5,
-      "schooler": 9,
-      "rare": 9,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "The complete 30 players holding FIDE’s GM title whose published places were 1 through 30 in the December 2026 FIDE Standard Open monthly ratings table. Eligibility uses printed Standard Open ranks and the FIDE GM title, including for players who also appear in other categories. Display qualifiers refer to this month’s list and the player’s published identity.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-moon-in-the-solar-system.json",
-    "prompt": "Name a named natural moon of a Solar System planet that was known before 1950. Choose the matching moon if offered.",
-    "pack": "science",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Earth’s Moon plus the 29 IAU-named natural satellites of the eight planets with a discovery year through 1949 in the NASA/JPL discovery table. Excludes dwarf-planet and asteroid moons, artificial satellites and later discoveries.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-movie-filmed-in-black-and-white-after-1960.json",
-    "prompt": "Name a film first released after 1960 that was nominated for the Oscar for black-and-white cinematography (1962–1967 ceremonies). Select the film version if prompted.",
-    "pack": "cinema",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 9,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Features first publicly released on or after January 1, 1961, nominated in the Academy’s separate Cinematography (Black-and-White) category at the 34th–39th Oscars, held in 1962–1967. Winners count. Use the original, predominantly black-and-white theatrical version. Later colorizations, monochrome transfers of color films, remakes and other award categories do not create eligible answers.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-romance-novel.json",
-    "prompt": "Name a book that won the RITA Award for Romantic Suspense from 1990 through 2019. Select the title with the winning author.",
-    "pack": "words",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "All 30 winning book identities in the exact Romantic Suspense category of the Romance Writers of America’s RITA Awards, from 1990 through the final 2019 awards. Use the award year and the winning title. In 2004 only Part 1 of Remember When won. It was later published as Hot Rocks. Editions and reissues of the same winning book share an answer. Other award categories, finalists, author names alone and separate works with the same title are outside the roster.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-an-mlb-team.json",
-    "prompt": "Name a current Major League Baseball team on MLB’s December 29, 2026 roster. Use its current name.",
-    "pack": "sports",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "Use the 30 active MLB club records in the 2026 Stats API roster, checked December 29, 2026. Each current franchise counts once. Athletics is the location-free MLB team name during its interim home in West Sacramento. A planned move does not change the dated answer. Use Los Angeles Angels as in the active roster. Retired names, former home identities, future names, minor-league and reserve teams, and other leagues fall outside the roster. Where names are shared, choose the answer marked MLB.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-an-nba-team.json",
-    "prompt": "Name a team on the NBA’s December 29, 2026 roster. Use its current name.",
-    "pack": "sports",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 4,
-      "schooler": 7,
-      "rare": 8,
-      "deepcut": 8,
-      "krillion": 1
-    },
-    "scope": "Use the 30 teams in the 2026–27 NBA regular season, one answer per current club. Select the current basketball club when its name is shared. Earlier names or cities, inactive teams, expansion teams that have yet to start play, all-star teams and other leagues are outside scope.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-camera-model.json",
-    "prompt": "Name a camera model in the Canon Camera Museum’s pre-1987 R, F, A or T series of film SLRs. Use the museum model names. Include Canon for short codes such as A-1.",
-    "pack": "brands",
-    "totalDistinct": 30,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "All 30 individually cataloged pre-1987 Canon 35 mm film SLR bodies in the Camera Museum’s R, F, A and T series. Distinct official Museum entries such as the later F-1 and the New F-1 count separately. EOS cameras, rangefinders, lenses, accessories, brand-only answers and post-1986 bodies are excluded.",
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-fictional-character-who-uses-magic.json",
     "prompt": "Name a member of Dumbledore’s Army in the novel Harry Potter and the Order of the Phoenix.",
     "pack": "words",
@@ -2352,120 +1726,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "auto-staged-name-a-pc-indie-game.json",
-    "prompt": "Name a PC game that won the Independent Games Festival Grand Prize through 2026. Use the full title or choose a suggestion.",
-    "pack": "gaming",
-    "totalDistinct": 29,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "One per released game that won the main Independent Games Festival Grand Prize, now called the Seumas McNally Grand Prize, from the 1999 through 2026 awards. Both top categories count in the split 2004 and 2005 competitions. A full game must have been publicly released on Windows, macOS, classic Mac OS or Linux by December 28, 2026, even if its PC release followed the award. Use the winning base game’s title or a documented alternate title for its PC release. Qualifying PC reissues count under the same answer. The original Java Edition counts for Minecraft. Nominees, other award categories, demos, separate sequels, add-ons, bundles and console-only adaptations are outside the roster.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-palace-8676.json",
-    "prompt": "Name a surviving palace featured as a royal residence in the Association of European Royal Residences’ 2012 guide. Give the specific building.",
-    "pack": "history",
-    "totalDistinct": 28,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Use the 16 residence profiles on pages 4–19 of the English 2012 Discovering European Heritage in Royal Residences guide. Count a palace building that stood in 2012 and is profiled as a residence or expressly presented as an individual palace residence within a profiled estate or collection. A castle or hunting-lodge name can qualify when the guide identifies the building as a palace and its custodian documents its residential use. Other properties mentioned as historical background, neighbours, partners or comparisons fall outside the roster. Archaeological remains, standalone halls from lost palaces, grounds and managing institutions are outside the roster. Each palace building counts once. Choose the specific building if names are shared.",
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-type-of-non-prescription-drug.json",
-    "prompt": "Name a drug on the FDA’s U.S. prescription-to-OTC switch list (2001–2026). Give the active ingredient or full combination. Select the full suggestion for similar names.",
-    "pack": "science",
-    "totalDistinct": 28,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 8,
-      "deepcut": 6,
-      "krillion": 1
-    },
-    "scope": "The FDA’s U.S. Prescription to Nonprescription Switch List as checked December 28, 2026. Each distinct active ingredient or full fixed combination from a listed true switch scores once. Distinct named esters remain separate. Repeated brands and switch records for the same ingredient share one answer. Supported exact U.S. product names also score. This is a historical FDA roster, which includes discontinued products. The FDA’s explicitly footnoted non-switch approvals, unlisted products and monograph-only drugs are outside this roster.",
-    "flare": "submitted by seevi3ion",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-an-igneous-or-sedimentary-rock.json",
-    "prompt": "Name an igneous or sedimentary rock in the 2026 Science Olympiad Division B list. Listed varieties of coal, limestone and sandstone count with their parent rock.",
-    "pack": "science",
-    "totalDistinct": 28,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 9,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "The igneous and sedimentary columns of the official 2026 Division B national list, including starred entries. Group identified coal, limestone and sandstone variants with their family, and chert/flint together as in the list. Use the rock names rock salt and rock gypsum. Minerals, metamorphic entries, informal material names and unlisted rock types are outside this cohort.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-food-traditionally-made-by-fermentation.json",
-    "prompt": "Name a traditional fermented food made from vegetables, grains, beans, or other starchy plants.",
-    "pack": "food",
-    "totalDistinct": 27,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 9,
-      "rare": 8,
-      "deepcut": 4,
-      "krillion": 1
-    },
-    "scope": "This representative selection checked on December 29, 2026 covers finished foods based on the plants named in the question, such as kimchi. Breads and pancakes count when fermentation is characteristic of the named food itself. Drinks, dairy, condiments, starters, raw ingredients and quick vinegar pickles fall outside the selection."
-  },
-  {
-    "file": "auto-staged-name-a-museum-dedicated-to-art.json",
-    "prompt": "Name a New York State art museum in the Association of Art Museum Directors’ December 2026 directory.",
-    "pack": "words",
-    "totalDistinct": 27,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 3,
-      "schooler": 7,
-      "rare": 8,
-      "deepcut": 7,
-      "krillion": 1
-    },
-    "scope": "Use the directory checked on December 29, 2026. Count each New York State institution listed with a director once, including university galleries and museums that collect art alongside other subjects. Enter the museum name. A branch or temporary venue does not count separately. Museums outside this directory are outside the roster. If a short name is shared, select the New York museum.",
-    "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-reggae-artist.json",
-    "prompt": "Name a lead artist who won a Grammy for Best Reggae Recording (1985–1991) or Best Reggae Album (1992–2026). Choose the matching artist if a name is shared.",
-    "pack": "music",
-    "totalDistinct": 27,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 3,
-      "schooler": 7,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Use the Recording Academy’s winning main artist credits for Best Reggae Recording in 1985–1991 and its successor Best Reggae Album in 1992–2026. Named co-leads of one-off collaborations count individually. A band or established duo counts under its billed act name. Group members, guests, producers without a main artist credit, nominees who never won either award and the unnamed 2025 Various Artists credit are outside this roster.",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-serie-a-soccer-player.json",
     "prompt": "Name a Serie A top scorer from 1994–95 through 2025–26.",
     "pack": "sports",
@@ -2480,38 +1740,6 @@
     },
     "scope": "Use the final goal totals in Italy’s men’s Serie A for every completed season from 1994–95 to 2025–26, inclusive. Anyone who finished outright or joint top for league goals in any of those seasons counts once. Cup goals and other leagues are outside the roster. Select the identified player if a name is shared.",
     "flare": "auto-staged",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "auto-staged-name-a-song-whose-title-contains-a-question-mark.json",
-    "prompt": "Name a song that reached the Billboard Hot 100 top five with a question mark in its chart title by the end of 2025. Add the artist for shared titles.",
-    "pack": "music",
-    "totalDistinct": 27,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 3,
-      "schooler": 7,
-      "rare": 10,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Use the weekly US Billboard Hot 100 from its first issue on August 4, 1958 through December 31, 2025. The Billboard song title itself must include a literal question mark on a top-five week. The mark may appear before an edition credit or alongside an exclamation point. One answer per charted song; use the credited artist to distinguish songs or recordings with shared titles. Players can omit the punctuation and select a credited song from the suggestion.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "v11-vetted-024-bird.json",
-    "prompt": "Name a bird species or subspecies officially designated as a U.S. state bird as of December 28, 2026.",
-    "pack": "science",
-    "totalDistinct": 27,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 4,
-      "schooler": 8,
-      "rare": 8,
-      "deepcut": 5,
-      "krillion": 1
-    },
-    "scope": "Use the official state bird designation from one of the 50 states. Name the specific subspecies when a designation specifies one. A species also counts where a state designates it at species rank. Domestic breeds, unspecified groups and separate titles such as state game bird, state songbird or state raptor do not qualify. Repeated selections count once. Scientific names are accepted.",
     "limitedScopeAtLimit": true
   },
   {
@@ -3063,23 +2291,6 @@
     "limitedScopeAtLimit": true
   },
   {
-    "file": "remake-aircraft-model.json",
-    "prompt": "Name an original full-size airplane in the Smithsonian’s 2025 Pioneers of Flight exhibit.",
-    "pack": "history",
-    "totalDistinct": 7,
-    "tierCounts": {
-      "plankton": 1,
-      "tooclever": 1,
-      "schooler": 2,
-      "rare": 1,
-      "deepcut": 1,
-      "krillion": 1
-    },
-    "scope": "All seven original full-size airplanes cataloged in the Barron Hilton Pioneers of Flight exhibition that opened July 28, 2025 at the National Air and Space Museum in Washington, DC. Each accession counts once. Full model and historical names identify the exhibit aircraft. Select the full label if suggested. Replicas, scale models, parts, gliders, balloons and spacecraft are excluded.",
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "approved-square-or-plaza-5795.json",
     "prompt": "Name a square or plaza.",
     "pack": "geography",
@@ -3126,6 +2337,76 @@
     "file": "auto-staged-name-a-children-s-picture-book-1.json",
     "prompt": "Name a children's picture book.",
     "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-country-band.json",
+    "prompt": "Name a country band.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-famous-drummer-2.json",
+    "prompt": "Name a famous drummer.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-famous-guitarist-1.json",
+    "prompt": "Name a famous guitarist.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-famous-painting.json",
+    "prompt": "Name a famous painting.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-famous-pianist-3.json",
+    "prompt": "Name a famous pianist.",
+    "pack": "music",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -3207,8 +2488,36 @@
     }
   },
   {
+    "file": "auto-staged-name-a-grammy-winning-song-4.json",
+    "prompt": "Name a Grammy-winning song.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-k-pop-group.json",
     "prompt": "Name a K-pop group.",
+    "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-movie-soundtrack-song-5.json",
+    "prompt": "Name a movie soundtrack song.",
     "pack": "music",
     "totalDistinct": 0,
     "tierCounts": {

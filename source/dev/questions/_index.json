@@ -1,14 +1,5 @@
 [
   {
-    "file": "v11-vetted-183-song-that-reached-the-billboard-hot-100-top-five.json",
-    "id": "v11-vetted-183-song-that-reached-the-billboard-hot-100-top-five",
-    "pack": "music",
-    "prompt": "Name a song that reached the Billboard Hot 100 top five with a question mark in its chart title by the end of 2025. Add the artist for shared titles.",
-    "totalDistinct": 27,
-    "limitedScopeAtLimit": true,
-    "doubleChecked": true
-  },
-  {
     "file": "krillion-io-2026-12-29-02.json",
     "prompt": "Name an international brand based in Europe",
     "pack": "food-brands",
@@ -23,6 +14,42 @@
     },
     "scope": "krillion.io 2026-12-29",
     "updatedAt": "2026-12-29T12:59:06.399135+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-01.json",
+    "prompt": "Name something invented in the last 100 years",
+    "pack": "general",
+    "totalDistinct": 31763,
+    "tierCounts": {
+      "plankton": 50,
+      "tooclever": 4439,
+      "schooler": 9512,
+      "rare": 10783,
+      "deepcut": 6975,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2026-12-31-03.json",
+    "prompt": "Name a sauce or condiment brand",
+    "pack": "food-brands",
+    "totalDistinct": 23167,
+    "tierCounts": {
+      "plankton": 50,
+      "tooclever": 3235,
+      "schooler": 6933,
+      "rare": 7861,
+      "deepcut": 5084,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io"
   },
@@ -117,6 +144,24 @@
     "flare": "from krillion.io"
   },
   {
+    "file": "krillion-io-2026-12-31-06.json",
+    "prompt": "Name something transparent (no liquids or gases)",
+    "pack": "general",
+    "totalDistinct": 6303,
+    "tierCounts": {
+      "plankton": 19,
+      "tooclever": 879,
+      "schooler": 1884,
+      "rare": 2136,
+      "deepcut": 1381,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
     "file": "krillion-io-2026-12-28-04.json",
     "prompt": "Name a job that only exists because of computers or the internet",
     "pack": "general",
@@ -135,20 +180,20 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "krillion-io-2026-12-30-04.json",
-    "prompt": "Name a job where you check people’s IDs",
-    "pack": "general",
-    "totalDistinct": 2854,
+    "file": "krillion-io-2026-12-31-04.json",
+    "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+    "pack": "cinema",
+    "totalDistinct": 3209,
     "tierCounts": {
       "plankton": 10,
-      "tooclever": 397,
-      "schooler": 852,
-      "rare": 967,
-      "deepcut": 624,
+      "tooclever": 447,
+      "schooler": 958,
+      "rare": 1088,
+      "deepcut": 702,
       "krillion": 4
     },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
+    "scope": "krillion.io 2026-12-31",
+    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io"
   },
@@ -269,22 +314,6 @@
     },
     "doubleChecked": true,
     "flare": "remake (0 ans)"
-  },
-  {
-    "file": "auto-staged-name-a-super-nintendo-snes-game.json",
-    "prompt": "Name a Super Nintendo (SNES) game.",
-    "pack": "gaming",
-    "totalDistinct": 1729,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 242,
-      "schooler": 518,
-      "rare": 584,
-      "deepcut": 377,
-      "krillion": 3
-    },
-    "scope": "Representative games for Super Nintendo and Super Famicom, drawn mainly from the original cartridge library across North America, Japan and PAL markets. Also includes documented compilations, selected Nintendo Power and Satellaview releases, and Nintendo's 2017 release of Star Fox 2. Regional titles are grouped by game. Regional, service and later-release coverage is incomplete.",
-    "doubleChecked": true
   },
   {
     "file": "krillion-io-2026-12-30-06.json",
@@ -410,24 +439,6 @@
     "scope": "Name a town or city in India.",
     "doubleChecked": true,
     "flare": "approved idea"
-  },
-  {
-    "file": "remake-formula-1-grand-prix-driver.json",
-    "prompt": "Name a Formula 1 Grand Prix driver.",
-    "pack": "sports",
-    "totalDistinct": 690,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 95,
-      "schooler": 204,
-      "rare": 232,
-      "deepcut": 149,
-      "krillion": 3
-    },
-    "scope": "Drivers credited with at least one Formula One World Championship Grand Prix start in the source snapshot. Indianapolis 500-only drivers and drivers with zero starts are excluded.",
-    "doubleChecked": true,
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
   },
   {
     "file": "remake-game-released-for-the-nintendo-ds.json",
@@ -611,20 +622,72 @@
     "doubleChecked": true
   },
   {
-    "file": "remake-racing-video-game.json",
-    "prompt": "Name a racing video game.",
+    "file": "auto-staged-name-a-pokemon-ability.json",
+    "prompt": "Name a Pokémon Ability from the main-series games through Scarlet and Violet’s DLC.",
     "pack": "gaming",
-    "totalDistinct": 340,
+    "totalDistinct": 306,
     "tierCounts": {
       "plankton": 5,
-      "tooclever": 46,
-      "schooler": 99,
-      "rare": 115,
-      "deepcut": 73,
+      "tooclever": 42,
+      "schooler": 89,
+      "rare": 101,
+      "deepcut": 66,
+      "krillion": 3
+    },
+    "scope": "All distinct English names of officially used Abilities across the main-series games through Pokémon Scarlet and Violet v3.0.0, including The Indigo Disk and the Mochi Mayhem epilogue. Identity follows the displayed Ability name. As One and Embody Aspect each accept their official form variants under one answer.",
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "auto-staged-name-a-seaweed-or-algae.json",
+    "prompt": "Name a recognized species of seaweed or microalga in FAO’s 2026.1 fisheries catalog.",
+    "pack": "science",
+    "totalDistinct": 304,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 42,
+      "schooler": 90,
+      "rare": 101,
+      "deepcut": 64,
       "krillion": 2
     },
+    "scope": "All accepted species corresponding to species-rank algal records in the FAO ASFIS 2026.1 release. Brown, red and green algae count, as do listed euglenids, haptophytes, dinoflagellates, diatoms and eustigmatophytes. Cyanobacteria, seagrasses, other flowering plants, unnamed statistical groups and varieties do not count. Use a species name rather than a general term such as kelp, kombu or nori.",
     "doubleChecked": true,
-    "flare": "remake (0 ans)"
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "approved-town-or-village-in-england-3955.json",
+    "prompt": "Name a town or village in England.",
+    "pack": "geography",
+    "totalDistinct": 295,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 41,
+      "schooler": 89,
+      "rare": 100,
+      "deepcut": 61,
+      "krillion": 2
+    },
+    "scope": "Named towns and villages in England. English places with current city status are outside the town-or-village scope.",
+    "doubleChecked": true,
+    "flare": "approved idea"
+  },
+  {
+    "file": "approved-zoo-or-aquarium-7077.json",
+    "prompt": "Name a zoo or aquarium.",
+    "pack": "geography",
+    "totalDistinct": 280,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 39,
+      "schooler": 84,
+      "rare": 93,
+      "deepcut": 59,
+      "krillion": 2
+    },
+    "scope": "Named public zoological parks and public aquariums worldwide, including named combined zoo-and-aquarium facilities. Eligible facilities have an ongoing public visitor programme, including regular seasonal operations. Poznań Zoo scores once as the institution operating the Stare Zoo and Nowe Zoo sites. Its accepted names refer to the institution.",
+    "doubleChecked": true,
+    "flare": "approved idea"
   },
   {
     "file": "krillion-io-2026-12-30-05.json",
@@ -645,18 +708,51 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "159-v11-expansion-159.json",
-    "prompt": "Name a boss character in a video game.",
-    "pack": "gaming",
-    "totalDistinct": 229,
+    "file": "auto-staged-name-a-studio-ghibli-character.json",
+    "prompt": "Name a Studio Ghibli character.",
+    "pack": "cinema",
+    "totalDistinct": 244,
     "tierCounts": {
       "plankton": 6,
-      "tooclever": 31,
-      "schooler": 66,
-      "rare": 77,
-      "deepcut": 48,
-      "krillion": 1
+      "tooclever": 33,
+      "schooler": 71,
+      "rare": 80,
+      "deepcut": 52,
+      "krillion": 2
     },
+    "scope": "Named on-screen characters in released Studio Ghibli films and shorts and in credited Studio Ghibli television collaborations, including Ronja, the Robber’s Daughter. Fictionalized screen portrayals of real people qualify. Includes Nausicaä of the Valley of the Wind as listed in Studio Ghibli’s official film catalog.",
+    "doubleChecked": true
+  },
+  {
+    "file": "auto-staged-name-a-kaiju-or-giant-monster-movie.json",
+    "prompt": "Name a kaiju or giant monster movie.",
+    "pack": "cinema",
+    "totalDistinct": 238,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 36,
+      "schooler": 69,
+      "rare": 76,
+      "deepcut": 49,
+      "krillion": 2
+    },
+    "scope": "Released narrative films in which a kaiju or a giant creature is central to the story or a major threat. Includes giant-monster animation and distinct remakes. Alternate release cuts of the same film share an answer.",
+    "doubleChecked": true
+  },
+  {
+    "file": "auto-staged-name-a-spongebob-character.json",
+    "prompt": "Name a SpongeBob character.",
+    "pack": "cinema",
+    "totalDistinct": 233,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 32,
+      "schooler": 69,
+      "rare": 75,
+      "deepcut": 49,
+      "krillion": 2
+    },
+    "scope": "Individually named fictional characters of the SpongeBob SquarePants franchise, covering the original series, animated films, spin-offs and documented originals from licensed franchise stories and games.",
     "doubleChecked": true
   },
   {
@@ -691,6 +787,25 @@
     "scope": "OpenStax Anatomy and Physiology 2e, chapters 7–8. The standard 206 adult bones are grouped into 120 identities by merging corresponding left and right bones. Numbered vertebrae, rib pairs, and hand and foot positions count separately. Adult fused bones count once. Bone groups, unfused components and variable extra bones are excluded.",
     "doubleChecked": true,
     "flare": "approved idea",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2026-12-23-03.json",
+    "prompt": "Name a UN member country with a continental mainland coast on an ocean or a naturally connected sea. Choose the full name if prompted.",
+    "pack": "geography",
+    "totalDistinct": 104,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 14,
+      "schooler": 30,
+      "rare": 34,
+      "deepcut": 22,
+      "krillion": 1
+    },
+    "scope": "Use the 193 UN members on December 28, 2026, and Natural Earth v5.1.1. A qualifying country has an ocean or naturally ocean-connected sea coast in its home territory on the continental mainland of Africa, Asia, Europe, North America, South America or Australia. Count peninsulas and mainland exclaves belonging to the home territory. Islands and archipelagos remain separate even when bridged or divided between countries. The Caspian Sea, inland lakes, river-only access and separately coded overseas territories do not qualify. The Australian continent counts as mainland. Use the mapped home-country boundary without making any determination about disputed sovereignty. The United Kingdom’s overseas territory of Gibraltar does not count toward UK eligibility. Original import: krillion.io 2026-12-23.",
+    "updatedAt": "2026-12-23T07:05:00.908935+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -763,6 +878,24 @@
     "updatedAt": "2026-12-20T05:55:43.525385+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-183-song-that-reached-the-billboard-hot-100-top-five.json",
+    "prompt": "Name a song that reached the Billboard Hot 100 top five with a question mark in its chart title by the end of 2025. Add the artist for shared titles.",
+    "pack": "music",
+    "totalDistinct": 27,
+    "tierCounts": {
+      "plankton": 1,
+      "tooclever": 3,
+      "schooler": 7,
+      "rare": 10,
+      "deepcut": 5,
+      "krillion": 1
+    },
+    "scope": "Use the weekly US Billboard Hot 100 from its first issue on August 4, 1958 through December 31, 2025. The Billboard song title itself must include a literal question mark on a top-five week. The mark may appear before an edition credit or alongside an exclamation point. One answer per charted song; use the credited artist to distinguish songs or recordings with shared titles. Players can omit the punctuation and select a credited song from the suggestion.",
+    "updatedAt": "2026-12-31T16:11:54.753Z",
+    "doubleChecked": true,
     "limitedScopeAtLimit": true
   },
   {
