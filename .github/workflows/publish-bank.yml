@@ -7,7 +7,9 @@ on:
       - 'source/questions/**'
       - 'source/schedule.json'
   schedule:
-    # Retry within the same Israel calendar day; promoter date guard prevents a second release.
+    # Exact 00:01 & 00:20 Asia/Jerusalem year-round (UTC+3 summer = 21:xx, UTC+2 winter = 22:xx) + 4h safety retries.
+    # promote_daily_dev_to_prod.py's Israel-date guard guarantees at most one promotion per Israel calendar day.
+    - cron: '1,20 21,22 * * *'
     - cron: '15 0,4,8,12,16,20 * * *'
   workflow_dispatch:
 
