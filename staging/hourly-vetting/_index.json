@@ -1,5 +1,107 @@
 [
   {
+    "file": "krillion-io-2027-01-01-01.json",
+    "prompt": "Name something that’s naturally white",
+    "pack": "general",
+    "totalDistinct": 12159,
+    "tierCounts": {
+      "plankton": 36,
+      "tooclever": 1696,
+      "schooler": 3635,
+      "rare": 4122,
+      "deepcut": 2666,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-06.json",
+    "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+    "pack": "general",
+    "totalDistinct": 7479,
+    "tierCounts": {
+      "plankton": 22,
+      "tooclever": 1043,
+      "schooler": 2235,
+      "rare": 2536,
+      "deepcut": 1639,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-03.json",
+    "prompt": "Name a food that’s served rolled up",
+    "pack": "food-brands",
+    "totalDistinct": 6304,
+    "tierCounts": {
+      "plankton": 19,
+      "tooclever": 879,
+      "schooler": 1884,
+      "rare": 2137,
+      "deepcut": 1381,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-02.json",
+    "prompt": "Name something you wear on your hands, fingers, or wrists",
+    "pack": "general",
+    "totalDistinct": 5800,
+    "tierCounts": {
+      "plankton": 17,
+      "tooclever": 809,
+      "schooler": 1733,
+      "rare": 1966,
+      "deepcut": 1271,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-07.json",
+    "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+    "pack": "words",
+    "totalDistinct": 784,
+    "tierCounts": {
+      "plankton": 8,
+      "tooclever": 108,
+      "schooler": 232,
+      "rare": 264,
+      "deepcut": 170,
+      "krillion": 2
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-05.json",
+    "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+    "pack": "science",
+    "totalDistinct": 771,
+    "tierCounts": {
+      "plankton": 8,
+      "tooclever": 106,
+      "schooler": 228,
+      "rare": 260,
+      "deepcut": 167,
+      "krillion": 2
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
+  },
+  {
     "file": "v11-vetted-002-fruit.json",
     "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
     "pack": "food",
@@ -1101,6 +1203,23 @@
     },
     "scope": "Each of Spain’s 50 provinces contributes its provincial-capital municipality in the January 1, 2026 INE population table. The Balearic and Canary Island provinces count. Ceuta and Melilla are autonomous cities outside the provincial roster. When a name opens a suggestion, select the full city label.",
     "limitedScopeAtLimit": true
+  },
+  {
+    "file": "krillion-io-2027-01-01-04.json",
+    "prompt": "Name one of the 50 largest countries in the world by area",
+    "pack": "geography",
+    "totalDistinct": 50,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 6,
+      "schooler": 14,
+      "rare": 17,
+      "deepcut": 10,
+      "krillion": 1
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "flare": "from krillion.io"
   },
   {
     "file": "remake-playable-character-in-a-video-game.json",
