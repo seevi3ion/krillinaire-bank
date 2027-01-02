@@ -18,24 +18,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "krillion-io-2026-12-31-01.json",
-    "prompt": "Name something invented in the last 100 years",
-    "pack": "general",
-    "totalDistinct": 31763,
-    "tierCounts": {
-      "plankton": 50,
-      "tooclever": 4439,
-      "schooler": 9512,
-      "rare": 10783,
-      "deepcut": 6975,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2026-12-31",
-    "updatedAt": "2026-12-31T09:47:50.119611+00:00",
-    "doubleChecked": true,
-    "flare": "from krillion.io"
-  },
-  {
     "file": "krillion-io-2026-12-31-03.json",
     "prompt": "Name a sauce or condiment brand",
     "pack": "food-brands",
@@ -68,6 +50,24 @@
     },
     "scope": "krillion.io 2026-12-30",
     "updatedAt": "2026-12-30T12:11:26.392752+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-01.json",
+    "prompt": "Name something that’s naturally white",
+    "pack": "general",
+    "totalDistinct": 12159,
+    "tierCounts": {
+      "plankton": 36,
+      "tooclever": 1696,
+      "schooler": 3635,
+      "rare": 4122,
+      "deepcut": 2666,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io"
   },
@@ -108,20 +108,20 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "krillion-io-2026-12-30-03.json",
-    "prompt": "Name a city or town that starts with S (10,000+ residents)",
-    "pack": "geography",
-    "totalDistinct": 8509,
+    "file": "krillion-io-2027-01-01-06.json",
+    "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+    "pack": "general",
+    "totalDistinct": 7479,
     "tierCounts": {
-      "plankton": 26,
-      "tooclever": 1187,
-      "schooler": 2543,
-      "rare": 2884,
-      "deepcut": 1865,
+      "plankton": 22,
+      "tooclever": 1043,
+      "schooler": 2235,
+      "rare": 2536,
+      "deepcut": 1639,
       "krillion": 4
     },
-    "scope": "krillion.io 2026-12-30",
-    "updatedAt": "2026-12-30T12:11:26.392752+00:00",
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io"
   },
@@ -158,6 +158,24 @@
     },
     "scope": "krillion.io 2026-12-31",
     "updatedAt": "2026-12-31T09:47:50.119611+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-02.json",
+    "prompt": "Name something you wear on your hands, fingers, or wrists",
+    "pack": "general",
+    "totalDistinct": 5800,
+    "tierCounts": {
+      "plankton": 17,
+      "tooclever": 809,
+      "schooler": 1733,
+      "rare": 1966,
+      "deepcut": 1271,
+      "krillion": 4
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
     "doubleChecked": true,
     "flare": "from krillion.io"
   },
@@ -334,24 +352,6 @@
     "flare": "from krillion.io"
   },
   {
-    "file": "approved-town-or-city-in-japan-5416.json",
-    "prompt": "Name a municipality in Japan designated as a city or town.",
-    "pack": "geography",
-    "totalDistinct": 1535,
-    "tierCounts": {
-      "plankton": 7,
-      "tooclever": 214,
-      "schooler": 458,
-      "rare": 518,
-      "deepcut": 335,
-      "krillion": 3
-    },
-    "scope": "Name a municipality in Japan designated as a city or town.",
-    "doubleChecked": true,
-    "flare": "approved idea",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "remake-volcano.json",
     "prompt": "Name a volcano listed in the Smithsonian’s Holocene catalog.",
     "pack": "geography",
@@ -403,6 +403,42 @@
     },
     "scope": "Representative games for Sega Genesis and Mega Drive, drawn mainly from the original cartridge library across North America, Japan, PAL markets and Brazil. Also includes documented compilations, a lock-on game, selected Sega Channel and Meganet releases, and selected later games for the hardware. Regional titles are grouped by game. Regional, service and later-release coverage is incomplete.",
     "doubleChecked": true
+  },
+  {
+    "file": "krillion-io-2027-01-01-07.json",
+    "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+    "pack": "words",
+    "totalDistinct": 784,
+    "tierCounts": {
+      "plankton": 8,
+      "tooclever": 108,
+      "schooler": 232,
+      "rare": 264,
+      "deepcut": 170,
+      "krillion": 2
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
+  },
+  {
+    "file": "krillion-io-2027-01-01-05.json",
+    "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+    "pack": "science",
+    "totalDistinct": 771,
+    "tierCounts": {
+      "plankton": 8,
+      "tooclever": 106,
+      "schooler": 228,
+      "rare": 260,
+      "deepcut": 167,
+      "krillion": 2
+    },
+    "scope": "krillion.io 2027-01-01",
+    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io"
   },
   {
     "file": "v11-vetted-182-fairy-tale.json",
@@ -756,6 +792,56 @@
     "doubleChecked": true
   },
   {
+    "file": "v11-vetted-002-fruit.json",
+    "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
+    "pack": "food",
+    "totalDistinct": 229,
+    "tierCounts": {
+      "plankton": 6,
+      "tooclever": 32,
+      "schooler": 66,
+      "rare": 75,
+      "deepcut": 48,
+      "krillion": 2
+    },
+    "scope": "Open coverage of commonly eaten fruits around the world, including familiar culinary fruits and edible fruits also used as vegetables.",
+    "doubleChecked": true
+  },
+  {
+    "file": "remake-classical-music-composer.json",
+    "prompt": "Name a classical composer in the Opus Journal catalog as of December 28, 2026. Use a distinguishing name or era for similar names.",
+    "pack": "music",
+    "totalDistinct": 227,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 34,
+      "schooler": 74,
+      "rare": 92,
+      "deepcut": 20,
+      "krillion": 2
+    },
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "remake-musical-duo.json",
+    "prompt": "Name a musical duo.",
+    "pack": "music",
+    "totalDistinct": 224,
+    "tierCounts": {
+      "plankton": 4,
+      "tooclever": 31,
+      "schooler": 65,
+      "rare": 74,
+      "deepcut": 48,
+      "krillion": 2
+    },
+    "scope": "A dedicated two-person recording or live act with music released or professional concerts billed under its act name. A documented two-member period counts even if the lineup changed. Backing and touring musicians do not affect the count. Production duos count when they have an artist credit on their own release or are billed performers. One-off duet, guest, or behind-the-scenes credits do not count.",
+    "doubleChecked": true,
+    "flare": "remake (0 ans)"
+  },
+  {
     "file": "remake-puzzle-video-game.json",
     "prompt": "Name a puzzle video game.",
     "pack": "gaming",
@@ -770,6 +856,41 @@
     },
     "doubleChecked": true,
     "flare": "remake (0 ans)"
+  },
+  {
+    "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
+    "prompt": "Name a player who reached a men's or women's Grand Slam singles final in the Open Era through 2026.",
+    "pack": "sports",
+    "totalDistinct": 223,
+    "tierCounts": {
+      "plankton": 5,
+      "tooclever": 30,
+      "schooler": 65,
+      "rare": 73,
+      "deepcut": 48,
+      "krillion": 2
+    },
+    "scope": "All distinct finalists in the men's and women's singles main draws at the Australian Open, Roland-Garros, Wimbledon and the US Open through 2026. The Open Era starts with Roland-Garros, Wimbledon and the US Open in 1968 and the Australian Open in 1969. Both 1977 Australian Opens count. The 1986 Australian Open and 2020 Wimbledon were not held.",
+    "doubleChecked": true,
+    "flare": "remake (0 ans)",
+    "limitedScopeAtLimit": true
+  },
+  {
+    "file": "v11-vetted-027-cheese.json",
+    "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
+    "pack": "food",
+    "totalDistinct": 209,
+    "tierCounts": {
+      "plankton": 3,
+      "tooclever": 29,
+      "schooler": 61,
+      "rare": 69,
+      "deepcut": 45,
+      "krillion": 2
+    },
+    "scope": "Use a registered PDO name in the EU eAmbrosia register under Cheese and curd (CN heading 0406) on December 28, 2026. Each registration scores once, including registered alternate names. Use the full designation where versions share a family name. PGIs, unregistered names, brands, dishes and food entries outside Cheese and curd are outside this roster.",
+    "doubleChecked": true,
+    "limitedScopeAtLimit": true
   },
   {
     "file": "approved-human-bone-4115.json",
@@ -825,6 +946,25 @@
     "flare": "approved idea"
   },
   {
+    "file": "krillion-io-2026-12-22-07.json",
+    "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
+    "pack": "geography",
+    "totalDistinct": 100,
+    "tierCounts": {
+      "plankton": 2,
+      "tooclever": 13,
+      "schooler": 29,
+      "rare": 34,
+      "deepcut": 21,
+      "krillion": 1
+    },
+    "scope": "United Nations DESA Population Division, World Urbanization Prospects: The 2025 Revision, Table F18. Use the July 1, 2025 estimates and ranks 1–100. The Degree of Urbanization defines urban centres from contiguous, densely populated 1 km² grid cells using thresholds of at least 1,500 inhabitants per km² and at least 50,000 inhabitants in the urban centre. The rankings use those urban centres rather than municipal limits or metropolitan areas. Type a listed city name and select the relevant urban centre when a name is shared.",
+    "updatedAt": "2026-12-22T05:46:53.355772+00:00",
+    "doubleChecked": true,
+    "flare": "from krillion.io",
+    "limitedScopeAtLimit": true
+  },
+  {
     "file": "v11-vetted-168-historic-battlefield.json",
     "prompt": "Name a battlefield on Historic England’s Register of Historic Battlefields as of December 30, 2026. Give the date if more than one site shares the same battle name.",
     "pack": "history",
@@ -859,25 +999,6 @@
     "scope": "UN member countries with a coastline on the Mediterranean Sea or on the Caribbean Sea itself. Includes the Mediterranean’s component seas, and excludes overseas territories and the wider Caribbean region. Complete roster checked on 30 December 2026.",
     "updatedAt": "2026-12-09T04:51:47.015Z",
     "doubleChecked": true,
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "krillion-io-2026-12-20-07.json",
-    "prompt": "Name an app in the Dec. 30, 2026 Google Workspace, Microsoft 365, or Adobe Creative Cloud Pro selections.",
-    "pack": "brands",
-    "totalDistinct": 39,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 5,
-      "schooler": 10,
-      "rare": 12,
-      "deepcut": 9,
-      "krillion": 1
-    },
-    "scope": "Google’s Included applications section, Microsoft’s eight app cards above its A–Z directory, and Adobe’s first 13-app panel. Pick the exact app shown, with related editions excluded unless separately listed.",
-    "updatedAt": "2026-12-20T05:55:43.525385+00:00",
-    "doubleChecked": true,
-    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {

@@ -1,218 +1,5 @@
 [
   {
-    "file": "krillion-io-2027-01-01-01.json",
-    "prompt": "Name something that’s naturally white",
-    "pack": "general",
-    "totalDistinct": 12159,
-    "tierCounts": {
-      "plankton": 36,
-      "tooclever": 1696,
-      "schooler": 3635,
-      "rare": 4122,
-      "deepcut": 2666,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2027-01-01",
-    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2027-01-01-06.json",
-    "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
-    "pack": "general",
-    "totalDistinct": 7479,
-    "tierCounts": {
-      "plankton": 22,
-      "tooclever": 1043,
-      "schooler": 2235,
-      "rare": 2536,
-      "deepcut": 1639,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2027-01-01",
-    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2027-01-01-03.json",
-    "prompt": "Name a food that’s served rolled up",
-    "pack": "food-brands",
-    "totalDistinct": 6304,
-    "tierCounts": {
-      "plankton": 19,
-      "tooclever": 879,
-      "schooler": 1884,
-      "rare": 2137,
-      "deepcut": 1381,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2027-01-01",
-    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2027-01-01-02.json",
-    "prompt": "Name something you wear on your hands, fingers, or wrists",
-    "pack": "general",
-    "totalDistinct": 5800,
-    "tierCounts": {
-      "plankton": 17,
-      "tooclever": 809,
-      "schooler": 1733,
-      "rare": 1966,
-      "deepcut": 1271,
-      "krillion": 4
-    },
-    "scope": "krillion.io 2027-01-01",
-    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2027-01-01-07.json",
-    "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
-    "pack": "words",
-    "totalDistinct": 784,
-    "tierCounts": {
-      "plankton": 8,
-      "tooclever": 108,
-      "schooler": 232,
-      "rare": 264,
-      "deepcut": 170,
-      "krillion": 2
-    },
-    "scope": "krillion.io 2027-01-01",
-    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "krillion-io-2027-01-01-05.json",
-    "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
-    "pack": "science",
-    "totalDistinct": 771,
-    "tierCounts": {
-      "plankton": 8,
-      "tooclever": 106,
-      "schooler": 228,
-      "rare": 260,
-      "deepcut": 167,
-      "krillion": 2
-    },
-    "scope": "krillion.io 2027-01-01",
-    "updatedAt": "2027-01-01T07:32:20.343384+00:00",
-    "flare": "from krillion.io"
-  },
-  {
-    "file": "v11-vetted-002-fruit.json",
-    "prompt": "Name a fruit. Edible botanical fruits used as vegetables count.",
-    "pack": "food",
-    "totalDistinct": 229,
-    "tierCounts": {
-      "plankton": 6,
-      "tooclever": 32,
-      "schooler": 66,
-      "rare": 75,
-      "deepcut": 48,
-      "krillion": 2
-    },
-    "scope": "Open coverage of commonly eaten fruits around the world, including familiar culinary fruits and edible fruits also used as vegetables."
-  },
-  {
-    "file": "remake-classical-music-composer.json",
-    "prompt": "Name a classical composer in the Opus Journal catalog as of December 28, 2026. Use a distinguishing name or era for similar names.",
-    "pack": "music",
-    "totalDistinct": 227,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 34,
-      "schooler": 74,
-      "rare": 92,
-      "deepcut": 20,
-      "krillion": 2
-    },
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "remake-musical-duo.json",
-    "prompt": "Name a musical duo.",
-    "pack": "music",
-    "totalDistinct": 224,
-    "tierCounts": {
-      "plankton": 4,
-      "tooclever": 31,
-      "schooler": 65,
-      "rare": 74,
-      "deepcut": 48,
-      "krillion": 2
-    },
-    "scope": "A dedicated two-person recording or live act with music released or professional concerts billed under its act name. A documented two-member period counts even if the lineup changed. Backing and touring musicians do not affect the count. Production duos count when they have an artist credit on their own release or are billed performers. One-off duet, guest, or behind-the-scenes credits do not count.",
-    "flare": "remake (0 ans)"
-  },
-  {
-    "file": "remake-tennis-player-who-competed-in-a-grand-slam-singl.json",
-    "prompt": "Name a player who reached a men's or women's Grand Slam singles final in the Open Era through 2026.",
-    "pack": "sports",
-    "totalDistinct": 223,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 30,
-      "schooler": 65,
-      "rare": 73,
-      "deepcut": 48,
-      "krillion": 2
-    },
-    "scope": "All distinct finalists in the men's and women's singles main draws at the Australian Open, Roland-Garros, Wimbledon and the US Open through 2026. The Open Era starts with Roland-Garros, Wimbledon and the US Open in 1968 and the Australian Open in 1969. Both 1977 Australian Opens count. The 1986 Australian Open and 2020 Wimbledon were not held.",
-    "flare": "remake (0 ans)",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "approved-type-of-pastry-or-cake-9474.json",
-    "prompt": "Name a type of pastry or cake.",
-    "pack": "food",
-    "totalDistinct": 219,
-    "tierCounts": {
-      "plankton": 5,
-      "tooclever": 31,
-      "schooler": 65,
-      "rare": 72,
-      "deepcut": 44,
-      "krillion": 2
-    },
-    "scope": "Named cakes and pastry types, including distinct filled, laminated, and savory pastries. Established named varieties may score separately from their parent type. Spekkoek and lapis legit share one answer for the fine-layer baked cake.",
-    "flare": "approved idea"
-  },
-  {
-    "file": "auto-staged-name-a-crab-species.json",
-    "prompt": "Name a crab species.",
-    "pack": "science",
-    "totalDistinct": 213,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 29,
-      "schooler": 63,
-      "rare": 71,
-      "deepcut": 46,
-      "krillion": 2
-    },
-    "scope": "Living species of true crabs and decapod anomurans commonly known as crabs, including king, hermit, porcelain and coconut crabs. Accepts established species-level names and scientific synonyms. Coverage is selective across marine, freshwater and terrestrial species. Use the scientific or a qualified species name for common names shared by multiple species."
-  },
-  {
-    "file": "v11-vetted-027-cheese.json",
-    "prompt": "Name a cheese registered as a protected designation of origin (PDO) in the EU's Cheese and curd category as of December 28, 2026. Use the registered name.",
-    "pack": "food",
-    "totalDistinct": 209,
-    "tierCounts": {
-      "plankton": 3,
-      "tooclever": 29,
-      "schooler": 61,
-      "rare": 69,
-      "deepcut": 45,
-      "krillion": 2
-    },
-    "scope": "Use a registered PDO name in the EU eAmbrosia register under Cheese and curd (CN heading 0406) on December 28, 2026. Each registration scores once, including registered alternate names. Use the full designation where versions share a family name. PGIs, unregistered names, brands, dishes and food entries outside Cheese and curd are outside this roster.",
-    "limitedScopeAtLimit": true
-  },
-  {
     "file": "auto-staged-name-a-jellyfish-species.json",
     "prompt": "Name a jellyfish species.",
     "pack": "science",
@@ -585,24 +372,6 @@
       "krillion": 1
     },
     "scope": "The 100 distinct films printed in BBC Culture’s November 26, 2019 poll results. The list includes features, shorts, documentaries and animation. A listed film with shared directing credit counts once. Enter the film title and select the credited director’s version when a title is shared.",
-    "limitedScopeAtLimit": true
-  },
-  {
-    "file": "krillion-io-2026-12-22-07.json",
-    "prompt": "Name one of the 100 most populous urban centres in the UN’s World Urbanization Prospects 2025 (July 1, 2025 estimates). Select the matching city if prompted.",
-    "pack": "geography",
-    "totalDistinct": 100,
-    "tierCounts": {
-      "plankton": 2,
-      "tooclever": 13,
-      "schooler": 29,
-      "rare": 34,
-      "deepcut": 21,
-      "krillion": 1
-    },
-    "scope": "United Nations DESA Population Division, World Urbanization Prospects: The 2025 Revision, Table F18. Use the July 1, 2025 estimates and ranks 1–100. The Degree of Urbanization defines urban centres from contiguous, densely populated 1 km² grid cells using thresholds of at least 1,500 inhabitants per km² and at least 50,000 inhabitants in the urban centre. The rankings use those urban centres rather than municipal limits or metropolitan areas. Type a listed city name and select the relevant urban centre when a name is shared.",
-    "updatedAt": "2026-12-22T05:46:53.355772+00:00",
-    "flare": "from krillion.io",
     "limitedScopeAtLimit": true
   },
   {
@@ -2453,6 +2222,20 @@
     }
   },
   {
+    "file": "auto-staged-name-a-bundesliga-soccer-player-6.json",
+    "prompt": "Name a Bundesliga soccer player.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-children-s-picture-book-1.json",
     "prompt": "Name a children's picture book.",
     "pack": "words",
@@ -2470,6 +2253,20 @@
     "file": "auto-staged-name-a-country-band.json",
     "prompt": "Name a country band.",
     "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-famous-architect-1.json",
+    "prompt": "Name a famous architect.",
+    "pack": "words",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2523,9 +2320,37 @@
     }
   },
   {
+    "file": "auto-staged-name-a-famous-photographer.json",
+    "prompt": "Name a famous photographer.",
+    "pack": "words",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-famous-pianist-3.json",
     "prompt": "Name a famous pianist.",
     "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-famous-sculpture-0.json",
+    "prompt": "Name a famous sculpture.",
+    "pack": "words",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
@@ -2635,6 +2460,20 @@
     }
   },
   {
+    "file": "auto-staged-name-a-la-liga-soccer-player.json",
+    "prompt": "Name a La Liga soccer player.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-movie-soundtrack-song-5.json",
     "prompt": "Name a movie soundtrack song.",
     "pack": "music",
@@ -2677,6 +2516,20 @@
     }
   },
   {
+    "file": "auto-staged-name-a-premier-league-soccer-player-3.json",
+    "prompt": "Name a Premier League soccer player.",
+    "pack": "sports",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
     "file": "auto-staged-name-a-pulitzer-prize-winning-book-1.json",
     "prompt": "Name a Pulitzer Prize-winning book.",
     "pack": "words",
@@ -2708,6 +2561,20 @@
     "file": "auto-staged-name-a-reggae-artist-5.json",
     "prompt": "Name a reggae artist.",
     "pack": "music",
+    "totalDistinct": 0,
+    "tierCounts": {
+      "plankton": 0,
+      "tooclever": 0,
+      "schooler": 0,
+      "rare": 0,
+      "deepcut": 0,
+      "krillion": 0
+    }
+  },
+  {
+    "file": "auto-staged-name-a-serie-a-soccer-player-5.json",
+    "prompt": "Name a Serie A soccer player.",
+    "pack": "sports",
     "totalDistinct": 0,
     "tierCounts": {
       "plankton": 0,
