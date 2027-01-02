@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2027-01-02T00:02:09Z",
+  "updatedAt": "2027-01-02T06:59:18Z",
   "runs": [
+    {
+      "taskKey": "nightly_maintenance",
+      "name": "Nightly Bank Maintenance (Merged: Dedupe + Tiers + Coverage)",
+      "script": "scripts/nightly_maintenance.py",
+      "reason": "schedule:daily_06",
+      "timestamp": "2027-01-02T06:59:18Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 1.54,
+      "output": "=== Dedupe & Realtime Index ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (199) & dev _index.json (62).\n=== Recalibrate Common (<= 10-50) Tiers ===\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (199) & dev _index.json (62).\nDone: recalibrated 0 question file(s) and rebuilt _index.json.\n=== Dev Coverage Summary ==="
+    },
+    {
+      "taskKey": "daily_krillion_io_sync",
+      "name": "Krillion.io Daily Fetch & Bell-Curve Sync",
+      "script": "scripts/sync_krillion_io_daily.py",
+      "reason": "schedule:daily_05",
+      "timestamp": "2027-01-02T06:59:16Z",
+      "exitCode": 0,
+      "status": "ok",
+      "durationSec": 3.45,
+      "output": "krillion-io-2027-01-02-01.json: 4,470 answers | [general] scope=krillion.io 2027-01-02 | Name something you can ride that doesn’t have a motor\n  krillion-io-2027-01-02-02.json: 3,875 answers | [general] scope=krillion.io 2027-01-02 | Name a problem people have with their hair or skin\n  krillion-io-2027-01-02-03.json: 1,915 answers | [science] scope=krillion.io 2027-01-02 | Name a one-word animal that starts with a vowel\n  krillion-io-2027-01-02-04.json: 1,571 answers | [cinema] scope=krillion.io 2027-01-02 | Name a TV show that’s still running (including shows between seasons, 1,000+ IMDb votes)\n  krillion-io-2027-01-02-05.json: 10,109 answers | [general] scope=krillion.io 2027-01-02 | Name a piece of sports equipment that isn’t a ball (no esports or board games)\n  krillion-io-2027-01-02-06.json: 13,048 answers | [geography] scope=krillion.io 2027-01-02 | Name a city or town with a three-syllable name (10,000+ residents)\n  krillion-io-2027-01-02-07.json: 4,803 answers | [music] scope=krillion.io 2027-01-02 | Name a musical instrument you don’t blow into to play\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-01.json\", \"answers\": 4470, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 13, \"tooclever\": 623, \"schooler\": 1335, \"rare\": 1516, \"deepcut\": 979, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-02.json\", \"answers\": 3875, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 12, \"tooclever\": 540, \"schooler\": 1157, \"rare\": 1314, \"deepcut\": 848, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-03.json\", \"answers\": 1915, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 18, \"tooclever\": 265, \"schooler\": 567, \"rare\": 645, \"deepcut\": 416, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-04.json\", \"answers\": 1571, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 16, \"tooclever\": 217, \"schooler\": 465, \"rare\": 528, \"deepcut\": 341, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-05.json\", \"answers\": 10109, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 30, \"tooclever\": 1410, \"schooler\": 3022, \"rare\": 3427, \"deepcut\": 2216, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-06.json\", \"answers\": 13048, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 39, \"tooclever\": 1820, \"schooler\": 3901, \"rare\": 4423, \"deepcut\": 2861, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\n{\"file\": \"/home/runner/work/krillinaire-bank/krillinaire-bank/staging/hourly-vetting/krillion-io-2027-01-02-07.json\", \"answers\": 4803, \"missingTier\": 0, \"invalidTier\": 0, \"tierCounts\": {\"plankton\": 14, \"tooclever\": 669, \"schooler\": 1435, \"rare\": 1629, \"deepcut\": 1052, \"krillion\": 4}, \"errors\": [], \"ok\": true, \"errorCount\": 0}\nOK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (199) & dev _index.json (62).\nSUCCESS: Synced 7 krillion.io questions for 2027-01-02!"
+    },
     {
       "taskKey": "daily_7_dev_to_prod",
       "name": "Daily 7x4 Pipeline (00:00 Midnight Israel Time)",
@@ -637,28 +659,6 @@
       "exitCode": 0,
       "status": "ok",
       "durationSec": 0.43,
-      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (36)."
-    },
-    {
-      "taskKey": "dedupe_bank",
-      "name": "Bank Dedupe & Realtime Index Rebuild",
-      "script": "scripts/dedupe_bank.py --fix",
-      "reason": "schedule:hourly",
-      "timestamp": "2026-12-18T22:39:25Z",
-      "exitCode": 0,
-      "status": "ok",
-      "durationSec": 0.43,
-      "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (36)."
-    },
-    {
-      "taskKey": "dedupe_bank",
-      "name": "Bank Dedupe & Realtime Index Rebuild",
-      "script": "scripts/dedupe_bank.py --fix",
-      "reason": "schedule:hourly",
-      "timestamp": "2026-12-18T18:39:53Z",
-      "exitCode": 0,
-      "status": "ok",
-      "durationSec": 0.41,
       "output": "OK: Removed 0 duplicate staged file(s); rebuilt staging _index.json (162) & dev _index.json (36)."
     }
   ]
